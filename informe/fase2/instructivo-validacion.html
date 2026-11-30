@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de validación de procesos To-Be — Fase 2 | Proyecto Rower</title>
+<script src="../../supabase/sesion.js" data-proteger data-permiso="ver.informe"></script>
+<!-- Tema: el del manual de Fase 2 (rower.tema), claro por defecto. -->
+<script>(function(){var m='claro';try{m=localStorage.getItem('rower.tema')==='oscuro'?'oscuro':'claro';}catch(e){}
+document.documentElement.setAttribute('data-theme',m==='oscuro'?'dark':'light');})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+/* Layout: documento de lectura en una columna, índice lateral fijo en pantallas anchas. */
+:root{
+  --bg:#F4F6F9; --surface:#FFFFFF; --surface-2:#EEF2F7; --ink:#14213A; --ink-2:#4A566A; --ink-3:#6B7586;
+  --line:#D8DEE7; --navy:#1F3864; --navy-ink:#FFFFFF; --flow:#2E75B6; --aviso:#A86400; --aviso-soft:rgba(178,106,0,.10);
+  --f-display:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --f-body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0E141E; --surface:#161E2B; --surface-2:#1C2636; --ink:#E7ECF3; --ink-2:#A7B1C0; --ink-3:#8590A1;
+  --line:#2A3547; --navy:#3C5E9C; --navy-ink:#FFFFFF; --flow:#5EA6EC; --aviso:#E0A046; --aviso-soft:rgba(224,160,70,.12);
+  color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#0E141E; --surface:#161E2B; --surface-2:#1C2636; --ink:#E7ECF3; --ink-2:#A7B1C0; --ink-3:#8590A1;
+  --line:#2A3547; --navy:#3C5E9C; --navy-ink:#FFFFFF; --flow:#5EA6EC; --aviso:#E0A046; --aviso-soft:rgba(224,160,70,.12);
+  color-scheme:dark }
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
+a{color:var(--flow)}
+:focus-visible{outline:2px solid var(--flow);outline-offset:2px}
+.envoltura{max-width:1180px;margin:0 auto;padding-inline:24px;padding-block:28px 72px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px}
+.indice{position:sticky;top:20px;align-self:start;font-size:14px}
+.indice b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
+.indice a{display:block;color:var(--ink-2);text-decoration:none;padding:5px 0 5px 10px;border-left:2px solid var(--line)}
+.indice a:hover{color:var(--ink);border-left-color:var(--flow)}
+.doc{min-width:0;max-width:78ch}
+.ceja{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.volver{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;text-wrap:balance;color:var(--ink)}
+h1{font-size:clamp(28px,3.2vw,38px);line-height:1.12;margin:8px 0 6px}
+h2{font-size:24px;line-height:1.2;margin:44px 0 10px;scroll-margin-top:16px}
+p{margin:0 0 12px;color:var(--ink-2)}
+p b,li b{color:var(--ink)}
+ul,ol{margin:0 0 14px;padding-left:22px;color:var(--ink-2)}
+li{margin:4px 0}
+ol ol{list-style:lower-alpha;margin:6px 0}
+.clave{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--flow);border-radius:10px;padding:14px 18px;margin:14px 0}
+.clave p:last-child{margin:0}
+@media (max-width:860px){
+  .envoltura{grid-template-columns:minmax(0,1fr);padding-inline:16px;gap:16px}
+  .indice{position:static}
+}
+</style>
+</head>
+<body>
+<div class="envoltura">
+<nav class="indice" aria-label="Contenido">
+  <b>Contenido</b>
+  <a href="#responsables">Quién valida</a>
+  <a href="#como-validar">Cómo validar</a>
+  <a href="#cierre">Cierre y seguimiento</a>
+</nav>
+
+<main class="doc">
+<div class="ceja"><a class="volver" href="informe-fase2.html#/">← Manual de procesos · Fase 2</a></div>
+<h1>Guía de validación de procesos To-Be</h1>
+
+<h2 id="responsables">Quién valida</h2>
+<p>La validación se está completando con los dueños de cada proceso, conforme se aprueban los ocupantes de las direcciones y gerencias corporativas en la <a href="informe-fase2.html#/estructura">estructura organizativa To-Be</a>.</p>
+<p>En cada ficha, «Dueño y participantes» identifica el cargo responsable y las áreas que intervienen. Si el proceso cruza varias áreas, el dueño puede contrastar con ellas los traspasos, las decisiones y los controles que les corresponden.</p>
+
+<h2 id="como-validar">Cómo validar</h2>
+<ol>
+  <li>Abre el <a href="informe-fase2.html#/">Manual de procesos</a> y selecciona el proceso asignado. Consulta el As-Is, cuando esté disponible, para ubicar el punto de partida.</li>
+  <li>En la pestaña <b>To-Be</b>, revisa las seis secciones y registra un veredicto en cada una.
+    <ol>
+      <li>Propósito y alcance</li>
+      <li>Dueño y participantes</li>
+      <li>Disparador, cadencia y resultado</li>
+      <li>Flujo de actividades</li>
+      <li>Matriz de riesgos</li>
+      <li>Indicadores</li>
+    </ol>
+  </li>
+  <li>Si marcas <b>Valida con ajustes</b> o <b>No valida</b>, añade una nota en la sección correspondiente. Puedes escribirla o dictarla. Cuando aplique, vincúlala con la actividad, el riesgo o el indicador y explica qué debe ajustarse.</li>
+  <li>En <b>Cierre y envío</b>, revisa la lista y registra las consultas que aportaron datos a la revisión. Envía la validación desde el manual.</li>
+</ol>
+
+<h2 id="cierre">Cierre y seguimiento</h2>
+<p>El equipo consultor revisa las observaciones y documenta su respuesta. En el manual, el dueño del proceso verifica los ajustes incorporados y usa <b>Confirmar y dar por validado</b> cuando termina la revisión. El historial conserva las versiones del To-Be y las observaciones publicadas.</p>
+<div class="clave"><p>Consulta <a href="presentacion-validacion.html#5">el decálogo del manual</a> para revisar cómo se construyó la propuesta.</p></div>
+</main>
+</div>
+</body>
+</html>

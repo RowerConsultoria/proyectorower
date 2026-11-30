@@ -349,12 +349,12 @@ avisos = [
  u"fila-cabecera). seccion_origen es el paréntesis final de cada decisión, literal (p.ej. «3.4 · 11»).",
  u"quick_wins: los cuatro rótulos del informe son «Qué es.» / «Por qué este.» / «Qué hay que resolver "
  u"antes.» / «Cómo se mide.» — se mapearon a que_es / por_que / que_resolver_antes / como_se_mide.",
- u"estructura_informe: el documento vigente tiene 16 <h2> y 66 <h3>. Los <h2> son: «indice» + las 12 "
- u"secciones numeradas (1–12) + los anexos s15 y s16 + el apartado interno s17. OJO: NO existen "
- u"secciones 13 ni 14 — los anexos conservan los ids s15/s16/s17 (fósiles de una numeración anterior), "
+ u"estructura_informe: el documento vigente tiene 15 <h2> y 61 <h3>. Los <h2> son: «indice» + las 11 "
+ u"secciones numeradas (1–11) + los anexos s15 y s16 + el apartado interno s17. OJO: NO existen "
+ u"secciones 12 a 14 — los anexos conservan los ids s15/s16/s17 (fósiles de una numeración anterior), "
  u"y el índice los lista con <ol start=\"15\">. numero es null para «indice» y para los tres anexos.",
  u"estructura_informe: agrupación por partes (no es campo del esquema): Parte I — Diagnóstico "
- u"organizativo = s1–s10 · Parte II — Síntesis de hallazgos y próximos pasos = s11–s12 · Anexos = "
+ u"organizativo = s1–s10 · Parte II — Síntesis de hallazgos = s11 · Anexos = "
  u"s15, s16 · Uso interno del equipo = s17. El informe NO tiene «Parte III».",
  u"estructura_informe: estado_rotulado es el texto literal del <span class=\"badge\"> del encabezado "
  u"(«Borrador», «Borrador — primera versión», «Borrador consolidado — para revisión del equipo», "

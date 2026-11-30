@@ -1536,15 +1536,13 @@ end $$;
 
 
 -- ============================================================
--- 15. Validación del modelo To-Be por el Comité (Fase 2, oct-2026)
+-- 15. Validación de procesos To-Be (Fase 2)
 -- ============================================================
--- El modelo To-Be lo valida un comité ejecutivo ad hoc (instructivo-comite.html),
--- no los gerentes uno por uno. Cada integrante entra con SU cuenta al manual,
--- recorre el To-Be de un proceso sección por sección, da un veredicto de tres
--- niveles y deja notas ancladas (escritas, dictadas o consultas a dueños de
--- proceso). La secretaría técnica (permiso `admin.validacion`, módulo del
--- panel) elige qué cuentas validan, recibe las notas, responde cada una y el
--- integrante confirma los ajustes incorporados.
+-- Los dueños validan sus procesos conforme se aprueban los ocupantes de las
+-- direcciones y gerencias corporativas del To-Be (instructivo-validacion.html).
+-- Cada validador registra veredictos y observaciones en su cuenta. El módulo
+-- de coordinación (permiso `admin.validacion`) habilita cuentas y responde
+-- las observaciones. El dueño del proceso confirma los ajustes.
 --
 -- Nada de lo que se anota cambia el manual: el To-Be vive en el repo
 -- (`manual-contenido.js`) y lo edita el equipo consultor. Por eso cada nota
@@ -1835,7 +1833,7 @@ begin
   end if;
 
   perform set_config('rower.transicion_tobe', '1', true);
-  -- Al enviar, las notas en borrador se publican: el resto del comité las ve.
+  -- Al enviar, las notas en borrador se publican: las ven las cuentas habilitadas.
   update public.notas_tobe set estado = 'por_revisar', publicada_en = now()
    where validacion_id = v.id and estado = 'borrador';
   -- Las consultas a dueños de proceso informan, no piden respuesta: no cuentan.
@@ -2098,7 +2096,7 @@ create trigger trg_notas_tobe_actividad
 
 -- ---------- 15.11 Las notas publicadas de un proceso, con su autor ----------
 -- La RLS de notas_tobe deja ver solo lo propio; esto abre lo PUBLICADO (nunca
--- un borrador) al resto del comité y a la secretaría, con los nombres.
+-- un borrador) a las cuentas habilitadas y a la coordinación, con los nombres.
 create or replace function public.notas_publicadas_tobe(p_proceso text)
 returns jsonb language plpgsql stable security definer set search_path = public as $$
 begin

@@ -3,7 +3,7 @@
    ------------------------------------------------------------
    Botón flotante y panel de chat con el agente (Claude Managed Agents) que vive
    detrás de la Edge Function `agente`. Lo ve quien puede usarlo según
-   mi_agente(): el interruptor general está encendido y la cuenta es del comité
+   mi_agente(): el interruptor general está encendido y la cuenta está habilitada para validar
    (validadores_tobe) o tiene el interruptor «Agente IA» del módulo Usuarios.
 
    El agente lee todo lo del proceso que la cuenta puede ver y solo cambia el
@@ -276,7 +276,7 @@
     };
     return {
       vacio: 'Pregúntame por cualquier proceso, o pídeme cambiar su flujo de actividades. Por ejemplo:',
-      ejemplos: ['¿Qué notas tiene el comité sobre este proceso?', '¿En qué se diferencia el To-Be del As-Is de este proceso?', 'Propón cómo cerrar la brecha de control que señala la nota más reciente.'],
+      ejemplos: ['¿Qué observaciones se registraron en la validación de este proceso?', '¿En qué se diferencia el To-Be del As-Is de este proceso?', 'Propón cómo cerrar la brecha de control que señala la nota más reciente.'],
       campo: 'Pregunta o pide un cambio al flujo…',
       nota: 'Los cambios al flujo se aplican solo cuando pulsas «Aplicar». Lo demás se anota en las notas de validación.'
     };

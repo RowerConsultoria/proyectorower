@@ -1225,8 +1225,8 @@
     .f2-conf{padding:14px 18px 22px}
     .f2-riel{position:static}
   }
-  /* ── validación del To-Be por el comité (§15 del esquema, 03-oct-2026) ──
-     Solo existe para quien la secretaría técnica habilitó (o la propia
+  /* ── validación de procesos To-Be (§15 del esquema, 03-oct-2026) ──
+     Solo existe para quien la coordinación de validación habilitó (o la propia
      secretaría). Va en el ámbar de los accesos de la validación. */
   .vt-banda,.vt-panel,.vt-cierre,.vt-leyenda{
     --vt:var(--alerta);
@@ -1339,7 +1339,7 @@
   .vt-ok{background:color-mix(in srgb, var(--ok) 10%, var(--panel));border:1px solid color-mix(in srgb, var(--ok) 40%, transparent)}
   .vt-enviada{background:color-mix(in srgb, var(--cian) 9%, var(--panel));border:1px solid color-mix(in srgb, var(--cian) 35%, transparent)}
 
-  /* notas publicadas por el resto del comité y el historial del proceso (25-oct) */
+  /* notas publicadas por otros validadores y el historial del proceso (25-oct) */
   .vt-autor{font-weight:700;color:var(--tinta)}
   .vt-otras{display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--vt-borde);padding-top:8px}
   .vt-otras .vt-sub{margin-top:0}
@@ -1370,21 +1370,8 @@
   .eo-plat.previa b{font-size:12px;color:var(--alerta);background:color-mix(in srgb, var(--alerta) 14%, var(--panel));border:1px solid color-mix(in srgb, var(--alerta) 50%, transparent);border-radius:999px;padding:5px 10px}
   .eo-hist{position:fixed;top:118px;right:18px;z-index:60;width:min(440px,calc(100vw - 36px));max-height:calc(100vh - 150px);overflow:auto;background:var(--panel);border:1px solid var(--borde);border-radius:16px;padding:14px;box-shadow:var(--sombra-alta)}
   .eo-hist-c{margin:4px 0 0;padding-left:18px;font-size:12px;color:var(--tinta-media)}
-  .mp-btn.eo-tutbtn{border-color:color-mix(in srgb, var(--cian) 55%, transparent);background:color-mix(in srgb, var(--cian) 10%, var(--panel))}
 
-  /* video tutorial */
-  .vt-btn.vt-tutbtn{border-color:color-mix(in srgb, var(--cian) 55%, transparent);color:var(--tinta);background:color-mix(in srgb, var(--cian) 10%, var(--panel))}
-  .vt-tut-fondo{position:fixed;inset:0;z-index:500;background:rgba(5,9,14,.72);display:flex;align-items:center;justify-content:center;padding:24px}
-  .vt-tut-caja{width:min(1100px,100%);max-height:100%;overflow:auto;background:var(--panel);border:1px solid var(--borde);border-radius:20px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--sombra-alta)}
-  .vt-tut-cab{display:flex;justify-content:space-between;align-items:center;gap:12px}
-  .vt-tut-cab b{display:block;font-size:15px;margin-top:2px}
-  .vt-tut-vid{position:relative}
-  .vt-tut-caja video{display:block;width:100%;aspect-ratio:16/10;background:#000;border-radius:12px}
-  .vt-tut-carga{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:min(360px,80%);background:rgba(10,14,19,.85);color:#fff;border-radius:12px;padding:10px 14px;display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:600}
-  .vt-tut-carga[hidden]{display:none}
-  .vt-tut-carga i{display:block;height:5px;border-radius:3px;background:rgba(255,255,255,.2);overflow:hidden}
-  .vt-tut-carga b{display:block;height:100%;width:0;background:var(--menta, #36F6BB);transition:width .2s}
-  @media (max-width:600px){ .vt-tut-fondo{padding:0} .vt-tut-caja{border-radius:0;height:100%} }
+
 
   /* menú: un punto por proceso, el recuento por macro y la leyenda */
   .vt-dot{display:inline-block;flex:none;width:8px;height:8px;border-radius:50%;align-self:center;font-style:normal}
@@ -1616,7 +1603,7 @@
     var h = '';
     // Arriba: el selector de fase (Fase 2 lleva a la portada), la nota del naranja y, fuera de la numeración, la presentación
     h += '<div class="f2-fasesel" id="faseSel"><button type="button" id="faseBtn" aria-haspopup="true" aria-expanded="false">Fase 2 — Procesos <span aria-hidden="true">▾</span></button>' +
-         '<div class="f2-fmenu"><a href="../fase1/informe-diagnostico-fase1.html">Fase 1 — Diagnóstico<small>Informe maestro (12 secciones + anexos)</small></a>' +
+         '<div class="f2-fmenu"><a href="../fase1/informe-diagnostico-fase1.html">Fase 1 — Diagnóstico<small>Informe maestro (11 secciones + anexos)</small></a>' +
          '<a class="actual" href="#/" id="navInicio">Fase 2 — Procesos<small>Manual de procesos y estructura · en construcción</small></a>' +
          '<a href="../fase3/descripciones-cargo.html">Fase 3 — Talento<small>Reclasificación, estructura patrón y descripciones de cargo</small></a></div></div>';
     h += '<p class="f2-ix-nota"><i aria-hidden="true"></i><span>Los puntos en naranja son transitorios mientras el equipo consultor consolida la entrega y las validaciones de los productos.</span></p>';
@@ -1658,7 +1645,7 @@
       h += '</div></div>';
     });
     h += '</div>';   // cierra 2.4 Manual de procesos
-    h += '<a class="f2-navhome f2-navtemporal" href="instructivo-comite.html" id="navInstructivo"><span class="f2-ix-num">2.5</span>Instructivo para el comité de validación de procesos</a></div></div>';
+    h += '<a class="f2-navhome" href="instructivo-validacion.html" id="navInstructivo"><span class="f2-ix-num">2.5</span>Guía de validación de procesos</a></div></div>';
     h += '<div class="f2-ix-sec"><a class="f2-ix-tit" href="#/arquitectura" id="navArquitectura"><span class="f2-ix-num">3</span>Arquitectura de IA</a></div>';
     nav.innerHTML = h;
 
@@ -2159,7 +2146,7 @@
       var nv = ASIS[String(m.prefijo)].procesos[p.codigo].nota_version;
       if(nv) h += '<div class="f2-nota">'+esc(nv)+'</div>';
     }
-    // Validación del comité: solo en el To-Be y solo para quien la secretaría habilitó.
+    // Validación del proceso: solo en el To-Be y solo para quien tiene permiso de validar.
     var conVt = !esAsis && vtActivo();
     if(conVt) h += '<div class="vt-banda vt-ui" id="vtBanda"></div>';
 
@@ -2744,11 +2731,10 @@
   });
   $('#btnMenu').addEventListener('click', function(){ document.body.classList.toggle('f2-menu'); });
 
-  // ---------- validación del To-Be por el comité ----------
-  // Quien la secretaría técnica habilitó (tabla `validadores_tobe`, módulo del
-  // panel) ve en el To-Be de cada proceso una banda, un panel por sección y el
+  // ---------- validación de procesos To-Be ----------
+  // Las cuentas habilitadas para validar (tabla `validadores_tobe`) ven en el To-Be de cada proceso una banda, un panel por sección y el
   // cierre: veredicto de tres niveles, notas ancladas (escritas o dictadas) y
-  // consultas a dueños de proceso, según instructivo-comite.html. Nada de lo que
+  // consultas sobre el proceso, según instructivo-validacion.html. Nada de lo que
   // se anota toca el manual: el equipo consultor lo incorpora a mano.
   //
   // Sin `supabase-js`: `fetch` al REST con el JWT que ya dejó sesion.js. Quien
@@ -2766,7 +2752,7 @@
     estados: {},         // proceso → fila de v_estado_tobe
     proc: {},            // como|proceso → {val, notas, cargando, error}
     comp: {},            // proceso|sección → borrador de nota (fuera del DOM: el router repinta)
-    pub: {},             // proceso → {notas publicadas del comité con su autor, actividad}
+    pub: {},             // proceso → {notas publicadas de la validación con su autor, actividad}
     histTodo: {},        // proceso → true si se pidió ver el historial entero
     actual: null, error: '', ocupado: false, dictando: null
   };
@@ -2785,7 +2771,7 @@
   var VT_PROC = {sin:'Sin validar', en_validacion:'En validación', validado:'Validado'};
   var VT_LISTA = [
     ['asis',  'Leí el As-Is para ubicar el punto de partida y validé sobre el To-Be.'],
-    ['est',   'El dueño del proceso existe en la estructura To-Be.'],
+    ['est',   'Verifiqué el cargo dueño del proceso en la estructura To-Be.'],
     ['dec',   'Cada decisión del flujo tiene quién la tome, y cada traspaso, quién entrega y quién recibe.'],
     ['sesgo', 'Revisé mis ajustes contra el sesgo hacia el As-Is.']
   ];
@@ -2932,7 +2918,7 @@
     var bar = document.querySelector('#estructura .eo-bar'); if(!bar) return;
     var viejo = bar.querySelector('.eo-plat'); if(viejo) viejo.remove();
     var el = document.createElement('div'); el.className = 'eo-plat';
-    var tut = '<button type="button" class="mp-btn eo-tutbtn" data-est="tutorial" title="Video tutorial: cómo leer la estructura y cambiarla con el Agente IA">▶ Tutorial</button>';
+    var ayuda = '<a class="mp-btn" href="estructura-funcionamiento.html#capas">Capas y funcionamiento</a>';
     if(EST_PREVIA){
       el.classList.add('previa');
       el.innerHTML = '<b>Vista previa de una propuesta · no aplicada</b>' +
@@ -2940,8 +2926,8 @@
                      '<button type="button" class="mp-btn" data-est="salir">Salir de la vista previa</button>';
     } else if(EST_PLAT){
       el.innerHTML = '<button type="button" class="mp-btn" data-est="historial" aria-expanded="false" title="' + esc(EST_PLAT.resumen || '') + '">' +
-                     'Versión ' + esc(String(EST_PLAT.version)) + ' · ' + esc(EST_PLAT.autor || '') + ' · ' + esc(vtDia(EST_PLAT.fecha)) + '</button>' + tut;
-    } else el.innerHTML = tut;
+                     'Versión ' + esc(String(EST_PLAT.version)) + ' · ' + esc(EST_PLAT.autor || '') + ' · ' + esc(vtDia(EST_PLAT.fecha)) + '</button>' + ayuda;
+    } else el.innerHTML = ayuda;
     var sp = bar.querySelector('.mp-sp'); bar.insertBefore(el, sp ? sp.nextSibling : null);
   }
 
@@ -2970,7 +2956,6 @@
     if(a === 'salir') salirPreviaEstructura();
     else if(a === 'agente' && window.RowerAgente) window.RowerAgente.abrir();
     else if(a === 'historial') historialEstructura(b);
-    else if(a === 'tutorial') vtTutorial('estructura');
   });
 
   /** Vuelve a pintar la ruta actual sin perder la posición de lectura. */
@@ -3100,8 +3085,8 @@
     vtRecargar(cod).then(function(){ vtPintar(); });
   }
 
-  /** Lo publicado del proceso: las notas enviadas de todo el comité (con su autor)
-      y la línea de tiempo. Lo ven los integrantes habilitados y la secretaría. */
+  /** Lo publicado del proceso: las notas enviadas por los validadores (con su autor)
+      y la línea de tiempo de la validación. */
   function vtCargarPub(cod){
     var pc = encodeURIComponent(cod);
     return Promise.all([
@@ -3191,14 +3176,14 @@
   function vtBandaHtml(cod){
     var e = vtEstado(), val = e && e.val, ver = (val && val.veredictos) || {};
     var h = '<div class="vt-banda-fila">';
-    h += '<div class="vt-quien"><span class="vt-rot">Validación del comité</span>';
+    h += '<div class="vt-quien"><span class="vt-rot">Validación del proceso</span>';
     if(VT.secretaria){
       var ops = (VT.habilitado ? '<option value="' + esc(VT.uid) + '"' + (VT.como === VT.uid ? ' selected' : '') + '>Yo</option>' : '') +
         VT.validadores.filter(function(x){ return x.id !== VT.uid; }).map(function(x){
           return '<option value="' + esc(x.id) + '"' + (VT.como === x.id ? ' selected' : '') + '>' + esc(x.nombre || x.correo) + '</option>';
         }).join('');
       h += '<label class="vt-como">Registrar a nombre de <select id="vtComo" data-vt-campo="como">' +
-           (VT.como ? '' : '<option value="" selected>Elige un integrante…</option>') + ops + '</select></label>';
+           (VT.como ? '' : '<option value="" selected>Elige un validador…</option>') + ops + '</select></label>';
     } else {
       h += '<b>Validas el To-Be de ' + esc(cod) + '</b>';
     }
@@ -3211,17 +3196,18 @@
            }).join('') + '</div><div class="vt-prog-t"><span>' + n + ' de 6 secciones con veredicto</span><b>' + vtEstadoRot(val) + '</b></div></div>';
       h += '<div class="vt-acc"><button type="button" class="vt-btn" data-vt="cierre">Cierre y envío ↓</button>' +
            '<button type="button" class="vt-btn" data-vt="historial">Historial ↓</button>' +
-           '<a class="vt-btn" href="instructivo-comite.html#como-validar">Instructivo</a>' + '<button type="button" class="vt-btn vt-tutbtn" data-vt="tutorial" title="Cómo validar, paso a paso, y cómo usar el Agente IA">▶ Video tutorial</button>' + '</div>';
+           '<a class="vt-btn" href="instructivo-validacion.html#como-validar">Guía de validación</a></div>';
     } else if(!VT.como){
-      h += '<div class="vt-acc"><button type="button" class="vt-btn" data-vt="historial">Historial ↓</button>' + '<button type="button" class="vt-btn vt-tutbtn" data-vt="tutorial" title="Cómo validar, paso a paso, y cómo usar el Agente IA">▶ Video tutorial</button>' + '</div>';
+      h += '<div class="vt-acc"><button type="button" class="vt-btn" data-vt="historial">Historial ↓</button>' +
+           '<a class="vt-btn" href="instructivo-validacion.html#como-validar">Guía de validación</a></div>';
     }
     h += '</div>';
-    h += '<div class="vt-aviso">Lo que anotes no cambia el manual. El equipo consultor revisa cada nota, la incorpora al To-Be y te pide confirmarla antes de dar el proceso por validado. El As-Is no se toca.</div>';
+    h += '<div class="vt-aviso">Lo que anotes no se incorpora automáticamente. El equipo consultor revisa cada nota y registra su respuesta. Confirma la validación después de revisar los ajustes.</div>';
     if(VT.error) h += '<div class="vt-error" role="alert">' + esc(VT.error) + '</div>';
     if(e && e.error) h += '<div class="vt-error" role="alert">No se pudo cargar la validación: ' + esc(e.error) + '</div>';
     if(VT.secretaria && !VT.como) h += '<div class="vt-vacio">' + (VT.validadores.length
-      ? 'Eres de la secretaría técnica: elige a nombre de qué integrante registras, por ejemplo en una sesión en vivo.'
-      : 'Todavía no hay integrantes habilitados. Se habilitan en la Secretaría técnica del panel.') + '</div>';
+      ? 'Elige a nombre de qué validador registrarás la revisión.'
+      : 'La coordinación de validación habilita las cuentas desde el panel.') + '</div>';
     return h;
   }
 
@@ -3240,16 +3226,16 @@
   /** conAutor: la nota es de otro integrante (llega de notas_publicadas_tobe, con nombres). */
   function vtNotaHtml(n, editable, conAutor){
     var anc = esc(n.proceso) + ' · ' + esc(vtUbic(n));
-    var h = '<div class="vt-nota"><div class="vt-nota-meta">' + (conAutor ? '<span class="vt-autor">' + esc(n.autor || 'Integrante del comité') + '</span>' : '') +
+    var h = '<div class="vt-nota"><div class="vt-nota-meta">' + (conAutor ? '<span class="vt-autor">' + esc(n.autor || 'Validador') + '</span>' : '') +
             '<span class="vt-ancla">' + anc + '</span>' +
             '<span class="vt-tipo">' + ({escrita:'Escrita', voz:'Dictada', consulta:'Consulta'})[n.tipo] + '</span>' +
             '<span>' + (n.publicada_en ? 'Publicada el ' + vtFecha(n.publicada_en) : vtFecha(n.creado_en)) + '</span><span class="vt-est vt-n-' + n.estado + '">' + VT_NOTA[n.estado] + '</span></div>';
     if(n.tipo === 'consulta') h += '<blockquote><b>' + esc(n.consulta_a) + '</b> · ' + esc(n.texto) + ' → ' + esc(n.consulta_respuesta) + '</blockquote>';
     else h += '<blockquote>' + esc(n.texto) + '</blockquote>';
     if(n.ancla_texto && n.tipo !== 'consulta') h += '<div class="vt-leyo">' + (conAutor ? 'Leyó' : 'Leíste') + ': «' + esc(n.ancla_texto.length > 140 ? n.ancla_texto.slice(0, 140) + '…' : n.ancla_texto) + '»</div>';
-    if(conAutor && n.registrado_por && n.registrado_por !== n.perfil_id && n.registrado_nombre) h += '<div class="vt-leyo">Registrada por ' + esc(n.registrado_nombre) + ', de la secretaría técnica.</div>';
+    if(conAutor && n.registrado_por && n.registrado_por !== n.perfil_id && n.registrado_nombre) h += '<div class="vt-leyo">Registrada por ' + esc(n.registrado_nombre) + ', de la coordinación de validación.</div>';
     h += vtNotaVersion(n);
-    if(n.respuesta) h += '<div class="vt-resp"><b>Secretaría técnica' + (n.respondido_nombre ? ' · ' + esc(n.respondido_nombre) : '') + ':</b> ' + esc(n.respuesta) + '</div>';
+    if(n.respuesta) h += '<div class="vt-resp"><b>Coordinación de validación' + (n.respondido_nombre ? ' · ' + esc(n.respondido_nombre) : '') + ':</b> ' + esc(n.respuesta) + '</div>';
     if(editable && n.estado === 'borrador') h += '<button type="button" class="vt-link" data-vt="quitar" data-id="' + esc(n.id) + '">Quitar nota</button>';
     return h + '</div>';
   }
@@ -3259,13 +3245,13 @@
     return VT.comp[k] || (VT.comp[k] = {abierto: false, ancla: '', texto: '', tipo: 'escrita'});
   }
 
-  /** Las notas que el resto del comité ya publicó sobre esta sección, con su autor. */
+  /** Las notas que otros validadores ya publicaron sobre esta sección, con su autor. */
   function vtOtrasHtml(cod, sec){
     var p = VT.pub[cod];
     if(!p || !p.notas) return '';
     var ns = p.notas.filter(function(n){ return n.seccion === sec && n.tipo !== 'consulta' && n.perfil_id !== VT.como; });
     if(!ns.length) return '';
-    return '<div class="vt-otras"><div class="vt-sub">' + (VT.como ? 'Publicadas por el resto del comité' : 'Notas publicadas por el comité') + ' · ' + ns.length + '</div>' +
+    return '<div class="vt-otras"><div class="vt-sub">' + (VT.como ? 'Publicadas por otros validadores' : 'Notas publicadas en la validación') + ' · ' + ns.length + '</div>' +
            '<div class="vt-notas">' + ns.map(function(n){ return vtNotaHtml(n, false, true); }).join('') + '</div></div>';
   }
 
@@ -3339,8 +3325,8 @@
         h += '<div class="vt-ok"><b>Validada el ' + vtFecha(val.validada_en) + '.</b> El proceso cuenta como validado por ti.</div>';
       } else {
         h += '<div class="vt-enviada"><b>Enviada el ' + vtFecha(val.enviada_en) + '.</b> ' +
-             (pend ? 'La secretaría técnica tiene ' + pend + (pend === 1 ? ' nota por responder.' : ' notas por responder.')
-                   : 'La secretaría técnica ya respondió todas tus notas. ' + (porConf ? 'Revisa arriba los ' + porConf + ' ajustes incorporados y confirma.' : 'Confirma para cerrar.')) + '</div>';
+             (pend ? 'La coordinación de validación tiene ' + pend + (pend === 1 ? ' nota por responder.' : ' notas por responder.')
+                   : 'La coordinación de validación ya respondió todas tus notas. ' + (porConf ? 'Revisa arriba los ' + porConf + ' ajustes incorporados y confirma.' : 'Confirma para cerrar.')) + '</div>';
       }
       h += '<div class="vt-acc">' + (val.estado === 'enviada' && !pend ? '<button type="button" class="vt-btn vt-pri" data-vt="confirmar">Confirmar y dar por validado</button>' : '') +
            '<button type="button" class="vt-btn" data-vt="reabrir">Reabrir para cambiar</button></div>';
@@ -3356,7 +3342,7 @@
            return '<li><input type="checkbox" id="vtL-' + it[0] + '" data-vt-campo="lista" data-l="' + it[0] + '"' + (lista[it[0]] ? ' checked' : '') + (ed ? '' : ' disabled') + '><label for="vtL-' + it[0] + '">' + esc(it[1]) + '</label><span></span></li>';
          }).join('') + '</ul>';
 
-    h += '<div class="vt-sub">Consultas a dueños de proceso</div>';
+    h += '<div class="vt-sub">Consultas sobre el proceso</div>';
     h += consultas.length ? '<div class="vt-notas">' + consultas.map(function(x){ return vtNotaHtml(x, ed); }).join('') + '</div>'
                           : '<p class="vt-tenue">Ninguna registrada. Úsalo cuando falte un dato que solo la operación conoce: un plazo, una cifra, un control.</p>';
     h += '<div class="vt-consulta"><label>A quién<input id="vtCqA" maxlength="200" placeholder="Cargo de quien respondió" autocomplete="off"></label>' +
@@ -3372,12 +3358,12 @@
     if(sinNota) falta.push(sinNota + (sinNota === 1 ? ' ajuste sin nota' : ' ajustes sin nota'));
     var cas = VT_LISTA.filter(function(it){ return !lista[it[0]]; }).length;
     if(cas) falta.push(cas + (cas === 1 ? ' casilla de la lista' : ' casillas de la lista'));
-    h += '<div class="vt-enviar"><button type="button" class="vt-btn vt-pri" data-vt="enviar"' + (falta.length || VT.ocupado ? ' disabled' : '') + '>Enviar a la secretaría técnica</button>' +
+    h += '<div class="vt-enviar"><button type="button" class="vt-btn vt-pri" data-vt="enviar"' + (falta.length || VT.ocupado ? ' disabled' : '') + '>Enviar a la coordinación de validación</button>' +
          (falta.length ? '<span class="vt-falta">Falta: ' + esc(falta.join(' · ')) + '</span>' : '') + '</div>';
     return h;
   }
 
-  // ---- historial del proceso: versiones del To-Be + lo que hizo el comité ----
+  // ---- historial del proceso: versiones del To-Be + la actividad de validación ----
   // Las versiones salen de manual-versiones.js (GENERADO desde git por
   // scripts/generar-versiones-tobe.js); la actividad, de `actividad_tobe`.
   function vtVersiones(cod){
@@ -3438,7 +3424,7 @@
       por = d.registrado_por && d.registrado_por !== a.perfil_id && d.registrado_nombre ? esc(d.registrado_nombre) : '';
     }
     else if(a.tipo === 'nota_respondida'){
-      cab = '<b>Secretaría técnica' + (a.actor_nombre ? ' · ' + esc(a.actor_nombre) : '') + '</b> respondió una nota de ' + quien +
+      cab = '<b>Coordinación de validación' + (a.actor_nombre ? ' · ' + esc(a.actor_nombre) : '') + '</b> respondió una nota de ' + quien +
             ' <span class="vt-est vt-n-' + esc(d.estado) + '">' + (VT_NOTA[d.estado] || '') + '</span>';
       det = (d.respuesta ? '<div class="vt-resp">' + esc(d.respuesta) + '</div>' : '') +
             '<div class="vt-tl-det">Sobre: «' + esc((d.texto || '').length > 140 ? d.texto.slice(0, 140) + '…' : (d.texto || '')) + '»</div>';
@@ -3450,9 +3436,9 @@
       det = d.resumen ? '<div class="vt-tl-det">' + esc(d.resumen) + '</div>' : '';
       cls = 'vt-tl-ver'; por = '';
     }
-    else if(a.tipo === 'nota_retirada'){ cab = '<b>' + (a.actor_nombre ? esc(a.actor_nombre) : 'La secretaría técnica') + '</b> retiró una nota de ' + quien; por = ''; }
+    else if(a.tipo === 'nota_retirada'){ cab = '<b>' + (a.actor_nombre ? esc(a.actor_nombre) : 'La coordinación de validación') + '</b> retiró una nota de ' + quien; por = ''; }
     h = '<li class="' + cls + '"><div class="vt-tl-cab"><span>' + cab + '</span><span class="vt-tl-f">' + vtFecha(a.creado_en) + '</span></div>' + det;
-    if(por) h += '<div class="vt-tl-det">Registrada por ' + por + ', de la secretaría técnica.</div>';
+    if(por) h += '<div class="vt-tl-det">Registrada por ' + por + ', de la coordinación de validación.</div>';
     return h + '</li>';
   }
 
@@ -3467,72 +3453,13 @@
     items.sort(function(x, y){ return y.t - x.t; });
     if(!vers.length || vers[vers.length - 1].huella !== act) items.unshift({k: 'vigente'});
     var h = '<div class="vt-rot">Historial</div><h2 class="vt-h2">Cómo ha cambiado ' + esc(cod) + '</h2>' +
-            '<p class="vt-tenue">Las versiones del To-Be y lo que el comité publicó sobre cada una, de lo más reciente a lo más antiguo. Lo ven los integrantes del comité y la secretaría técnica.</p>';
-    if(!p) h += '<div class="vt-cargando">Cargando la actividad del comité…</div>';
-    else if(p.error) h += '<div class="vt-error" role="alert">No se pudo cargar la actividad del comité: ' + esc(p.error) + '</div>';
+            '<p class="vt-tenue">Las versiones del To-Be y las observaciones publicadas en cada versión, de la más reciente a la más antigua.</p>';
+    if(!p) h += '<div class="vt-cargando">Cargando la actividad de validación…</div>';
+    else if(p.error) h += '<div class="vt-error" role="alert">No se pudo cargar la actividad de validación: ' + esc(p.error) + '</div>';
     var tope = VT.histTodo[cod] ? items.length : 12;
     h += '<ol class="vt-tl">' + items.slice(0, tope).map(function(it){ return vtHistItem(it, cod); }).join('') + '</ol>';
     if(items.length > tope) h += '<button type="button" class="vt-link" data-vt="hist-todo">Ver ' + (items.length - tope) + ' más antiguos</button>';
     return h;
-  }
-
-  // ---- videos tutoriales (tutorial/<nombre>.mp4): validación y estructura ----
-  // Los graban scripts/tutorial/grabar_<nombre>.py sobre el manual real, con narración; ver CLAUDE.md.
-  var TUTORIALES = {
-    'validacion-tobe': {titulo: 'Cómo validar el To-Be y usar el Agente IA',
-      pie: 'Veredictos y notas · Anotar sobre una actividad · Cierre y envío · Historial · Agente IA para dudas y para cambiar el flujo.'},
-    'estructura': {titulo: 'Cómo leer la estructura organizativa y cambiarla con el Agente IA',
-      pie: 'Leer el organigrama · Unidades, países y ocupantes · Comités, capas y premisas · Agente IA para entenderla y proponer cambios.'}
-  };
-  function vtTutorial(nombre){
-    nombre = TUTORIALES[nombre] ? nombre : 'validacion-tobe';
-    var t = TUTORIALES[nombre], previo = document.activeElement;
-    var f = document.createElement('div');
-    f.className = 'vt-tut-fondo vt-ui';
-    f.setAttribute('role', 'dialog'); f.setAttribute('aria-modal', 'true'); f.setAttribute('aria-label', 'Video tutorial: ' + t.titulo);
-    f.innerHTML = '<div class="vt-tut-caja"><div class="vt-tut-cab"><div><span class="vt-rot">Video tutorial</span>' +
-                  '<b>' + esc(t.titulo) + '</b></div>' +
-                  '<button type="button" class="vt-btn" data-tut="cerrar" aria-label="Cerrar el video">✕ Cerrar</button></div>' +
-                  '<div class="vt-tut-vid"><video controls playsinline preload="none" poster="tutorial/' + nombre + '.jpg">Tu navegador no reproduce el video.</video>' +
-                  '<div class="vt-tut-carga" role="status"><span>Cargando el video…</span><i><b></b></i></div></div>' +
-                  '<p class="vt-tenue">' + esc(t.pie) + '</p></div>';
-    document.body.appendChild(f);
-    var v = f.querySelector('video');
-    function cerrar(){ v.pause(); f.remove(); document.removeEventListener('keydown', tecla); if(previo && previo.focus) previo.focus(); }
-    function tecla(e){ if(e.key === 'Escape') cerrar(); }
-    f.addEventListener('click', function(e){ if(e.target === f || (e.target.closest && e.target.closest('[data-tut="cerrar"]'))) cerrar(); });
-    document.addEventListener('keydown', tecla);
-    f.querySelector('[data-tut="cerrar"]').focus();
-    vtTutCargar(f, v, nombre);
-  }
-
-  // El sitio (Cloudflare Workers) no atiende pedidos por rangos, y sin ellos el navegador no
-  // deja adelantar ni retroceder el video. Por eso se baja entero una vez, con su barra de
-  // avance, y se reproduce desde memoria; si la descarga falla, se reproduce directo.
-  var VT_TUT_URL = {};
-  function vtTutCargar(f, v, nombre){
-    var carga = f.querySelector('.vt-tut-carga'), barra = carga.querySelector('b'), rot = carga.querySelector('span');
-    var src = 'tutorial/' + nombre + '.mp4';
-    function listo(url){
-      if(!f.isConnected) return;
-      carga.hidden = true; v.src = url;
-      var pr = v.play && v.play(); if(pr && pr.catch) pr.catch(function(){});
-    }
-    if(VT_TUT_URL[nombre]) return listo(VT_TUT_URL[nombre]);
-    fetch(src).then(function(r){
-      if(!r.ok || !r.body) throw new Error('HTTP ' + r.status);
-      var total = Number(r.headers.get('Content-Length')) || 0, leido = 0, partes = [], lector = r.body.getReader();
-      function paso(){
-        return lector.read().then(function(x){
-          if(x.done) return new Blob(partes, {type: 'video/mp4'});
-          partes.push(x.value); leido += x.value.length;
-          if(total){ barra.style.width = Math.round(leido / total * 100) + '%'; rot.textContent = 'Cargando el video… ' + Math.round(leido / total * 100) + ' %'; }
-          return paso();
-        });
-      }
-      return paso();
-    }).then(function(blob){ VT_TUT_URL[nombre] = URL.createObjectURL(blob); listo(VT_TUT_URL[nombre]); })
-      .catch(function(){ listo(src); });
   }
 
   // ---- escritura ----
@@ -3568,7 +3495,6 @@
     if(accion === 'cierre'){ var ci = doc.querySelector('#vtCierre'); if(ci) ci.scrollIntoView({block: 'start', behavior: 'smooth'}); return; }
     if(accion === 'historial'){ var hi = doc.querySelector('#vtHist'); if(hi) hi.scrollIntoView({block: 'start', behavior: 'smooth'}); return; }
     if(accion === 'hist-todo'){ VT.histTodo[cod] = true; vtPintar(); return; }
-    if(accion === 'tutorial'){ vtTutorial('validacion-tobe'); return; }
     if(!e || VT.ocupado) return;
     if(accion === 'veredicto'){
       var v = b.getAttribute('data-v');

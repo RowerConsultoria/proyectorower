@@ -157,7 +157,7 @@
       "titulo_o_texto": "Confiabilidad del dato y capa sombra: inventarios de sistema que no cuadran con el físico, 41 clientes reportando en 41 formatos, y las decisiones de mayor impacto procesadas en Excel personales y WhatsApp — respuesta racional al dato deficiente (7.5)",
       "criticidad": "Media-Alta",
       "seccion_origen": "7.5",
-      "implicacion": "Programa de calidad de dato en origen (conteos físicos, catálogo maestro, estandarización de reportes de clientes) como prerrequisito de la hoja de ruta de automatización (sección 12); la capa sombra se retira ganando confianza, no prohibiéndola.",
+      "implicacion": "Programa de calidad de dato en origen (conteos físicos, catálogo maestro, estandarización de reportes de clientes) como requisito para automatizar; la capa sombra se retira ganando confianza, no prohibiéndola.",
       "factores": [
         "6",
         "2"
@@ -388,7 +388,7 @@
       "proceso_rrhh": "Administración de personal y nómina",
       "severidad": "Crítica",
       "hallazgo": "La estimación de nómina de Venezuela — el proceso de mayor riesgo del área — se arma manualmente en un Excel que la propia función describe como \"una nómina manual… el índice de error es muy alto\", en paralelo al módulo de Odoo aún en construcción.",
-      "exigencia_o_requerido": "Simultáneamente el riesgo operativo más serio y el caso de uso de IA mejor patrocinado del área: victoria temprana ideal para la hoja de ruta de automatización (sección 12) — alto impacto, dueño convencido, ROI demostrable."
+      "exigencia_o_requerido": "Simultáneamente el riesgo operativo más serio y el caso de uso de IA mejor patrocinado del área: candidato de alto valor para automatización — alto impacto, dueño convencido, ROI demostrable."
     },
     {
       "proceso_rrhh": "Sistemas de información y datos de talento",
@@ -1750,59 +1750,11 @@
       "estado_rotulado": null
     },
     {
-      "id": "s12",
-      "numero": "12",
-      "titulo": "Próximos pasos y hoja de ruta",
-      "nivel": 2,
-      "orden_documento": 74,
-      "estado_rotulado": "Borrador — para revisión del equipo"
-    },
-    {
-      "id": "s12-1",
-      "numero": "12.1",
-      "titulo": "De la Fase 1 a la Fase 2: del diagnóstico al deber ser",
-      "nivel": 3,
-      "orden_documento": 75,
-      "estado_rotulado": null
-    },
-    {
-      "id": "s12-2",
-      "numero": "12.2",
-      "titulo": "La hoja de ruta de automatización: tres olas",
-      "nivel": 3,
-      "orden_documento": 76,
-      "estado_rotulado": null
-    },
-    {
-      "id": "s12-3",
-      "numero": "12.3",
-      "titulo": "Habilitadores: política de IA, formación y despliegue de Maia",
-      "nivel": 3,
-      "orden_documento": 77,
-      "estado_rotulado": null
-    },
-    {
-      "id": "s12-4",
-      "numero": "12.4",
-      "titulo": "Condiciones para que la transformación se sostenga",
-      "nivel": 3,
-      "orden_documento": 78,
-      "estado_rotulado": null
-    },
-    {
-      "id": "s12-5",
-      "numero": "12.5",
-      "titulo": "Horizonte del proyecto e hitos inmediatos",
-      "nivel": 3,
-      "orden_documento": 79,
-      "estado_rotulado": null
-    },
-    {
       "id": "s15",
       "numero": null,
       "titulo": "Anexo A — Inventario de entrevistas y sesiones del diagnóstico",
       "nivel": 2,
-      "orden_documento": 80,
+      "orden_documento": 74,
       "estado_rotulado": "En construcción"
     },
     {
@@ -1810,7 +1762,7 @@
       "numero": null,
       "titulo": "Anexo B — Plan de trabajo interno de la Fase 1",
       "nivel": 2,
-      "orden_documento": 81,
+      "orden_documento": 75,
       "estado_rotulado": "En construcción"
     },
     {
@@ -1818,7 +1770,7 @@
       "numero": null,
       "titulo": "Apartado interno — Alertas de identidad y datos por verificar",
       "nivel": 2,
-      "orden_documento": 82,
+      "orden_documento": 76,
       "estado_rotulado": "Uso interno del equipo"
     }
   ],
@@ -1925,8 +1877,8 @@
     "vicios_flujos: los vicios se partieron por los marcadores «(1) (2) (3)…» dentro de la celda «Vicios» de cada flujo. Reparto: F1 6 · F2 3 · F3 5 · F4 4 · F5 4 · F6 4 · F7 5 · F8 7 = 38 vicios. La celda «Cadena real» de cada flujo no se extrajo (no la pedía el esquema); la tabla de «Vicios transversales» (6 patrones) tampoco.",
     "decisiones_junta: las 12 decisiones están en la tabla de 1.3, agrupadas por tres filas-cabecera (Gobierno y estrategia · Estructura y talento · Dato e inteligencia artificial), 4 decisiones cada una. Se añadieron los campos extra «ambito» (primera columna de la tabla) y «grupo» (la fila-cabecera). seccion_origen es el paréntesis final de cada decisión, literal (p.ej. «3.4 · 11»).",
     "quick_wins: los cuatro rótulos del informe son «Qué es.» / «Por qué este.» / «Qué hay que resolver antes.» / «Cómo se mide.» — se mapearon a que_es / por_que / que_resolver_antes / como_se_mide.",
-    "estructura_informe: el documento vigente tiene 16 <h2> y 66 <h3>. Los <h2> son: «indice» + las 12 secciones numeradas (1–12) + los anexos s15 y s16 + el apartado interno s17. OJO: NO existen secciones 13 ni 14 — los anexos conservan los ids s15/s16/s17 (fósiles de una numeración anterior), y el índice los lista con <ol start=\"15\">. numero es null para «indice» y para los tres anexos.",
-    "estructura_informe: agrupación por partes (no es campo del esquema): Parte I — Diagnóstico organizativo = s1–s10 · Parte II — Síntesis de hallazgos y próximos pasos = s11–s12 · Anexos = s15, s16 · Uso interno del equipo = s17. El informe NO tiene «Parte III».",
+    "estructura_informe: el documento vigente tiene 15 <h2> y 61 <h3>. Los <h2> son: «indice» + las 11 secciones numeradas (1–11) + los anexos s15 y s16 + el apartado interno s17. OJO: NO existen secciones 12 a 14 — los anexos conservan los ids s15/s16/s17 (fósiles de una numeración anterior), y el índice los lista con <ol start=\"15\">. numero es null para «indice» y para los tres anexos.",
+    "estructura_informe: agrupación por partes (no es campo del esquema): Parte I — Diagnóstico organizativo = s1–s10 · Parte II — Síntesis de hallazgos = s11 · Anexos = s15, s16 · Uso interno del equipo = s17. El informe NO tiene «Parte III».",
     "estructura_informe: estado_rotulado es el texto literal del <span class=\"badge\"> del encabezado («Borrador», «Borrador — primera versión», «Borrador consolidado — para revisión del equipo», «Preborrador de propuesta», «En construcción», «Uso interno del equipo», «Borrador — para discusión», «Borrador — fase documental»); null cuando el encabezado no trae rótulo. Los <h4> no se incluyeron (113 en el documento): el esquema pide solo h2 y h3.",
     "procedimientos_s9: son 15, no ~16, y se reparten 3 + 3 + 3 + 3 + 3 entre CINCO procesos, no cuatro. El macroproceso «9. Gestión de Procesos y Mejora Continua» está en la tercera tabla de 6.5 (id=\"mapa-sop\") con rowspan=15. OJO: la lista de procesos del coordinador omitió el segundo del .js, «Diseño Estructural y Levantamiento»; el orden real en mapa-procesos-datos.js es 1 Detección de Necesidades y Diagnóstico · 2 Diseño Estructural y Levantamiento · 3 Análisis Técnico y Documentación de Manuales · 4 Validación, Aprobación e Implementación · 5 Actualización de Registros, Seguimiento y Mejora — y coincide exactamente, nombre a nombre y en el mismo orden, con los cinco de la tabla del informe.",
     "procedimientos_s9: sugerido es null en las 15 filas. El informe NO marca los sugeridos en las tablas de 6.5: no hay cursiva, ni color, ni clase CSS, ni columna de estado en ninguna de las 260 filas (verificado: .mapa-proc no tiene regla de estilo, es solo un gancho). La nota metodológica de 6.5 lo dice expresamente — los propuestos por el equipo consultor «quedan ubicados en el lugar que ocuparía el procedimiento real» y «en esta versión no se incluye la columna de estado». El dato sugerido/levantado de estos 15 no existe en el repo: los textos aparecen SOLO en el informe (no están en el .js, cuyos 5 procesos de s9 traen pr: []), así que hay que decidirlo con Jesús o sacarlo del Excel v7.",

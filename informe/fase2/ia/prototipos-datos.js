@@ -76,7 +76,7 @@ window.IA_DOC = {
    "que": [
     "El aplicativo donde vive este informe es el primer prototipo, y **ya está listo**: una plataforma pequeña construida con la misma arquitectura que se propone para Kenex, que opera con usuarios reales desde julio de 2026.",
     "Reúne todo el conocimiento levantado en el proyecto —entrevistas, sesiones de trabajo, documentos del grupo, el diagnóstico, el manual de procesos, el circuito, la estructura y esta arquitectura— y permite consultarlo en lenguaje natural, con la fuente de cada respuesta.",
-    "**Cómo se usa:** cada persona entra con su cuenta por una sola puerta y ve lo que su rol le permite. La Junta, la Presidencia y el equipo consultor leen el informe de la Fase 1 y el manual de la Fase 2. El comité valida el modelo To-Be proceso por proceso y, con el Agente IA, resuelve dudas y propone cambios al flujo y a la estructura. El equipo consultor carga entrevistas y documentos, que la plataforma indexa sola. Talento reparte las fichas de actualización de perfil por enlace, sin crear cuentas."
+    "**Cómo se usa:** cada persona entra con su cuenta por una sola puerta y ve lo que su rol le permite. La Junta, la Presidencia y el equipo consultor leen el informe de la Fase 1 y el manual de la Fase 2. Los dueños validan sus procesos To-Be conforme se aprueban los ocupantes de las direcciones y gerencias corporativas. El Agente IA permite resolver dudas y proponer cambios al flujo y a la estructura. El equipo consultor carga entrevistas y documentos, que la plataforma indexa sola. Talento reparte las fichas de actualización de perfil por enlace, sin crear cuentas."
    ],
    "como": [
     {
@@ -122,15 +122,15 @@ window.IA_DOC = {
        "—"
       ],
       [
-       "Validación del comité",
-       "El comité valida el To-Be proceso por proceso, con notas escritas o dictadas por voz, historial de versiones y una secretaría técnica que consolida.",
-       "El comité ejecutivo y la secretaría técnica.",
+       "Validación de procesos",
+       "Cada dueño valida sus procesos To-Be con notas escritas o dictadas. El equipo consultor consolida las observaciones y el historial conserva las versiones.",
+       "Dueños de procesos y equipo consultor.",
        "Dictado por voz del navegador; sin IA generativa."
       ],
       [
        "Agente IA del manual",
        "Responde dudas sobre el proceso que se está leyendo y propone cambios al flujo de actividades y a la estructura, que la persona aplica o descarta.",
-       "Los integrantes del comité y las cuentas habilitadas.",
+       "Las cuentas habilitadas para validar y las que tienen acceso al agente.",
        "Claude, con las herramientas de la plataforma y los permisos de quien escribe."
       ],
       [

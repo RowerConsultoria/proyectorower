@@ -295,17 +295,17 @@ proceso — el aplicativo los capitaliza automáticamente.
 
 ---
 
-## 10. Después de redactar: la validación del comité
+## 10. Después de redactar: la validación con los dueños de procesos
 
 **Esto NO lo hace quien redacta el manual, pero sí depende de que el manual
 esté terminado.** Va aquí para que nadie lo dé por hecho.
 
-El modelo To-Be lo valida un comité ejecutivo ad hoc (ver
-`informe/fase2/instructivo-comite.html`), no los gerentes uno por uno. Cada
-integrante entra con su cuenta al manual y valida en el To-Be de cada
-proceso, sección por sección: un veredicto (valida · valida con ajustes · no
+Los dueños validan sus procesos conforme se aprueban los ocupantes de las
+direcciones y gerencias corporativas en la estructura To-Be (ver la guía
+`informe/fase2/instructivo-validacion.html`). La validación se registra
+sección por sección: un veredicto (valida · valida con ajustes · no
 valida) y notas ancladas a la actividad, al riesgo o al indicador, escritas o
-dictadas. Todo llega al panel: **Admin → Secretaría técnica** (permiso
+dictadas. Todo llega al panel: **Admin → Coordinación de validación** (permiso
 `admin.validacion`), donde se elige qué cuentas validan, se responde cada nota
 y se sigue el estado de los 182 procesos. En el menú del manual, quien valida
 ve un punto por proceso: gris sin validar, ámbar en validación, verde validado.
@@ -315,11 +315,11 @@ ve un punto por proceso: gris sin validar, ámbar en validación, verde validado
 - **Las notas apuntan al id de la actividad** (`a4`, `a5b`), no a su
   posición en la lista. Si insertas una actividad, dale un id nuevo (`a5b`)
   y no renumeres las demás: así las notas ya recibidas siguen apuntando a la
-  misma actividad. Cada nota guarda además el texto que el integrante leyó.
+  misma actividad. Cada nota guarda además el texto que el validador leyó.
 - **Una nota no cambia el manual.** Para incorporarla se edita
-  `manual-contenido.js` como siempre; después se marca en la Secretaría
-  técnica como «Se incorpora» (o «No se incorpora», con la respuesta al
-  integrante), y el integrante confirma el ajuste en el propio manual.
-- El documento de observaciones de cada proceso (Secretaría técnica → «Ver» →
+  `manual-contenido.js` como siempre; después se marca en Coordinación
+  de validación como «Se incorpora» (o «No se incorpora», con la respuesta al
+  validador), y el dueño del proceso confirma el ajuste en el propio manual.
+- El documento de observaciones de cada proceso (Coordinación de validación → «Ver» →
   «Descargar .md») trae todo lo anotado, por sección y con su ancla: es el
   insumo para la corrección.

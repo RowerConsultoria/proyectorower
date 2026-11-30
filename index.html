@@ -56,14 +56,6 @@
   a.acceso b::after{content:" →"; color:var(--ok);}
   a.acceso span{font-size:.84rem; color:var(--tinta-media);}
   /* acceso temporal (presentación de validación): naranja claro, con aviso debajo */
-  a.acceso.temporal{background:color-mix(in srgb, var(--alerta) 13%, var(--panel-alto)); border-color:color-mix(in srgb, var(--alerta) 45%, transparent);}
-  a.acceso.temporal:hover{border-color:var(--alerta);}
-  a.acceso.temporal b::after{color:var(--alerta);}
-  .nota-temporal{margin:4px 2px 0; font-size:.76rem; font-style:italic; color:var(--tinta-tenue);}
-  /* caja propia, fuera de las fases (ruta pendiente): el mismo naranja que el acceso temporal */
-  a.card.ruta{background:color-mix(in srgb, var(--alerta) 13%, var(--panel)); border:1px solid color-mix(in srgb, var(--alerta) 45%, transparent); border-left:4px solid var(--alerta);}
-  a.card.ruta:hover{border-color:var(--alerta);}
-  a.card.ruta h3::after{content:" →"; color:var(--alerta);}
   .card .llave{
     display:block; margin-top:10px; font-size:.8rem; color:var(--tinta-tenue);
     border-top:1px dashed var(--borde); padding-top:8px;
@@ -122,23 +114,19 @@
     <a class="card front tarjeta pulsable" id="cInforme" href="acceso/?destino=informe%2Ffase1%2Finforme-diagnostico-fase1.html">
       <span class="marca-estado e-ok">Front · el informe</span>
       <h3>Informe Diagnóstico — Fase 1</h3>
-      <p>El entregable maestro: sitio navegable autocontenido (12 secciones, anexos y diagrama de arquitectura de IA). La cara del proyecto para la Junta Directiva del 24-jul.</p>
+      <p>El entregable maestro: sitio navegable autocontenido (11 secciones, anexos y diagrama de arquitectura de IA). La cara del proyecto para la Junta Directiva del 24-jul.</p>
       <span class="llave">🔒 Requiere iniciar sesión</span>
     </a>
     <!-- Fase 2: un módulo con sus dos productos, cada uno con su acceso -->
     <div class="card front tarjeta modulo" id="cFase2">
       <span class="marca-estado e-ok">Front · los productos de la fase</span>
       <h3>Fase 2 — Procesos y estructura</h3>
-      <p>Los dos productos de la fase y la presentación que guía su validación.</p>
+      <p>El manual, la estructura propuesta y la presentación sobre cómo se validan los procesos To-Be.</p>
       <div class="accesos">
-        <!-- Temporal: acceso de las sesiones de validación (5 y 9 de octubre); se retira de esta vista después -->
-        <div class="acceso-temporal">
-          <a class="acceso temporal" id="cF2Presentacion" href="acceso/?destino=informe%2Ffase2%2Fpresentacion-validacion.html">
-            <b>Presentación de validación</b>
-            <span>«Un decálogo»: el método, el As-Is y el To-Be, y la estrategia de validación. Guía de la reunión con la Presidencia (5-oct) y de la Junta Directiva (9-oct).</span>
-          </a>
-          <p class="nota-temporal">Módulo temporal, se eliminará de esta vista</p>
-        </div>
+        <a class="acceso" id="cF2Presentacion" href="acceso/?destino=informe%2Ffase2%2Fpresentacion-validacion.html">
+          <b>Presentación de validación</b>
+          <span>«Un decálogo». Explica el método, el As-Is y el To-Be, y la validación de procesos con sus dueños.</span>
+        </a>
         <a class="acceso" id="cF2Manual" href="acceso/?destino=informe%2Ffase2%2Finforme-fase2.html">
           <b>Manual de procesos</b>
           <span>20 macroprocesos y 182 procesos, en sus versiones As-Is y To-Be, con flujogramas BPMN y mapa interactivo.</span>
@@ -167,13 +155,6 @@
       </div>
       <span class="llave">🔒 Requiere iniciar sesión</span>
     </div>
-    <!-- Caja propia, fuera de las fases: la ruta pendiente del proyecto (lámina del 11-nov-2026) -->
-    <a class="card ruta tarjeta pulsable" id="cRuta" href="acceso/?destino=informe%2Fproximos-pasos%2Fruta-pendiente.html">
-      <span class="marca-estado e-alerta">Próximos pasos</span>
-      <h3>Ruta pendiente</h3>
-      <p>Los tres frentes que siguen —estructura y validación del manual de procesos, estructura de talento y prototipos de IA—, con sus responsables y fechas.</p>
-      <span class="llave">🔒 Requiere iniciar sesión</span>
-    </a>
     <a class="card admin tarjeta pulsable" id="cAdmin" href="acceso/?destino=admin%2F">
       <span class="marca-estado e-neutro">Admin · Interno</span>
       <h3>Panel administrativo</h3>
@@ -200,7 +181,6 @@
     cF2Presentacion: 'informe/fase2/presentacion-validacion.html',
     cF3Reclasificacion: 'informe/fase3/descripciones-cargo.html#/reclasificacion',
     cF3Descripciones: 'informe/fase3/descripciones-cargo.html#/guia',
-    cRuta:    'informe/proximos-pasos/ruta-pendiente.html',
     cAdmin:   'admin/',
   };
   const caja = $('#sesionBox');

@@ -5160,7 +5160,7 @@ window.IA_DOC = {
       "**b · Equivalencias con la Fase 1.** La Junta vio en la Fase 1 una arquitectura por capas. Esta tabla muestra que la idea es la misma, qué cambió y por qué.",
       "**c · Costos.** Lo que cuesta al mes el triángulo con sus servicios de apoyo, en USD y con la fecha de los precios. La infraestructura sin IA cuesta menos de USD 200 al mes; la IA es el costo que crece con el uso.",
       "**d · Glosario.** Los términos del documento, en una línea cada uno.",
-      "**e · El aplicativo del proyecto.** El portal que la Junta ya usa (informes, asistente sobre el conocimiento del proyecto, validación del comité) corre sobre el mismo triángulo. Muestra que el patrón funciona, y también lo que todavía no prueba: no lee Odoo ni EBS."
+      "**e · El aplicativo del proyecto.** El portal que la Junta ya usa (informes, asistente sobre el conocimiento del proyecto, validación de procesos To-Be) corre sobre el mismo triángulo. Muestra que el patrón funciona, y también lo que todavía no prueba: no lee Odoo ni EBS."
      ]
     },
     "Ninguna cifra de estos anexos es un compromiso de precio: son aproximaciones con fecha, que se actualizan antes de contratar."
@@ -5600,7 +5600,7 @@ window.IA_DOC = {
      "t": "h",
      "x": "e · El aplicativo del proyecto como prueba del patrón"
     },
-    "El aplicativo del proyecto ([[doc:prototipos/p1|prototipo 1]]) es el portal de este proyecto, detrás de un inicio de sesión: los informes de la Fase 1 y de la Fase 2, un panel administrativo, el Asistente IA sobre el conocimiento del proyecto, la validación del To-Be por el comité con notas escritas o dictadas, y el censo con las fichas de actualización de perfil. Corre sobre el mismo triángulo, con el front en Cloudflare Workers.",
+    "El aplicativo del proyecto ([[doc:prototipos/p1|prototipo 1]]) es el portal de este proyecto, detrás de un inicio de sesión: los informes de la Fase 1 y de la Fase 2, un panel administrativo, el Asistente IA sobre el conocimiento del proyecto, la validación del To-Be con los dueños de procesos con notas escritas o dictadas, y el censo con las fichas de actualización de perfil. Corre sobre el mismo triángulo, con el front en Cloudflare Workers.",
     {
      "t": "tabla",
      "cab": [
@@ -5630,7 +5630,7 @@ window.IA_DOC = {
        "Entrada de archivos"
       ],
       [
-       "Validación del comité",
+       "Validación de procesos",
        "Estados que solo cambian por RPC, triggers guardianes y un diario de cambios. Las notas se dictan con el reconocimiento de voz del navegador; el audio no se guarda ni llega a Anthropic.",
        "Comandos, firma y bitácora"
       ],

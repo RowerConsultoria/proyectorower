@@ -4,7 +4,7 @@
 Todo sale del repositorio, nada de la memoria de nadie: el manual de procesos
 (To-Be y As-Is), el circuito del negocio, la arquitectura de IA (la órbita), la
 estructura organizativa To-Be con sus funcionamientos, la madurez documental, la
-presentación de validación y el instructivo del comité.
+presentación de validación y el guía de validación.
 
 Devuelve dos listas:
   · CONTEXTO — documentos de síntesis que van a `conocimiento` y viajan SIEMPRE
@@ -535,7 +535,7 @@ def generar():
     DETALLE.append(('DOC-ESTRUCTURA', 'Estructura organizativa To-Be (Fase 2)', '\n'.join(es)))
     DETALLE.append(('DOC-FUNCIONAMIENTO', 'Modelos de funcionamiento de las gerencias corporativas (estructura To-Be)', '\n'.join(fl)))
 
-    # ── madurez documental, presentación de validación e instructivo del comité
+    # ── madurez documental, presentación de validación e guía de validación
     M = D['madurez']
     md = ['MADUREZ DOCUMENTAL DE KENEX (ruta #/madurez): la premisa central de toda la validación de la Fase 2',
           'Premisa: ' + t(M.get('premisa')),
@@ -556,13 +556,13 @@ def generar():
         cuerpo = html_texto(mt.group(2))
         laminas.append((n.group(1) if n else '?', cuerpo, _html.unescape(notas.group(1)) if notas else ''))
     pl = ['PRESENTACIÓN DE VALIDACIÓN DE LA FASE 2 — «Un decálogo» (presentacion-validacion.html), %d láminas.'
-          ' Guía de la reunión con la Presidencia (5-oct) y de la presentación a la Junta (9-oct).' % len(laminas)]
+          ' Método de documentación y validación de procesos To-Be.' % len(laminas)]
     for n, cuerpo, notas in laminas:
         pl.append('\n### Lámina %s\n%s%s' % (n, cuerpo, ('\nNotas para quien presenta: ' + notas) if notas else ''))
     DETALLE.append(('DOC-PRESENTACION', 'Presentación de validación de la Fase 2', '\n'.join(pl)))
 
-    ins = html_texto(io.open(os.path.join(F2, 'instructivo-comite.html'), encoding='utf-8').read())
-    DETALLE.append(('DOC-INSTRUCTIVO', 'Instructivo del Comité de Validación (Fase 2)', 'INSTRUCTIVO DEL COMITÉ DE VALIDACIÓN DE LA FASE 2 (instructivo-comite.html)\n' + ins))
+    ins = html_texto(io.open(os.path.join(F2, 'instructivo-validacion.html'), encoding='utf-8').read())
+    DETALLE.append(('DOC-INSTRUCTIVO', 'Guía de validación de procesos (Fase 2)', 'GUÍA DE VALIDACIÓN DE PROCESOS DE LA FASE 2 (instructivo-validacion.html)\n' + ins))
 
     # ── documentos de IA (técnico, política, perfil, casos y prototipos)
     sint_ia, det_ia = ia_documentos(D.get('ia') or {})
@@ -591,7 +591,7 @@ def generar():
            '  · Estructura organizativa To-Be (#/estructura) y su vista «Capas»; página «Capas y funcionamiento» con 11 dinámicas',
            '    entre unidades. → documento fase2-estructura; «DOC-ESTRUCTURA», «DOC-FUNCIONAMIENTO».',
            '  · Madurez documental (#/madurez): diagnóstico que sostiene la premisa central. → «DOC-MADUREZ».',
-           '  · Presentación de validación (%d láminas) e Instructivo del Comité de Validación. → «DOC-PRESENTACION», «DOC-INSTRUCTIVO».' % len(laminas),
+           '  · Presentación de validación (%d láminas) e Guía de validación de procesos. → «DOC-PRESENTACION», «DOC-INSTRUCTIVO».' % len(laminas),
            '  · Prototipo del sistema propio (/sistema): ver el documento sistema-prototipo.',
            '',
            '== CÓMO LEER AS-IS Y TO-BE ==',
@@ -601,9 +601,9 @@ def generar():
            'proceso: ' + ', '.join('%s %d' % (k, v) for k, v in sorted(mad.items())) + '.',
            '',
            '== LA VALIDACIÓN ==',
-           'Valida el modelo To-Be un COMITÉ EJECUTIVO AD HOC de quienes conducen la transformación, que consulta a los dueños de',
-           'proceso solo en lo puntual. Reunión con la Presidencia el 5-oct-2026 y presentación a la Junta el 9-oct-2026, con la',
-           'presentación «Un decálogo». Los macros estratégicos 1–5 se validan en la Junta Directiva.',
+           'La validación del To-Be se está completando con los dueños de cada proceso, conforme se aprueban los ocupantes',
+           'de las direcciones y gerencias corporativas de la estructura organizativa To-Be. El dueño registra las observaciones',
+           'en el manual y confirma la validación tras revisar los ajustes.',
            '',
            '== LA PREMISA CENTRAL: MADUREZ DOCUMENTAL BAJA ==',
            t(M.get('premisa')),
@@ -613,7 +613,7 @@ def generar():
     pan += ['', '== LA PRESENTACIÓN DE VALIDACIÓN, LÁMINA A LÁMINA (resumen) ==']
     for n, cuerpo, _ in laminas:
         pan.append('  %s. %s' % (n, corto(cuerpo.replace('\n', ' · '), 330)))
-    pan += ['', '== EL INSTRUCTIVO DEL COMITÉ (extracto) ==', corto(ins.replace('\n', ' · '), 3500),
+    pan += ['', '== LA GUÍA DE VALIDACIÓN (extracto) ==', corto(ins.replace('\n', ' · '), 3500),
             '', '== CÓMO CONSULTAR EL DETALLE ==',
             'leer_documento(<código>) devuelve un documento completo; buscar_pasajes encuentra pasajes en todos ellos y en las',
             'entrevistas. Códigos: PROC-<proceso>-TOBE / -ASIS · MACRO-<prefijo> (-ASIS) · CIRC-<estación> · ARQ-<módulo> ·',

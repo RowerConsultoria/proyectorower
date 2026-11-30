@@ -116,7 +116,7 @@ CONCILIACIÓN) · 52 proyectos con 3 PM.
 Criterio personal sin procedimiento (s3–s6) → dato sin certificar (s7) → dos
 tesis: "estructura primero" y "el dato antes que el agente". Hoy el documento tiene
 solo dos partes: Parte I — Diagnóstico organizativo (s1–s10) y Parte II — Síntesis de
-hallazgos y próximos pasos (s11–s12); la "Parte III" de julio ya no existe.
+hallazgos (s11).
 
 == ESTRUCTURA VIGENTE, SECCIÓN A SECCIÓN ==
 %s
@@ -169,7 +169,6 @@ el Comité del 01-jul y AÚN NO CONSTITUIDO: es el escalón que hoy falta.
 
 == PENDIENTE DE DECISIÓN DEL EQUIPO (no resuelto) ==
   · s1 Resumen ejecutivo — se redacta AL FINAL.
-  · s12 «Próximos pasos y hoja de ruta» (12.1–12.5) — espera insumo de Gabriel. No hay s13.
   · Destinatario de portada: "Comité Directivo" vs "Junta Directiva".
   · Cifras de Maia sin conciliar (30/60/70/150).
   · Versión cliente: falta el build que ampute el Anexo B y el apartado interno.

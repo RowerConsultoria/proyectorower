@@ -320,7 +320,7 @@
   }
 
   /* ============================================================
-     Tablas densas (Censo, Fichas y Secretaría técnica)
+     Tablas densas (Censo, Fichas y Coordinación de validación)
      ============================================================
      Dos densidades sobre la misma tabla. Las alturas siguen la escala de
      Carbon —32px compacta, 40px cómoda— y en ambas el texto se queda en
@@ -398,7 +398,7 @@
   .conteo{font-size:12px; color:var(--tinta-tenue); white-space:nowrap;}
 
   /* ============================================================
-     Secretaría técnica (validación del To-Be por el comité)
+     Coordinación de validación (validación de procesos To-Be)
      ============================================================ */
   .st-tabs{display:flex;gap:4px;margin:0 0 12px;border-bottom:1px solid var(--borde)}
   .st-tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 14px;margin-bottom:-1px;
@@ -466,7 +466,7 @@
       <a class="item" data-route="personal" href="#personal"><span class="ico">◎</span> Censo y enlaces</a>
       <a class="item" data-route="fichas" href="#fichas"><span class="ico">◈</span> Fichas recibidas</a>
       <div class="group">Procesos</div>
-      <a class="item" data-route="secretaria" href="#secretaria"><span class="ico">◈</span> Secretaría técnica</a>
+      <a class="item" data-route="secretaria" href="#secretaria"><span class="ico">◈</span> Coordinación de validación</a>
       <div class="group">Accesos</div>
       <a class="item" data-route="usuarios" href="#usuarios"><span class="ico">⬤</span> Usuarios</a>
       <a class="item" data-route="roles" href="#roles"><span class="ico">◆</span> Roles y permisos</a>
@@ -631,7 +631,7 @@ function sinPermiso(ruta, permiso){
   const nombre = ({ 'admin.asistente':'el Asistente IA', 'admin.entrevistas':'las entrevistas transcritas',
     'admin.archivos':'los archivos e insumos', 'admin.timeline':'la línea de tiempo',
     'admin.personal':'el censo de personal y sus enlaces', 'admin.fichas':'las fichas de perfil recibidas',
-    'admin.validacion':'la secretaría técnica de la validación del To-Be',
+    'admin.validacion':'la coordinación de validación de procesos To-Be',
     'admin.usuarios':'la administración de usuarios', 'admin.roles':'la definición de roles',
     'admin.informe':'el estado del informe' })[permiso] || 'este módulo';
   view.innerHTML = `
@@ -1903,8 +1903,8 @@ const colsUsuarios = [
 ];
 
 /* ---- Agente IA del manual (25-oct-2026) ----
-   Lo tienen los integrantes habilitados del comité (validadores_tobe, desde la
-   Secretaría técnica) y las cuentas con el interruptor de esta tabla
+   Lo tienen las cuentas habilitadas para validar (validadores_tobe, desde la
+   Coordinación de validación) y las cuentas con el interruptor de esta tabla
    (agente_cuentas). El interruptor general (config_plataforma 'agente_ia') lo
    apaga para todos. La regla vive en puede_usar_agente(). */
 let agenteCuentas = {};   // perfil → {por_comite, por_cuenta}
@@ -1936,9 +1936,9 @@ async function alternarAgenteGlobal(){
 
 function celdaAgente(u){
   const a = agenteCuentas[u.id] || {};
-  const comite = a.por_comite ? ' <span class="chip" title="Lo tiene por estar habilitada para validar el To-Be (Secretaría técnica)">comité</span>' : '';
+  const chipValidacion = a.por_comite ? ' <span class="chip" title="Lo tiene por estar habilitada para validar el To-Be (Coordinación de validación)">validación</span>' : '';
   return `<button class="acc st-toggle ${a.por_cuenta?'on':''}" data-ag-cuenta="${esc(u.id)}" aria-pressed="${!!a.por_cuenta}"${u.activo?'':' disabled'}
-            title="${a.por_cuenta ? 'Quitar el agente a esta cuenta' : 'Activar el agente: la cuenta podrá leer las notas publicadas del comité (con autor) y proponer cambios al flujo del To-Be'}">${a.por_cuenta ? 'Activado' : 'Activar'}</button>${comite}
+            title="${a.por_cuenta ? 'Quitar el agente a esta cuenta' : 'Activar el agente: la cuenta podrá leer las notas publicadas de la validación (con autor) y proponer cambios al flujo del To-Be'}">${a.por_cuenta ? 'Activado' : 'Activar'}</button>${chipValidacion}
           <button class="acc st-toggle ${a.estructura?'on':''}" data-ag-estructura="${esc(u.id)}" aria-pressed="${!!a.estructura}"${u.activo && (a.por_cuenta || a.por_comite || a.estructura) ? '' : ' disabled'}
             title="${a.estructura ? 'Quitar el permiso de cambiar la estructura' : 'Puede cambiar la estructura organizativa con el agente (unidades, ocupantes, comités, premisas). Necesita tener el agente.'}">${a.estructura ? 'Estructura ✓' : 'Estructura'}</button>`;
 }
@@ -1967,7 +1967,7 @@ async function alternarAgenteCuenta(id, b){
     : await db.from('agente_cuentas').upsert({ perfil_id:id, activo:true, habilitado_por: PERFIL && PERFIL.id, habilitado_en: new Date().toISOString() }, { onConflict:'perfil_id' });
   if(res.error){ fila && fila.querySelectorAll('[data-ag-cuenta],[data-ag-estructura]').forEach(x=> x.disabled = false); toast(res.error.message, true); return; }
   const u = usuarios.find(x=> x.id===id) || {};
-  toast((u.nombre || u.correo || 'La cuenta') + (a.por_cuenta ? (a.por_comite ? ' conserva el agente por el comité' : ' ya no tiene el agente') : ' tiene el agente'));
+  toast((u.nombre || u.correo || 'La cuenta') + (a.por_cuenta ? (a.por_comite ? ' conserva el agente por su permiso de validación' : ' ya no tiene el agente') : ' tiene el agente'));
   await cargarAgenteUsuarios(); pintarUsuarios();
 }
 
@@ -3632,11 +3632,10 @@ $('#sesSalir').addEventListener('click', ()=>{
 })();
 
 /* ============================================================
-   Secretaría técnica (validación del To-Be, Fase 2)
+   Coordinación de validación (validación del To-Be, Fase 2)
    ============================================================
-   El modelo To-Be lo valida un comité ejecutivo (instructivo-comite.html).
-   Cada integrante entra con su cuenta al manual y valida en el To-Be de cada
-   proceso; aquí llega todo lo que anotan. Tres vistas:
+   Los dueños de procesos registran la validación en el manual de procesos To-Be.
+   El panel recibe sus observaciones y ayuda a darles seguimiento. Tres vistas:
      · Procesos: el estado de cada uno (sin validar · en validación · validado)
        y, por proceso, la matriz de veredictos, sus notas y el documento de
        observaciones para el equipo consultor.
@@ -3678,14 +3677,14 @@ async function renderSecretaria(){
   view.innerHTML = `
     <div class="lienzo-cab fila-sep">
       <div>
-        <div class="sobretitulo">procesos · fase 2 · comité de validación</div>
-        <div class="titulo-seccion" style="margin-top:4px">secretaría técnica</div>
+        <div class="sobretitulo">procesos · fase 2</div>
+        <div class="titulo-seccion" style="margin-top:4px">coordinación de validación</div>
       </div>
       <div style="display:flex;align-items:center;gap:10px"><span class="conteo" id="stAlDia"></span>
-        <button class="btn btn-mini" id="stRefrescar" title="Traer lo que los integrantes enviaron desde que abriste el módulo">↻ actualizar</button></div>
+        <button class="btn btn-mini" id="stRefrescar" title="Traer lo que los validadores enviaron desde que abriste el módulo">↻ actualizar</button></div>
     </div>
     <div class="rejilla rejilla-4 gap-12" id="stKpis" style="margin-bottom:16px"></div>
-    <div class="st-tabs" role="tablist" aria-label="Vistas de la secretaría">
+    <div class="st-tabs" role="tablist" aria-label="Vistas de coordinación de validación">
       <button role="tab" data-st-vista="procesos">Procesos</button>
       <button role="tab" data-st-vista="notas">Notas <span class="st-cuenta" id="stCuentaNotas"></span></button>
       <button role="tab" data-st-vista="validadores">Validadores</button>
@@ -3697,7 +3696,7 @@ async function renderSecretaria(){
   $('#stModalFondo').addEventListener('click', (e)=>{ if(e.target.id==='stModalFondo') stCerrarModal(); });
   $('#stRefrescar').addEventListener('click', ()=> recargarSecretaria());
   document.addEventListener('keydown', stEscape);
-  // En una sesión en vivo el panel queda abierto mientras los integrantes envían:
+  // En una sesión en vivo el panel queda abierto mientras los validadores envían:
   // al volver a la pestaña se trae lo nuevo (si no hay una ventana encima).
   if(!renderSecretaria._vis){
     renderSecretaria._vis = true;
@@ -3762,7 +3761,7 @@ function pintarSecretaria(){
     <div class="tarjeta"><div class="kpi"><span class="rotulo">validados</span><span class="valor st-v-validado">${val}</span><span class="pie">de ${P.length} procesos</span></div></div>
     <div class="tarjeta"><div class="kpi"><span class="rotulo">en validación</span><span class="valor st-v-en">${env}</span><span class="pie">con algo enviado o en revisión</span></div></div>
     <div class="tarjeta"><div class="kpi"><span class="rotulo">notas por responder</span><span class="valor">${ab}</span><span class="pie">por revisar o en consulta</span></div></div>
-    <div class="tarjeta"><div class="kpi"><span class="rotulo">integrantes habilitados</span><span class="valor">${hab}</span><span class="pie">${P.length - val - env} procesos sin validar</span></div></div>`;
+    <div class="tarjeta"><div class="kpi"><span class="rotulo">validadores habilitados</span><span class="valor">${hab}</span><span class="pie">${P.length - val - env} procesos sin validar</span></div></div>`;
   if(ST.vista==='notas') return pintarNotasST();
   if(ST.vista==='validadores') return pintarValidadoresST();
   return pintarProcesosST();
@@ -3904,9 +3903,9 @@ function notaCardST(n){
       <select class="filtro" data-st-estado aria-label="Estado de la nota">
         ${['por_revisar','se_incorpora','no_se_incorpora','necesita_consulta'].map(k=>`<option value="${k}"${n.estado===k?' selected':''}>${ST_NOTA[k]}</option>`).join('')}
       </select>
-      <textarea class="campo" data-st-resp rows="2" placeholder="Respuesta al integrante (obligatoria si no se incorpora)">${esc(n.respuesta||'')}</textarea>
+      <textarea class="campo" data-st-resp rows="2" placeholder="Respuesta al validador (obligatoria si no se incorpora)">${esc(n.respuesta||'')}</textarea>
       <button class="btn btn-mini" data-st-guardar>Guardar</button>
-    </div>` : `<div class="st-nota-ctrl tenue" style="font-size:11.5px">${n.estado==='borrador' ? 'El integrante aún no la envía.' : 'El integrante confirmó el ajuste.'}</div>`}
+    </div>` : `<div class="st-nota-ctrl tenue" style="font-size:11.5px">${n.estado==='borrador' ? 'El validador aún no la envía.' : 'El validador confirmó el ajuste.'}</div>`}
   </div>`;
 }
 
@@ -3929,8 +3928,8 @@ function documentoProcesoST(cod){
   const D = ST.datos, p = D.procesos.find(x=> x.codigo===cod);
   const vals = D.validaciones.filter(v=> v.proceso===cod);
   const notas = D.notas.filter(n=> n.proceso===cod && n.estado!=='borrador');
-  const L = [`# Observaciones del Comité de Validación · ${cod} ${p ? p.nombre : ''}`, '',
-             `Generado el ${new Date().toLocaleString('es')} desde la Secretaría técnica. Estado del proceso: ${ST_PROC[stEstadoProc(cod)]}.`, ''];
+  const L = [`# Observaciones de validación · ${cod} ${p ? p.nombre : ''}`, '',
+             `Generado el ${new Date().toLocaleString('es')} desde la Coordinación de validación. Estado del proceso: ${ST_PROC[stEstadoProc(cod)]}.`, ''];
   if(vals.length){
     L.push('## Veredictos', '', '| Sección | ' + vals.map(v=> stNombre(v.perfil_id)).join(' | ') + ' |', '|---|' + vals.map(()=> '---|').join(''));
     ST_SEC.forEach(([k, n], i)=> L.push(`| ${cod}.${i+1} ${n} | ` + vals.map(v=> ST_VER[(v.veredictos||{})[k]] || '—').join(' | ') + ' |'));
@@ -3973,7 +3972,7 @@ function pintarNotasST(){
       <option value="todas"${ST.notaEstado==='todas'?' selected':''}>Todas las enviadas</option>
       ${['se_incorpora','no_se_incorpora','confirmada','borrador'].map(k=>`<option value="${k}"${ST.notaEstado===k?' selected':''}>${ST_NOTA[k]}</option>`).join('')}
     </select>
-    <select class="filtro" id="stNQ"><option value="">Todos los integrantes</option>${quienes.map(id=>`<option value="${esc(id)}"${ST.notaQuien===id?' selected':''}>${esc(stNombre(id))}</option>`).join('')}</select>
+    <select class="filtro" id="stNQ"><option value="">Todos los validadores</option>${quienes.map(id=>`<option value="${esc(id)}"${ST.notaQuien===id?' selected':''}>${esc(stNombre(id))}</option>`).join('')}</select>
     <span style="flex:1"></span><span class="conteo" id="stConteo"></span>
     <button class="btn btn-mini" id="stBajarNotas" title="Las notas filtradas, agrupadas por proceso">Descargar .md</button>`;
   $('#stNE').addEventListener('change', (e)=>{ ST.notaEstado = e.target.value; pintarNotasST(); });
@@ -3987,7 +3986,7 @@ function pintarNotasST(){
   $('#stConteo').textContent = ns.length===1 ? '1 nota' : `${ns.length} notas`;
   $('#stBajarNotas').addEventListener('click', ()=>{
     const cods = [...new Set(ns.map(n=> n.proceso))];
-    descargarST('notas-comite-' + new Date().toISOString().slice(0,10) + '.md', cods.map(documentoProcesoST).join('\n\n---\n\n'));
+    descargarST('observaciones-validacion-' + new Date().toISOString().slice(0,10) + '.md', cods.map(documentoProcesoST).join('\n\n---\n\n'));
   });
   if(!ns.length){
     $('#stWrap').innerHTML = `<div class="card"><div class="empty"><div class="big">✓</div>${ST.notaEstado==='abiertas' ? 'No hay notas por responder.' : 'Ninguna nota con ese filtro.'}</div></div>`;
