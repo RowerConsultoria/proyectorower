@@ -850,6 +850,18 @@ create policy insumos_auth on storage.objects for all to authenticated
   using (bucket_id = 'insumos' and public.tiene_permiso('admin.archivos'))
   with check (bucket_id = 'insumos' and public.tiene_permiso('admin.archivos'));
 
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('recursos-portal', 'recursos-portal', false, 41943040, array['video/mp4','text/vtt'])
+on conflict (id) do nothing;
+
+drop policy if exists recorrido_portal_lectura on storage.objects;
+create policy recorrido_portal_lectura on storage.objects for select to authenticated
+  using (
+    bucket_id = 'recursos-portal'
+    and name in ('recorrido-proyecto-rower.mp4', 'recorrido-proyecto-rower.vtt')
+    and public.tiene_permiso('ver.informe')
+  );
+
 drop policy if exists personal_lectura   on public.personal;
 drop policy if exists personal_escritura on public.personal;
 -- `admin.validacion` también lee el censo: el módulo de validación de procesos

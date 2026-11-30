@@ -55,6 +55,7 @@
   a.acceso b{color:var(--tinta); font-size:.95rem; font-weight:650;}
   a.acceso b::after{content:" →"; color:var(--ok);}
   a.acceso span{font-size:.84rem; color:var(--tinta-media);}
+  a.recorrido{margin:14px 0 18px; border-left:4px solid var(--ok);}
   /* acceso temporal (presentación de validación): naranja claro, con aviso debajo */
   .card .llave{
     display:block; margin-top:10px; font-size:.8rem; color:var(--tinta-tenue);
@@ -110,6 +111,10 @@
     <span id="sesTexto">Comprobando el acceso…</span>
     <span class="acciones" id="sesAcciones"></span>
   </div>
+  <a class="acceso recorrido" id="cRecorrido" href="acceso/?destino=informe%2Frecorrido%2F">
+    <b>Ver el recorrido del portal</b>
+    <span>Video de presentación · 2 min 56 s</span>
+  </a>
   <div class="grid">
     <a class="card front tarjeta pulsable" id="cInforme" href="acceso/?destino=informe%2Ffase1%2Finforme-diagnostico-fase1.html">
       <span class="marca-estado e-ok">Front · el informe</span>
@@ -175,6 +180,7 @@
 (function(){
   const $ = (s)=>document.querySelector(s);
   const CAMINOS = {
+    cRecorrido: 'informe/recorrido/',
     cInforme: 'informe/fase1/informe-diagnostico-fase1.html',
     cF2Manual:     'informe/fase2/informe-fase2.html',
     cF2Estructura: 'informe/fase2/informe-fase2.html#/estructura',

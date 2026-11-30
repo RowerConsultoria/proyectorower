@@ -23,6 +23,8 @@ Mantenerla corta es parte de la regla, no cortesía: si crece sin poda deja de l
 
 ## Arquitectura del aplicativo
 
+El **recorrido del portal** en `informe/recorrido/` usa el guardia `ver.informe`. El MP4 y sus subtítulos WebVTT se guardan en el bucket privado `recursos-portal`. La migración `2026-11-30-recorrido-portal.sql` permite firmar enlaces temporales para el reproductor con el mismo permiso.
+
 Dos secciones, ambas accesibles desde el portal raíz (`index.html`) **y las dos detrás del login**:
 
 ### 🔑 Acceso (Supabase Auth) — activado el 04-ago-2026

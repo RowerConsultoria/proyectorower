@@ -916,3 +916,5 @@ Verificado de punta a punta con la sesión de la cuenta de QA: el asistente lee 
 **2026-11-30** — equipo (vía Codex) — **Fase 3. Cargos propuestos por familia.** El informe de reclasificación incorpora los 67 cargos optimizados del V6, con código y denominación, incluidos los cargos sin ocupantes y los compartidos entre familias. El catálogo abarca todo el grupo. Verificados el listado, la navegación y el filtro de país en escritorio y móvil.
 
 **2026-11-30** — equipo (vía Codex) — **Portal y validación de procesos To-Be.** Se retiran la Ruta pendiente, los próximos pasos del diagnóstico y los videos con referencias al método anterior. La guía, la presentación y el panel reflejan la validación con los dueños de procesos conforme se aprueban los ocupantes de direcciones y gerencias corporativas. Verificados el HTML y la navegación local.
+
+**2026-11-30** — equipo (vía Codex) — **Video de presentación del portal.** La portada enlaza al recorrido de 2 min 56 s con narración actualizada, música lounge y subtítulos en español. Supabase Storage guarda el MP4 y el WebVTT con acceso por `ver.informe`.

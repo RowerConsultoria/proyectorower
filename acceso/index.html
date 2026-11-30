@@ -237,6 +237,7 @@ let PERFIL = null;
 function rotulo(d){
   if(!d) return '';
   if(d.indexOf('admin') === 0)                      return 'Panel administrativo';
+  if(d.indexOf('informe/recorrido/') === 0)         return 'Recorrido del portal';
   if(d.indexOf('informe/fase1/presentacion') === 0) return 'Modo presentación del informe';
   if(d.indexOf('informe/fase1/organigrama') === 0)  return 'Organigrama de Kenex';
   if(d.indexOf('informe/fase1/arquitectura') === 0) return 'Arquitectura de IA (la torre)';

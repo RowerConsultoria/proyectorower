@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recorrido del portal — Proyecto Rower</title>
+<script src="../../supabase/sesion.js" data-proteger data-permiso="ver.informe"></script>
+<link rel="stylesheet" href="../../estilo/app.css">
+<style>
+  main{max-width:1080px; margin:0 auto; padding:32px 20px 56px;}
+  h1{margin:18px 0 8px;}
+  .duracion{margin:0 0 16px; color:var(--tinta-media);}
+  .visor{margin:0; border-radius:var(--r-tarjeta); overflow:hidden; background:#0a0e13;}
+  video{display:block; width:100%; aspect-ratio:16/9;}
+  video[hidden], button[hidden]{display:none;}
+  #estado:empty{display:none;}
+  #estado{margin:0 0 12px; color:var(--tinta-media);}
+</style>
+</head>
+<body>
+<main>
+  <a class="btn btn-suave" href="../../">← Volver al portal</a>
+  <h1>Recorrido del portal</h1>
+  <p class="duracion">2 min 56 s · Subtítulos en español</p>
+  <p id="estado" role="status">Cargando el video…</p>
+  <button type="button" class="btn btn-suave" id="reintentar" hidden>Reintentar</button>
+  <figure class="visor">
+    <video id="video" controls playsinline preload="metadata" crossorigin="anonymous" hidden>
+      <track id="subtitulos" kind="captions" srclang="es" label="Español">
+      Tu navegador no puede reproducir este video.
+    </video>
+  </figure>
+  <noscript>Activa JavaScript para abrir el video con tu cuenta del proyecto.</noscript>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../../supabase/cliente.js"></script>
+<script>
+(function(){
+  const video = document.querySelector('#video');
+  const estado = document.querySelector('#estado');
+  const reintentar = document.querySelector('#reintentar');
+  const archivos = ['recorrido-proyecto-rower.mp4', 'recorrido-proyecto-rower.vtt'];
+
+  function mostrarError(){
+    video.hidden = true;
+    estado.textContent = 'No se pudo cargar el video.';
+    reintentar.hidden = false;
+  }
+
+  async function cargar(){
+    video.hidden = true;
+    reintentar.hidden = true;
+    estado.textContent = 'Cargando el video…';
+    try {
+      const { data, error } = await rowerDB.storage.from('recursos-portal').createSignedUrls(archivos, 1200);
+      if(error) throw error;
+      const [mp4, vtt] = archivos.map(path => data.find(item => item.path === path)?.signedUrl);
+      if(!mp4 || !vtt) throw new Error('Faltan archivos de reproducción');
+      document.querySelector('#subtitulos').src = vtt;
+      video.src = mp4;
+      video.hidden = false;
+      estado.textContent = '';
+    } catch {
+      mostrarError();
+    }
+  }
+
+  video.addEventListener('error', mostrarError);
+  reintentar.addEventListener('click', cargar);
+  if(window.rowerSesion?.viva() && rowerSesion.permiso('ver.informe')) cargar();
+})();
+</script>
+</body>
+</html>
