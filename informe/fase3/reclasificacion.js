@@ -17,7 +17,8 @@
   ];
   const SECCIONES = [
     ['resumen', 'Resumen ejecutivo'], ['brechas', 'Brechas de formación y experiencia'],
-    ['plantilla', 'Plantilla, niveles y familias'], ['perfil', 'Género y antigüedad'],
+    ['plantilla', 'Plantilla, niveles y familias'], ['cargos-por-familia', 'Cargos propuestos por familia'],
+    ['perfil', 'Género y antigüedad'],
     ['liderazgo', 'Liderazgo estimado'], ['criticidad', 'Cargos críticos'],
     ['recomendaciones', 'Recomendaciones de aprobación']
   ];
@@ -74,7 +75,7 @@
         <select id="rc-pais"><option value="">Todos</option>${D.paises.map(p => `<option>${esc(p)}</option>`).join('')}</select>
         <span>Corte del maestro · ${esc(D.corte)}</span>
         <b id="rc-seleccion" aria-live="polite"></b>
-        <small>El filtro se aplica al tablero de plantilla y brechas. La criticidad y las recomendaciones se calculan para todo el grupo.</small>
+        <small>El filtro se aplica al tablero de plantilla y brechas. El catálogo de cargos, la criticidad y las recomendaciones abarcan todo el grupo.</small>
       </div>
       ${sectionTitle('brechas', 'Brechas de formación y experiencia')}
         <div class="rc-grid">
@@ -96,6 +97,10 @@
           ${panel('Familias por país', 'rc-familias')}
           ${panel('Matriz familia × nivel', 'rc-matriz', '', true)}
         </div>
+      </section>
+      ${sectionTitle('cargos-por-familia', 'Cargos propuestos por familia')}
+        <p class="rc-nota">${fmt(D.cargos.length)} cargos del catálogo V6, incluidos los que están sin ocupantes. Los cargos compartidos aparecen en cada familia correspondiente.</p>
+        <div class="rc-grid">${catalogoPorFamilia()}</div>
       </section>
       ${sectionTitle('perfil', 'Género y antigüedad')}
         <div class="rc-grid">
@@ -145,6 +150,16 @@
     return `<div class="rc-scroll" tabindex="0" role="region" aria-label="${esc(headers[0])}"><table><thead><tr>${headers.map(
       h => `<th scope="col">${esc(h)}</th>`
     ).join('')}</tr></thead><tbody>${rows.map(row => tr(row)).join('')}${total ? tr(total, 'rc-total') : ''}</tbody></table></div>`;
+  }
+
+  function catalogoPorFamilia() {
+    const familias = [...new Set(D.cargos.flatMap(([, familiasCargo]) => familiasCargo))];
+    return familias.sort((a, b) => a.localeCompare(b, 'es')).map(familia => {
+      const cargos = D.cargos.filter(([, familiasCargo]) => familiasCargo.includes(familia))
+        .map(([codigo, , cargo]) => [cargo, codigo])
+        .sort(([a], [b]) => a.localeCompare(b, 'es'));
+      return `<section class="rc-panel"><h3>${esc(familia)}</h3>${tabla(['Cargo propuesto', 'Código V6'], cargos)}</section>`;
+    }).join('');
   }
 
   function reparto(items, central, pie) {
@@ -327,14 +342,14 @@
       const categorias = [
         ['Alta', COLORES[0]], ['Media', COLORES[2]], ['Baja', PAISES[1]], ['Normal', PAISES[2]], ['Sin ocupantes', '#8996a8']
       ];
-      const cargos = D.cargos.map(([codigo, familia, cargo, oc, den, paises, cambian, comparables, conflictos]) => {
+      const cargos = D.cargos.map(([codigo, familias, cargo, oc, den, paises, cambian, comparables, conflictos]) => {
         const volumen = oc >= u1;
         const variacion = den >= u2 || paises >= 3;
         const conflicto = conflictos >= u3;
         const score = Number(volumen) + Number(variacion) + Number(conflicto);
         const categoria = categorias[oc ? 3 - score : 4][0];
         const accion = conflicto ? 'Resolver conflicto' : variacion ? 'Revisar denominación' : volumen ? 'Revisar alcance' : 'Aprobar';
-        return {codigo, familia, cargo, oc, den, paises, cambian, comparables, conflictos, score, categoria, accion};
+        return {codigo, familia: familias.join(' / '), cargo, oc, den, paises, cambian, comparables, conflictos, score, categoria, accion};
       });
       const top = cargos.filter(c => c.oc).sort((a,b) => b.score-a.score || b.oc-a.oc || a.cargo.localeCompare(b.cargo,'es')).slice(0, 12);
       pintar('r-crit', reparto(categorias.map(([t, c]) => [t, cargos.filter(r => r.categoria === t).length, c]),
