@@ -348,9 +348,14 @@
 
   /* ── flujograma embebido ── */
   .fx-marco{position:relative;margin:6px 0 16px;border:1px solid var(--borde);border-radius:var(--r-tarjeta);background:var(--panel);overflow:hidden}
-  .fx-scroll{overflow:auto;padding:10px}
+  .fx-scroll{overflow:auto;padding:10px 10px 10px 0;cursor:grab}
+  .fx-scroll.fx-drag{cursor:grabbing;user-select:none}
+  .fx-pista{display:flex;align-items:flex-start;width:max-content}
+  .fx-cabs-sticky{position:sticky;left:0;z-index:2;flex:none;padding-left:10px;background:var(--panel)}
+  .fx-scroll.fx-con-scroll .fx-cabs-sticky{box-shadow:8px 0 14px -10px rgba(10,24,42,.35)}
+  .fx-lienzo{flex:none;margin-left:-1px}
   .fx-ampliar{
-    position:absolute;right:10px;top:10px;font-size:11.5px;font-weight:600;color:var(--tinta-media);
+    position:absolute;right:10px;top:10px;z-index:3;font-size:11.5px;font-weight:600;color:var(--tinta-media);
     background:var(--panel-vidrio);border:1px solid var(--borde);border-radius:var(--r-pildora);padding:5px 11px;cursor:pointer;
     backdrop-filter:blur(8px);
   }
@@ -454,6 +459,49 @@
   .f2-vertog a{font-size:11.5px;font-weight:700;text-decoration:none;color:var(--tinta-media);padding:5px 12px;border-radius:var(--r-pildora);min-height:24px}
   .f2-vertog a:hover{color:var(--tinta)}
   .f2-vertog a.on{background:var(--cian);color:#fff}
+  .f2-dif-btn{
+    display:inline-flex;align-items:center;gap:6px;padding:5px 13px;min-height:32px;
+    border:1px solid rgba(255,201,74,.45);border-radius:var(--r-pildora);
+    background:rgba(255,201,74,.10);color:var(--tinta);font:inherit;font-size:11.5px;font-weight:700;
+    cursor:pointer;transition:background var(--rapido) var(--curva),border-color var(--rapido) var(--curva);
+  }
+  .f2-dif-btn:hover{background:rgba(255,201,74,.2);border-color:rgba(255,201,74,.75)}
+  .f2-dif-btn:focus-visible{outline:2px solid var(--cian);outline-offset:2px}
+  dialog.f2-dif-modal{
+    width:min(780px,calc(100vw - 24px));max-height:min(86vh,760px);padding:0;border:1px solid var(--borde);
+    border-radius:16px;background:var(--panel);color:var(--tinta);
+    box-shadow:var(--sombra-alta,0 24px 60px rgba(0,0,0,.35));overflow:hidden;
+  }
+  dialog.f2-dif-modal[open]{display:flex;flex-direction:column}
+  dialog.f2-dif-modal::backdrop{background:rgba(10,24,42,.52);backdrop-filter:blur(4px)}
+  .f2-dif-cab{
+    display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+    padding:16px 20px;border-bottom:1px solid var(--borde);background:var(--panel-alto);
+  }
+  .f2-dif-cab h3{margin:0;font-size:16px;font-weight:750;line-height:1.25}
+  .f2-dif-cab p{margin:3px 0 0;font-size:12px;color:var(--tinta-media)}
+  .f2-dif-x{
+    flex:none;width:30px;height:30px;border-radius:999px;border:1px solid var(--borde);
+    background:var(--panel);color:var(--tinta);font:inherit;font-size:14px;cursor:pointer;
+  }
+  .f2-dif-x:hover{border-color:var(--tinta-tenue)}
+  .f2-dif-cuerpo{flex:1;overflow:auto;padding:18px 20px;display:flex;flex-direction:column;gap:16px}
+  .f2-dif-bloque h4{
+    margin:0 0 8px;font-size:11px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-tenue);
+  }
+  .f2-dif-bloque p{margin:0 0 8px;font-size:13px;line-height:1.6;color:var(--tinta)}
+  .f2-dif-bloque p:last-child{margin-bottom:0}
+  .f2-dif-pie{
+    display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+    padding:12px 20px;border-top:1px solid var(--borde);background:var(--panel-alto);
+  }
+  .f2-dif-pie a,.f2-dif-pie button{
+    font:inherit;font-size:12px;font-weight:700;padding:6px 14px;border-radius:var(--r-pildora);
+    border:1px solid var(--borde);background:var(--panel);color:var(--tinta);text-decoration:none;cursor:pointer;
+  }
+  .f2-dif-pie a:hover,.f2-dif-pie button:hover{border-color:var(--tinta-tenue)}
+  .f2-dif-pie a.f2-dif-ir{background:var(--cian);border-color:var(--cian);color:#fff}
+  @media print{.f2-dif-btn,dialog.f2-dif-modal{display:none!important}}
 
   /* ── navegación anterior/siguiente ── */
   .f2-pasos{display:flex;justify-content:space-between;gap:12px;margin:24px 0 10px}
@@ -1489,8 +1537,8 @@
 <script src="mapa-procesos-flujos.js"></script>
 <script src="madurez-datos.js"></script>
 <script src="politica-manual-datos.js"></script>
-<script src="flujo-render.js"></script>
-<script src="agente.js"></script>
+<script src="flujo-render.js?v=20261202b"></script>
+<script src="agente.js?v=20261202"></script>
 <script src="circuito-datos.js"></script>
 <script src="circuito-render.js"></script>
 <script src="estructura-tobe-datos.js"></script>
@@ -2133,6 +2181,7 @@
     if(esAsis){ var ap = contN1(m.prefijo, p.codigo, 'proposito', ASIS); fx = {alcance: ap && ap.alcance}; }
     flujosMontar = [];
     var dos = tieneAsis(cod);
+    var difInfo = !esAsis ? datosDifAsisTobe(m, p) : null;
     var h = '<div class="f2-migas"><a href="#/">Manual</a><span class="sep">›</span><a href="#/m/'+esc(m.prefijo)+'">'+esc(m.n)+'</a><span class="sep">›</span>'+
             (dos ? '<a href="#/p/'+esc(p.codigo)+'">'+esc(p.n)+'</a><span class="sep">›</span><span>'+(esAsis?'As-Is':'To-Be')+'</span>' : '<span>'+esc(p.n)+'</span>')+'</div>';
     h += '<div class="f2-cab"><span class="f2-num">'+esc(p.codigo)+'</span><div><h1 class="f2-h1" style="margin-bottom:4px">'+siglas(esc(p.n))+'</h1>'+
@@ -2141,6 +2190,7 @@
                   '<a href="#/asis/'+esc(p.codigo)+'"'+(esAsis?' class="on" aria-current="page"':'')+'>As-Is · hoy</a>'+
                   '<a href="#/tobe/'+esc(p.codigo)+'"'+(esAsis?'':' class="on" aria-current="page"')+'>To-Be · propuesto</a>'+
                 '</span>' : '')+
+         (difInfo ? '<button type="button" class="f2-dif-btn" id="f2DifBtn" aria-haspopup="dialog"><span aria-hidden="true">⇄</span>Diferencias entre As-Is y To-Be</button>' : '')+
          '</div></div></div>';
     if(esAsis){
       var nv = ASIS[String(m.prefijo)].procesos[p.codigo].nota_version;
@@ -2198,9 +2248,9 @@
           ]);
           if(propio) h += notaFuente(cn1);
         }
-        if(hayContenido(cn1)) h += renderN1Seccion(s.id, cn1, p.n);
+        if(hayContenido(cn1)) h += renderN1Seccion(s.id, cn1, p.n, esAsis);
       } else if(hayContenido(cn1)){
-        h += renderN1Seccion(s.id, cn1, p.n);
+        h += renderN1Seccion(s.id, cn1, p.n, esAsis);
       } else if(s.id==='flujo'){
         h += '<div class="f2-vacio">Pendiente: descripción numerada de las actividades del proceso (con el actor responsable de cada paso) y el <b>flujograma BPMN</b> derivado de esa misma secuencia.</div>';
       } else if(s.id==='riesgos'){
@@ -2226,6 +2276,10 @@
     h += '</div>';
 
     doc.innerHTML = h;
+    if(difInfo){
+      var bDif = doc.querySelector('#f2DifBtn');
+      if(bDif) bDif.addEventListener('click', function(){ abrirDifModal(m, p, difInfo); });
+    }
     flujosMontar.forEach(function(f){
       var el = doc.querySelector('#'+f.id);
       if(!el || !window.FlujoRender) return;
@@ -2280,13 +2334,15 @@
 
   var flujosMontar = [];  // {sel, flujo, titulo} pendientes de montar tras pintar el DOM
 
-  function renderN1Seccion(id, c, tituloProc){
+  function renderN1Seccion(id, c, tituloProc, esAsis){
     var h = '';
-    if(c.nota_estado) h += '<div class="f2-nota"><p>'+String(c.nota_estado).split(/\n\s*\n/).map(esc).join('</p><p>')+'</p></div>';
+    // En el To-Be las notas de estado/transición y de roles respecto al "hoy" se consultan
+    // desde el botón «Diferencias entre As-Is y To-Be» para no mezclar diagnóstico al validar.
+    if(esAsis && c.nota_estado) h += '<div class="f2-nota"><p>'+String(c.nota_estado).split(/\n\s*\n/).map(esc).join('</p><p>')+'</p></div>';
     if(id==='proposito'){
       h += prosa(c.texto);
     } else if(id==='dueno'){
-      if(c.notas) h += '<div class="f2-nota">'+negrita(esc(c.notas))+'</div>';
+      if(esAsis && c.notas) h += '<div class="f2-nota">'+negrita(esc(c.notas))+'</div>';
     } else if(id==='disparador'){
       // el detalle vive en la ficha del mapa; sin campos propios por ahora
     } else if(id==='flujo'){
@@ -2308,6 +2364,113 @@
     // vacío aquí no significa "pendiente", solo que no hay nada que añadir a la ficha.
     var necesitaRespaldo = (id==='flujo' || id==='riesgos' || id==='indicadores');
     return h || (necesitaRespaldo ? '<div class="f2-vacio">Contenido pendiente.</div>' : '');
+  }
+
+  function datosDifAsisTobe(m, p){
+    var pref = String(m.prefijo), cod = p.codigo, fx = p.ficha || {};
+    var tbMacro = CONT[pref] || {};
+    var tb = (tbMacro.procesos && tbMacro.procesos[cod]) || {};
+    var ai = (ASIS[pref] && ASIS[pref].procesos && ASIS[pref].procesos[cod]) || null;
+
+    var notaProp = tb.proposito && tb.proposito.nota_estado ? String(tb.proposito.nota_estado).trim() : '';
+    var notaFlujo = tb.flujo && tb.flujo.nota_estado ? String(tb.flujo.nota_estado).trim() : '';
+    var notaDueno = tb.dueno && tb.dueno.notas ? String(tb.dueno.notas).trim() : '';
+
+    var filasComp = [];
+    if(ai){
+      var dAi = (ai.dueno && ai.dueno.dueno) || '';
+      var dTb = (tb.dueno && tb.dueno.dueno) || fx.dueno || '';
+      if(dAi || dTb) filasComp.push(['Dueño del proceso', dAi || '—', dTb || '—']);
+      var campos = [
+        ['Disparador', ai.disparador && ai.disparador.disparador, (tb.disparador && tb.disparador.disparador) || fx.disparador],
+        ['Cadencia',   ai.disparador && ai.disparador.cadencia,   (tb.disparador && tb.disparador.cadencia)   || fx.cadencia],
+        ['Output',     ai.disparador && ai.disparador.output,     (tb.disparador && tb.disparador.output)     || fx.output]
+      ];
+      campos.forEach(function(r){
+        var a = String(r[1] || '').trim(), b = String(r[2] || '').trim();
+        if(a && b && a !== b) filasComp.push([r[0], a, b]);
+      });
+      var nAi = (ai.flujo && ai.flujo.actividades && ai.flujo.actividades.length) || 0;
+      var nTb = (tb.flujo && tb.flujo.actividades && tb.flujo.actividades.length) || 0;
+      if(nAi || nTb){
+        filasComp.push(['Flujo de actividades',
+          nAi ? (nAi + ' actividades documentadas hoy') : 'Sin flujo documentado hoy',
+          nTb ? (nTb + ' actividades propuestas') : 'Pendiente']);
+      }
+      var rTb = (tb.riesgos && tb.riesgos.filas && tb.riesgos.filas.length) || 0;
+      var iTb = (tb.indicadores && tb.indicadores.filas && tb.indicadores.filas.length) || 0;
+      var rAi = (ai.riesgos && ai.riesgos.filas && ai.riesgos.filas.length) || 0;
+      var iAi = (ai.indicadores && ai.indicadores.filas && ai.indicadores.filas.length) || 0;
+      if(rTb || iTb){
+        filasComp.push(['Riesgos e indicadores',
+          (rAi || iAi) ? (rAi + ' riesgos · ' + iAi + ' indicadores') : 'No formalizados en el As-Is',
+          rTb + ' riesgos · ' + iTb + ' indicadores propuestos']);
+      }
+    }
+
+    var brechas = [];
+    var ag = tbMacro.agenda || {};
+    var reCod = new RegExp('(^|\\D)' + cod.replace(/\./g, '\\.') + '(\\D|$)');
+    [
+      ['Por implementar', ag.por_implementar],
+      ['Por formalizar o consolidar', ag.por_formalizar],
+      ['Brecha en proceso vigente', ag.brechas]
+    ].forEach(function(g){
+      (g[1] || []).forEach(function(row){
+        if(row && reCod.test(String(row[0] || ''))){
+          brechas.push([g[0], row[1] || '—', row[2] || '—']);
+        }
+      });
+    });
+
+    if(!notaProp && !notaFlujo && !notaDueno && !filasComp.length && !brechas.length) return null;
+    return { notaProp: notaProp, notaFlujo: notaFlujo, notaDueno: notaDueno, filasComp: filasComp, brechas: brechas, tieneAsis: !!ai };
+  }
+
+  var difModal = null;
+  function abrirDifModal(m, p, info){
+    if(!difModal){
+      difModal = document.createElement('dialog');
+      difModal.className = 'f2-dif-modal';
+      difModal.id = 'f2DifModal';
+      difModal.setAttribute('aria-labelledby', 'f2DifTit');
+      difModal.addEventListener('click', function(e){
+        if(e.target === difModal) difModal.close();
+      });
+      document.body.appendChild(difModal);
+    }
+    var cuerpo = '';
+    if(info.notaProp || info.notaFlujo){
+      cuerpo += '<div class="f2-dif-bloque"><h4>Qué cambia respecto a hoy</h4>';
+      if(info.notaProp) cuerpo += '<div class="f2-nota" style="margin:0"><p>'+info.notaProp.split(/\n\s*\n/).map(esc).join('</p><p>')+'</p></div>';
+      if(info.notaFlujo) cuerpo += '<div class="f2-nota" style="margin:'+(info.notaProp?'10px 0 0':'0')+'"><p><b>Flujo:</b> '+esc(info.notaFlujo)+'</p></div>';
+      cuerpo += '</div>';
+    }
+    if(info.notaDueno){
+      cuerpo += '<div class="f2-dif-bloque"><h4>Aclaratoria sobre roles y responsabilidades</h4>'+
+        '<div class="f2-nota" style="margin:0"><p>'+negrita(esc(info.notaDueno))+'</p></div></div>';
+    }
+    if(info.filasComp.length){
+      cuerpo += '<div class="f2-dif-bloque"><h4>Comparativa rápida</h4>'+
+        tabla(['Elemento','As-Is (hoy)','To-Be (propuesto)'], info.filasComp)+'</div>';
+    }
+    if(info.brechas.length){
+      cuerpo += '<div class="f2-dif-bloque"><h4>Brechas en la agenda de mejora</h4>'+
+        tabla(['Tipo','Brecha / qué falta','Roadmap sugerido'], info.brechas)+'</div>';
+    }
+    difModal.innerHTML =
+      '<div class="f2-dif-cab"><div><h3 id="f2DifTit">Diferencias entre As-Is y To-Be</h3>'+
+      '<p>'+esc(p.codigo)+' · '+esc(p.n)+' ('+esc(m.prefijo)+'. '+esc(m.n)+')</p></div>'+
+      '<button type="button" class="f2-dif-x" data-dif-cerrar aria-label="Cerrar">✕</button></div>'+
+      '<div class="f2-dif-cuerpo">'+cuerpo+'</div>'+
+      '<div class="f2-dif-pie">'+
+        (info.tieneAsis ? '<a class="f2-dif-ir" href="#/asis/'+esc(p.codigo)+'" data-dif-cerrar>Ver versión As-Is completa →</a>' : '<span></span>')+
+        '<button type="button" data-dif-cerrar>Cerrar</button>'+
+      '</div>';
+    difModal.querySelectorAll('[data-dif-cerrar]').forEach(function(el){
+      el.addEventListener('click', function(){ difModal.close(); });
+    });
+    difModal.showModal();
   }
 
   // Trazabilidad: de dónde salió el campo. Un dato sin procedencia es lo que nos

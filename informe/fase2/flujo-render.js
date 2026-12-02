@@ -296,28 +296,16 @@
     return ok;
   }
 
-  function svg(flujo) {
-    if (!flujo || !flujo.nodos || !flujo.nodos.length) return "";
-    var L = disponer(flujo);
-    var s = '<svg class="fx-svg" viewBox="0 0 ' + L.w + ' ' + L.h + '" width="' + L.w + '" height="' + L.h + '" xmlns="' + NS + '">';
-    s += '<defs><marker id="fxflecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">' +
+  function dibujarCuerpo(flujo, L) {
+    var s = '<defs><marker id="fxflecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">' +
       '<path d="M0,0 L10,5 L0,10 z" fill="var(--tinta-media)"/></marker></defs>';
-
-    // carriles
     flujo.carriles.forEach(function (c, i) {
       var y = PAD_T + i * LANE_H;
       // La alternancia se marca aquí, por índice de carril. Con :nth-child en el CSS
       // contaban también los textos de cada rótulo (de 1 a 4 renglones), y dos
       // carriles seguidos podían salir del mismo tono.
       s += '<rect class="fx-lane' + (i % 2 ? ' fx-lane-alt' : '') + '" x="' + PAD_L + '" y="' + y + '" width="' + (L.w - PAD_L - 20) + '" height="' + LANE_H + '"/>';
-      s += '<rect class="fx-lane-cab" x="' + (PAD_L - 150) + '" y="' + y + '" width="150" height="' + LANE_H + '"/>';
-      // Cuatro líneas, no tres: el carril tiene 132 px de alto y un cargo con país
-      // se come cuatro renglones. Con tres, la última quedaba reducida a «…».
-      lineas(c, 20, 4).forEach(function (t, k, arr) {
-        s += '<text class="fx-lane-t" x="' + (PAD_L - 75) + '" y="' + (y + LANE_H / 2 - (arr.length - 1) * 7 + k * 13) + '" text-anchor="middle">' + esc(t) + '</text>';
-      });
     });
-
     var ramas = ramasDecision(flujo, L);
     var llegadas = {};
     flujo.aristas.forEach(function (e, i) {
@@ -326,20 +314,93 @@
       llegadas[e.a] = k + 1;
     });
     flujo.nodos.forEach(function (n) { s += nodoSVG(n, L.pos[n.id]); });
+    return s;
+  }
+
+  function dibujarCabeceras(flujo, x0) {
+    var s = "";
+    flujo.carriles.forEach(function (c, i) {
+      var y = PAD_T + i * LANE_H;
+      s += '<rect class="fx-lane-cab" x="' + x0 + '" y="' + y + '" width="150" height="' + LANE_H + '"/>';
+      // Cuatro líneas, no tres: el carril tiene 132 px de alto y un cargo con país
+      // se come cuatro renglones. Con tres, la última quedaba reducida a «…».
+      lineas(c, 20, 4).forEach(function (t, k, arr) {
+        s += '<text class="fx-lane-t" x="' + (x0 + 75) + '" y="' + (y + LANE_H / 2 - (arr.length - 1) * 7 + k * 13) + '" text-anchor="middle">' + esc(t) + '</text>';
+      });
+    });
+    return s;
+  }
+
+  function svg(flujo) {
+    if (!flujo || !flujo.nodos || !flujo.nodos.length) return "";
+    var L = disponer(flujo);
+    var s = '<svg class="fx-svg" viewBox="0 0 ' + L.w + ' ' + L.h + '" width="' + L.w + '" height="' + L.h + '" xmlns="' + NS + '">';
+    s += dibujarCuerpo(flujo, L);
+    s += dibujarCabeceras(flujo, PAD_L - 150);
     s += "</svg>";
     return s;
   }
 
+  function svgPartes(flujo) {
+    if (!flujo || !flujo.nodos || !flujo.nodos.length) return null;
+    var L = disponer(flujo);
+    var wCuerpo = Math.max(200, L.w - PAD_L);
+    var cabs = '<svg class="fx-svg" viewBox="0 0 152 ' + L.h + '" width="152" height="' + L.h + '" xmlns="' + NS + '">' +
+      dibujarCabeceras(flujo, 1) + "</svg>";
+    var cuerpo = '<svg class="fx-svg" viewBox="' + PAD_L + ' 0 ' + wCuerpo + ' ' + L.h + '" width="' + wCuerpo + '" height="' + L.h + '" xmlns="' + NS + '">' +
+      dibujarCuerpo(flujo, L) + "</svg>";
+    return { cabs: cabs, cuerpo: cuerpo };
+  }
+
+  function habilitarArrastre(sc) {
+    var drag = null;
+    function mover(e) {
+      if (!drag) return;
+      if (e.pointerId != null && e.pointerId !== drag.id) return;
+      sc.scrollLeft = drag.sl - (e.clientX - drag.x);
+      sc.scrollTop = drag.st - (e.clientY - drag.y);
+    }
+    function soltar(e) {
+      if (!drag) return;
+      if (e && e.pointerId != null && e.pointerId !== drag.id) return;
+      drag = null;
+      sc.classList.remove("fx-drag");
+      window.removeEventListener("pointermove", mover);
+      window.removeEventListener("pointerup", soltar);
+      window.removeEventListener("pointercancel", soltar);
+    }
+    sc.addEventListener("pointerdown", function (e) {
+      if (e.pointerType === "touch" || e.button !== 0) return;
+      var rect = sc.getBoundingClientRect();
+      // Deja libres las barras nativas de desplazamiento.
+      if (e.clientX >= rect.left + sc.clientWidth || e.clientY >= rect.top + sc.clientHeight) return;
+      if (sc.scrollWidth <= sc.clientWidth && sc.scrollHeight <= sc.clientHeight) return;
+      drag = { id: e.pointerId, x: e.clientX, y: e.clientY, sl: sc.scrollLeft, st: sc.scrollTop };
+      sc.classList.add("fx-drag");
+      window.addEventListener("pointermove", mover);
+      window.addEventListener("pointerup", soltar);
+      window.addEventListener("pointercancel", soltar);
+      e.preventDefault();
+    });
+    sc.addEventListener("scroll", function () {
+      sc.classList.toggle("fx-con-scroll", sc.scrollLeft > 4);
+    }, { passive: true });
+  }
+
   function montar(cont, flujo, titulo) {
-    var html = svg(flujo);
-    if (!html) { cont.innerHTML = '<div class="f2-vacio">Flujograma pendiente.</div>'; return; }
+    var partes = svgPartes(flujo);
+    if (!partes) { cont.innerHTML = '<div class="f2-vacio">Flujograma pendiente.</div>'; return; }
     cont.innerHTML =
       '<div class="fx-marco">' +
-      '<div class="fx-scroll">' + html + '</div>' +
+      '<div class="fx-scroll"><div class="fx-pista">' +
+      '<div class="fx-cabs-sticky">' + partes.cabs + '</div>' +
+      '<div class="fx-lienzo">' + partes.cuerpo + '</div>' +
+      '</div></div>' +
       '<button class="fx-ampliar" type="button">⤢ Ampliar</button>' +
       '</div>';
+    habilitarArrastre(cont.querySelector(".fx-scroll"));
     cont.querySelector(".fx-ampliar").addEventListener("click", function () {
-      abrirLightbox(html, titulo || "Flujo de actividades");
+      abrirLightbox(svg(flujo), titulo || "Flujo de actividades");
     });
   }
 
