@@ -19,7 +19,7 @@
   if (!S || !S.viva || !S.viva()) return;
 
   var FN = S.url + '/functions/v1/agente';
-  var LLAVE = 'rower.agente.abierto';
+  var FORMATOS = '.pdf,.docx,.xlsx,.pptx,.csv,.txt,.md,.png,.jpg,.jpeg,.webp';
   var HERR = {
     ver_proceso: 'Leyendo el proceso', listar_procesos: 'Revisando el índice del manual', ver_validacion: 'Revisando la validación',
     buscar_pasajes: 'Buscando en el corpus', leer_documento: 'Leyendo un documento', leer_entrevista: 'Leyendo una entrevista',
@@ -27,7 +27,7 @@
   };
 
   // vista: 'chat' (la conversación abierta) o 'lista' (todas las de la cuenta).
-  var st = { abierto: false, cargado: false, ocupado: false, msgs: [], estado: '', confirmarNueva: false,
+  var st = { amplio: false, adjuntos: [], archivos: [], sesionArchivos: null, abierto: false, cargado: false, ocupado: false, msgs: [], estado: '', confirmarNueva: false,
              vista: 'chat', titulo: null, cerrada: false, recortada: false, convs: null,
              sesion: null,      // la conversación en pantalla: viaja en cada pedido (otra pestaña puede abrir otra)
              seguidas: 0,       // reintentos automáticos seguidos («seguir» / conversación ocupada)
@@ -41,8 +41,8 @@
     '.ag-fab i{font-style:normal;font-size:16px}' +
     // En las vistas a pantalla completa, el zoom (+ − ⤢) ocupa la esquina inferior derecha: el botón se corre a su izquierda.
     'body:has(#estructura:not([hidden])) .ag-fab,body:has(#mapa:not([hidden])) .ag-fab,body:has(#circuito:not([hidden])) .ag-fab,body:has(#arquitectura:not([hidden])) .ag-fab{right:64px}' +
-    '.ag-panel{position:fixed;right:16px;bottom:16px;top:76px;z-index:410;width:min(440px,calc(100vw - 32px));display:flex;flex-direction:column;' +
-      'background:var(--panel);border:1px solid var(--borde);border-radius:20px;box-shadow:var(--sombra-alta);overflow:hidden}' +
+    '.ag-panel{position:fixed;box-sizing:border-box;inset:0 0 0 auto;margin:0;padding:0;color:var(--tinta);max-width:none;max-height:none;height:100dvh;z-index:410;width:max(40vw,400px);display:flex;flex-direction:column;' +
+      'background:var(--panel);border:1px solid var(--borde);border-radius:16px 0 0 16px;box-shadow:var(--sombra-alta);overflow:hidden}' +
     '.ag-panel[hidden],.ag-fab[hidden]{display:none}' +
     '.ag-cab{display:flex;align-items:center;gap:10px;padding:12px 12px 10px 16px;border-bottom:1px solid var(--borde)}' +
     '.ag-cab b{font-size:14px}.ag-cab small{display:block;font-size:11px;color:var(--tinta-tenue);margin-top:1px}' +
@@ -101,7 +101,15 @@
     '.ag-lista-cab{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}' +
     '.ag-lista-cab b{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-media)}' +
     '.ag-aviso{font-size:12px;color:var(--tinta-media);background:var(--panel-alto);border-radius:10px;padding:8px 10px}' +
-    '@media (max-width:600px){.ag-panel{top:0;right:0;bottom:0;width:100vw;border-radius:0}.ag-fab{right:14px;bottom:14px}}' +
+    '.ag-panel[open]{animation:ag-entrar .19s ease-out}.ag-panel.ag-amplio{inset:0;margin:auto;width:94vw;height:92dvh;border-radius:18px}.ag-panel::backdrop{background:rgba(10,24,42,.47)}' +
+    '@keyframes ag-entrar{from{transform:translateX(24px);opacity:.25}to{transform:none;opacity:1}}@media(prefers-reduced-motion:reduce){.ag-panel[open]{animation:none}}' +
+    '.ag-panel [hidden]{display:none!important}.ag-panel .ag-cab{flex-wrap:wrap}.ag-cab>div{flex:1;min-width:100px}.ag-cab .ag-esp{display:none}.ag-cab small{max-width:100%}' +
+    '.ag-herr{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px 0;border-top:1px solid var(--borde)}.ag-pie{border:0}.ag-pie textarea{min-width:0}' +
+    '.ag-docs{flex:none;max-height:22dvh;overflow:auto;padding:0 14px;font-size:12px}.ag-docs summary{cursor:pointer;padding:6px 0;font-weight:700}' +
+    '.ag-docs button,.ag-cola button{font:inherit;color:var(--cian);background:none;border:0;cursor:pointer;text-align:left;overflow-wrap:anywhere}.ag-docs button{display:block;padding:5px 0}' +
+    '.ag-cola{display:flex;flex-wrap:wrap;gap:6px;padding:4px 12px}.ag-cola:empty{display:none}.ag-cola button{border:1px solid var(--borde);border-radius:7px;padding:3px 6px}' +
+    '.ag-herr select{max-width:100%;color:var(--tinta);background:var(--panel);font:inherit}.ag-arch-estado{font-size:12px;color:var(--tinta-media);padding:0 12px}.ag-arch-estado:empty{display:none}' +
+    '@media (max-width:600px){.ag-panel{width:100vw;border-radius:0}.ag-panel.ag-amplio{width:calc(100vw - 12px);height:calc(100dvh - 16px);border-radius:12px}.ag-fab{right:14px;bottom:14px}.ag-cab{gap:5px}.ag-panel .ag-cab>div{flex-basis:100%}.ag-pie{padding-bottom:max(8px,env(safe-area-inset-bottom))}}' +
     '@media print{.ag-fab,.ag-panel{display:none!important}}';
 
   function esc(s) {
@@ -188,8 +196,18 @@
     return cabeceras().then(function (h) { return fetch(FN, { method: 'POST', headers: h, body: JSON.stringify(cuerpo) }); })
       .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || ('Error ' + r.status)); return d; }); });
   }
-  function pedirStream(cuerpo, alEvento) {
-    return cabeceras().then(function (h) { return fetch(FN, { method: 'POST', headers: h, body: JSON.stringify(cuerpo) }); })
+  function pedirStream(cuerpo, alEvento, adjuntos) {
+    return cabeceras().then(function (h) {
+      var envio = JSON.stringify(cuerpo);
+      if (adjuntos && adjuntos.length) {
+        var form = new FormData();
+        form.append('mensaje', envio);
+        adjuntos.forEach(function (f) { form.append('archivo', f, f.name); });
+        delete h['Content-Type'];
+        envio = form;
+      }
+      return fetch(FN, {method:'POST', headers:h, body:envio});
+    })
       .then(function (r) {
         if (!r.ok) return r.json().then(function (d) { throw new Error(d.error || ('Error ' + r.status)); });
         var lector = r.body.getReader(), dec = new TextDecoder(), buf = '';
@@ -218,16 +236,22 @@
     fab.type = 'button'; fab.className = 'ag-fab'; fab.id = 'agFab';
     fab.innerHTML = '<i aria-hidden="true">✦</i>Agente IA';
     fab.title = 'Pregúntale al agente o pídele cambios al flujo del To-Be';
-    panel = document.createElement('section');
+    fab.setAttribute('aria-controls', 'agPanel'); fab.setAttribute('aria-expanded', 'false');
+    panel = document.createElement('dialog');
     panel.className = 'ag-panel'; panel.id = 'agPanel'; panel.hidden = true;
     panel.setAttribute('aria-label', 'Agente IA del manual');
     panel.innerHTML =
       '<div class="ag-cab"><div style="min-width:0"><b>Agente IA del manual</b><small id="agTitulo">Conversación nueva</small></div>' +
       '<span class="ag-esp"></span><button type="button" class="ag-ic" data-ag="lista" aria-pressed="false" title="Tus conversaciones guardadas">Conversaciones</button>' +
       '<button type="button" class="ag-ic" data-ag="nueva" title="Empezar una conversación nueva (la actual queda guardada)">Nueva</button>' +
+      '<button type="button" class="ag-ic" data-ag="ampliar" aria-label="Ampliar panel" title="Ampliar panel" aria-pressed="false">⛶</button>' +
       '<button type="button" class="ag-ic" data-ag="cerrar" aria-label="Cerrar el agente">✕</button></div>' +
       '<div class="ag-ctx" id="agCtx"></div>' +
       '<div class="ag-lista" id="agLista" aria-live="polite"></div>' +
+      '<details class="ag-docs" id="agDocs" hidden><summary>Archivos de la conversación</summary><div id="agDescargas"></div><button type="button" data-ag="refrescar">Actualizar archivos</button></details>' +
+      '<div class="ag-herr" id="agHerr"><button type="button" class="ag-ic" data-ag="adjuntar" title="Hasta 3 archivos, 8 MB en total">Adjuntar</button>' +
+      '<input type="file" id="agFicheros" multiple hidden accept="' + FORMATOS + '"><label><select class="ag-ic" id="agFormato" aria-label="Formato del archivo a generar"><option value="">Generar archivo…</option><option>PDF</option><option>Excel</option><option>Word</option><option>PowerPoint</option></select></label></div>' +
+      '<div class="ag-cola" id="agCola"></div><div class="ag-arch-estado" id="agArchEstado" role="status"></div>' +
       '<div class="ag-pie"><textarea id="agEntrada" rows="1" placeholder="Pregunta o pide un cambio al flujo…" aria-label="Mensaje para el agente"></textarea>' +
       '<button type="button" class="ag-enviar" id="agEnviar">Enviar</button></div>' +
       '<div class="ag-nota" id="agNota"></div>';
@@ -242,16 +266,132 @@
       if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); enviar(); }
     });
     entrada.addEventListener('input', function () { entrada.style.height = 'auto'; entrada.style.height = Math.min(140, entrada.scrollHeight) + 'px'; });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && st.abierto) abrir(false); });
+    panel.addEventListener('cancel', function (e) { e.preventDefault(); if (st.amplio) ampliar(false); else abrir(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && st.abierto && !st.amplio) abrir(false); });
+    panel.querySelector('#agFicheros').addEventListener('change', function () {
+      var nuevos = st.adjuntos.concat(Array.from(this.files)); this.value = '';
+      if (nuevos.length > 3 || nuevos.reduce(function(n,f){return n+f.size;},0) > 8*1024*1024) return avisoArchivo('Elige hasta 3 archivos que sumen como máximo 8 MB.');
+      if (nuevos.some(function(f){return !f.size || FORMATOS.split(',').indexOf('.'+f.name.split('.').pop().toLowerCase()) < 0;})) return avisoArchivo('Archivo vacío o formato no admitido. Usa PDF, Office, CSV, texto o imagen.');
+      st.adjuntos = nuevos; avisoArchivo(''); pintarCola(); entrada.focus();
+    });
+    panel.querySelector('#agFormato').addEventListener('change', function () {
+      if (!this.value) return;
+      entrada.value = 'Genera un archivo ' + this.value + ' descargable. ' + (entrada.value.trim() || 'Resume lo que estoy viendo en el manual.');
+      this.value = ''; entrada.focus(); entrada.dispatchEvent(new Event('input'));
+    });
     window.addEventListener('hashchange', function () { pintarCtx(); if (!st.msgs.length && !st.estado && st.vista === 'chat') pintar(); else pintarTextos(); });
-    var abiertoAntes = false;
-    try { abiertoAntes = localStorage.getItem(LLAVE) === '1'; } catch (e) { /* sin almacenamiento */ }
-    if (abiertoAntes) abrir(true);
+  }
+
+  function avisoArchivo(txt) {
+    var el = panel && panel.querySelector('#agArchEstado');
+    if (el) el.textContent = txt || '';
+  }
+
+  function tamCorto(b) {
+    if (!b && b !== 0) return '';
+    if (b < 1024) return b + ' B';
+    if (b < 1024 * 1024) return (b / 1024).toFixed(b < 10 * 1024 ? 1 : 0) + ' KB';
+    return (b / (1024 * 1024)).toFixed(1) + ' MB';
+  }
+
+  function pintarCola() {
+    var el = panel && panel.querySelector('#agCola');
+    if (!el) return;
+    el.innerHTML = st.adjuntos.map(function (f, i) {
+      return '<button type="button" data-ag="quitar" data-k="' + i + '" title="Quitar adjunto"' + (st.ocupado ? ' disabled' : '') + '>' +
+        esc(f.name) + ' (' + esc(tamCorto(f.size)) + ') ✕</button>';
+    }).join('');
+  }
+
+  function pintarArchivos() {
+    var docs = panel && panel.querySelector('#agDocs');
+    var cont = panel && panel.querySelector('#agDescargas');
+    if (!docs || !cont) return;
+    var sum = docs.querySelector('summary');
+    if (sum) sum.textContent = 'Archivos de la conversación' + (st.archivos.length ? ' (' + st.archivos.length + ')' : '');
+    if (!st.archivos.length) {
+      cont.innerHTML = '<div class="ag-nota" style="padding:2px 0">Todavía no hay archivos descargables en esta conversación.</div>';
+      return;
+    }
+    cont.innerHTML = st.archivos.map(function (a) {
+      return '<button type="button" data-ag="descargar" data-id="' + esc(a.id) + '" title="Descargar ' + esc(a.nombre) + '">↓ ' +
+        esc(a.nombre) + (a.bytes ? ' (' + esc(tamCorto(a.bytes)) + ')' : '') + '</button>';
+    }).join('');
+  }
+
+  function cambiarArchivos(sid) {
+    st.sesionArchivos = sid || null;
+    st.archivos = [];
+    st.adjuntos = [];
+    avisoArchivo('');
+    pintarCola();
+    pintarArchivos();
+    if (st.sesionArchivos) actualizarArchivos(true);
+  }
+
+  function actualizarArchivos(silencioso) {
+    var sid = st.sesionArchivos;
+    if (!sid) return;
+    var antes = st.archivos.length;
+    if (!silencioso) avisoArchivo('Actualizando archivos…');
+    return pedirJson({ accion: 'archivos', session_id: sid }).then(function (d) {
+      if (st.sesionArchivos !== sid) return;
+      st.archivos = (d && d.archivos) || [];
+      pintarArchivos();
+      var docs = panel && panel.querySelector('#agDocs');
+      if (docs && st.archivos.length > antes) docs.open = true;
+      if (!silencioso) avisoArchivo(st.archivos.length ? '' : 'Todavía no hay archivos descargables.');
+    }).catch(function (e) {
+      if (!silencioso) avisoArchivo('No se pudieron cargar los archivos: ' + (e.message || e));
+    });
+  }
+
+  function descargar(id, btn) {
+    if (!id || !st.sesionArchivos) return;
+    var item = st.archivos.filter(function (a) { return a.id === id; })[0];
+    var nombre = (item && item.nombre) || 'archivo';
+    if (btn) btn.disabled = true;
+    avisoArchivo('Descargando ' + nombre + '…');
+    cabeceras().then(function (h) {
+      return fetch(FN, { method: 'POST', headers: h, body: JSON.stringify({ accion: 'descargar', session_id: st.sesionArchivos, archivo_id: id }) });
+    }).then(function (r) {
+      if (!r.ok) {
+        return r.json().catch(function () { return null; }).then(function (d) {
+          throw new Error((d && d.error) || ('Error ' + r.status + ' al descargar.'));
+        });
+      }
+      var cd = r.headers.get('Content-Disposition') || '';
+      var m = cd.match(/filename\*=UTF-8''([^;]+)/i);
+      if (m) { try { nombre = decodeURIComponent(m[1]); } catch (e) { /* conservar fallback */ } }
+      return r.blob();
+    }).then(function (blob) {
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = nombre; a.style.display = 'none';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
+      avisoArchivo('');
+    }).catch(function (e) {
+      avisoArchivo(e.message || 'No se pudo descargar el archivo.');
+    }).then(function () {
+      if (btn) btn.disabled = false;
+    });
+  }
+
+  function ampliar(si) {
+    panel.close();
+    st.amplio = si; panel.classList.toggle('ag-amplio', si);
+    if (si) panel.showModal(); else panel.show();
+    var b = panel.querySelector('[data-ag="ampliar"]');
+    b.title = si ? 'Volver al panel lateral' : 'Ampliar panel'; b.setAttribute('aria-label', b.title);
+    b.setAttribute('aria-pressed', String(si)); b.focus();
   }
 
   function abrir(si) {
-    st.abierto = si; panel.hidden = !si; fab.hidden = si;
-    try { localStorage.setItem(LLAVE, si ? '1' : '0'); } catch (e) { /* sin almacenamiento */ }
+    if (si === st.abierto) return;
+    st.abierto = si; fab.hidden = si; fab.setAttribute('aria-expanded',String(si));
+    if (si) { panel.hidden = false; ampliar(false); }
+    else { panel.close(); panel.hidden = true; st.amplio = false; }
     if (si) {
       pintarCtx();
       if (!st.cargado) cargar();
@@ -305,6 +445,7 @@
     });
     if (d.error) st.msgs.push({ tipo: 'err', x: 'No se pudo leer toda la conversación: ' + d.error });
     st.titulo = d.titulo || null; st.cerrada = !!d.cerrada; st.recortada = !!d.recortada; st.sesion = d.sesion || null;
+    cambiarArchivos(d.sesion_archivos || st.sesion);
     st.estado = ''; st.vista = 'chat';
     pintar();
   }
@@ -415,6 +556,13 @@
 
   function pintar() {
     if (!lista) return;
+    var editar = st.vista === 'chat' && !st.cerrada;
+    panel.querySelector('#agHerr').hidden = !editar;
+    panel.querySelector('#agCola').hidden = !editar;
+    panel.querySelector('[data-ag="adjuntar"]').disabled = st.ocupado || !st.cargado;
+    panel.querySelector('#agFormato').disabled = st.ocupado;
+    panel.querySelector('#agDocs').hidden = st.vista !== 'chat' || !st.sesionArchivos;
+    pintarCola();
     var tit = panel.querySelector('#agTitulo');
     tit.textContent = st.titulo || 'Conversación nueva'; tit.title = st.titulo || '';
     var bl = panel.querySelector('[data-ag="lista"]');
@@ -488,7 +636,8 @@
       st.estado = '';
     }
     else if (ev.t === 'descartada') { var p = st.msgs.filter(function (m) { return m.id === ev.id; })[0]; if (p) p.estado = 'rechazada'; cerrarPrevia(); }
-    else if (ev.t === 'sesion') st.sesion = ev.id;
+    else if (ev.t === 'sesion') { st.sesion = ev.id; st.sesionArchivos = ev.id; }
+    else if (ev.t === 'enviado') { st.adjuntos = []; entrada.value = ''; entrada.style.height = 'auto'; }
     else if (ev.t === 'ocupada') { st.ocupada = true; st.estado = ev.x; }
     else if (ev.t === 'conflicto') {
       var c = propuesta(ev.id); if (c) { c.estado = 'rechazada'; c.motivo = ev.x; }
@@ -511,12 +660,12 @@
     pintar();
   }
 
-  function correr(cuerpo) {
+  function correr(cuerpo, adjuntos) {
     st.ocupado = true; st.seguir = false; st.ocupada = false; st.confirmarNueva = false;
     if (cuerpo.accion !== 'resolver' && st.sesion) cuerpo.session_id = st.sesion;
     if (!st.estado) st.estado = 'Pensando…';
     pintar();
-    return pedirStream(cuerpo, alEvento).catch(function (e) {
+    return pedirStream(cuerpo, alEvento, adjuntos).catch(function (e) {
       st.msgs.push({ tipo: 'err', x: e.message || String(e) });
     }).then(function () {
       st.ocupado = false;
@@ -530,6 +679,7 @@
       }
       if (st.seguidas >= 15) st.msgs.push({ tipo: 'err', x: 'El agente sigue ocupado. Vuelve a abrir la conversación en un momento.' });
       st.seguidas = 0;
+      if (st.sesionArchivos) actualizarArchivos(true);
       if (!pendiente()) st.estado = '';
       pintar();
     });
@@ -537,16 +687,22 @@
 
   function enviar() {
     var t = (entrada.value || '').trim();
-    if (!t || st.ocupado || st.cerrada) return;
-    entrada.value = ''; entrada.style.height = 'auto';
+    if ((!t && !st.adjuntos.length) || st.ocupado || st.cerrada || st.vista !== 'chat') return;
+    t = t || 'Revisa los archivos adjuntos.';
+    if (!st.adjuntos.length) { entrada.value = ''; entrada.style.height = 'auto'; }
     var p = pendiente(); if (p) { p.estado = 'rechazada'; p.motivo = t; cerrarPrevia(); }
-    st.msgs.push({ tipo: 'u', x: t });
-    correr({ accion: 'enviar', texto: t, pagina: pagina() });
+    st.msgs.push({ tipo:'u', x:t + (st.adjuntos.length ? '\nAdjuntos: ' + st.adjuntos.map(function(f){return f.name;}).join(', ') : '') });
+    correr({ accion:'enviar', texto:t, pagina:pagina() }, st.adjuntos.slice());
   }
 
   function alClic(e) {
     var b = e.target.closest && e.target.closest('[data-ag]'); if (!b) return;
     var acc = b.getAttribute('data-ag'), k = Number(b.getAttribute('data-k')), m = st.msgs[k];
+    if (acc === 'ampliar') return ampliar(!st.amplio);
+    if (acc === 'adjuntar') return panel.querySelector('#agFicheros').click();
+    if (acc === 'quitar' && !st.ocupado) { st.adjuntos.splice(k,1); pintarCola(); return; }
+    if (acc === 'refrescar') return actualizarArchivos(false);
+    if (acc === 'descargar') return descargar(b.getAttribute('data-id'), b);
     if (acc === 'cerrar') return abrir(false);
     if (acc === 'ejemplo') { entrada.value = b.textContent; return enviar(); }
     if (acc === 'lista') { if (st.ocupado) return; if (st.vista === 'lista') { st.vista = 'chat'; pintar(); } else verLista(); return; }
@@ -558,7 +714,7 @@
       st.confirmarNueva = false;
       cerrarPrevia();
       pedirJson({ accion: 'nueva' }).then(function () {
-        st.msgs = []; st.titulo = null; st.cerrada = false; st.recortada = false; st.sesion = null; st.vista = 'chat'; pintar(); entrada.focus();
+        st.msgs = []; st.titulo = null; st.cerrada = false; st.recortada = false; st.sesion = null; cambiarArchivos(null); entrada.value = ''; st.vista = 'chat'; pintar(); entrada.focus();
       }).catch(function (er) { st.msgs.push({ tipo: 'err', x: er.message }); pintar(); });
       return;
     }

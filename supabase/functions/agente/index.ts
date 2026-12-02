@@ -34,6 +34,7 @@
 // ============================================================
 
 import Anthropic from "npm:@anthropic-ai/sdk@1.3.0";
+import { descargarArchivo, ErrorAdjunto, leerEnvio, listarArchivos, montarAdjuntos } from "./archivos.ts";
 import JSON5 from "npm:json5@2.2.3";
 import { identificar, noAutorizado } from "../_shared/acceso.ts";
 import { aplicar as aplicarOps, indice as indiceEstructura, resumen as resumenEstructura, validar as validarEstructura } from "./estructura.ts";
@@ -42,6 +43,7 @@ const CORS = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
+  "Access-Control-Expose-Headers": "Content-Disposition",
 };
 
 const SB_URL = Deno.env.get("SUPABASE_URL")!;
@@ -629,10 +631,19 @@ Deno.serve(async (req: Request) => {
   const ctx: Ctx = { jwt, id: quien.id, nombre: perfil?.nombre || quien.correo, rol: perfil?.rol_nombre || "", estructura: !!acceso?.estructura };
 
   let body: any = {};
-  try { body = await req.json(); } catch { /* vacío */ }
+  let adjuntos: File[];
+  try { ({ body, adjuntos } = await leerEnvio(req)); }
+  catch (e) { return json({error: e instanceof ErrorAdjunto ? e.message : "El mensaje o los adjuntos no son válidos."}, e instanceof ErrorAdjunto ? e.status : 400); }
   const accion = String(body?.accion ?? "");
 
   try {
+    if (accion === "archivos" || accion === "descargar") {
+      const sid = String(body.session_id ?? "");
+      const propia = (await sb(`/rest/v1/agente_sesiones?session_id=eq.${encodeURIComponent(sid)}&perfil_id=eq.${ctx.id}&select=session_id`))?.[0];
+      if (!propia) return json({error:"Conversación no encontrada."}, 404);
+      if (accion === "archivos") return json({archivos:await listarArchivos(client, sid)});
+      return await descargarArchivo(client, sid, String(body.archivo_id ?? ""), CORS);
+    }
     if (accion === "estado") {
       const sid = await sesionActiva(ctx);
       if (!sid) return json({ puede: true, sesion: null, mensajes: [], ocupado: false });
@@ -656,7 +667,7 @@ Deno.serve(async (req: Request) => {
       if (!cerrada) await marcarActiva(ctx, sid);
       let t: any = { mensajes: [], ocupado: false };
       try { t = await transcripcion(sid); } catch (e) { t.error = (e as Error).message; }
-      return json({ puede: true, sesion: cerrada ? null : sid, titulo: fila.titulo, cerrada, ...t });
+      return json({ puede: true, sesion: cerrada ? null : sid, sesion_archivos: sid, titulo: fila.titulo, cerrada, ...t });
     }
     if (accion === "nueva") {
       await sb(`/rest/v1/agente_sesiones?perfil_id=eq.${ctx.id}&activa=eq.true`, { method: "PATCH", body: JSON.stringify({ activa: false }) });
@@ -774,7 +785,10 @@ Deno.serve(async (req: Request) => {
         }
 
         // enviar
-        const texto = String(body.texto ?? "").trim().slice(0, 8000);
+        const montados = await montarAdjuntos(client, sid, adjuntos);
+        const indicacion = String(body.texto ?? "").trim().slice(0, 8000);
+        const texto = (indicacion || (adjuntos.length ? "Revisa los archivos adjuntos." : ""))
+          + (adjuntos.length ? "\n\nAdjuntos: " + montados.map(a => a.ruta.split("/").pop()).join(", ") : "");
         if (!texto) { emit({ t: "error", x: "El mensaje está vacío." }); return; }
         // La conversación toma por título el comienzo de su primer mensaje.
         const titulo = texto.replace(/\s+/g, " ").slice(0, 80) + (texto.length > 80 ? "…" : "");
@@ -785,7 +799,9 @@ Deno.serve(async (req: Request) => {
         const contexto = contextoPagina(ctx, body.pagina);
         const previo = (await sb(`/rest/v1/agente_sesiones?session_id=eq.${sid}&select=ultimo_contexto`))?.[0]?.ultimo_contexto;
         const sistema = contexto !== previo ? [{ type: "system.message" as const, content: [{ type: "text" as const, text: contexto }] }] : [];
-        const guardarContexto = () => sb(`/rest/v1/agente_sesiones?session_id=eq.${sid}`, { method: "PATCH", body: JSON.stringify({ ultimo_contexto: contexto }) });
+        if (montados.length) sistema.push({type:"system.message", content:[{type:"text",
+          text:"Archivos adjuntos del mensaje, disponibles dentro del entorno de esta conversación: " + JSON.stringify(montados.map(a => a.ruta))}]});
+        const guardarContexto = () => { emit({t:"enviado"}); return sb(`/rest/v1/agente_sesiones?session_id=eq.${sid}`, { method: "PATCH", body: JSON.stringify({ ultimo_contexto: contexto }) }); };
         const pend = await propuestaPendiente(sid);
         if (pend) {
           // Escribir con una propuesta abierta la descarta: el mensaje viaja como respuesta a la propuesta.

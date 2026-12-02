@@ -22,7 +22,11 @@ for (const linea of fs.readFileSync(path.join(RAIZ, '.env'), 'utf8').split(/\r?\
 }
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY || env.ANTHROPIC_API_KEY });
 
-const campos = { name: NOMBRE, model: MODELO, system: INSTRUCCIONES, tools: HERRAMIENTAS,
+const campos = { name: NOMBRE, model: MODELO, system: INSTRUCCIONES, tools: [
+  { type: 'agent_toolset_20260401', default_config: { enabled: false },
+    configs: ['bash','read','write','edit'].map(name => ({name, enabled: true, permission_policy: {type: 'always_allow'}})) },
+  ...HERRAMIENTAS,
+], skills: ['pdf','xlsx','docx','pptx'].map(skill_id => ({type:'anthropic', skill_id})),
                  description: 'Agente flotante del manual de Fase 2: responde sobre los procesos y propone cambios al flujo del To-Be.' };
 
 let entornoId = process.env.AGENTE_ENTORNO_ID || env.AGENTE_ENTORNO_ID;
