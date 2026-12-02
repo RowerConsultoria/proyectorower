@@ -440,6 +440,45 @@
   .st-toggle.on{background:color-mix(in srgb, var(--ok) 14%, var(--panel));border-color:var(--ok);color:var(--ok);font-weight:700}
   .st-aviso{color:var(--alerta);font-weight:700;font-size:11.5px}
   @media (max-width:900px){ .st-nota{grid-template-columns:1fr} }
+  /* ── Selector granular de procesos de Fase 2 (02-dic-2026) ── */
+  .pa-modal{width:min(860px,calc(100vw - 24px))!important;max-width:860px!important}
+  .pa-modos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .pa-modo{
+    display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border:1px solid var(--borde);
+    border-radius:10px;background:var(--panel-alto);font-size:12.5px;font-weight:600;cursor:pointer;color:var(--tinta);
+  }
+  .pa-modo input{accent-color:var(--cian);width:15px;height:15px}
+  .pa-modo.on{border-color:var(--cian);background:color-mix(in srgb, var(--cian) 10%, var(--panel))}
+  .pa-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+  .pa-bar input{flex:1;min-width:200px}
+  .pa-arbol{max-height:48vh;overflow:auto;display:flex;flex-direction:column;gap:8px;padding-right:4px}
+  .pa-macro{border:1px solid var(--borde);border-radius:12px;background:var(--panel);overflow:hidden}
+  .pa-macro-cab{
+    display:flex;align-items:center;gap:10px;padding:9px 12px;background:var(--panel-alto);
+    border-bottom:1px solid var(--borde-tenue);user-select:none;
+  }
+  .pa-macro.cerrada .pa-macro-cab{border-bottom:0}
+  .pa-macro-cab input{width:16px;height:16px;accent-color:var(--cian);flex:none;cursor:pointer}
+  .pa-macro-btn{
+    flex:1;min-width:0;display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;
+    color:var(--tinta);font:inherit;font-size:13px;font-weight:700;text-align:left;cursor:pointer;
+  }
+  .pa-macro-btn .pa-flecha{font-size:11px;color:var(--tinta-tenue);transition:transform .15s}
+  .pa-macro:not(.cerrada) .pa-macro-btn .pa-flecha{transform:rotate(90deg)}
+  .pa-cuenta{font-size:11px;font-weight:700;color:var(--tinta-media);padding:2px 8px;border-radius:999px;background:var(--panel);border:1px solid var(--borde);white-space:nowrap}
+  .pa-cuenta.parcial{color:var(--cian);border-color:var(--cian)}
+  .pa-cuenta.lleno{color:var(--ok);border-color:var(--ok)}
+  .pa-procs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;padding:8px 12px 10px}
+  .pa-macro.cerrada .pa-procs{display:none}
+  .pa-proc{
+    display:flex;align-items:flex-start;gap:8px;padding:5px 6px;border-radius:8px;cursor:pointer;
+    font-size:12.5px;line-height:1.35;color:var(--tinta);
+  }
+  .pa-proc:hover{background:var(--realce)}
+  .pa-proc input{width:15px;height:15px;margin-top:2px;accent-color:var(--cian);flex:none;cursor:pointer}
+  .pa-proc b{font-variant-numeric:tabular-nums;color:var(--tinta-media);font-weight:700;margin-right:4px}
+  .pa-btn-restr.on{background:color-mix(in srgb, var(--cian) 14%, var(--panel));border-color:var(--cian);color:var(--cian);font-weight:700}
+  @media (max-width:680px){ .pa-procs{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
@@ -498,9 +537,11 @@
 </div>
 
 <div class="toast" id="toast"></div>
+<div class="modal-fondo" id="paModalFondo"><div class="modal-caja pa-modal" id="paModalCaja"></div></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="../supabase/cliente.js"></script>
+<script src="../informe/fase2/manual-procesos-datos.js"></script>
 <script>
 /* ============================================================
    Rower · Admin — shell + módulo de entrevistas
@@ -1877,7 +1918,7 @@ async function recargarUsuarios(){
     setConn('ok','Conectado · Supabase');
     const ops = rolesLista.map(r=>`<option value="${esc(r.clave)}">${esc(r.nombre)}</option>`).join('');
     $('#fuRol').innerHTML = '<option value="">Todos los roles</option>' + ops;
-    await cargarAgenteUsuarios();
+    await Promise.all([cargarAgenteUsuarios(), cargarProcesosAcceso()]);
     pintarKpisUsuarios();
     pintarUsuarios();
   }catch(e){
@@ -1899,8 +1940,276 @@ function pintarKpisUsuarios(){
 
 const colsUsuarios = [
   {col:'correo', label:'Correo'}, {col:'nombre', label:'Nombre'}, {label:'Rol'},
-  {label:'Estado'}, {label:'Agente IA'}, {label:'Último acceso'},
+  {label:'Estado'}, {label:'Agente IA'}, {label:'Procesos F2'}, {label:'Último acceso'},
 ];
+
+/* ---- Acceso granular a procesos de Fase 2 (02-dic-2026) ---- */
+let procesosAccesoU = {};   // perfil_id → { restringido, procesos: [] }
+let procesosAccesoR = {};   // rol       → { restringido, procesos: [] }
+
+function macrosF2(){ return (window.MANUAL_FASE2 && window.MANUAL_FASE2.macros) || []; }
+function totalProcesosF2(){ return macrosF2().reduce((s,m)=> s + (m.procesos||[]).length, 0); }
+
+async function cargarProcesosAcceso(){
+  if(!db) return;
+  const [pu, pr] = await Promise.all([
+    db.from('procesos_acceso').select('perfil_id,restringido,procesos'),
+    db.from('roles_procesos_acceso').select('rol,restringido,procesos'),
+  ]);
+  procesosAccesoU = {};
+  (pu.data || []).forEach(x=> procesosAccesoU[x.perfil_id] = { restringido: !!x.restringido, procesos: x.procesos || [] });
+  procesosAccesoR = {};
+  (pr.data || []).forEach(x=> procesosAccesoR[x.rol] = { restringido: !!x.restringido, procesos: x.procesos || [] });
+}
+
+function celdaProcesosUsuario(u){
+  const tot = totalProcesosF2();
+  const pu = procesosAccesoU[u.id];
+  const pr = procesosAccesoR[u.rol];
+  let txt = 'Todos', cls = '', tit = 'Ve todos los procesos de Fase 2. Clic para personalizar.';
+  if(pu){
+    if(pu.restringido){
+      txt = pu.procesos.length + ' / ' + tot;
+      cls = ' on';
+      tit = 'Personalizado para esta cuenta: ' + pu.procesos.length + ' de ' + tot + ' procesos';
+    } else {
+      txt = 'Todos (propio)';
+      tit = 'Excepción propia: ve todos los procesos aunque su rol esté restringido';
+    }
+  } else if(pr && pr.restringido){
+    txt = 'Rol: ' + pr.procesos.length + ' / ' + tot;
+    cls = ' on';
+    tit = 'Heredado de su rol: ' + pr.procesos.length + ' de ' + tot + ' procesos. Clic para personalizar.';
+  }
+  return `<button class="acc st-toggle pa-btn-restr${cls}" data-pa-usuario="${esc(u.id)}" title="${esc(tit)}">${esc(txt)}</button>`;
+}
+
+function celdaProcesosRol(r){
+  const tot = totalProcesosF2();
+  const pr = procesosAccesoR[r.clave];
+  const restr = !!(pr && pr.restringido);
+  const txt = restr ? (pr.procesos.length + ' / ' + tot) : 'Todos';
+  const tit = restr ? ('Este rol solo ve ' + pr.procesos.length + ' de ' + tot + ' procesos. Clic para editar.') : 'Este rol ve todos los procesos de Fase 2. Clic para personalizar.';
+  return `<button class="acc st-toggle pa-btn-restr${restr?' on':''}" data-pa-rol="${esc(r.clave)}" title="${esc(tit)}">${esc(txt)}</button>`;
+}
+
+function cerrarModalProcesosAcceso(){
+  $('#paModalFondo')?.classList.remove('on');
+  document.body.style.overflow = '';
+}
+$('#paModalFondo')?.addEventListener('click', (e)=>{ if(e.target.id==='paModalFondo') cerrarModalProcesosAcceso(); });
+document.addEventListener('keydown', (e)=>{ if(e.key==='Escape' && $('#paModalFondo')?.classList.contains('on')) cerrarModalProcesosAcceso(); });
+
+function abrirModalProcesosAcceso(tipo, clave, titulo, rolUsuario){
+  const macros = macrosF2();
+  const tot = totalProcesosF2();
+  if(!macros.length){ toast('No se pudo cargar el catálogo de procesos de Fase 2.', true); return; }
+
+  const actualU = tipo === 'usuario' ? procesosAccesoU[clave] : null;
+  const actualR = tipo === 'rol' ? procesosAccesoR[clave] : (rolUsuario ? procesosAccesoR[rolUsuario] : null);
+
+  let modo = 'todos';
+  let sel = new Set();
+  if(tipo === 'usuario'){
+    if(!actualU){
+      modo = 'heredar';
+      if(actualR && actualR.restringido) sel = new Set(actualR.procesos || []);
+    } else if(actualU.restringido){
+      modo = 'seleccion';
+      sel = new Set(actualU.procesos || []);
+    } else {
+      modo = 'todos';
+    }
+  } else {
+    if(actualR && actualR.restringido){
+      modo = 'seleccion';
+      sel = new Set(actualR.procesos || []);
+    } else {
+      modo = 'todos';
+    }
+  }
+
+  const subRol = tipo === 'usuario'
+    ? (actualR && actualR.restringido ? `Según su rol (${actualR.procesos.length} / ${tot})` : 'Según su rol (todos)')
+    : '';
+
+  $('#paModalCaja').innerHTML = `
+    <div class="modal-cab">
+      <div>
+        <div class="sobretitulo">procesos de fase 2 · ${tipo==='usuario' ? 'permiso por usuario' : 'permiso por rol'}</div>
+        <div style="font-size:16px;font-weight:700;color:var(--tinta);margin-top:2px">${esc(titulo)}</div>
+      </div>
+      <button type="button" class="btn btn-fantasma btn-mini" id="paCerrar" aria-label="Cerrar">✕ cerrar</button>
+    </div>
+    <div class="modal-cuerpo">
+      <div class="pa-modos" id="paModos">
+        ${tipo==='usuario' ? `<label class="pa-modo${modo==='heredar'?' on':''}"><input type="radio" name="paModo" value="heredar"${modo==='heredar'?' checked':''}> ${esc(subRol)}</label>` : ''}
+        <label class="pa-modo${modo==='todos'?' on':''}"><input type="radio" name="paModo" value="todos"${modo==='todos'?' checked':''}> Todos los procesos (${tot})</label>
+        <label class="pa-modo${modo==='seleccion'?' on':''}"><input type="radio" name="paModo" value="seleccion"${modo==='seleccion'?' checked':''}> Solo procesos seleccionados</label>
+      </div>
+      <div id="paSelectorWrap" ${modo==='seleccion'?'':'hidden'}>
+        <div class="pa-bar">
+          <input class="campo" type="search" id="paBuscar" placeholder="Buscar proceso por código o nombre (ej. 12.1, contabilidad, pagos)…">
+          <button type="button" class="btn btn-suave btn-mini" id="paSelTodo">Seleccionar todo</button>
+          <button type="button" class="btn btn-suave btn-mini" id="paLimpiar">Limpiar</button>
+          <button type="button" class="btn btn-suave btn-mini" id="paExpTodo">Expandir</button>
+          <button type="button" class="btn btn-suave btn-mini" id="paColTodo">Colapsar</button>
+        </div>
+        <div class="pa-arbol" id="paArbol"></div>
+      </div>
+      <div id="paNotaTodos" class="tenue" style="font-size:12.5px;padding:8px 2px"${modo==='seleccion'?' hidden':''}>
+        ${tipo==='usuario'
+          ? 'En «Según su rol» la cuenta hereda la configuración de su rol; en «Todos» siempre verá los ' + tot + ' procesos de Fase 2. Elige «Solo procesos seleccionados» para habilitar únicamente los procesos específicos que esta persona debe ver.'
+          : 'Sin restricción, las cuentas con este rol ven los ' + tot + ' procesos de Fase 2. Elige «Solo procesos seleccionados» para limitar el rol a procesos específicos.'}
+      </div>
+    </div>
+    <div class="modal-pie">
+      <button type="button" class="btn btn-marca" id="paGuardar">✓ guardar permisos</button>
+      <button type="button" class="btn btn-suave" id="paCancelar">cerrar</button>
+      <span class="spacer"></span>
+      <span class="tenue" style="font-size:12px;font-weight:600" id="paResumen"></span>
+    </div>`;
+
+  const arbol = $('#paArbol');
+  arbol.innerHTML = macros.map(m => {
+    const procs = m.procesos || [];
+    return `<div class="pa-macro cerrada" data-pref="${esc(m.prefijo)}">
+      <div class="pa-macro-cab">
+        <input type="checkbox" class="pa-mchk" data-pref="${esc(m.prefijo)}" aria-label="Seleccionar todo ${esc(m.prefijo + '. ' + m.n)}">
+        <button type="button" class="pa-macro-btn" data-toggle-macro="${esc(m.prefijo)}">
+          <span class="pa-flecha">▸</span>
+          <span>${esc(m.prefijo)}. ${esc(m.n)}</span>
+        </button>
+        <span class="pa-cuenta" data-mcuenta="${esc(m.prefijo)}">0 / ${procs.length}</span>
+      </div>
+      <div class="pa-procs">
+        ${procs.map(p => `<label class="pa-proc" data-q="${esc((m.prefijo + ' ' + m.n + ' ' + p.codigo + ' ' + p.n).toLowerCase())}">
+          <input type="checkbox" class="pa-pchk" value="${esc(p.codigo)}" data-pref="${esc(m.prefijo)}"${sel.has(p.codigo)?' checked':''}>
+          <span><b>${esc(p.codigo)}</b>${esc(p.n)}</span>
+        </label>`).join('')}
+      </div>
+    </div>`;
+  }).join('');
+
+  function sincronizarEstados(){
+    const modeNow = ($('input[name="paModo"]:checked', $('#paModos'))?.value) || 'todos';
+    $$('#paModos .pa-modo').forEach(l => l.classList.toggle('on', $('input', l).checked));
+    $('#paSelectorWrap').hidden = modeNow !== 'seleccion';
+    $('#paNotaTodos').hidden = modeNow === 'seleccion';
+
+    let totalSel = 0;
+    macros.forEach(m => {
+      const chks = $$('.pa-pchk[data-pref="' + m.prefijo + '"]', arbol);
+      const n = chks.filter(c => c.checked).length;
+      totalSel += n;
+      const mchk = $('.pa-mchk[data-pref="' + m.prefijo + '"]', arbol);
+      if(mchk){
+        mchk.checked = n > 0 && n === chks.length;
+        mchk.indeterminate = n > 0 && n < chks.length;
+      }
+      const badge = $('[data-mcuenta="' + m.prefijo + '"]', arbol);
+      if(badge){
+        badge.textContent = n + ' / ' + chks.length;
+        badge.className = 'pa-cuenta' + (n === chks.length && n > 0 ? ' lleno' : (n > 0 ? ' parcial' : ''));
+      }
+    });
+    const res = $('#paResumen');
+    if(res){
+      res.textContent = modeNow === 'seleccion'
+        ? (totalSel + ' de ' + tot + ' procesos habilitados')
+        : (modeNow === 'heredar' ? subRol : 'Todos (' + tot + ' procesos)');
+    }
+  }
+
+  // Abre por defecto los macroprocesos que ya tienen algún proceso marcado
+  macros.forEach(m => {
+    if((m.procesos || []).some(p => sel.has(p.codigo))){
+      $('.pa-macro[data-pref="' + m.prefijo + '"]', arbol)?.classList.remove('cerrada');
+    }
+  });
+  sincronizarEstados();
+
+  $$('input[name="paModo"]', $('#paModos')).forEach(r => r.addEventListener('change', sincronizarEstados));
+  $$('.pa-mchk', arbol).forEach(mc => mc.addEventListener('change', ()=>{
+    $$('.pa-pchk[data-pref="' + mc.dataset.pref + '"]', arbol).forEach(c => { c.checked = mc.checked; });
+    sincronizarEstados();
+  }));
+  $$('.pa-pchk', arbol).forEach(pc => pc.addEventListener('change', sincronizarEstados));
+  $$('[data-toggle-macro]', arbol).forEach(b => b.addEventListener('click', ()=>{
+    b.closest('.pa-macro')?.classList.toggle('cerrada');
+  }));
+
+  $('#paSelTodo').addEventListener('click', ()=>{ $$('.pa-pchk', arbol).forEach(c=> c.checked = true); sincronizarEstados(); });
+  $('#paLimpiar').addEventListener('click', ()=>{ $$('.pa-pchk', arbol).forEach(c=> c.checked = false); sincronizarEstados(); });
+  $('#paExpTodo').addEventListener('click', ()=>{ $$('.pa-macro', arbol).forEach(m=> m.classList.remove('cerrada')); });
+  $('#paColTodo').addEventListener('click', ()=>{ $$('.pa-macro', arbol).forEach(m=> m.classList.add('cerrada')); });
+  $('#paBuscar').addEventListener('input', (e)=>{
+    const q = (e.target.value || '').trim().toLowerCase();
+    $$('.pa-macro', arbol).forEach(mac => {
+      let visibles = 0;
+      $$('.pa-proc', mac).forEach(lbl => {
+        const ok = !q || lbl.dataset.q.includes(q);
+        lbl.style.display = ok ? '' : 'none';
+        if(ok) visibles++;
+      });
+      mac.style.display = visibles ? '' : 'none';
+      if(q && visibles) mac.classList.remove('cerrada');
+    });
+  });
+
+  $('#paCerrar').addEventListener('click', cerrarModalProcesosAcceso);
+  $('#paCancelar').addEventListener('click', cerrarModalProcesosAcceso);
+  $('#paGuardar').addEventListener('click', async ()=>{
+    const btn = $('#paGuardar');
+    const modeNow = ($('input[name="paModo"]:checked', $('#paModos'))?.value) || 'todos';
+    const elegidos = $$('.pa-pchk:checked', arbol).map(c => c.value);
+    btn.disabled = true;
+    try{
+      let res;
+      if(tipo === 'usuario'){
+        if(modeNow === 'heredar'){
+          res = await db.from('procesos_acceso').delete().eq('perfil_id', clave);
+        } else {
+          res = await db.from('procesos_acceso').upsert({
+            perfil_id: clave,
+            restringido: modeNow === 'seleccion',
+            procesos: modeNow === 'seleccion' ? elegidos : [],
+            actualizado_por: PERFIL && PERFIL.id,
+            actualizado_en: new Date().toISOString(),
+          }, { onConflict: 'perfil_id' });
+        }
+      } else {
+        if(modeNow === 'todos'){
+          res = await db.from('roles_procesos_acceso').delete().eq('rol', clave);
+        } else {
+          res = await db.from('roles_procesos_acceso').upsert({
+            rol: clave,
+            restringido: true,
+            procesos: elegidos,
+            actualizado_por: PERFIL && PERFIL.id,
+            actualizado_en: new Date().toISOString(),
+          }, { onConflict: 'rol' });
+        }
+      }
+      if(res.error) throw res.error;
+      await cargarProcesosAcceso();
+      if(tipo === 'usuario') pintarUsuarios();
+      else pintarFichasRoles();
+      if(PERFIL && ((tipo === 'usuario' && PERFIL.id === clave) || (tipo === 'rol' && PERFIL.rol === clave))){
+        await refrescarPerfil();
+      }
+      toast('Permisos de procesos actualizados');
+      cerrarModalProcesosAcceso();
+    }catch(err){
+      toast('Error al guardar: ' + (err.message || err), true);
+    }finally{
+      btn.disabled = false;
+    }
+  });
+
+  $('#paModalFondo').classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
 
 /* ---- Agente IA del manual (25-oct-2026) ----
    Lo tienen las cuentas habilitadas para validar (validadores_tobe, desde la
@@ -2002,6 +2311,7 @@ function pintarUsuarios(){
       <td><span class="chip">${esc(u.rol_nombre)}</span></td>
       <td><span class="marca-estado ${u.activo?'e-ok':'e-riesgo'}"><i class="punto"></i>${u.activo?'activa':'de baja'}</span></td>
       <td>${celdaAgente(u)}</td>
+      <td>${celdaProcesosUsuario(u)}</td>
       <td class="tenue">${cuando(u.ultimo_acceso)}</td>
     </tr>`;
 
@@ -2016,6 +2326,13 @@ function pintarUsuarios(){
     if(b){ e.stopPropagation(); alternarAgenteCuenta(b.dataset.agCuenta, b); return; }
     const be = e.target.closest('[data-ag-estructura]');
     if(be){ e.stopPropagation(); alternarEstructuraCuenta(be.dataset.agEstructura, be); return; }
+    const bp = e.target.closest('[data-pa-usuario]');
+    if(bp){
+      e.stopPropagation();
+      const uObj = usuarios.find(x=>x.id===bp.dataset.paUsuario);
+      if(uObj) abrirModalProcesosAcceso('usuario', uObj.id, uObj.nombre || uObj.correo || 'Usuario', uObj.rol);
+      return;
+    }
     abrirModalUsuario(usuarios.find(x=>x.id===tr.dataset.id));
   }));
 }
@@ -2272,6 +2589,7 @@ async function recargarRoles(){
     db.from('roles').select('*').order('orden'),
     db.from('roles_permisos').select('*'),
     db.from('perfiles').select('rol'),
+    cargarProcesosAcceso(),
   ]);
   const err = p.error || r.error || rp.error || pf.error;
   if(err){ $('#matrizWrap').innerHTML = errBox('No pude traer los roles: ' + esc(err.message)); return; }
@@ -2373,14 +2691,24 @@ function pintarFichasRoles(){
       <td><b>${esc(r.nombre)}</b><br><code class="tenue" style="font-size:11px">${esc(r.clave)}</code></td>
       <td class="tenue">${esc(r.descripcion || '—')}</td>
       <td>${n} de ${permisosCat.length}</td>
+      <td>${celdaProcesosRol(r)}</td>
       <td>${usados}</td>
     </tr>`;
   };
   cont.innerHTML = `<div class="tabla-envoltura"><table class="tabla">
-    <thead><tr><th>Rol</th><th>Para qué es</th><th>Permisos</th><th>Cuentas</th></tr></thead>
+    <thead><tr><th>Rol</th><th>Para qué es</th><th>Permisos</th><th>Procesos F2</th><th>Cuentas</th></tr></thead>
     <tbody>${rolesCat.map(pintarFilaR).join('')}</tbody>
   </table></div>`;
-  $$('#rolesFichas tbody tr').forEach(tr=> tr.addEventListener('click', ()=> abrirModalRol(rolesCat.find(x=>x.clave===tr.dataset.rol))));
+  $$('#rolesFichas tbody tr').forEach(tr=> tr.addEventListener('click', (e)=>{
+    const bp = e.target.closest('[data-pa-rol]');
+    if(bp){
+      e.stopPropagation();
+      const rObj = rolesCat.find(x=>x.clave===bp.dataset.paRol);
+      if(rObj) abrirModalProcesosAcceso('rol', rObj.clave, 'Rol: ' + rObj.nombre);
+      return;
+    }
+    abrirModalRol(rolesCat.find(x=>x.clave===tr.dataset.rol));
+  }));
 }
 
 /* ---------- Modal: crear / editar rol ---------- */

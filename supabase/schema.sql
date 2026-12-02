@@ -2645,3 +2645,26 @@ grant execute on function public.puede_ver_evaluacion() to authenticated;
 drop policy if exists evaluacion_perfiles_lectura on public.evaluacion_perfiles;
 create policy evaluacion_perfiles_lectura on public.evaluacion_perfiles for select to authenticated
   using (public.puede_ver_evaluacion());
+
+-- ============================================================
+-- 22. ACCESO GRANULAR A PROCESOS DE FASE 2 (02-dic-2026)
+-- ============================================================
+-- Ver migración supabase/migraciones/2026-12-02-procesos-acceso.sql:
+-- tablas procesos_acceso (por cuenta) y roles_procesos_acceso (por rol),
+-- función puede_ver_proceso(codigo) y extensión de mi_acceso() con
+-- procesos_restringidos y procesos_permitidos.
+create table if not exists public.procesos_acceso (
+  perfil_id       uuid primary key references public.perfiles(id) on delete cascade,
+  restringido     boolean not null default false,
+  procesos        text[] not null default '{}',
+  actualizado_por uuid references auth.users(id),
+  actualizado_en  timestamptz not null default now()
+);
+
+create table if not exists public.roles_procesos_acceso (
+  rol             text primary key references public.roles(clave) on delete cascade,
+  restringido     boolean not null default false,
+  procesos        text[] not null default '{}',
+  actualizado_por uuid references auth.users(id),
+  actualizado_en  timestamptz not null default now()
+);

@@ -61,7 +61,13 @@ const client = new Anthropic({ apiKey: Deno.env.get("ANTHROPIC_API_KEY")! });
 
 // ---------- Supabase: con la sesión de quien escribe, o con la clave de servicio ----------
 // estructura: la cuenta tiene además el interruptor «Puede cambiar la estructura».
-type Ctx = { jwt: string; id: string; nombre: string; rol: string; estructura: boolean };
+// procesosPermitidos: null = ve todos; Set<string> = solo los códigos habilitados.
+type Ctx = { jwt: string; id: string; nombre: string; rol: string; estructura: boolean; procesosPermitidos: Set<string> | null };
+
+function puedeProceso(ctx: Ctx, cod: string): boolean {
+  if (!ctx.procesosPermitidos) return true;
+  return ctx.procesosPermitidos.has(String(cod).trim());
+}
 
 async function sb(path: string, init: RequestInit & { jwt?: string } = {}): Promise<any> {
   const { jwt, ...resto } = init;
@@ -240,6 +246,7 @@ async function ejecutar(nombre: string, input: any, ctx: Ctx): Promise<string> {
   try {
     const cod = String(input?.codigo ?? "").trim();
     if (nombre === "ver_proceso") {
+      if (!puedeProceso(ctx, cod)) return `Tu cuenta no tiene acceso habilitado al proceso "${cod}".`;
       const M = await manual();
       const ficha = fichaMapa(M.datos, cod);
       if (!ficha) return `No existe el proceso "${cod}". Usa listar_procesos.`;
@@ -292,13 +299,16 @@ async function ejecutar(nombre: string, input: any, ctx: Ctx): Promise<string> {
       const filas: string[] = [];
       for (const m of M.datos?.macros ?? []) {
         if (pref && String(m.prefijo) !== pref) continue;
+        const ps = (m.procesos ?? []).filter((p: any) => puedeProceso(ctx, p.codigo));
+        if (!ps.length) continue;
         filas.push(`## ${m.prefijo} ${m.n}`);
-        for (const p of m.procesos ?? []) filas.push(`${p.codigo} · ${p.n}${p.mapa?.dueno ? ` — dueño: ${p.mapa.dueno}` : ""}`);
+        for (const p of ps) filas.push(`${p.codigo} · ${p.n}${p.mapa?.dueno ? ` — dueño: ${p.mapa.dueno}` : ""}`);
       }
-      return filas.length ? filas.join("\n") : `No hay macroproceso "${pref}".`;
+      return filas.length ? filas.join("\n") : (ctx.procesosPermitidos ? "No hay procesos habilitados para tu cuenta en esa consulta." : `No hay macroproceso "${pref}".`);
     }
 
     if (nombre === "ver_validacion") {
+      if (!puedeProceso(ctx, cod)) return `Tu cuenta no tiene acceso habilitado al proceso "${cod}".`;
       const pc = encodeURIComponent(cod);
       const intento = async (f: () => Promise<any>) => { try { return await f(); } catch (e) { return { error: String((e as Error).message) }; } };
       const [estado, notas, actividad, versiones] = await Promise.all([
@@ -324,6 +334,8 @@ async function ejecutar(nombre: string, input: any, ctx: Ctx): Promise<string> {
 
     if (nombre === "leer_documento" || nombre === "leer_entrevista") {
       const doc = nombre === "leer_documento";
+      const mProc = doc ? cod.match(/^PROC-(\d+\.\d+)/i) : null;
+      if (mProc && !puedeProceso(ctx, mProc[1])) return `Tu cuenta no tiene acceso habilitado al proceso "${mProc[1]}".`;
       const filas = doc
         ? await sb(`/rest/v1/fragmentos?codigo=eq.${encodeURIComponent(cod)}&activo=eq.true&select=entrevistado,contenido&order=orden`, { jwt: ctx.jwt })
         : await sb(`/rest/v1/entrevistas?codigo=eq.${encodeURIComponent(cod)}&select=codigo,entrevistado,cargo,fecha,dialogo`, { jwt: ctx.jwt });
@@ -503,6 +515,10 @@ async function atenderPropuesta(sid: string, ev: any, ctx: Ctx, emit: Emit): Pro
     return "ok";
   }
   const cod = String(ev.input?.codigo ?? "").trim();
+  if (!puedeProceso(ctx, cod)) {
+    await client.beta.sessions.events.send(sid, { events: [resultado(ev.id, `Tu cuenta no tiene acceso habilitado al proceso "${cod}".`, true)] });
+    return "ok";
+  }
   const t = await tobeVigente(cod, ctx).catch(() => null);
   if (!t) {
     await client.beta.sessions.events.send(sid, { events: [resultado(ev.id, `El proceso "${cod}" no tiene To-Be en el manual.`, true)] });
@@ -628,7 +644,10 @@ Deno.serve(async (req: Request) => {
   if (!acceso?.puede) {
     return json({ error: acceso?.encendido === false ? "El agente está apagado para toda la plataforma." : "Tu cuenta no tiene el agente activado." }, 403);
   }
-  const ctx: Ctx = { jwt, id: quien.id, nombre: perfil?.nombre || quien.correo, rol: perfil?.rol_nombre || "", estructura: !!acceso?.estructura };
+  const procesosPermitidos = perfil?.procesos_restringidos
+    ? new Set<string>(Array.isArray(perfil?.procesos_permitidos) ? perfil.procesos_permitidos.map(String) : [])
+    : null;
+  const ctx: Ctx = { jwt, id: quien.id, nombre: perfil?.nombre || quien.correo, rol: perfil?.rol_nombre || "", estructura: !!acceso?.estructura, procesosPermitidos };
 
   let body: any = {};
   let adjuntos: File[];

@@ -135,6 +135,19 @@
     return pf.permisos.indexOf(clave) >= 0;
   }
 
+  function procesosPermitidos(p) {
+    const pf = p || perfil();
+    if (!pf || !pf.activo) return [];
+    if (!pf.procesos_restringidos) return null;
+    return Array.isArray(pf.procesos_permitidos) ? pf.procesos_permitidos : [];
+  }
+
+  function puedeVerProceso(codigo, p) {
+    const lista = procesosPermitidos(p);
+    if (lista === null) return true;
+    return lista.indexOf(String(codigo)) >= 0;
+  }
+
   const ahora = () => Math.floor(Date.now() / 1000);
 
   function sesion()  { return decodificar(cruda()); }
@@ -248,6 +261,8 @@
     refrescarPerfil: refrescarPerfil,
     permiso: function (clave) { return tienePermiso(clave); },
     rol: function () { const p = perfil(); return (p && p.rol) || null; },
+    procesosPermitidos: function () { return procesosPermitidos(); },
+    puedeVerProceso: function (codigo) { return puedeVerProceso(codigo); },
   };
 
   /* ============================================================

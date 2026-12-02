@@ -1547,6 +1547,59 @@
 (function(){
   "use strict";
   var D = window.MANUAL_FASE2;
+  var D_ORIG_MACROS = D.macros.slice();
+  var D_ORIG_TOTALES = D.meta.totales;
+  var PROC_RESTRINGIDOS = false;
+  var PROC_FIRMA = 'all';
+
+  function recalcularTotales(macros){
+    var cat = {};
+    D.categorias.forEach(function(c){ cat[c.id] = { m: 0, p: 0 }; });
+    var totP = 0;
+    macros.forEach(function(m){
+      var np = (m.procesos || []).length;
+      totP += np;
+      if(cat[m.cat]){ cat[m.cat].m++; cat[m.cat].p += np; }
+    });
+    return { macroprocesos: macros.length, procesos: totP, categoria: cat };
+  }
+
+  function aplicarFiltroProcesos(permitidos){
+    if(permitidos === null || permitidos === undefined){
+      var cambio = PROC_FIRMA !== 'all';
+      PROC_RESTRINGIDOS = false;
+      PROC_FIRMA = 'all';
+      D.macros = D_ORIG_MACROS;
+      D.meta.totales = D_ORIG_TOTALES;
+      return cambio;
+    }
+    var lista = Array.isArray(permitidos) ? permitidos.map(String) : [];
+    var firma = 'r:' + lista.slice().sort().join(',');
+    var cambio2 = PROC_FIRMA !== firma;
+    PROC_RESTRINGIDOS = true;
+    PROC_FIRMA = firma;
+    var set = {};
+    lista.forEach(function(c){ set[c] = true; });
+    var filtrados = [];
+    D_ORIG_MACROS.forEach(function(m){
+      var ps = (m.procesos || []).filter(function(p){ return !!set[String(p.codigo)]; });
+      if(ps.length){
+        filtrados.push(Object.assign({}, m, { procesos: ps }));
+      }
+    });
+    D.macros = filtrados;
+    D.meta.totales = recalcularTotales(filtrados);
+    return cambio2;
+  }
+
+  function leerPermitidosActual(){
+    if(window.rowerSesion && rowerSesion.procesosPermitidos){
+      return rowerSesion.procesosPermitidos();
+    }
+    return null;
+  }
+  aplicarFiltroProcesos(leerPermitidosActual());
+
   var LS_NAV = 'rower.fase2.nav';
   var $ = function(s,c){return (c||document).querySelector(s);};
   var main = $('#main'), doc = $('#doc'), nav = $('#nav'), conf = $('#conf');
@@ -1664,18 +1717,18 @@
     h += '<a class="f2-navhome f2-navtemporal" href="#/circuito" id="navCircuito"><span class="f2-ix-num">2.2</span>Circuito del negocio «As-Is»</a>';
     h += '<a class="f2-navhome" href="#/politica-manual" id="navPolitica"><span class="f2-ix-num">2.3</span>Política de uso del Manual de Procesos</a>';
     h += ixBoton('2.4', 'Manual de procesos', 'f2-ix-sub') + ixCuerpo('2.4', 'f2-ix-manual');
-    h += '<a class="f2-navhome" href="#/mapa" id="navMapa">Mapa de procesos</a>';
+    if(!PROC_RESTRINGIDOS) h += '<a class="f2-navhome" href="#/mapa" id="navMapa">Mapa de procesos</a>';
     D.categorias.forEach(function(cat){
       var ms = D.macros.filter(function(m){return m.cat===cat.id;});
       if(!ms.length) return;
-      // Banda desplegable, colapsada salvo que el usuario la haya abierto.
-      var abC = abiertos['cat:'+cat.id]===true;
+      // Banda desplegable, colapsada salvo que el usuario la haya abierto (o con acceso personalizado, abierta por defecto).
+      var abC = PROC_RESTRINGIDOS ? (abiertos['cat:'+cat.id] !== false) : (abiertos['cat:'+cat.id]===true);
       h += '<div class="f2-cat" data-cat="'+esc(cat.id)+'">';
       h += '<button type="button" class="f2-cat-tit" data-cat-toggle="'+esc(cat.id)+'" aria-expanded="'+abC+'" aria-controls="navcat-'+esc(cat.id)+'">'+
              CHEV+'<span>'+esc(cat.n)+'</span><span class="f2-cat-n">'+ms.length+'</span></button>';
       h += '<div class="f2-catbody" id="navcat-'+esc(cat.id)+'"'+(abC?'':' hidden')+'>';
       ms.forEach(function(m){
-        var ab = abiertos[m.prefijo]===true;
+        var ab = PROC_RESTRINGIDOS ? (abiertos[m.prefijo] !== false) : (abiertos[m.prefijo]===true);
         h += '<div class="f2-mrow" data-pref="'+esc(m.prefijo)+'">'+
                '<a class="f2-mlink" href="#/m/'+esc(m.prefijo)+'"><span class="f2-mpref">'+esc(m.prefijo)+'</span>'+esc(m.n)+'</a>'+
                '<button class="f2-mchev" data-toggle="'+esc(m.prefijo)+'" aria-expanded="'+ab+'" aria-label="Ver procesos de '+esc(m.n)+'">'+CHEV+'</button>'+
@@ -1812,6 +1865,11 @@
     h += '<h1 class="f2-h1">manual de procesos — <span class="tal-cual">Fase</span> 2</h1>';
     h += '<p class="f2-lead">Sitio navegable de los manuales de proceso de Grupo Kenex. Se construye de forma incremental: el árbol y la ficha de cada proceso vienen del <b>Mapa de Procesos Actualizado '+esc(D.meta.version)+'</b> (validado por el equipo); el contenido de cada sección se completa cruzando las entrevistas, la documentación de Lark y buenas prácticas.</p>';
     h += '<span class="marca-estado e-alerta">En construcción</span>';
+    if(PROC_RESTRINGIDOS){
+      h += '<div class="f2-nota" style="margin-top:12px"><p>' + (t.procesos
+        ? '<b>Vista personalizada:</b> tienes habilitados <b>'+t.procesos+'</b> '+(t.procesos===1?'proceso':'procesos')+' en <b>'+t.macroprocesos+'</b> '+(t.macroprocesos===1?'macroproceso':'macroprocesos')+'.'
+        : '<b>Sin procesos asignados:</b> tu cuenta todavía no tiene procesos de Fase 2 habilitados. Solicita acceso al administrador.') + '</p></div>';
+    }
     h += '<div class="f2-pbusca">' +
          '<input class="f2-buscar" id="buscarPortada" type="search" placeholder="Buscar macroproceso o proceso…" autocomplete="off" aria-label="Buscar macroproceso o proceso" aria-controls="buscarRes">' +
          '<div class="vt-leyenda vt-ui" id="vtLeyenda"'+(vtActivo()?'':' hidden')+'>'+vtLeyendaHtml()+'</div>' +
@@ -1844,7 +1902,7 @@
     });
     h += '<div class="f2-cober">';
     h += '<div class="cl">Avance — <b>'+procList+'</b>/'+t.procesos+' manuales de proceso completos · <b>'+macroList+'</b>/'+t.macroprocesos+' macroprocesos completos</div>';
-    h += '<div class="barra'+(val?'':' parcial')+'"><span style="width:'+Math.max(1.2,100*val/tot).toFixed(1)+'%"></span></div>';
+    h += '<div class="barra'+(val?'':' parcial')+'"><span style="width:'+Math.max(1.2,100*val/(tot||1)).toFixed(1)+'%"></span></div>';
     h += '</div>';
 
     // mapa por bandas
@@ -2103,9 +2161,23 @@
   function est(o){return (o&&o.estado)||'pendiente';}
 
   // ---------- vista: macroproceso ----------
+  function vistaSinAccesoProceso(ref){
+    doc.innerHTML =
+      '<div class="f2-kicker">Acceso restringido</div>' +
+      '<h1 class="f2-h1">No tienes acceso a este contenido</h1>' +
+      '<p class="f2-lead">Tu cuenta tiene permisos personalizados en la Fase 2 y ' +
+      (ref ? '<b>'+esc(ref)+'</b> ' : 'este apartado ') +
+      'no está habilitado para tu usuario. Si necesitas revisarlo, solicita al administrador que te lo active.</p>' +
+      '<p><a class="btn btn-marca" href="#/">Ver mis procesos habilitados →</a></p>';
+    marcarNav('inicio');
+    if(spy) spy.disconnect();
+    document.title = 'Acceso restringido — Fase 2';
+    main.scrollTop = 0;
+  }
+
   function vistaMacro(pref, secId){
     var m = macro(pref);
-    if(!m) return vistaInicio();
+    if(!m) return PROC_RESTRINGIDOS ? vistaSinAccesoProceso('el macroproceso ' + pref) : vistaInicio();
     var h = '<div class="f2-migas"><a href="#/">Manual</a><span class="sep">›</span><span>'+esc(catNombre(m.cat))+'</span><span class="sep">›</span><span>'+esc(m.n)+'</span></div>';
     h += '<div class="f2-cab"><span class="f2-num">'+esc(m.prefijo)+'</span><div><h1 class="f2-h1" style="margin-bottom:4px">'+siglas(esc(m.n))+'</h1>'+
          '<div class="f2-meta"><span class="chip" style="cursor:default">'+esc(catNombre(m.cat))+'</span>'+
@@ -2152,7 +2224,7 @@
   /** Pantalla de elección: el proceso tiene dos versiones y el lector escoge. */
   function vistaElegir(cod){
     var x = proc(cod);
-    if(!x) return vistaInicio();
+    if(!x) return PROC_RESTRINGIDOS ? vistaSinAccesoProceso('el proceso ' + cod) : vistaInicio();
     var m = x.m, p = x.p;
     var h = '<div class="f2-migas"><a href="#/">Manual</a><span class="sep">›</span><a href="#/m/'+esc(m.prefijo)+'">'+esc(m.n)+'</a><span class="sep">›</span><span>'+esc(p.n)+'</span></div>';
     h += '<div class="f2-cab"><span class="f2-num">'+esc(p.codigo)+'</span><div><h1 class="f2-h1" style="margin-bottom:4px">'+siglas(esc(p.n))+'</h1>'+
@@ -2172,7 +2244,7 @@
 
   function vistaProceso(cod, secId, version){
     var x = proc(cod);
-    if(!x) return vistaInicio();
+    if(!x) return PROC_RESTRINGIDOS ? vistaSinAccesoProceso('el proceso ' + cod) : vistaInicio();
     var m = x.m, p = x.p, fx = p.mapa;
     var esAsis = version==='asis' && tieneAsis(cod);
     var fuente = esAsis ? ASIS : CONT;
@@ -2849,7 +2921,11 @@
     salirEstructura();
     if(parts[0]==='arquitectura'){ salirCircuito(); return activarArquitectura(parts[1], parts[2]); }
     salirArquitectura();
-    if(parts[0]==='mapa'){ salirCircuito(); return activarMapa(parts[1]); }
+    if(parts[0]==='mapa'){
+      salirCircuito();
+      if(PROC_RESTRINGIDOS){ salirMapa(); return vistaSinAccesoProceso('el mapa completo de procesos'); }
+      return activarMapa(parts[1]);
+    }
     if(parts[0]==='circuito'){ return activarCircuito(parts[1]); }
     salirCircuito();
     salirMapa();
@@ -3793,6 +3869,17 @@
   pintarNav();
   window.addEventListener('hashchange', router);
   router();
+  if(window.rowerSesion && rowerSesion.refrescarPerfil){
+    rowerSesion.refrescarPerfil().then(function(p){
+      if(!p) return;
+      var perm = p.procesos_restringidos ? (Array.isArray(p.procesos_permitidos) ? p.procesos_permitidos : []) : null;
+      if(aplicarFiltroProcesos(perm)){
+        pintarNav();
+        if(vtActivo()) vtPintarNav();
+        router();
+      }
+    }).catch(function(){});
+  }
   cargarFlujos().then(function(c){ if(c) repintar(); });
   cargarEstructura().then(function(c){ if(c){ rehacerEstructura(); decorarEstructura(); } });
   vtCargar().then(function(){
