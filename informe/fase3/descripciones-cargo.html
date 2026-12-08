@@ -1494,10 +1494,10 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
       $('#guGlosaV').hidden = n > 0; });
   }
 
-  // ---------- Evaluación de perfiles (piloto) ----------
+  // ---------- Evaluación de perfiles (Catálogo V6 por lotes) ----------
   // Lleva nombres reales: el dato vive solo en Supabase (tabla evaluacion_perfiles; la leen solo las cuentas de
   // evaluacion_lectores) y se pide con la sesión al entrar. Nunca se guarda en el navegador ni en el repositorio.
-  var EV = { estado: 'nada', filas: null, error: '' };
+  var EV = { estado: 'nada', filas: null, error: '', autorizado: null, lote: null };
   var UBI = { listo: ['Listo', 'var(--ok)'], listo_desarrollo: ['Listo con desarrollo', 'var(--s2)'], desarrollo_prioritario: ['Desarrollo prioritario', 'var(--warn)'], revisar: ['Revisar ubicación', 'var(--s4)'] };
   var SEM = { cumple: ['Cumple', 'var(--ok)'], menor: ['Brecha menor', 'var(--warn)'], importante: ['Brecha importante', 'var(--risk)'], sin_dato: ['Sin dato', 'var(--muted)'] };
   var CLASIF = { alineado: 'Alineado con su cargo To-Be', por_encima: 'Por encima de su escalón', por_debajo: 'Por debajo de su escalón o en otro cargo' };
@@ -1512,25 +1512,43 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
     var S = window.rowerSesion;
     (S && S.tokenVivo ? S.tokenVivo() : Promise.resolve(null)).then(function(t){
       if (!t) throw new Error('sin-sesion');
-      return fetch(S.url + '/rest/v1/evaluacion_perfiles?lote=eq.SSG&select=clave,tipo,persona_id,contenido,version_prompt,actualizado_en',
+      return fetch(S.url + '/rest/v1/evaluacion_perfiles?select=lote,clave,tipo,persona_id,contenido,version_prompt,actualizado_en',
         { headers: { apikey: S.clave, Authorization: 'Bearer ' + t }, cache: 'no-store' });
     }).then(function(r){ if (!r.ok) throw new Error('error ' + r.status); return r.json(); })
       .then(function(f){ EV.filas = f; EV.estado = 'listo'; })
       .catch(function(e){ EV.error = e.message; EV.estado = 'error'; })
       .then(function(){ if (/^eval/.test(VISTA || '')){ VISTA = null; router(); } });
   }
+  function evLotes(){
+    var vistos = {}, out = [];
+    (EV.filas || []).forEach(function(f){
+      if (!f.lote || vistos[f.lote]) return;
+      vistos[f.lote] = true;
+      var fam = D.familias.filter(function(x){ return x.id === f.lote; })[0];
+      out.push({ id: f.lote, nombre: fam ? fam.nombre : f.lote });
+    });
+    return out;
+  }
   function evDatos(){
-    var per = [], tab = null, inf = null, orden = ['coordinador-pais-servicios-generales', 'supervisor-servicios-generales', 'asistente-de-gestion', 'operario-servicios-generales'];
-    (EV.filas || []).forEach(function(f){ if (f.tipo === 'persona') per.push(f); else if (f.tipo === 'tablero') tab = f.contenido; else if (f.tipo === 'informe') inf = f.contenido; });
+    var lotes = evLotes(), activo = EV.lote && lotes.some(function(l){ return l.id === EV.lote; }) ? EV.lote : (lotes[0] ? lotes[0].id : null);
+    EV.lote = activo;
+    var per = [], tab = null, inf = null;
+    var orden = []; D.familias.forEach(function(f){ f.cargos.forEach(function(c){ var id = idDeCargo(c); if (id && orden.indexOf(id) < 0) orden.push(id); }); });
+    (EV.filas || []).forEach(function(f){
+      if (activo && f.lote !== activo) return;
+      if (f.tipo === 'persona') per.push(f); else if (f.tipo === 'tablero') tab = f.contenido; else if (f.tipo === 'informe') inf = f.contenido;
+    });
     per.sort(function(a, b){ var x = a.contenido, y = b.contenido;
-      return orden.indexOf(x.cargo_tobe.descripcion_id) - orden.indexOf(y.cargo_tobe.descripcion_id) || x.persona.nombre.localeCompare(y.persona.nombre); });
-    return { per: per, tab: tab, inf: inf };
+      var ia = orden.indexOf(x.cargo_tobe.descripcion_id), ib = orden.indexOf(y.cargo_tobe.descripcion_id);
+      return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib) || x.persona.nombre.localeCompare(y.persona.nombre); });
+    return { lotes: lotes, activo: activo, per: per, tab: tab, inf: inf };
   }
   function evEstado(){
     if (EV.estado === 'nada' || EV.estado === 'cargando') return '<div class="ev-msg"><span class="ev-spin" aria-hidden="true"></span>Cargando la evaluación…</div>';
-    var d = EV.estado === 'listo' ? evDatos() : null;
-    if (!d || !d.per.length || !d.tab || !d.inf) return '<div class="ev-msg"><b>🔒 Sección reservada</b>Esta evaluación lleva nombres y datos de las fichas de personal, así que por ahora solo la ven las cuentas autorizadas del equipo consultor.' +
+    if (EV.estado === 'error' || EV.autorizado === false) return '<div class="ev-msg"><b>🔒 Sección reservada</b>Esta evaluación lleva nombres y datos de las fichas de personal, así que por ahora solo la ven las cuentas autorizadas del equipo consultor.' +
       (EV.estado === 'error' && EV.error !== 'sin-sesion' ? ' No se pudo cargar (' + esc(EV.error) + ').' : '') + '</div>';
+    var d = evDatos();
+    if (!d.per.length || !d.tab || !d.inf) return '<div class="ev-msg"><b>Sin evaluaciones cargadas todavía</b>El piloto anterior de Servicios Generales (V5) fue retirado. Con el catálogo optimizado V6 y las 67 descripciones de cargo listos, los lotes de evaluación de perfiles por familia se mostrarán aquí en cuanto se carguen en Supabase.</div>';
     return '';
   }
   function ubiChip(u, g){ var x = UBI[u] || [u, 'var(--muted)']; return '<span class="ev-ubi' + (g ? ' g' : '') + '" style="--u:' + x[1] + '">' + esc(x[0]) + '</span>'; }
@@ -1547,7 +1565,9 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
     var d = evDatos(), t = d.tab, inf = d.inf, u = t.ubicaciones;
     h += '<div class="stats"><div class="stat"><b>' + t.personas + '</b><span>personas evaluadas</span></div><div class="stat"><b>' + (u.listo + u.listo_desarrollo) + '</b><span>listas para su cargo To-Be</span></div>' +
       '<div class="stat"><b>' + u.revisar + '</b><span>casos para la reclasificación</span></div><div class="stat"><b>' + Object.keys(t.paises).length + '</b><span>' + esc(Object.keys(t.paises).join(' · ')) + '</span></div></div></section>' +
-      '<p class="ev-conf"><span><b>Piloto · ' + esc(t.lote) + ' · corte ' + esc(fechaCorta(t.corte)) + '.</b> Contiene datos personales: se lee de la base con tu sesión y no se guarda en el sitio ni en el repositorio. Lo que dicen las fichas es declarado y falta validarlo con cada gerente.</span></p>';
+      '<p class="ev-conf"><span><b>Lote · ' + esc(t.lote) + ' · corte ' + esc(fechaCorta(t.corte)) + '.</b> Contiene datos personales: se lee de la base con tu sesión y no se guarda en el sitio ni en el repositorio. Lo que dicen las fichas es declarado y falta validarlo con cada gerente.</span></p>' +
+      (d.lotes.length > 1 ? '<div class="ev-filtros ev-lotes" role="group" aria-label="Elegir familia evaluada">' + d.lotes.map(function(l){
+        return '<button type="button" data-lote="' + esc(l.id) + '" aria-pressed="' + (l.id === d.activo) + '">' + esc(l.nombre) + '</button>'; }).join('') + '</div>' : '');
     h += evSec('resumen', 1, 'Resumen ejecutivo', '', '<p class="ev-lead">' + md(inf.resumen) + '</p>' + barraUbi(u) + leyUbi(u) +
       '<h3 class="m">Conclusiones</h3><ol class="ev-concl">' + inf.conclusiones.map(function(c){ return '<li>' + md(c) + '</li>'; }).join('') + '</ol>');
     h += evSec('personas', 2, 'Personas evaluadas', 'Cada tarjeta resume las cuatro dimensiones del ajuste; tócala para ver la ficha completa.',
@@ -1749,7 +1769,7 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
       if (!t) return false;
       return fetch(S.url + '/rest/v1/rpc/puede_ver_evaluacion', { method: 'POST', headers: { apikey: S.clave, Authorization: 'Bearer ' + t, 'Content-Type': 'application/json' }, body: '{}', cache: 'no-store' })
         .then(function(r){ return r.ok ? r.json() : false; });
-    }).then(function(ok){ $('#ixEvalP').hidden = $('#ixEval').hidden = ok !== true; }).catch(function(){});
+    }).then(function(ok){ EV.autorizado = ok === true; $('#ixEvalP').hidden = $('#ixEval').hidden = !EV.autorizado; if (/^eval/.test(VISTA || '')){ VISTA = null; router(); } }).catch(function(){});
   }
   function marcarIndice(vista, id){
     var grupo = vista === 'cargo' ? 'desc' : /^eval/.test(vista) ? 'eval' : vista;
@@ -1787,8 +1807,11 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
     } else if (vista === 'eval'){
       espia = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) document.querySelectorAll('#ixEval a').forEach(function(a){ a.classList.toggle('on', a.dataset.a === e.target.id); }); }); }, { rootMargin: '-20% 0px -70% 0px' });
       document.querySelectorAll('#vista section.bloque[id^="ev-"]').forEach(function(b){ espia.observe(b); });
-      document.querySelectorAll('.ev-filtros button').forEach(function(b){ b.addEventListener('click', function(){
-        document.querySelectorAll('.ev-filtros button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      document.querySelectorAll('.ev-lotes button').forEach(function(b){ b.addEventListener('click', function(){
+        EV.lote = b.dataset.lote; VISTA = null; router();
+      }); });
+      document.querySelectorAll('.ev-filtros:not(.ev-lotes) button').forEach(function(b){ b.addEventListener('click', function(){
+        document.querySelectorAll('.ev-filtros:not(.ev-lotes) button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
         document.querySelectorAll('.ev-per').forEach(function(c){ c.hidden = !!b.dataset.f && c.dataset.u !== b.dataset.f; });
       }); });
     } else if (vista === 'evalp'){
