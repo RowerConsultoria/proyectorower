@@ -249,6 +249,15 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
 .ix-sub a{padding:5px 12px;font-size:.84rem;color:var(--muted);text-decoration:none;margin-left:-1px;border-left:2px solid transparent;line-height:1.35}
 .ix-sub a:hover{color:var(--fg)}
 .ix-sub a.on{color:var(--blue);border-left-color:var(--blue);font-weight:600}
+.ix-fam{margin:2px 0}
+.ix-fam>summary{list-style:none;display:flex;align-items:flex-start;gap:7px;padding:5px 8px 5px 10px;font-size:.83rem;font-weight:600;color:var(--fg);cursor:pointer;border-radius:8px;line-height:1.35;user-select:none}
+.ix-fam>summary::-webkit-details-marker{display:none}
+.ix-fam>summary::before{content:"";flex:none;width:6px;height:6px;margin-top:5px;border:solid var(--muted);border-width:0 1.8px 1.8px 0;transform:rotate(-45deg);transition:transform .16s ease}
+.ix-fam[open]>summary::before{transform:rotate(45deg);margin-top:4px;border-color:var(--blue)}
+.ix-fam>summary:hover{background:var(--surface)}
+.ix-fam>summary em{margin-left:auto;font-style:normal;font-size:.72rem;font-weight:700;color:var(--muted);background:var(--chip);padding:1px 6px;border-radius:999px;flex:none}
+.ix-fam-c{display:flex;flex-direction:column;margin:2px 0 6px 14px;border-left:1px solid var(--line)}
+.ix-fam-c a{padding:4px 10px;font-size:.81rem}
 @media (max-width:960px){
   .shell{grid-template-columns:1fr;gap:0}
   .ix{position:static;max-height:none;padding:14px 0 0}
@@ -1719,13 +1728,19 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
   var PATRON_SECS = [['escalera', 'La escalera'], ['leer', 'Cómo leer un escalón'], ['equipos', 'Del apoyo al coordinador'], ['direccion', 'Gerentes y director'],
     ['equivalencias', 'Equivalencias con los marcos'], ['reglas', 'Reglas de diseño'], ['decisiones', 'Decisiones abiertas'], ['referencias', 'Referencias']];
   function armarIndice(){
-    var hechasIds = Object.keys(D.descripciones);
     $('#ixReclasificacion').innerHTML = R.secciones.map(function(s){ return '<a href="#/reclasificacion/' + s[0] + '" data-a="rc-' + s[0] + '">' + esc(s[1]) + '</a>'; }).join('');
     $('#ixGuia').innerHTML = G.secciones.map(function(s){ return '<a href="#/guia/' + s.id + '" data-a="g-' + s.id + '">' + esc(s.titulo) + '</a>'; }).join('');
     $('#ixPatron').innerHTML = PATRON_SECS.map(function(s){ return '<a href="#/patron/' + s[0] + '" data-a="' + s[0] + '">' + s[1] + '</a>'; }).join('');
     $('#ixEval').innerHTML = EV_SECS.map(function(s){ return '<a href="#/evaluacion/' + s[0] + '" data-a="ev-' + s[0] + '">' + s[1] + '</a>'; }).join('');
-    $('#ixDesc').innerHTML = '<a href="#/descripciones" data-a="familias">Familias de cargos</a>' + hechasIds.map(function(i){
-      return '<a href="#/c/' + i + '" data-c="' + i + '">' + esc(D.descripciones[i].denominacion) + '</a>'; }).join('');
+    var famHtml = D.familias.map(function(f){
+      var links = f.cargos.map(function(c){
+        var id = idDeCargo(c);
+        return id ? '<a href="#/c/' + id + '" data-c="' + id + '">' + esc(D.descripciones[id].denominacion) + '</a>' : '';
+      }).filter(Boolean);
+      if (!links.length) return '';
+      return '<details class="ix-fam" data-fam="' + esc(f.id) + '"><summary><span>' + esc(f.nombre) + '</span><em>' + links.length + '</em></summary><div class="ix-fam-c">' + links.join('') + '</div></details>';
+    }).join('');
+    $('#ixDesc').innerHTML = '<a href="#/descripciones" data-a="familias">Todas las familias</a>' + famHtml;
   }
   // El punto 5 del índice solo aparece a quien puede leer la evaluación; la base lo impone igual (RLS).
   function verEvalIndice(){
@@ -1739,7 +1754,14 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
   function marcarIndice(vista, id){
     var grupo = vista === 'cargo' ? 'desc' : /^eval/.test(vista) ? 'eval' : vista;
     document.querySelectorAll('.ix-p').forEach(function(a){ a.classList.toggle('on', a.dataset.v === grupo); });
-    document.querySelectorAll('#ixDesc a').forEach(function(a){ a.classList.toggle('on', vista === 'cargo' ? a.dataset.c === id : a.dataset.a === 'familias'); });
+    document.querySelectorAll('#ixDesc a').forEach(function(a){
+      var on = vista === 'cargo' ? a.dataset.c === id : a.dataset.a === 'familias';
+      a.classList.toggle('on', on);
+      if (on && vista === 'cargo'){
+        var det = a.closest('details.ix-fam');
+        if (det) det.open = true;
+      }
+    });
   }
   function irA(id){
     var el = document.getElementById(id); if (!el) return;
