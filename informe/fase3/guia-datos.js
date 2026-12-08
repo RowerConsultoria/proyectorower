@@ -2,7 +2,7 @@
    Punto 2 del índice de la página de Fase 3 (#/guia[/<sección>]). Fuente única, editable a mano;
    la pinta descripciones-cargo.html. Explica qué es el manual, cómo se construyó, cómo se organiza y
    cómo se lee cada sección del formato. Reglas: sin nombres de personas; «Kenex» con una sola «n»;
-   tono formal; la formalización como habilitación. Los ejemplos enlazan al piloto (#/c/<id>). */
+   tono formal; la formalización como habilitación. Los ejemplos enlazan a descripciones del catálogo V6 (#/c/<id>). */
 window.GUIA_MANUAL = {
   titulo: 'Guía de lectura del manual',
   lead: 'Qué es el Manual de Descripciones de Cargo, cómo se construyó y cómo se lee cada parte de una descripción. Conviene leerla antes de entrar a la estructura patrón y a las descripciones.',
@@ -37,8 +37,8 @@ window.GUIA_MANUAL = {
         ['Una descripción por cargo del catálogo V6', 'Si dos familias comparten un mismo cargo (como «Asesor(a) de Ventas» o «Coordinador(a) Comercial»), la descripción es una sola, con una parte común y un apartado de **matices por unidad** donde cada familia dice lo propio.'],
         ['Agrupadas por familia', 'Una familia reúne los cargos de un ámbito funcional del catálogo V6 (por ejemplo, Administración y Finanzas o Logística, Bodega y Abastecimiento). En el índice se recorren por familia.'],
         ['Cada cargo en un escalón', 'El escalón dice el nivel del cargo en la estructura patrón: Apoyo / Asistencial (operario o auxiliar), Analista I · II, Coordinador I · II (el especialista equivale al I y el supervisor al II), Gerente de unidad de negocio, Gerente o Director. El escalón fija la formación, la experiencia y el nivel de cargo, que dice qué competencias se exigen.'],
-        ['El apellido', 'Cuando hace falta, el cargo toma como apellido el nivel de la estructura donde está la posición: corporativo o país. «Coordinador(a) País de Servicios Generales» es un coordinador cuya posición se repite en cada país. El escalón es el mismo; el apellido dice dónde se ejerce.'],
-        ['El nombre lo pone la familia', 'El escalón es un nivel, no un nombre de cargo. Cada familia nombra sus cargos («Asesor(a) de Ventas», «Asistente de Gestión»), y dos nombres distintos pueden estar en un mismo escalón.']
+        ['El apellido', 'Cuando hace falta, el cargo toma como apellido el nivel de la estructura donde está la posición: corporativo o país. «Gerente Corporativo(a) Comercial» sirve a todo el grupo y «Gerente Comercial» (apellido país) se repite en cada país. El escalón es el mismo; el apellido dice dónde se ejerce.'],
+        ['El nombre lo pone la familia', 'El escalón es un nivel, no un nombre de cargo. Cada familia nombra sus cargos («Asesor(a) de Ventas», «Asistente Comercial», «Ayudante de Almacén»), y dos nombres distintos pueden estar en un mismo escalón.']
       ] },
 
     { id: 'formato', titulo: 'El formato, sección por sección',
