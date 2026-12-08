@@ -96,6 +96,7 @@ button{font:inherit}
 .famc .cargos a:hover{border-color:var(--blue);background:var(--soft)}
 .famc .cargos a::after{content:"→";color:var(--blue);font-weight:700}
 .famc .cargos span{color:var(--muted)}
+.famc .cargos code{font:700 .74rem/1 ui-monospace,Consolas,monospace;color:var(--muted);background:var(--chip);padding:3px 6px;border-radius:6px;flex:none}
 .badge{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.02em;white-space:nowrap}
 .badge.piloto{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
 .badge.pend{background:var(--chip);color:var(--muted)}
@@ -720,7 +721,8 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
 .fams.lista .u{margin-top:0}
 .fams.lista .pie{border-top:0;padding-top:0;margin:0}
 .fams.lista .famc.piloto{grid-column:auto;background:linear-gradient(90deg,color-mix(in srgb,var(--warn) 10%,var(--surface)),var(--surface) 50%)}
-.fams:not(.lista) .famc:not(.piloto) .cargos,.fams:not(.lista) .fc-tog{display:none}
+.fams:not(.lista) .famc:not(.piloto):not(.con-desc):not(.abierta) .cargos{display:none}
+.fams:not(.lista) .fc-h{cursor:pointer}
 .fams.lista .famc .cargos{grid-column:1/-1;grid-row:2;display:none;flex-direction:row;flex-wrap:wrap;gap:8px;margin:4px 0 4px 92px}
 .fams.lista .famc.abierta .cargos,.fams.lista.busca .famc .cargos{display:flex}
 .fams.lista .famc .cargos a,.fams.lista .famc .cargos span{padding:7px 12px}
@@ -1295,8 +1297,8 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
 </div>
 </template>
 
-<script src="descripciones-datos.js?v=2026-11-16a"></script>
-<script src="guia-datos.js?v=2026-11-16b"></script>
+<script src="descripciones-datos.js?v=2026-12-08c"></script>
+<script src="guia-datos.js?v=2026-12-08c"></script>
 <script src="reclasificacion-datos.js"></script>
 <script src="reclasificacion.js"></script>
 <script>
@@ -1304,8 +1306,19 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
   var D = window.DESCRIPCIONES_CARGO, M = D.meta, R = window.ReclasificacionTalento;
   var $ = function(s){ return document.querySelector(s); };
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  var POR_NOMBRE = {}; Object.keys(D.descripciones).forEach(function(id){ POR_NOMBRE[D.descripciones[id].denominacion] = id; });
-  var TOTAL = new Set(); D.familias.forEach(function(f){ f.cargos.forEach(function(c){ TOTAL.add(c); }); });
+  function cNombre(c){ return typeof c === 'string' ? c : c.nombre; }
+  function cCodigo(c){ return typeof c === 'string' ? '' : (c.codigo || ''); }
+  function cClave(c){ return cCodigo(c) ? cCodigo(c) + '|' + cNombre(c) : cNombre(c); }
+  var POR_NOMBRE = {}, POR_CLAVE = {};
+  Object.keys(D.descripciones).forEach(function(id){
+    var d = D.descripciones[id];
+    POR_NOMBRE[d.denominacion] = id;
+    if (d.codigo && d.nombre_v6) POR_CLAVE[d.codigo + '|' + d.nombre_v6] = id;
+    if (d.codigo) POR_CLAVE[d.codigo + '|' + d.denominacion] = id;
+  });
+  function idDeCargo(c){ return POR_CLAVE[cClave(c)] || POR_NOMBRE[cNombre(c)] || null; }
+  var TOTAL = new Set(); D.familias.forEach(function(f){ f.cargos.forEach(function(c){ TOTAL.add(cClave(c)); }); });
+  var N_FAMILIAS = D.familias.filter(function(f){ return !f.sin_familia; }).length;
 
   // Escalas de la Sección IV (de menor a mayor), para pintar dónde cae cada grado
   var GRADOS = {
@@ -1320,30 +1333,44 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
   // Tarjetas o lista en la portada de familias: preferencia de quien mira, en este navegador
   function vistaFamilias(){ try { return localStorage.getItem('rower.fase3.familias.vista') === 'tarjetas' ? 'tarjetas' : 'lista'; } catch (e) { return 'lista'; } }
   function inicio(){
-    var hechas = Object.keys(D.descripciones).length, pct = Math.round(hechas / TOTAL.size * 100);
+    var ids = Object.keys(D.descripciones), hechas = ids.length;
+    var validadas = ids.filter(function(id){ return D.descripciones[id].estado === 'validada'; }).length;
+    var pct = TOTAL.size ? Math.round(hechas / TOTAL.size * 100) : 0;
+    var avanceTxt = hechas
+      ? pct + ' % redactado · ' + hechas + ' de ' + TOTAL.size + ' cargos del catálogo V6'
+      : '0 % redactado · catálogo optimizado V6 cargado, listo para iniciar la redacción';
     var h = '<section class="hero"><div class="k">Fase 3 · Talento · Grupo Kenex</div><h1>Descripciones de cargo</h1>' +
-      '<p>Una por cargo de la estructura To-Be: qué asegura cada cargo, de qué procesos responde, qué perfil exige y a qué riesgos está expuesto. ' +
+      '<p>Una por cargo del catálogo optimizado V6: qué asegura cada cargo, de qué procesos responde, qué perfil exige y a qué riesgos está expuesto. ' +
       'Parten del manual de procesos To-Be y pasan por la validación del equipo antes de darse por definitivas.</p>' +
-      '<div class="stats"><div class="stat"><b>' + TOTAL.size + '</b><span>descripciones previstas</span></div><div class="stat"><b>' + D.familias.length + '</b><span>familias de cargos</span></div>' +
-      '<div class="stat"><b>' + hechas + '</b><span>en borrador</span></div><div class="stat"><b>0</b><span>validadas</span></div></div>' +
-      '<div class="progreso"><div class="bar"><i style="width:' + Math.max(pct, 2) + '%"></i></div><small>' + pct + ' % redactado · piloto en curso: Servicios Generales</small></div></section>';
+      '<div class="stats"><div class="stat"><b>' + TOTAL.size + '</b><span>descripciones previstas</span></div><div class="stat"><b>' + N_FAMILIAS + '</b><span>familias de cargos</span></div>' +
+      '<div class="stat"><b>' + hechas + '</b><span>en borrador</span></div><div class="stat"><b>' + validadas + '</b><span>validadas</span></div></div>' +
+      '<div class="progreso"><div class="bar"><i style="width:' + (pct ? Math.max(pct, 2) : 0) + '%"></i></div><small>' + esc(avanceTxt) + '</small></div></section>';
     var vf = vistaFamilias();
     h += '<div class="tit2"><h2>Familias de cargos</h2><div class="tit2-der"><div class="vistas" role="group" aria-label="Organizar las familias">' +
       '<button type="button" data-vista="tarjetas" aria-pressed="' + (vf === 'tarjetas') + '">▦ Tarjetas</button><button type="button" data-vista="lista" aria-pressed="' + (vf === 'lista') + '">☰ Lista</button></div>' +
-      '<input class="buscar" id="buscar" type="search" placeholder="Buscar familia o cargo…" aria-label="Buscar familia o cargo"></div></div>' +
-      '<p style="color:var(--muted);font-size:.88rem;margin:-4px 0 14px">Los nombres de cargo de las familias pendientes vienen de la lista de cargos V5 y se ajustan a los escalones de la estructura patrón al redactar cada familia.</p><div class="fams' + (vf === 'lista' ? ' lista' : '') + '" id="fams">';
+      '<input class="buscar" id="buscar" type="search" placeholder="Buscar familia, cargo o código…" aria-label="Buscar familia, cargo o código"></div></div>' +
+      '<p style="color:var(--muted);font-size:.88rem;margin:-4px 0 14px">Catálogo optimizado V6 (sección 1, Informe de reclasificación · 67 cargos). Los 4 cargos compartidos aparecen en cada familia correspondiente y se redactan una sola vez con matices por unidad.</p><div class="fams' + (vf === 'lista' ? ' lista' : '') + '" id="fams">';
     var orden = D.familias.slice().sort(function(a, b){ return (b.piloto ? 1 : 0) - (a.piloto ? 1 : 0); });
     var TONO = {}; D.familias.forEach(function(f){ if (!(f.unidad in TONO)) TONO[f.unidad] = 'var(--f' + (Object.keys(TONO).length % 8 + 1) + ')'; });
     orden.forEach(function(f){
       // una descripción compartida solo cuenta en la familia cuyos matices ya están redactados
-      var listos = f.cargos.filter(function(c){ var d = D.descripciones[POR_NOMBRE[c]];
-        return d && (!d.matices || d.matices.some(function(m){ return m.codigos_v5.some(function(x){ return x.indexOf(f.id + '-') === 0; }); })); }).length;
-      h += '<article class="famc' + (f.piloto ? ' piloto' : '') + '"' + (f.piloto ? '' : ' style="--h:' + TONO[f.unidad] + '"') + ' data-q="' + esc((f.nombre + ' ' + f.unidad + ' ' + f.cargos.join(' ')).toLowerCase()) + '">' +
+      var listos = f.cargos.filter(function(c){ var id = idDeCargo(c), d = id && D.descripciones[id];
+        return d && (!d.matices || d.matices.some(function(m){
+          return m.unidad === f.nombre || m.familia === f.nombre ||
+            (m.codigos_v5 && m.codigos_v5.some(function(x){ return x.indexOf(f.id + '-') === 0; }));
+        })); }).length;
+      var qTxt = f.nombre + ' ' + f.unidad + ' ' + f.cargos.map(function(c){ return cCodigo(c) + ' ' + cNombre(c); }).join(' ');
+      var badge = f.piloto ? '<span class="badge piloto">● Piloto</span>'
+        : listos ? '<span class="badge borr">' + listos + '/' + f.cargos.length + ' en borrador</span>'
+        : '<span class="badge pend">Pendiente</span>';
+      h += '<article class="famc' + (f.piloto ? ' piloto' : '') + (listos ? ' con-desc' : '') + '"' + (f.piloto ? '' : ' style="--h:' + TONO[f.unidad] + '"') + ' data-q="' + esc(qTxt.toLowerCase()) + '">' +
         '<div class="fc-h"><button type="button" class="fc-tog" aria-expanded="false" aria-label="Ver los cargos de ' + esc(f.nombre) + '"></button><div class="fc-n" aria-hidden="true"><b>' + f.cargos.length + '</b><small>' + (f.cargos.length === 1 ? 'cargo' : 'cargos') + '</small></div>' +
-        '<div class="fc-t"><h3>' + esc(f.nombre) + '</h3><div class="u">' + esc(f.unidad) + '</div></div>' +
-        (f.piloto ? '<span class="badge piloto">● Piloto</span>' : '<span class="badge pend">Pendiente</span>') + '</div>';
-      h += '<div class="cargos">' + f.cargos.map(function(c){ var id = POR_NOMBRE[c];
-        return id ? '<a href="#/c/' + id + '">' + esc(c) + '</a>' : '<span>' + esc(c) + '</span>'; }).join('') + '</div>';
+        '<div class="fc-t"><h3>' + esc(f.nombre) + '</h3><div class="u">' + esc(f.unidad) + '</div></div>' + badge + '</div>';
+      h += '<div class="cargos">' + f.cargos.map(function(c){
+        var id = idDeCargo(c), cod = cCodigo(c), nom = cNombre(c);
+        var inner = (cod ? '<code>' + esc(cod) + '</code> ' : '') + esc(nom);
+        return id ? '<a href="#/c/' + id + '">' + inner + '</a>' : '<span>' + inner + '</span>';
+      }).join('') + '</div>';
       h += '<div class="pie"><span>' + f.cargos.length + (f.cargos.length === 1 ? ' cargo' : ' cargos') + '</span><div class="mini" aria-hidden="true"><i style="width:' + Math.round(listos / f.cargos.length * 100) + '%"></i></div><span>' + listos + ' en borrador</span></div></article>';
     });
     return h + '</div>';
@@ -1387,7 +1414,7 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
       if (sec.fichas) h += '<p class="gu-pista">Toca una parte de la descripción para ver qué contiene y cómo se lee.</p><div class="gu-anat"><div class="gu-pag" role="tablist" aria-label="Partes de la descripción">' +
         sec.fichas.map(function(x, k){ return '<button type="button" role="tab" data-k="' + k + '" aria-selected="' + (k === 0) + '"><b>' + esc(x.n) + '</b>' + esc(x.t) + '</button>'; }).join('') + '</div><div class="gu-det">' +
         sec.fichas.map(function(x, k){
-          var ej = x.ej ? '<dt>Ejemplo</dt><dd><a href="#/c/' + x.ej[1] + (x.ej[2] ? '/' + x.ej[2] : '') + '">' + esc(x.ej[0]) + '</a></dd>' : '';
+          var ej = x.ej && D.descripciones[x.ej[1]] ? '<dt>Ejemplo</dt><dd><a href="#/c/' + x.ej[1] + (x.ej[2] ? '/' + x.ej[2] : '') + '">' + esc(x.ej[0]) + '</a></dd>' : '';
           return '<article role="tabpanel" data-k="' + k + '"' + (k ? ' hidden' : '') + '><div class="gu-det-t"><b>' + esc(x.n) + '</b><h3>' + esc(x.t) + '</h3></div><dl><dt>Qué contiene</dt><dd>' + md(x.que) + '</dd><dt>Cómo se lee</dt><dd>' + md(x.como) + '</dd>' + ej + '</dl></article>';
         }).join('') + '<div class="gu-det-nav"><button type="button" data-paso="-1">← Anterior</button><button type="button" data-paso="1">Siguiente →</button></div></div></div>';
       if (sec.modelo){ // el modelo de competencias vive en descripciones-datos.js (meta), no se copia en la guía
@@ -1639,13 +1666,13 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
 
   function cargo(id){
     var c = D.descripciones[id]; if (!c) return '<p>No existe esa descripción.</p>';
-    var hermanos = D.familias.filter(function(f){ return f.piloto; })[0];
+    var hermanos = D.familias.filter(function(f){ return f.cargos.some(function(x){ return idDeCargo(x) === id; }); })[0];
     var compartida = c.matices && c.matices.length, nv = M.escalones[c.escalon], t = c.tecnicas;
     var SECS = [['s1', 'I', 'Información del cargo'], ['s2', 'II', 'Responsabilidades'], ['s3', 'III', 'Competencias y perfil'], ['s4', 'IV', 'Información importante'], ['s5', 'V', 'Riesgos laborales'], ['s6', '✎', 'Control y notas']];
     var h = '<div class="ficha"><nav class="riel" id="riel"><a class="volver" href="#/descripciones">← Todas las familias</a>' +
       SECS.map(function(s){ return '<a class="s" href="#' + s[0] + '" data-s="' + s[0] + '"><b>' + s[1] + '</b>' + s[2] + '</a>'; }).join('') +
-      (hermanos ? '<div class="otros"><p>' + esc(hermanos.nombre) + '</p>' + hermanos.cargos.map(function(n){ var i = POR_NOMBRE[n];
-        return i ? '<a class="' + (i === id ? 'on' : '') + '" href="#/c/' + i + '">' + esc(n) + '</a>' : ''; }).join('') + '</div>' : '') + '</nav><div>';
+      (hermanos ? '<div class="otros"><p>' + esc(hermanos.nombre) + '</p>' + hermanos.cargos.map(function(n){ var i = idDeCargo(n);
+        return i ? '<a class="' + (i === id ? 'on' : '') + '" href="#/c/' + i + '">' + esc(D.descripciones[i].denominacion || cNombre(n)) + '</a>' : ''; }).join('') + '</div>' : '') + '</nav><div>';
 
     h += '<header class="cab"><div class="k">Descripción de Cargo/Rol <span class="badge">' + esc(M.estado) + '</span></div><h1>' + esc(c.denominacion) + '</h1><div class="datos">' +
       '<div class="dato"><small>Unidad</small><b>' + esc(c.unidad) + '</b></div><div class="dato"><small>Reporta a</small><b>' + esc(c.reporta_a) + '</b></div>' +
@@ -1659,7 +1686,10 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
 
     var nItems = c.responsabilidades.reduce(function(a, g){ return a + g.items.length; }, 0);
     h += '<section class="bloque" id="s2" data-n="II"><h2><b>II</b>Responsabilidad por procesos</h2><p class="sub">' + nItems + ' responsabilidades' + (compartida ? ' comunes' : '') + ', agrupadas por el proceso del manual To-Be al que pertenecen.</p>' + reparto(c.responsabilidades, 'pr-') + procs(c.responsabilidades, 'pr-');
-    if (compartida) c.matices.forEach(function(m){ h += '<div class="matiz"><h3>Matices de ' + esc(m.unidad) + ' <span class="badge pend">' + esc(m.codigos_v5.join(' · ')) + '</span></h3>' + procs(m.responsabilidades) + '</div>'; });
+    if (compartida) c.matices.forEach(function(m){
+      var mCod = m.codigo || (m.codigos_v5 ? m.codigos_v5.join(' · ') : '');
+      h += '<div class="matiz"><h3>Matices de ' + esc(m.unidad) + (mCod ? ' <span class="badge pend">' + esc(mCod) + '</span>' : '') + '</h3>' + procs(m.responsabilidades) + '</div>';
+    });
     h += '<p class="clausula">' + esc(M.clausula) + '</p></section>';
 
     h += '<section class="bloque" id="s3" data-n="III"><h2><b>III</b>Perfil de competencias exigidas</h2><p class="sub">Escalón ' + esc(c.escalon || '—') + ' · nivel de cargo «' + esc(nv) + '» · diccionario de competencias de la Fase 3.</p>' + escaleraNiveles(nv, c.escalon) +
@@ -1689,13 +1719,13 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
   var PATRON_SECS = [['escalera', 'La escalera'], ['leer', 'Cómo leer un escalón'], ['equipos', 'Del apoyo al coordinador'], ['direccion', 'Gerentes y director'],
     ['equivalencias', 'Equivalencias con los marcos'], ['reglas', 'Reglas de diseño'], ['decisiones', 'Decisiones abiertas'], ['referencias', 'Referencias']];
   function armarIndice(){
-    var piloto = D.familias.filter(function(f){ return f.piloto; })[0];
+    var hechasIds = Object.keys(D.descripciones);
     $('#ixReclasificacion').innerHTML = R.secciones.map(function(s){ return '<a href="#/reclasificacion/' + s[0] + '" data-a="rc-' + s[0] + '">' + esc(s[1]) + '</a>'; }).join('');
     $('#ixGuia').innerHTML = G.secciones.map(function(s){ return '<a href="#/guia/' + s.id + '" data-a="g-' + s.id + '">' + esc(s.titulo) + '</a>'; }).join('');
     $('#ixPatron').innerHTML = PATRON_SECS.map(function(s){ return '<a href="#/patron/' + s[0] + '" data-a="' + s[0] + '">' + s[1] + '</a>'; }).join('');
     $('#ixEval').innerHTML = EV_SECS.map(function(s){ return '<a href="#/evaluacion/' + s[0] + '" data-a="ev-' + s[0] + '">' + s[1] + '</a>'; }).join('');
-    $('#ixDesc').innerHTML = '<a href="#/descripciones" data-a="familias">Familias de cargos</a>' + (piloto ? piloto.cargos.map(function(n){ var i = POR_NOMBRE[n];
-      return i ? '<a href="#/c/' + i + '" data-c="' + i + '">' + esc(n) + '</a>' : ''; }).join('') : '');
+    $('#ixDesc').innerHTML = '<a href="#/descripciones" data-a="familias">Familias de cargos</a>' + hechasIds.map(function(i){
+      return '<a href="#/c/' + i + '" data-c="' + i + '">' + esc(D.descripciones[i].denominacion) + '</a>'; }).join('');
   }
   // El punto 5 del índice solo aparece a quien puede leer la evaluación; la base lo impone igual (RLS).
   function verEvalIndice(){
@@ -1751,9 +1781,9 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
         $('#fams').classList.toggle('lista', v === 'lista');
         document.querySelectorAll('.vistas button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
       }); });
-      // en la lista, cada familia se pliega y se despliega al tocar su fila; abiertas solo en esta visita
+      // cada familia se pliega y se despliega al tocar su cabecera (en lista o tarjetas); abiertas solo en esta visita
       document.querySelectorAll('.famc .fc-h').forEach(function(hd){ hd.addEventListener('click', function(ev){
-        if (!$('#fams').classList.contains('lista') || ev.target.closest('a')) return;
+        if (ev.target.closest('a')) return;
         var art = hd.parentNode, ab = !art.classList.contains('abierta');
         art.classList.toggle('abierta', ab); hd.querySelector('.fc-tog').setAttribute('aria-expanded', String(ab));
       }); });
