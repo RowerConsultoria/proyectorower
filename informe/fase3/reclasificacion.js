@@ -99,7 +99,7 @@
         </div>
       </section>
       ${sectionTitle('cargos-por-familia', 'Cargos propuestos por familia')}
-        <p class="rc-nota">Propuesta de catálogo V7 en revisión (${fmt((D.cargosV7 || D.cargos).length)} cargos · cobertura 56/56 de la Estructura Organizativa To-Be). Los cargos compartidos aparecen en cada familia correspondiente. Las descripciones de cargo de la sección 4 permanecen sobre V6 (67 fichas) hasta validar esta lista.</p>
+        <p class="rc-nota">${fmt((D.cargosV7 || D.cargos).length)} cargos de la propuesta de catálogo V7 (cobertura 56/56 de la Estructura Organizativa To-Be). Los cargos compartidos aparecen en cada familia correspondiente.</p>
         <div class="rc-grid">${catalogoPorFamilia()}</div>
       </section>
       ${sectionTitle('perfil', 'Género y antigüedad')}
@@ -159,9 +159,8 @@
     return familias.sort((a, b) => a.localeCompare(b, 'es')).map(familia => {
       const cargos = lista.filter(([, familiasCargo]) => familiasCargo.includes(familia))
         .sort((a, b) => Number(b[0]) - Number(a[0]) || a[2].localeCompare(b[2], 'es'))
-        .map(([codigo, , cargo, ref]) => esV7 ? [cargo, codigo, ref || ''] : [cargo, codigo]);
-      const headers = esV7 ? ['Cargo propuesto', 'Código V7', 'Referencia / Matices'] : ['Cargo propuesto', 'Código V6'];
-      return `<section class="rc-panel"><h3>${esc(familia)}</h3>${tabla(headers, cargos)}</section>`;
+        .map(([codigo, , cargo]) => [cargo, codigo]);
+      return `<section class="rc-panel"><h3>${esc(familia)}</h3>${tabla(['Cargo propuesto', esV7 ? 'Código V7' : 'Código V6'], cargos)}</section>`;
     }).join('');
   }
 
