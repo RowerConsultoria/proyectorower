@@ -120,6 +120,8 @@
 .rc table tbody th { font-weight: 600; }
 .rc table td { text-align: center; }
 #rc-t-recom td:nth-child(2), #rc-t-crit td:nth-child(3), #rc-t-crit td:last-child { text-align: left; }
+#rc-cargos-por-familia td:nth-child(2) { white-space: nowrap; }
+#rc-cargos-por-familia td:last-child { color: var(--muted); font-size: .74rem; text-align: left; }
 .rc-fuentes { border-top: 1px solid var(--line); margin-top: 24px; padding: 10px 0; }
 
 @media (max-width: 780px) {
