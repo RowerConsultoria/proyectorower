@@ -2993,8 +2993,12 @@
     comp: {},            // proceso|sección → borrador de nota (fuera del DOM: el router repinta)
     pub: {},             // proceso → {notas publicadas de la validación con su autor, actividad}
     histTodo: {},        // proceso → true si se pidió ver el historial entero
+    comoAuto: false,     // true si VT.como fue seleccionado automáticamente por el proceso
+    manualEn: {},        // proceso → true si la secretaría cambió manualmente el selector
     actual: null, error: '', ocupado: false, dictando: null
   };
+  var VT_AUTO_MACROS = {'1': 1, '3': 1, '4': 1, '6': 1, '17': 1};  // auto-selección activa en Macros 1, 3, 4, 6 y 17
+  function vtEsAuto(cod){ return !!VT_AUTO_MACROS[String(cod || '').split('.')[0]]; }
   var VT_SEC = {
     proposito:   '¿El propósito dice lo que este proceso debe lograr, y el alcance empieza y termina donde debe?',
     dueno:       '¿El dueño es el cargo que debe responder por el resultado y existe en la estructura To-Be? ¿Falta o sobra algún participante?',
@@ -3305,11 +3309,55 @@
   }
 
   // ---- montaje en el To-Be ----
+  function vtAutoSeleccionar(cod){
+    if(!VT.secretaria || !vtEsAuto(cod) || VT.manualEn[cod]) return Promise.resolve(false);
+    return sb('validaciones_tobe?select=perfil_id,estado,enviada_en,actualizado_en&proceso=eq.' + encodeURIComponent(cod) + '&order=enviada_en.desc.nullslast,actualizado_en.desc').then(function(rows){
+      if(!VT.actual || VT.actual.cod !== cod || VT.manualEn[cod]) return false;
+      var lista = rows || [];
+      var validos = {};
+      (VT.validadores || []).forEach(function(v){ validos[v.id] = 1; });
+      var activas = lista.filter(function(r){ return validos[r.perfil_id]; });
+      if(!activas.length){
+        if(VT.comoAuto){ VT.como = VT.habilitado ? VT.uid : null; VT.comoAuto = false; return true; }
+        return false;
+      }
+      var esFirme = function(r){ return r.estado === 'validada' || r.estado === 'enviada'; };
+      var propia = VT.uid && activas.filter(function(r){ return r.perfil_id === VT.uid; })[0];
+      var otraFirme = activas.filter(function(r){ return r.perfil_id !== VT.uid && esFirme(r); })[0];
+      var elegida = (propia && esFirme(propia)) ? propia
+                  : otraFirme ? otraFirme
+                  : propia ? propia
+                  : activas[0];
+      if(!elegida) return false;
+      if(elegida.perfil_id === VT.uid){
+        if(VT.comoAuto){ VT.como = VT.uid; VT.comoAuto = false; return true; }
+        return false;
+      }
+      if(elegida.perfil_id === VT.como) return false;
+      VT.como = elegida.perfil_id;
+      VT.comoAuto = true;
+      return true;
+    }).catch(function(){ return false; });
+  }
+
   function vtMontar(cod, pref){
     VT.actual = {cod: cod, pref: pref};
     VT.error = '';
+    if(!vtEsAuto(cod) && VT.comoAuto){
+      VT.como = VT.habilitado ? VT.uid : null;
+      VT.comoAuto = false;
+    }
     vtBotonesAnotar(cod, pref);
     vtCargarPub(cod).then(function(){ if(VT.actual && VT.actual.cod === cod) vtPintar(); });
+    if(VT.secretaria && vtEsAuto(cod) && !VT.manualEn[cod]){
+      vtAutoSeleccionar(cod).then(function(cambio){
+        if(!cambio || !VT.actual || VT.actual.cod !== cod) return;
+        var k2 = vtClave(cod);
+        VT.proc[k2] = {cargando: true, val: null, notas: []};
+        vtPintar();
+        vtRecargar(cod).then(function(){ if(VT.actual && VT.actual.cod === cod) vtPintar(); });
+      });
+    }
     if(!VT.como){ vtPintar(); return; }
     var k = vtClave(cod);
     if(VT.proc[k] && !VT.proc[k].error && !VT.proc[k].cargando){
@@ -3857,7 +3905,7 @@
     if(!campo || !VT.actual) return;
     var cod = VT.actual.cod;
     if(campo === 'ancla'){ var c = VT.comp[t.getAttribute('data-k')]; if(c){ c.ancla = t.value; vtMarcarAnclas(); } }
-    if(campo === 'como'){ VT.como = t.value || null; vtMontar(cod, VT.actual.pref); }
+    if(campo === 'como'){ VT.como = t.value || null; VT.comoAuto = false; VT.manualEn[cod] = true; vtMontar(cod, VT.actual.pref); }
     if(campo === 'lista'){
       var l = {}; l[t.getAttribute('data-l')] = t.checked;
       VT.ocupado = true;
