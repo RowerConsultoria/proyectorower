@@ -99,7 +99,7 @@
         </div>
       </section>
       ${sectionTitle('cargos-por-familia', 'Cargos propuestos por familia')}
-        <p class="rc-nota">${fmt((D.cargosV7 || D.cargos).length)} cargos de la propuesta de catálogo V7 (cobertura 56/56 de la Estructura Organizativa To-Be). Los cargos compartidos aparecen en cada familia correspondiente.</p>
+        <p class="rc-nota">${fmt(D.cargos.length + (D.cargosNuevosToBe || []).length)} cargos propuestos (${fmt(D.cargos.length)} del catálogo V6 sin modificar + ${fmt((D.cargosNuevosToBe || []).length)} incorporados de la Estructura Organizativa To-Be). Los cargos compartidos aparecen en cada familia correspondiente.</p>
         <div class="rc-grid">${catalogoPorFamilia()}</div>
       </section>
       ${sectionTitle('perfil', 'Género y antigüedad')}
@@ -153,14 +153,13 @@
   }
 
   function catalogoPorFamilia() {
-    const lista = D.cargosV7 || D.cargos;
-    const esV7 = Boolean(D.cargosV7);
+    const lista = D.cargos.concat(D.cargosNuevosToBe || []);
     const familias = [...new Set(lista.flatMap(([, familiasCargo]) => familiasCargo))];
     return familias.sort((a, b) => a.localeCompare(b, 'es')).map(familia => {
       const cargos = lista.filter(([, familiasCargo]) => familiasCargo.includes(familia))
-        .sort((a, b) => Number(b[0]) - Number(a[0]) || a[2].localeCompare(b[2], 'es'))
-        .map(([codigo, , cargo]) => [cargo, codigo]);
-      return `<section class="rc-panel"><h3>${esc(familia)}</h3>${tabla(['Cargo propuesto', esV7 ? 'Código V7' : 'Código V6'], cargos)}</section>`;
+        .map(([codigo, , cargo]) => [cargo, codigo])
+        .sort(([a], [b]) => a.localeCompare(b, 'es'));
+      return `<section class="rc-panel"><h3>${esc(familia)}</h3>${tabla(['Cargo propuesto', 'Código'], cargos)}</section>`;
     }).join('');
   }
 
