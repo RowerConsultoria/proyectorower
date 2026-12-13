@@ -7,23 +7,42 @@
    Reglas: sin nombres de personas; «Kenex» con una sola «n»; tono formal; la formalización como
    habilitación. `familias` es el índice de las familias del catálogo V6 con sus cargos (sin ocupantes). */
 window.DESCRIPCIONES_CARGO = {
-  meta: {
-    version: 'Catálogo V6 · 08-dic-2026',
-    lista: 'Catálogo optimizado V6 (67 cargos), sobre la escalera de la estructura patrón de cargos',
-    // Modelo de competencias por nivel de cargo (11-nov-2026, propuesta simplificada). Cuatro niveles que agrupan los
-    // escalones de la estructura patrón. Desde el 24-nov-2026 no hay Analista III, Operario(a) y Auxiliar forman un solo escalón (Apoyo / Asistencial), y Especialista y Supervisor(a) no son escalón
-    // propio: equivalen al Coordinador(a) I y al II. Conservan su nivel de cargo: el especialista va con los analistas y el
-    // supervisor con la coordinación. Las genéricas tienen un
-    // descriptor por nivel y el cargo exige el de su nivel; las específicas son las del nivel, sin escala, y aplican a
-    // todos sus escalones. Competencias y definiciones del diccionario de la Fase 3, sin cambios. Lo lee también la guía.
-    niveles_cargo: [
-      { nombre: "Dirección y gerencia", escalones: ["Director(a)", "Gerente", "Gerente de unidad de negocio"] },
-      { nombre: "Coordinación y supervisión", escalones: ["Coordinador(a) II", "Coordinador(a) I", "Supervisor(a)"] },
-      { nombre: "Analistas y especialistas", escalones: ["Especialista", "Analista I", "Analista II"] },
-      { nombre: "Apoyo y operación", escalones: ["Apoyo / Asistencial"] }
+  "meta": {
+    "version": "Catálogo V6 + 24 To-Be (91 cargos) · 12-dic-2026",
+    "lista": "Catálogo optimizado V6 (67 cargos) + 24 cargos incorporados de la Estructura Organizativa To-Be (91 cargos en total), sobre la escalera de la estructura patrón de cargos",
+    "niveles_cargo": [
+      {
+        "nombre": "Dirección y gerencia",
+        "escalones": [
+          "Director(a)",
+          "Gerente",
+          "Gerente de unidad de negocio"
+        ]
+      },
+      {
+        "nombre": "Coordinación y supervisión",
+        "escalones": [
+          "Coordinador(a) II",
+          "Coordinador(a) I",
+          "Supervisor(a)"
+        ]
+      },
+      {
+        "nombre": "Analistas y especialistas",
+        "escalones": [
+          "Especialista",
+          "Analista I",
+          "Analista II"
+        ]
+      },
+      {
+        "nombre": "Apoyo y operación",
+        "escalones": [
+          "Apoyo / Asistencial"
+        ]
+      }
     ],
-    // Escalón de la estructura patrón (fuente de la verdad desde el 11-nov) → nivel de cargo
-    escalones: {
+    "escalones": {
       "Director(a)": "Dirección y gerencia",
       "Gerente": "Dirección y gerencia",
       "Gerente de unidad de negocio": "Dirección y gerencia",
@@ -36,157 +55,674 @@ window.DESCRIPCIONES_CARGO = {
       "Analista II": "Analistas y especialistas",
       "Apoyo / Asistencial": "Apoyo y operación"
     },
-    // Genéricas: definición y descriptor por nivel de cargo (en el orden de niveles_cargo)
-    genericas: [
-      { nombre: "Orientación al Cliente y al Servicio", definicion: "Capacidad de identificar y responder a las necesidades de los clientes internos y externos, garantizando una experiencia de calidad, oportuna y coherente con la marca, en cualquier punto de contacto físico o digital.",
-        por_nivel: {"Dirección y gerencia": "Define la estrategia de experiencia del cliente para su país o canal, integrando indicadores de satisfacción a la toma de decisiones de negocio. Representa a la organización en la resolución de casos de máxima sensibilidad. Promueve una cultura de servicio en toda la operación bajo su responsabilidad.", "Coordinación y supervisión": "Diseña o ajusta protocolos de servicio para su equipo o punto de atención con base en datos de satisfacción. Gestiona situaciones críticas o de alto impacto reputacional con autonomía. Forma a su equipo en estándares de experiencia del cliente.", "Analistas y especialistas": "Anticipa necesidades frecuentes del cliente y ajusta su atención según el contexto. Resuelve reclamos de complejidad media aplicando criterio dentro de los lineamientos. Retroalimenta a su equipo sobre patrones de insatisfacción detectados.", "Apoyo y operación": "Atiende con cortesía y sigue los protocolos de servicio establecidos. Responde consultas básicas del cliente de forma oportuna. Escala los casos que exceden su alcance sin generar demoras innecesarias."} },
-      { nombre: "Orientación a Resultados y Calidad", definicion: "Capacidad de planificar, ejecutar y dar seguimiento al propio trabajo con foco en el cumplimiento de metas, estándares de calidad y plazos, gestionando los recursos disponibles de manera eficiente.",
-        por_nivel: {"Dirección y gerencia": "Define los indicadores estratégicos de desempeño de su función o país y rinde cuentas de ellos ante la Dirección. Optimiza procesos completos para mejorar resultados de forma sostenida en el tiempo. Instala una cultura de disciplina de ejecución y medición en su organización.", "Coordinación y supervisión": "Establece metas y estándares de calidad para su equipo o proceso, alineados a los objetivos del área. Gestiona los recursos (tiempo, presupuesto, personas) para asegurar el cumplimiento colectivo. Interviene oportunamente ante desviaciones para corregir el rumbo.", "Analistas y especialistas": "Organiza su carga de trabajo priorizando lo urgente e importante sin supervisión constante. Identifica desviaciones frente a la meta y propone ajustes. Cumple indicadores individuales de forma sostenida.", "Apoyo y operación": "Cumple las tareas asignadas dentro del tiempo y estándar de calidad establecidos. Reporta avances y dificultades a su supervisor de forma oportuna. Verifica su propio trabajo antes de entregarlo."} },
-      { nombre: "Alfabetización y Adopción de Inteligencia Artificial", definicion: "Capacidad de comprender el funcionamiento general de las herramientas de Inteligencia Artificial, aplicarlas de forma efectiva y responsable al propio trabajo, y evaluar críticamente sus resultados.",
-        por_nivel: {"Dirección y gerencia": "Define la hoja de ruta de adopción de IA para su función o país, priorizando casos de uso por impacto y viabilidad. Participa en el gobierno de IA de la organización (ética, seguridad y uso responsable de datos). Mide y comunica el retorno de la adopción de IA en su ámbito de responsabilidad.", "Coordinación y supervisión": "Rediseña procesos de su equipo o área incorporando IA donde agrega valor real, distinguiendo qué requiere juicio humano. Evalúa críticamente la calidad, los sesgos y las limitaciones de los resultados generados por IA antes de que impacten decisiones. Forma a su equipo en el uso responsable de estas herramientas.", "Analistas y especialistas": "Formula instrucciones (prompts) efectivas para obtener resultados útiles de las herramientas de IA en su trabajo diario. Revisa y corrige los resultados generados por IA antes de utilizarlos. Identifica nuevas tareas de su rol que podrían apoyarse en IA.", "Apoyo y operación": "Comprende qué es la IA y qué tipo de tareas puede apoyar en su rol. Usa las herramientas de IA habilitadas por la organización para tareas puntuales, con supervisión. Sigue las políticas de uso responsable y confidencialidad de la información."} },
-      { nombre: "Colaboración y Trabajo en Equipo Multipaís", definicion: "Capacidad de trabajar de forma efectiva con personas de distintas áreas, países y culturas dentro del grupo, compartiendo información y apoyando el logro de objetivos comunes por encima de los intereses individuales o locales.",
-        por_nivel: {"Dirección y gerencia": "Construye alianzas estratégicas entre países y funciones para sostener iniciativas corporativas de alto impacto. Representa una visión de grupo por encima de la agenda de un solo país o área. Es referente en la integración de equipos multipaís y multicultural dentro de la organización.", "Coordinación y supervisión": "Lidera la coordinación de su equipo con otras áreas o países en proyectos o procesos compartidos. Gestiona constructivamente los conflictos que surgen entre equipos con intereses distintos. Promueve la estandarización de prácticas entre países cuando agrega valor al grupo.", "Analistas y especialistas": "Coordina su trabajo con otras áreas o países cuando el proceso lo requiere, sin necesidad de escalamiento. Aporta soluciones cuando surgen diferencias de criterio entre equipos. Documenta y comparte el conocimiento que puede ser útil para otras unidades del grupo.", "Apoyo y operación": "Comparte información relevante con su equipo de forma oportuna y clara. Colabora activamente en las tareas asignadas dentro de su equipo. Respeta las diferencias culturales y de estilo de trabajo entre países."} },
-      { nombre: "Compromiso Organizacional", definicion: "Grado de identificación con la misión, los valores y los objetivos de la organización, expresado en un desempeño ético, responsable y consistente, incluso en ausencia de supervisión directa.",
-        por_nivel: {"Dirección y gerencia": "Modela y sostiene la cultura organizacional en momentos de cambio o crisis. Diseña o valida políticas que refuerzan la ética y la transparencia del grupo. Es reconocido interna y externamente como garante de los valores de la organización.", "Coordinación y supervisión": "Toma decisiones difíciles priorizando el bienestar y la reputación de la organización sobre la conveniencia personal o de corto plazo. Promueve el cumplimiento normativo y ético dentro de su equipo. Es un referente de integridad ante situaciones ambiguas o de presión.", "Analistas y especialistas": "Muestra iniciativa para resolver problemas dentro de su ámbito sin esperar instrucciones. Actúa con transparencia y reporta de forma proactiva cualquier situación que ponga en riesgo a la organización. Mantiene la confidencialidad de la información sensible a la que tiene acceso.", "Apoyo y operación": "Actúa conforme a las normas y políticas de la organización. Cuida los recursos, la información y los activos de la empresa como propios. Cumple sus compromisos y horarios de forma responsable."} },
-      { nombre: "Adaptabilidad y Aprendizaje Continuo", definicion: "Capacidad de ajustar el propio comportamiento, conocimientos y forma de trabajar frente a cambios en el entorno, la tecnología o la estrategia de la organización, y de aprender de forma autónoma y continua.",
-        por_nivel: {"Dirección y gerencia": "Lidera procesos de transformación organizacional de alto impacto (nuevas tecnologías, modelos de negocio, estructuras). Construye en la organización una cultura de aprendizaje continuo y apertura al cambio. Anticipa tendencias del sector y prepara a la organización con suficiente antelación.", "Coordinación y supervisión": "Anticipa el impacto de los cambios del entorno (mercado, tecnología, estructura) en su equipo y prepara a las personas para afrontarlos. Impulsa la actualización de procesos y competencias de su equipo frente a nuevas exigencias. Convierte los errores en aprendizaje visible para su equipo.", "Analistas y especialistas": "Se adapta con rapidez a cambios de prioridad, herramientas o procesos sin afectar su desempeño. Busca de forma autónoma información o formación para cerrar brechas de conocimiento. Aplica aprendizajes de una situación a otra similar.", "Apoyo y operación": "Acepta cambios en sus tareas o herramientas de trabajo con actitud positiva. Aprende nuevos procedimientos cuando se le capacita. Pide ayuda o aclaración cuando enfrenta una situación nueva."} }
+    "genericas": [
+      {
+        "nombre": "Orientación al Cliente y al Servicio",
+        "definicion": "Capacidad de identificar y responder a las necesidades de los clientes internos y externos, garantizando una experiencia de calidad, oportuna y coherente con la marca, en cualquier punto de contacto físico o digital.",
+        "por_nivel": {
+          "Dirección y gerencia": "Define la estrategia de experiencia del cliente para su país o canal, integrando indicadores de satisfacción a la toma de decisiones de negocio. Representa a la organización en la resolución de casos de máxima sensibilidad. Promueve una cultura de servicio en toda la operación bajo su responsabilidad.",
+          "Coordinación y supervisión": "Diseña o ajusta protocolos de servicio para su equipo o punto de atención con base en datos de satisfacción. Gestiona situaciones críticas o de alto impacto reputacional con autonomía. Forma a su equipo en estándares de experiencia del cliente.",
+          "Analistas y especialistas": "Anticipa necesidades frecuentes del cliente y ajusta su atención según el contexto. Resuelve reclamos de complejidad media aplicando criterio dentro de los lineamientos. Retroalimenta a su equipo sobre patrones de insatisfacción detectados.",
+          "Apoyo y operación": "Atiende con cortesía y sigue los protocolos de servicio establecidos. Responde consultas básicas del cliente de forma oportuna. Escala los casos que exceden su alcance sin generar demoras innecesarias."
+        }
+      },
+      {
+        "nombre": "Orientación a Resultados y Calidad",
+        "definicion": "Capacidad de planificar, ejecutar y dar seguimiento al propio trabajo con foco en el cumplimiento de metas, estándares de calidad y plazos, gestionando los recursos disponibles de manera eficiente.",
+        "por_nivel": {
+          "Dirección y gerencia": "Define los indicadores estratégicos de desempeño de su función o país y rinde cuentas de ellos ante la Dirección. Optimiza procesos completos para mejorar resultados de forma sostenida en el tiempo. Instala una cultura de disciplina de ejecución y medición en su organización.",
+          "Coordinación y supervisión": "Establece metas y estándares de calidad para su equipo o proceso, alineados a los objetivos del área. Gestiona los recursos (tiempo, presupuesto, personas) para asegurar el cumplimiento colectivo. Interviene oportunamente ante desviaciones para corregir el rumbo.",
+          "Analistas y especialistas": "Organiza su carga de trabajo priorizando lo urgente e importante sin supervisión constante. Identifica desviaciones frente a la meta y propone ajustes. Cumple indicadores individuales de forma sostenida.",
+          "Apoyo y operación": "Cumple las tareas asignadas dentro del tiempo y estándar de calidad establecidos. Reporta avances y dificultades a su supervisor de forma oportuna. Verifica su propio trabajo antes de entregarlo."
+        }
+      },
+      {
+        "nombre": "Alfabetización y Adopción de Inteligencia Artificial",
+        "definicion": "Capacidad de comprender el funcionamiento general de las herramientas de Inteligencia Artificial, aplicarlas de forma efectiva y responsable al propio trabajo, y evaluar críticamente sus resultados.",
+        "por_nivel": {
+          "Dirección y gerencia": "Define la hoja de ruta de adopción de IA para su función o país, priorizando casos de uso por impacto y viabilidad. Participa en el gobierno de IA de la organización (ética, seguridad y uso responsable de datos). Mide y comunica el retorno de la adopción de IA en su ámbito de responsabilidad.",
+          "Coordinación y supervisión": "Rediseña procesos de su equipo o área incorporando IA donde agrega valor real, distinguiendo qué requiere juicio humano. Evalúa críticamente la calidad, los sesgos y las limitaciones de los resultados generados por IA antes de que impacten decisiones. Forma a su equipo en el uso responsable de estas herramientas.",
+          "Analistas y especialistas": "Formula instrucciones (prompts) efectivas para obtener resultados útiles de las herramientas de IA en su trabajo diario. Revisa y corrige los resultados generados por IA antes de utilizarlos. Identifica nuevas tareas de su rol que podrían apoyarse en IA.",
+          "Apoyo y operación": "Comprende qué es la IA y qué tipo de tareas puede apoyar en su rol. Usa las herramientas de IA habilitadas por la organización para tareas puntuales, con supervisión. Sigue las políticas de uso responsable y confidencialidad de la información."
+        }
+      },
+      {
+        "nombre": "Colaboración y Trabajo en Equipo Multipaís",
+        "definicion": "Capacidad de trabajar de forma efectiva con personas de distintas áreas, países y culturas dentro del grupo, compartiendo información y apoyando el logro de objetivos comunes por encima de los intereses individuales o locales.",
+        "por_nivel": {
+          "Dirección y gerencia": "Construye alianzas estratégicas entre países y funciones para sostener iniciativas corporativas de alto impacto. Representa una visión de grupo por encima de la agenda de un solo país o área. Es referente en la integración de equipos multipaís y multicultural dentro de la organización.",
+          "Coordinación y supervisión": "Lidera la coordinación de su equipo con otras áreas o países en proyectos o procesos compartidos. Gestiona constructivamente los conflictos que surgen entre equipos con intereses distintos. Promueve la estandarización de prácticas entre países cuando agrega valor al grupo.",
+          "Analistas y especialistas": "Coordina su trabajo con otras áreas o países cuando el proceso lo requiere, sin necesidad de escalamiento. Aporta soluciones cuando surgen diferencias de criterio entre equipos. Documenta y comparte el conocimiento que puede ser útil para otras unidades del grupo.",
+          "Apoyo y operación": "Comparte información relevante con su equipo de forma oportuna y clara. Colabora activamente en las tareas asignadas dentro de su equipo. Respeta las diferencias culturales y de estilo de trabajo entre países."
+        }
+      },
+      {
+        "nombre": "Compromiso Organizacional",
+        "definicion": "Grado de identificación con la misión, los valores y los objetivos de la organización, expresado en un desempeño ético, responsable y consistente, incluso en ausencia de supervisión directa.",
+        "por_nivel": {
+          "Dirección y gerencia": "Modela y sostiene la cultura organizacional en momentos de cambio o crisis. Diseña o valida políticas que refuerzan la ética y la transparencia del grupo. Es reconocido interna y externamente como garante de los valores de la organización.",
+          "Coordinación y supervisión": "Toma decisiones difíciles priorizando el bienestar y la reputación de la organización sobre la conveniencia personal o de corto plazo. Promueve el cumplimiento normativo y ético dentro de su equipo. Es un referente de integridad ante situaciones ambiguas o de presión.",
+          "Analistas y especialistas": "Muestra iniciativa para resolver problemas dentro de su ámbito sin esperar instrucciones. Actúa con transparencia y reporta de forma proactiva cualquier situación que ponga en riesgo a la organización. Mantiene la confidencialidad de la información sensible a la que tiene acceso.",
+          "Apoyo y operación": "Actúa conforme a las normas y políticas de la organización. Cuida los recursos, la información y los activos de la empresa como propios. Cumple sus compromisos y horarios de forma responsable."
+        }
+      },
+      {
+        "nombre": "Adaptabilidad y Aprendizaje Continuo",
+        "definicion": "Capacidad de ajustar el propio comportamiento, conocimientos y forma de trabajar frente a cambios en el entorno, la tecnología o la estrategia de la organización, y de aprender de forma autónoma y continua.",
+        "por_nivel": {
+          "Dirección y gerencia": "Lidera procesos de transformación organizacional de alto impacto (nuevas tecnologías, modelos de negocio, estructuras). Construye en la organización una cultura de aprendizaje continuo y apertura al cambio. Anticipa tendencias del sector y prepara a la organización con suficiente antelación.",
+          "Coordinación y supervisión": "Anticipa el impacto de los cambios del entorno (mercado, tecnología, estructura) en su equipo y prepara a las personas para afrontarlos. Impulsa la actualización de procesos y competencias de su equipo frente a nuevas exigencias. Convierte los errores en aprendizaje visible para su equipo.",
+          "Analistas y especialistas": "Se adapta con rapidez a cambios de prioridad, herramientas o procesos sin afectar su desempeño. Busca de forma autónoma información o formación para cerrar brechas de conocimiento. Aplica aprendizajes de una situación a otra similar.",
+          "Apoyo y operación": "Acepta cambios en sus tareas o herramientas de trabajo con actitud positiva. Aprende nuevos procedimientos cuando se le capacita. Pide ayuda o aclaración cuando enfrenta una situación nueva."
+        }
+      }
     ],
-    // Específicas por nivel de cargo: definición y lo que se espera
-    especificas: {
+    "especificas": {
       "Dirección y gerencia": [
-        { nombre: "Pensamiento estratégico", definicion: "Comprender el entorno y la estrategia del grupo y traducirlos en objetivos, prioridades y planes para su área o país.", espera: "Anticipa cambios del mercado y del entorno y ajusta los planes de su área o país." },
-        { nombre: "Liderazgo y gestión de personas", definicion: "Conducir a los equipos hacia los objetivos, desarrollar líderes y sostener la cultura del grupo, incluso en el cambio.", espera: "Lidera procesos de cambio en su área y gestiona la resistencia." },
-        { nombre: "Negociación e influencia", definicion: "Lograr acuerdos favorables con actores internos y externos y obtener apoyo para las iniciativas de su área.", espera: "Obtiene apoyo de la dirección y de otras áreas para iniciativas de su gerencia." },
-        { nombre: "Visión de negocio y gestión de recursos", definicion: "Gestionar presupuesto, inventario y personas con criterio de rentabilidad, y medir el resultado con indicadores del negocio.", espera: "Toma decisiones de gasto e inversión con base en su retorno y su riesgo." }
+        {
+          "nombre": "Pensamiento estratégico",
+          "definicion": "Comprender el entorno y la estrategia del grupo y traducirlos en objetivos, prioridades y planes para su área o país.",
+          "espera": "Anticipa cambios del mercado y del entorno y ajusta los planes de su área o país."
+        },
+        {
+          "nombre": "Liderazgo y gestión de personas",
+          "definicion": "Conducir a los equipos hacia los objetivos, desarrollar líderes y sostener la cultura del grupo, incluso en el cambio.",
+          "espera": "Lidera procesos de cambio en su área y gestiona la resistencia."
+        },
+        {
+          "nombre": "Negociación e influencia",
+          "definicion": "Lograr acuerdos favorables con actores internos y externos y obtener apoyo para las iniciativas de su área.",
+          "espera": "Obtiene apoyo de la dirección y de otras áreas para iniciativas de su gerencia."
+        },
+        {
+          "nombre": "Visión de negocio y gestión de recursos",
+          "definicion": "Gestionar presupuesto, inventario y personas con criterio de rentabilidad, y medir el resultado con indicadores del negocio.",
+          "espera": "Toma decisiones de gasto e inversión con base en su retorno y su riesgo."
+        }
       ],
       "Coordinación y supervisión": [
-        { nombre: "Planificación y organización", definicion: "Fijar prioridades, asignar tareas y recursos y programar el trabajo del equipo para cumplir los objetivos en plazo.", espera: "Ajusta los planes ante cambios y equilibra la carga entre personas y turnos." },
-        { nombre: "Dirección y desarrollo de equipos", definicion: "Guiar, motivar, formar y evaluar a las personas a su cargo para que cumplan y crezcan.", espera: "Evalúa el desempeño con criterios objetivos y define planes de desarrollo." },
-        { nombre: "Seguimiento y control", definicion: "Verificar el avance y la calidad del trabajo con indicadores, detectar desvíos y corregirlos a tiempo.", espera: "Analiza la causa de los desvíos y aplica correctivos que evitan que se repitan." },
-        { nombre: "Toma de decisiones operativas", definicion: "Decidir con oportunidad y criterio dentro de su autoridad, y escalar lo que la excede.", espera: "Decide en situaciones nuevas con información incompleta y asume sus consecuencias." }
+        {
+          "nombre": "Planificación y organización",
+          "definicion": "Fijar prioridades, asignar tareas y recursos y programar el trabajo del equipo para cumplir los objetivos en plazo.",
+          "espera": "Ajusta los planes ante cambios y equilibra la carga entre personas y turnos."
+        },
+        {
+          "nombre": "Dirección y desarrollo de equipos",
+          "definicion": "Guiar, motivar, formar y evaluar a las personas a su cargo para que cumplan y crezcan.",
+          "espera": "Evalúa el desempeño con criterios objetivos y define planes de desarrollo."
+        },
+        {
+          "nombre": "Seguimiento y control",
+          "definicion": "Verificar el avance y la calidad del trabajo con indicadores, detectar desvíos y corregirlos a tiempo.",
+          "espera": "Analiza la causa de los desvíos y aplica correctivos que evitan que se repitan."
+        },
+        {
+          "nombre": "Toma de decisiones operativas",
+          "definicion": "Decidir con oportunidad y criterio dentro de su autoridad, y escalar lo que la excede.",
+          "espera": "Decide en situaciones nuevas con información incompleta y asume sus consecuencias."
+        }
       ],
       "Analistas y especialistas": [
-        { nombre: "Análisis y solución de problemas", definicion: "Identificar las causas de un problema, evaluar alternativas y proponer o aplicar la mejor solución con base en datos.", espera: "Analiza problemas nuevos o con varias causas y propone alternativas con sus pros y contras." },
-        { nombre: "Manejo y calidad de la información", definicion: "Registrar, ordenar, verificar y presentar la información de su trabajo de forma exacta, oportuna y útil para decidir.", espera: "Integra información de varias fuentes, detecta inconsistencias y las aclara." },
-        { nombre: "Dominio técnico de su especialidad", definicion: "Conocer y aplicar los métodos, herramientas y normas propios de su especialidad, y mantenerlos al día.", espera: "Resuelve casos técnicos complejos y orienta a otros en su especialidad." },
-        { nombre: "Comunicación efectiva", definicion: "Transmitir ideas, resultados y necesidades de forma clara y adecuada a quien recibe, por escrito y de forma oral.", espera: "Presenta análisis y propuestas a otras áreas y responde a sus objeciones." }
+        {
+          "nombre": "Análisis y solución de problemas",
+          "definicion": "Identificar las causas de un problema, evaluar alternativas y proponer o aplicar la mejor solución con base en datos.",
+          "espera": "Analiza problemas nuevos o con varias causas y propone alternativas con sus pros y contras."
+        },
+        {
+          "nombre": "Manejo y calidad de la información",
+          "definicion": "Registrar, ordenar, verificar y presentar la información de su trabajo de forma exacta, oportuna y útil para decidir.",
+          "espera": "Integra información de varias fuentes, detecta inconsistencias y las aclara."
+        },
+        {
+          "nombre": "Dominio técnico de su especialidad",
+          "definicion": "Conocer y aplicar los métodos, herramientas y normas propios de su especialidad, y mantenerlos al día.",
+          "espera": "Resuelve casos técnicos complejos y orienta a otros en su especialidad."
+        },
+        {
+          "nombre": "Comunicación efectiva",
+          "definicion": "Transmitir ideas, resultados y necesidades de forma clara y adecuada a quien recibe, por escrito y de forma oral.",
+          "espera": "Presenta análisis y propuestas a otras áreas y responde a sus objeciones."
+        }
       ],
       "Apoyo y operación": [
-        { nombre: "Sentido de responsabilidad", definicion: "Responder por las tareas, los recursos y la información que se le confían, y cumplir lo acordado en tiempo y forma.", espera: "Responde por los resultados y los recursos a su cargo, y anticipa los riesgos de su trabajo." },
-        { nombre: "Calidad y orden en el trabajo", definicion: "Hacer el trabajo completo, exacto y ordenado a la primera, de forma que otros puedan continuarlo sin rehacerlo.", espera: "Detecta y corrige errores propios y ajenos antes de que pasen al siguiente paso." },
-        { nombre: "Apego a normas y procedimientos", definicion: "Conocer y aplicar las normas, políticas y procedimientos que rigen su trabajo, incluidas las de seguridad.", espera: "Aplica las normas en situaciones poco habituales y consulta cuando no hay una regla clara." }
+        {
+          "nombre": "Sentido de responsabilidad",
+          "definicion": "Responder por las tareas, los recursos y la información que se le confían, y cumplir lo acordado en tiempo y forma.",
+          "espera": "Responde por los resultados y los recursos a su cargo, y anticipa los riesgos de su trabajo."
+        },
+        {
+          "nombre": "Calidad y orden en el trabajo",
+          "definicion": "Hacer el trabajo completo, exacto y ordenado a la primera, de forma que otros puedan continuarlo sin rehacerlo.",
+          "espera": "Detecta y corrige errores propios y ajenos antes de que pasen al siguiente paso."
+        },
+        {
+          "nombre": "Apego a normas y procedimientos",
+          "definicion": "Conocer y aplicar las normas, políticas y procedimientos que rigen su trabajo, incluidas las de seguridad.",
+          "espera": "Aplica las normas en situaciones poco habituales y consulta cuando no hay una regla clara."
+        }
       ]
     },
-    // Escala para evaluar a una persona frente a lo que exige su cargo (no va en la descripción)
-    escala_evaluacion: [["No alcanza", "Muestra la competencia de forma ocasional o con apoyo constante; está lejos de lo que exige su cargo."], ["En desarrollo", "La muestra en las situaciones habituales, pero no todavía de forma consistente ni en las nuevas."], ["Cumple", "La muestra de forma consistente, tal como la describe su nivel de cargo."], ["Supera", "La muestra por encima de lo que exige su nivel y orienta a otros en ella."]],
-    estado: 'Borrador para validación del equipo',
-    clausula: 'Realizar todas las demás actividades que le sean asignadas por su superior inmediato y faciliten el buen funcionamiento de la unidad.',
-    intro_riesgos: 'La naturaleza de las responsabilidades asociadas a este cargo implica que el ocupante esté sujeto principalmente a los siguientes riesgos laborales:',
-    factores: ['Dinero y bienes', 'Equipos', 'Gestión de procesos', 'Personas', 'Atención a clientes', 'Información confidencial', 'Resguardo de documentos'],
-    riesgos: ['Biológicos', 'Físicos', 'Químicos', 'Mecánicos', 'Psicosociales', 'Disergonómicos']
+    "escala_evaluacion": [
+      [
+        "No alcanza",
+        "Muestra la competencia de forma ocasional o con apoyo constante; está lejos de lo que exige su cargo."
+      ],
+      [
+        "En desarrollo",
+        "La muestra en las situaciones habituales, pero no todavía de forma consistente ni en las nuevas."
+      ],
+      [
+        "Cumple",
+        "La muestra de forma consistente, tal como la describe su nivel de cargo."
+      ],
+      [
+        "Supera",
+        "La muestra por encima de lo que exige su nivel y orienta a otros en ella."
+      ]
+    ],
+    "estado": "Borrador para validación del equipo",
+    "clausula": "Realizar todas las demás actividades que le sean asignadas por su superior inmediato y faciliten el buen funcionamiento de la unidad.",
+    "intro_riesgos": "La naturaleza de las responsabilidades asociadas a este cargo implica que el ocupante esté sujeto principalmente a los siguientes riesgos laborales:",
+    "factores": [
+      "Dinero y bienes",
+      "Equipos",
+      "Gestión de procesos",
+      "Personas",
+      "Atención a clientes",
+      "Información confidencial",
+      "Resguardo de documentos"
+    ],
+    "riesgos": [
+      "Biológicos",
+      "Físicos",
+      "Químicos",
+      "Mecánicos",
+      "Psicosociales",
+      "Disergonómicos"
+    ]
   },
-
-  // Familias y 67 cargos optimizados del Catálogo V6 (alineado 1 a 1 con informe/fase3/reclasificacion-datos.js).
-  // Los 4 cargos compartidos (1010, 1011, 3510, 4011) aparecen en cada familia correspondiente.
-  familias: [
-    { id: 'DIR', nombre: 'Dirección Corporativa', unidad: 'Presidencia y Dirección Corporativa', cargos: [
-      { codigo: '6017', nombre: 'CEO' }
-    ] },
-    { id: 'COM', nombre: 'Comercial (Mayoreo / KAM / Cubitt)', unidad: 'Dirección Comercial', cargos: [
-      { codigo: '6016', nombre: 'Director Comercial' },
-      { codigo: '6012', nombre: 'Director de Innovación y Desarrollo de Productos' },
-      { codigo: '5011', nombre: 'Gerente Comercial' },
-      { codigo: '4510', nombre: 'Gerente Comercial' },
-      { codigo: '4010', nombre: 'Supervisor Comercial' },
-      { codigo: '3510', nombre: 'Coordinador Comercial' },
-      { codigo: '2511', nombre: 'Ejecutivo Comercial II' },
-      { codigo: '2018', nombre: 'Ejecutivo Comercial' },
-      { codigo: '1020', nombre: 'Promotor de ventas' },
-      { codigo: '1011', nombre: 'Asistente Comercial' }
-    ] },
-    { id: 'RET', nombre: 'Retail - Tiendas', unidad: 'Dirección Comercial · Ventas', cargos: [
-      { codigo: '4521', nombre: 'Gerente de Ventas' },
-      { codigo: '4013', nombre: 'Gerente de tienda' },
-      { codigo: '3523', nombre: 'Sub Gerente de Tienda' },
-      { codigo: '1017', nombre: 'Cajero' },
-      { codigo: '1010', nombre: 'Asesor de ventas' }
-    ] },
-    { id: 'ECO', nombre: 'E-commerce y Ventas Web', unidad: 'Dirección Comercial · Ventas', cargos: [
-      { codigo: '4520', nombre: 'Gerente de E-Commerce' },
-      { codigo: '4011', nombre: 'Supervisor de Operaciones' },
-      { codigo: '3510', nombre: 'Coordinador Comercial' },
-      { codigo: '1011', nombre: 'Asistente Comercial' },
-      { codigo: '1010', nombre: 'Asesor de ventas' }
-    ] },
-    { id: 'MKT', nombre: 'Marketing y Contenido', unidad: 'Diseño y Marca · Mercadeo', cargos: [
-      { codigo: '6017', nombre: 'Director de Mercadeo' },
-      { codigo: '6013', nombre: 'Director de Diseño y Estrategia de Marca' },
-      { codigo: '5014', nombre: 'Gerente de visual merchandising' },
-      { codigo: '4512', nombre: 'Gerente de Mercadeo' },
-      { codigo: '3518', nombre: 'Especialista de Mercadeo' },
-      { codigo: '3513', nombre: 'Coordinador de Mercadeo' },
-      { codigo: '2019', nombre: 'Ejecutivo de Visual Merchandising' },
-      { codigo: '2011', nombre: 'Analista de Contenido y Diseño' },
-      { codigo: '1013', nombre: 'Asistente de Mercadeo' }
-    ] },
-    { id: 'PST', nombre: 'Postventa y Servicio al Cliente', unidad: 'Dirección Comercial · Postventa', cargos: [
-      { codigo: '4517', nombre: 'Gerente de servicio técnico' },
-      { codigo: '4516', nombre: 'Gerente de servicio al cliente' },
-      { codigo: '4015', nombre: 'Subgerente de servicio técnico' },
-      { codigo: '4012', nombre: 'Supervisor de Servicio al Cliente' },
-      { codigo: '3522', nombre: 'Especialista Soporte Técnico' },
-      { codigo: '3520', nombre: 'Especialista de servicio al cliente' },
-      { codigo: '3516', nombre: 'Coordinador de Servicio al Cliente' },
-      { codigo: '2016', nombre: 'Analista de servicio técnico' },
-      { codigo: '2014', nombre: 'Analista de Servicio al Cliente' },
-      { codigo: '1015', nombre: 'Asistente de Servicio al Cliente' }
-    ] },
-    { id: 'LOG', nombre: 'Logística, Bodega y Abastecimiento', unidad: 'Cadena de Suministro y Compras', cargos: [
-      { codigo: '4513', nombre: 'Gerente de Operaciones y Logística' },
-      { codigo: '4014', nombre: 'Jefe de bodega' },
-      { codigo: '4011', nombre: 'Supervisor de Operaciones' },
-      { codigo: '3514', nombre: 'Coordinador de Operaciones' },
-      { codigo: '2017', nombre: 'Analista de Tráfico y Despacho' },
-      { codigo: '2012', nombre: 'Analista de logística' },
-      { codigo: '1019', nombre: 'Operario de montacarga' },
-      { codigo: '1018', nombre: 'Chofer' },
-      { codigo: '1016', nombre: 'Ayudante de Almacén' }
-    ] },
-    { id: 'FIN', nombre: 'Administración y Finanzas', unidad: 'Dirección de Finanzas', cargos: [
-      { codigo: '6011', nombre: 'Director de Administración y Finanzas' },
-      { codigo: '4519', nombre: 'Gerente de tesorería' },
-      { codigo: '4511', nombre: 'Gerente de Administración y Finanzas' },
-      { codigo: '3512', nombre: 'Coordinador de Importaciones' },
-      { codigo: '3511', nombre: 'Coordinador de Administración y Finanzas' },
-      { codigo: '2510', nombre: 'Analista de Administración y Finanzas II' },
-      { codigo: '2010', nombre: 'Analista de Administración y Finanzas' },
-      { codigo: '1012', nombre: 'Asistente de Administración y finanzas' }
-    ] },
-    { id: 'TTH', nombre: 'Talento Humano', unidad: 'Dirección de Desarrollo Corporativo', cargos: [
-      { codigo: '6010', nombre: 'Director de Desarrollo Corporativo' },
-      { codigo: '4515', nombre: 'Gerente de recursos humanos' },
-      { codigo: '3515', nombre: 'Coordinador de Recursos Humanos' },
-      { codigo: '2013', nombre: 'Analista de Recursos Humanos' },
-      { codigo: '1014', nombre: 'Asistente de Recursos Humanos' }
-    ] },
-    { id: 'TEC', nombre: 'Sistemas, Tecnología y Datos', unidad: 'Tecnología, Gobernanza del Dato y Cumplimiento', cargos: [
-      { codigo: '4518', nombre: 'Gerente de tecnología y sistemas' },
-      { codigo: '3521', nombre: 'Especialista de tecnología' },
-      { codigo: '3517', nombre: 'Coordinador de Soporte Técnico' },
-      { codigo: '3516', nombre: 'Coordinador de sistemas' },
-      { codigo: '2015', nombre: 'Analista de Tecnología y Sistemas' }
-    ] },
-    { id: 'PMO', nombre: 'Proyectos y PMO', unidad: 'PMO', cargos: [
-      { codigo: '4514', nombre: 'Gerente de Proyectos' },
-      { codigo: '3519', nombre: 'Especialista de producto y proyectos' }
-    ] },
-    { id: 'SFR', nombre: 'Sin familia registrada', unidad: 'Compras y Cadena de Suministro · pendiente de asignar familia', sin_familia: true, cargos: [
-      { codigo: '6015', nombre: 'Director de Cadena de Suministros' },
-      { codigo: '6014', nombre: 'Director de Compras' }
-    ] }
+  "familias": [
+    {
+      "id": "DIR",
+      "nombre": "Dirección Corporativa",
+      "unidad": "Presidencia y Dirección Corporativa",
+      "cargos": [
+        {
+          "codigo": "6017",
+          "nombre": "CEO"
+        },
+        {
+          "codigo": "5010",
+          "nombre": "Consultor(a) Jurídico(a)"
+        },
+        {
+          "codigo": "3524",
+          "nombre": "Coordinador(a) de Relaciones Corporativas"
+        }
+      ]
+    },
+    {
+      "id": "COM",
+      "nombre": "Comercial (Mayoreo / KAM / Cubitt)",
+      "unidad": "Dirección Comercial",
+      "cargos": [
+        {
+          "codigo": "6016",
+          "nombre": "Director Comercial"
+        },
+        {
+          "codigo": "6012",
+          "nombre": "Director de Innovación y Desarrollo de Productos"
+        },
+        {
+          "codigo": "5021",
+          "nombre": "Gerente País"
+        },
+        {
+          "codigo": "5020",
+          "nombre": "Gerente Corporativo(a) de Marca Casio"
+        },
+        {
+          "codigo": "5019",
+          "nombre": "Gerente Corporativo(a) de Planificación de la Demanda y Nuevos Mercados"
+        },
+        {
+          "codigo": "5011",
+          "nombre": "Gerente Comercial"
+        },
+        {
+          "codigo": "4810",
+          "nombre": "Gerente de Unidad de Negocio de Ventas al Mayor"
+        },
+        {
+          "codigo": "4510",
+          "nombre": "Gerente Comercial"
+        },
+        {
+          "codigo": "4010",
+          "nombre": "Supervisor Comercial"
+        },
+        {
+          "codigo": "3510",
+          "nombre": "Coordinador Comercial"
+        },
+        {
+          "codigo": "2511",
+          "nombre": "Ejecutivo Comercial II"
+        },
+        {
+          "codigo": "2018",
+          "nombre": "Ejecutivo Comercial"
+        },
+        {
+          "codigo": "1020",
+          "nombre": "Promotor de ventas"
+        },
+        {
+          "codigo": "1011",
+          "nombre": "Asistente Comercial"
+        }
+      ]
+    },
+    {
+      "id": "INN",
+      "nombre": "Innovación y Producto",
+      "unidad": "Dirección de Innovación y Desarrollo de Productos",
+      "cargos": [
+        {
+          "codigo": "5015",
+          "nombre": "Gerente Corporativo(a) de Innovación y Tecnología de Productos"
+        },
+        {
+          "codigo": "5013",
+          "nombre": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos"
+        },
+        {
+          "codigo": "3525",
+          "nombre": "Coordinador(a) Corporativo(a) de Diseño Industrial"
+        }
+      ]
+    },
+    {
+      "id": "RET",
+      "nombre": "Retail - Tiendas",
+      "unidad": "Dirección Comercial · Ventas",
+      "cargos": [
+        {
+          "codigo": "4811",
+          "nombre": "Gerente de Unidad de Negocio de Retail"
+        },
+        {
+          "codigo": "4521",
+          "nombre": "Gerente de Ventas"
+        },
+        {
+          "codigo": "4013",
+          "nombre": "Gerente de tienda"
+        },
+        {
+          "codigo": "3523",
+          "nombre": "Sub Gerente de Tienda"
+        },
+        {
+          "codigo": "1017",
+          "nombre": "Cajero"
+        },
+        {
+          "codigo": "1010",
+          "nombre": "Asesor de ventas"
+        }
+      ]
+    },
+    {
+      "id": "ECO",
+      "nombre": "E-commerce y Ventas Web",
+      "unidad": "Dirección Comercial · Ventas",
+      "cargos": [
+        {
+          "codigo": "4812",
+          "nombre": "Gerente de Unidad de Negocio de E-commerce y Growth"
+        },
+        {
+          "codigo": "4520",
+          "nombre": "Gerente de E-Commerce"
+        },
+        {
+          "codigo": "4011",
+          "nombre": "Supervisor de Operaciones"
+        },
+        {
+          "codigo": "3510",
+          "nombre": "Coordinador Comercial"
+        },
+        {
+          "codigo": "1011",
+          "nombre": "Asistente Comercial"
+        },
+        {
+          "codigo": "1010",
+          "nombre": "Asesor de ventas"
+        }
+      ]
+    },
+    {
+      "id": "MKT",
+      "nombre": "Marketing y Contenido",
+      "unidad": "Diseño y Marca · Mercadeo",
+      "cargos": [
+        {
+          "codigo": "6017",
+          "nombre": "Director de Mercadeo"
+        },
+        {
+          "codigo": "6013",
+          "nombre": "Director de Diseño y Estrategia de Marca"
+        },
+        {
+          "codigo": "5016",
+          "nombre": "Gerente Corporativo(a) de Diseño y Creatividad"
+        },
+        {
+          "codigo": "5014",
+          "nombre": "Gerente de visual merchandising"
+        },
+        {
+          "codigo": "4815",
+          "nombre": "Gerente de Unidad de Negocio de Insights y ROI"
+        },
+        {
+          "codigo": "4814",
+          "nombre": "Gerente de Unidad de Negocio de Activación y Contenido"
+        },
+        {
+          "codigo": "4512",
+          "nombre": "Gerente de Mercadeo"
+        },
+        {
+          "codigo": "3518",
+          "nombre": "Especialista de Mercadeo"
+        },
+        {
+          "codigo": "3513",
+          "nombre": "Coordinador de Mercadeo"
+        },
+        {
+          "codigo": "2019",
+          "nombre": "Ejecutivo de Visual Merchandising"
+        },
+        {
+          "codigo": "2011",
+          "nombre": "Analista de Contenido y Diseño"
+        },
+        {
+          "codigo": "1013",
+          "nombre": "Asistente de Mercadeo"
+        }
+      ]
+    },
+    {
+      "id": "PST",
+      "nombre": "Postventa y Servicio al Cliente",
+      "unidad": "Dirección Comercial · Postventa",
+      "cargos": [
+        {
+          "codigo": "4813",
+          "nombre": "Gerente de Unidad de Negocio de Postventa"
+        },
+        {
+          "codigo": "4517",
+          "nombre": "Gerente de servicio técnico"
+        },
+        {
+          "codigo": "4516",
+          "nombre": "Gerente de servicio al cliente"
+        },
+        {
+          "codigo": "4015",
+          "nombre": "Subgerente de servicio técnico"
+        },
+        {
+          "codigo": "4012",
+          "nombre": "Supervisor de Servicio al Cliente"
+        },
+        {
+          "codigo": "3522",
+          "nombre": "Especialista Soporte Técnico"
+        },
+        {
+          "codigo": "3520",
+          "nombre": "Especialista de servicio al cliente"
+        },
+        {
+          "codigo": "3516",
+          "nombre": "Coordinador de Servicio al Cliente"
+        },
+        {
+          "codigo": "2016",
+          "nombre": "Analista de servicio técnico"
+        },
+        {
+          "codigo": "2014",
+          "nombre": "Analista de Servicio al Cliente"
+        },
+        {
+          "codigo": "1015",
+          "nombre": "Asistente de Servicio al Cliente"
+        }
+      ]
+    },
+    {
+      "id": "CMP",
+      "nombre": "Compras y Abastecimiento",
+      "unidad": "Dirección de Compras",
+      "cargos": [
+        {
+          "codigo": "3527",
+          "nombre": "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento"
+        },
+        {
+          "codigo": "3526",
+          "nombre": "Coordinador(a) de Compras"
+        }
+      ]
+    },
+    {
+      "id": "LOG",
+      "nombre": "Logística, Bodega y Abastecimiento",
+      "unidad": "Cadena de Suministro y Compras",
+      "cargos": [
+        {
+          "codigo": "5018",
+          "nombre": "Gerente Corporativo(a) de Inventario"
+        },
+        {
+          "codigo": "5017",
+          "nombre": "Gerente Corporativo(a) de Operaciones y Logística"
+        },
+        {
+          "codigo": "4513",
+          "nombre": "Gerente de Operaciones y Logística"
+        },
+        {
+          "codigo": "4014",
+          "nombre": "Jefe de bodega"
+        },
+        {
+          "codigo": "4011",
+          "nombre": "Supervisor de Operaciones"
+        },
+        {
+          "codigo": "3529",
+          "nombre": "Coordinador(a) País de Servicios Generales"
+        },
+        {
+          "codigo": "3528",
+          "nombre": "Coordinador(a) Corporativo(a) de Despacho"
+        },
+        {
+          "codigo": "3514",
+          "nombre": "Coordinador de Operaciones"
+        },
+        {
+          "codigo": "2017",
+          "nombre": "Analista de Tráfico y Despacho"
+        },
+        {
+          "codigo": "2012",
+          "nombre": "Analista de logística"
+        },
+        {
+          "codigo": "1019",
+          "nombre": "Operario de montacarga"
+        },
+        {
+          "codigo": "1018",
+          "nombre": "Chofer"
+        },
+        {
+          "codigo": "1016",
+          "nombre": "Ayudante de Almacén"
+        }
+      ]
+    },
+    {
+      "id": "FIN",
+      "nombre": "Administración y Finanzas",
+      "unidad": "Dirección de Finanzas",
+      "cargos": [
+        {
+          "codigo": "6011",
+          "nombre": "Director de Administración y Finanzas"
+        },
+        {
+          "codigo": "4519",
+          "nombre": "Gerente de tesorería"
+        },
+        {
+          "codigo": "4511",
+          "nombre": "Gerente de Administración y Finanzas"
+        },
+        {
+          "codigo": "3530",
+          "nombre": "Coordinador(a) Corporativo(a) de Planificación y Control Financiero"
+        },
+        {
+          "codigo": "3512",
+          "nombre": "Coordinador de Importaciones"
+        },
+        {
+          "codigo": "3511",
+          "nombre": "Coordinador de Administración y Finanzas"
+        },
+        {
+          "codigo": "2510",
+          "nombre": "Analista de Administración y Finanzas II"
+        },
+        {
+          "codigo": "2010",
+          "nombre": "Analista de Administración y Finanzas"
+        },
+        {
+          "codigo": "1012",
+          "nombre": "Asistente de Administración y finanzas"
+        }
+      ]
+    },
+    {
+      "id": "TTH",
+      "nombre": "Talento Humano",
+      "unidad": "Dirección de Desarrollo Corporativo",
+      "cargos": [
+        {
+          "codigo": "6010",
+          "nombre": "Director de Desarrollo Corporativo"
+        },
+        {
+          "codigo": "4515",
+          "nombre": "Gerente de recursos humanos"
+        },
+        {
+          "codigo": "3531",
+          "nombre": "Coordinador(a) Corporativo(a) de Formación"
+        },
+        {
+          "codigo": "3515",
+          "nombre": "Coordinador de Recursos Humanos"
+        },
+        {
+          "codigo": "2013",
+          "nombre": "Analista de Recursos Humanos"
+        },
+        {
+          "codigo": "1014",
+          "nombre": "Asistente de Recursos Humanos"
+        }
+      ]
+    },
+    {
+      "id": "TEC",
+      "nombre": "Sistemas, Tecnología y Datos",
+      "unidad": "Tecnología, Gobernanza del Dato y Cumplimiento",
+      "cargos": [
+        {
+          "codigo": "5012",
+          "nombre": "Gerente Corporativo(a) de Gobierno de IA"
+        },
+        {
+          "codigo": "4518",
+          "nombre": "Gerente de tecnología y sistemas"
+        },
+        {
+          "codigo": "3521",
+          "nombre": "Especialista de tecnología"
+        },
+        {
+          "codigo": "3517",
+          "nombre": "Coordinador de Soporte Técnico"
+        },
+        {
+          "codigo": "3516",
+          "nombre": "Coordinador de sistemas"
+        },
+        {
+          "codigo": "2015",
+          "nombre": "Analista de Tecnología y Sistemas"
+        }
+      ]
+    },
+    {
+      "id": "PMO",
+      "nombre": "Proyectos y PMO",
+      "unidad": "PMO",
+      "cargos": [
+        {
+          "codigo": "4514",
+          "nombre": "Gerente de Proyectos"
+        },
+        {
+          "codigo": "3519",
+          "nombre": "Especialista de producto y proyectos"
+        }
+      ]
+    },
+    {
+      "id": "SFR",
+      "nombre": "Sin familia registrada",
+      "unidad": "Compras y Cadena de Suministro · pendiente de asignar familia",
+      "sin_familia": true,
+      "cargos": [
+        {
+          "codigo": "6015",
+          "nombre": "Director de Cadena de Suministros"
+        },
+        {
+          "codigo": "6014",
+          "nombre": "Director de Compras"
+        }
+      ]
+    }
   ],
-
-  descripciones: {
+  "descripciones": {
     "ceo": {
       "denominacion": "Presidente(a) · CEO",
       "nombre_v6": "CEO",
@@ -209,7 +745,10 @@ window.DESCRIPCIONES_CARGO = {
         "Director(a) Corporativo(a) de Administración y Finanzas",
         "Director(a) Corporativo(a) de Desarrollo Corporativo",
         "Gerente de Tecnología y Sistemas",
-        "Gerente de Proyectos"
+        "Gerente de Proyectos",
+        "Consultor(a) Jurídico(a)",
+        "Coordinador(a) de Relaciones Corporativas",
+        "Gerente Corporativo(a) de Gobierno de IA"
       ],
       "objetivo": "Dirigir la estrategia integral, el gobierno ejecutivo y el desempeño sostenible de Grupo Kenex en todos los países, marcas y canales donde opera, alineando las direcciones de negocio y áreas corporativas con el plan estratégico aprobado por la Junta Directiva para asegurar el crecimiento rentable, la disciplina organizativa y la continuidad del grupo.",
       "responsabilidades": [
@@ -351,9 +890,10 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Con ocupantes",
       "reporta_a": "Presidente(a) · CEO",
       "supervisa_a": [
+        "Gerente Corporativo(a) de Planificación de la Demanda y Nuevos Mercados",
         "Gerente Corporativo(a) Comercial",
-        "Gerente de Ventas",
-        "Gerente de E-Commerce"
+        "Gerente Corporativo(a) de Marca Casio",
+        "Gerente País"
       ],
       "objetivo": "Dirigir la estrategia comercial multicanal de Grupo Kenex para sus marcas propias y representadas en todos los países donde opera, asegurando el cumplimiento de metas de ventas, la rentabilidad por canal, el gobierno de precios y márgenes, la asignación equitativa de inventario y la expansión comercial sostenible ante la Presidencia y la Junta Directiva.",
       "responsabilidades": [
@@ -609,7 +1149,10 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Con ocupantes",
       "reporta_a": "Director(a) Corporativo(a) Comercial",
       "supervisa_a": [
-        "Gerente Comercial"
+        "Gerente de Unidad de Negocio de Ventas al Mayor",
+        "Gerente de Unidad de Negocio de Retail",
+        "Gerente de Unidad de Negocio de E-commerce y Growth",
+        "Gerente de Unidad de Negocio de Postventa"
       ],
       "objetivo": "Dirigir la estrategia regional de ventas al mayor y el gobierno de la política comercial del canal en todos los países y mercados de exportación de Grupo Kenex, asegurando el cumplimiento del forecast consolidado, la rentabilidad de precios y comisiones, la expansión de cuentas regionales y el desempeño sostenido de las gerencias comerciales país.",
       "responsabilidades": [
@@ -741,7 +1284,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Ventas al Mayor · gerencia país dentro de Ventas",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "reporta_a": "Gerente de Unidad de Negocio de Ventas al Mayor",
       "supervisa_a": [
         "Supervisor(a) Comercial",
         "Coordinador(a) Comercial"
@@ -1652,7 +2195,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Retail · tiendas · gerencia país dentro de Ventas",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "reporta_a": "Gerente de Unidad de Negocio de Retail",
       "supervisa_a": [
         "Gerente de Tienda"
       ],
@@ -2303,7 +2846,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "E-commerce · gerencia país dentro de Ventas",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "reporta_a": "Gerente de Unidad de Negocio de E-commerce y Growth",
       "supervisa_a": [
         "Supervisor(a) de Operaciones",
         "Coordinador(a) Comercial"
@@ -2629,8 +3172,10 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Sin ocupantes hoy",
       "reporta_a": "Presidente(a) · CEO",
       "supervisa_a": [
-        "Gerente de Mercadeo",
-        "Gerente de Visual Merchandising"
+        "Gerente Corporativo(a) de Visual Merchandising",
+        "Gerente de Unidad de Negocio de Activación y Contenido",
+        "Gerente de Unidad de Negocio de Insights y ROI",
+        "Gerente de Mercadeo"
       ],
       "objetivo": "Dirigir la estrategia corporativa de mercadeo, conocimiento del consumidor, inversión publicitaria y posicionamiento comercial de las marcas de Grupo Kenex en todos los países donde opera, asegurando la coherencia del calendario anual de campañas y lanzamientos, la disciplina presupuestaria y la maximización del retorno incremental y la salud de marca para respaldar el crecimiento sostenible del negocio.",
       "responsabilidades": [
@@ -2733,7 +3278,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-diseno-y-estrategia-de-marca": {
-      "denominacion": "Director(a) de Diseño y Estrategia de Marca",
+      "denominacion": "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
       "nombre_v6": "Director de Diseño y Estrategia de Marca",
       "codigo": "6013",
       "escalon": "Director(a)",
@@ -2746,7 +3291,7 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Sin ocupantes hoy",
       "reporta_a": "Presidente(a) · CEO",
       "supervisa_a": [
-        "Gerente de Visual Merchandising"
+        "Gerente Corporativo(a) de Diseño y Creatividad"
       ],
       "objetivo": "Dirigir la estrategia creativa, la identidad visual y el sistema de marca de Grupo Kenex en todos los canales físicos, digitales y presenciales, custodiando la calidad estética, el manual de marca y el modelo de producción creativa interna y externa para asegurar una expresión coherente, distintiva y consistente de cada marca en todos los mercados.",
       "responsabilidades": [
@@ -4782,11 +5327,12 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Operaciones y Logística · gerencia país dentro de la Dirección de Cadena de Suministro",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Cadena de Suministro",
+      "reporta_a": "Gerente Corporativo(a) de Operaciones y Logística",
       "supervisa_a": [
         "Supervisor(a) de Bodega",
         "Supervisor(a) de Operaciones",
-        "Coordinador(a) de Operaciones"
+        "Coordinador(a) de Operaciones",
+        "Coordinador(a) País de Servicios Generales"
       ],
       "objetivo": "Dirigir la operación integral de bodega, recepción de importaciones, control físico de inventarios, preparación, despacho y logística inversa en su país o hub, asegurando el cumplimiento de la promesa de entrega, la exactitud del inventario, el costeo oportuno en destino y la eficiencia operativa conforme a las normas de Cadena de Suministro de Grupo Kenex.",
       "responsabilidades": [
@@ -8113,7 +8659,8 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Sin ocupantes hoy",
       "reporta_a": "Presidente(a) · CEO",
       "supervisa_a": [
-        "Gerente de Operaciones y Logística"
+        "Gerente Corporativo(a) de Operaciones y Logística",
+        "Gerente Corporativo(a) de Inventario"
       ],
       "objetivo": "Dirigir la estrategia corporativa de logística internacional, operaciones de almacén, distribución regional y control de inventarios de Grupo Kenex desde el embarque en origen hasta la entrega a países, tiendas y clientes, asegurando la exactitud del inventario, el cumplimiento de la promesa de entrega y la eficiencia del costo logístico.",
       "responsabilidades": [
@@ -8248,10 +8795,8 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Sin ocupantes hoy",
       "reporta_a": "Presidente(a) · CEO",
       "supervisa_a": [
-        "Coordinador(a) Corporativo(a) de Compras Casio",
-        "Coordinador(a) Corporativo(a) de Compras Cubitt",
-        "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento",
-        "Coordinador(a) de Compras Internas y Procura"
+        "Coordinador(a) de Compras",
+        "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento"
       ],
       "objetivo": "Dirigir la estrategia corporativa de compras internacionales, abastecimiento de marcas propias y representadas, planificación de reabastecimiento país-hub y procura interna de Grupo Kenex en todos los países, asegurando la disponibilidad oportuna de producto, condiciones comerciales competitivas y el cumplimiento de una política única de compras en toda la región.",
       "responsabilidades": [
@@ -8377,6 +8922,3170 @@ window.DESCRIPCIONES_CARGO = {
         "Sin familia registrada en V6: figura bajo «Sin familia registrada» y con 0 ocupantes hoy («Sin ocupantes hoy») en reclasificacion-datos.js; validar su asignación definitiva a la familia «Dirección Corporativa» o a una familia de Compras y Abastecimiento.",
         "En estructura-tobe-datos.js esta dirección supervisa las coordinaciones de Compras Casio, Compras Cubitt, Planificación de Compras y Reabastecimiento y Compras Internas · Procura, ninguna de las cuales cuenta aún con código individual en el catálogo V6; validar su creación o mapeo.",
         "En el manual de procesos To-Be (Macro 6), varias responsabilidades figuran asignadas al Comité Comercial o a la Dirección Comercial como situación transitoria; esta ficha consolida el rol de autoridad de compras bajo la Dirección Corporativa de Compras conforme a estructura-tobe-datos.js."
+      ]
+    },
+    "consultor-juridico": {
+      "denominacion": "Consultor(a) Jurídico(a)",
+      "nombre_v6": "Consultor(a) Jurídico(a)",
+      "codigo": "5010",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Dirección Corporativa"
+      ],
+      "unidad": "Presidencia · Consultoría Jurídica",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Presidente(a) · CEO",
+      "supervisa_a": [],
+      "objetivo": "Dirigir la asesoría jurídica corporativa, el marco contractual, la estructura societaria, la protección de propiedad intelectual y el cumplimiento regulatorio de Grupo Kenex en todos los países donde opera, asegurando la prevención de riesgos legales, la coherencia normativa entre sociedades y la defensa efectiva de los intereses patrimoniales y reputacionales del grupo ante la Presidencia y la Junta Directiva.",
+      "responsabilidades": [
+        {
+          "proceso": "Gobierno de la política jurídica del grupo",
+          "items": [
+            "Definir y mantener vigente la política jurídica corporativa, incluyendo los criterios de contratación con terceros, los modelos de acuerdos de confidencialidad y los umbrales de delegación de firma en todas las sociedades del grupo.",
+            "Coordinar la red de bufetes locales y asesores laborales, mercantiles y tributarios de cada país para garantizar criterios jurídicos homogéneos y respuestas oportunas a las direcciones corporativas y gerencias país."
+          ]
+        },
+        {
+          "proceso": "Gestión del ciclo de vida contractual",
+          "items": [
+            "Elaborar, revisar y negociar las cláusulas legales de los contratos estratégicos y operativos del grupo con fábricas, casas matrices de marcas representadas, socios, distribuidores, arrendadores, licenciantes y proveedores críticos.",
+            "Validar jurídicamente los instrumentos contractuales antes de su suscripción por los apoderados facultados y asegurar el resguardo centralizado de originales y el control de vencimientos, renovaciones y penalidades."
+          ]
+        },
+        {
+          "proceso": "Gestión de la estructura societaria y de las representaciones legales",
+          "items": [
+            "Supervisar el mantenimiento legal de todas las sociedades operativas, intermediarias e inmobiliarias del grupo en cada jurisdicción, asegurando constituciones, reformas estatutarias, actas y obligaciones societarias anuales al día.",
+            "Gestionar el otorgamiento, actualización y revocatoria de poderes y representaciones legales ante los registros mercantiles correspondientes en coordinación con los bufetes locales."
+          ]
+        },
+        {
+          "proceso": "Protección de la propiedad intelectual y de la marca",
+          "items": [
+            "Dirigir el registro, renovación y defensa de las marcas propias, diseños industriales, nombres comerciales y dominios del grupo en los mercados actuales y de expansión proyectada.",
+            "Revisar las condiciones legales de uso de marca en contratos con franquiciados, socios, distribuidores y licencias de terceros, impulsando acciones legales ante usos indebidos o circulación de producto no autorizado."
+          ]
+        },
+        {
+          "proceso": "Cumplimiento regulatorio y atención de fiscalizaciones",
+          "items": [
+            "Supervisar el inventario corporativo de obligaciones regulatorias no tributarias por país —protección al consumidor, licencias de funcionamiento, permisología de producto y normativa laboral de personal extranjero— verificando su vigencia con las áreas responsables.",
+            "Dirigir la estrategia jurídica y validar las respuestas formales ante requerimientos, inspecciones o fiscalizaciones de entes reguladores hasta el cierre documentado de cada hallazgo."
+          ]
+        },
+        {
+          "proceso": "Gestión de contingencias, litigios y asesoría legal especializada",
+          "items": [
+            "Evaluar tempranamente contingencias legales, reclamos formales y riesgos de exposición, recomendando a la Presidencia y a la Junta Directiva la estrategia de defensa o negociación más conveniente.",
+            "Designar y supervisar a los abogados litigantes o especialistas externos, cuantificando la exposición financiera para reporte a Finanzas y documentando lecciones preventivas al cierre de cada caso."
+          ]
+        },
+        {
+          "proceso": "Gobierno de la relación familia-empresa",
+          "items": [
+            "Revisar jurídicamente las actualizaciones del protocolo familiar, los estatutos societarios y la documentación legal vinculada a las asambleas de accionistas y órganos de gobierno para asegurar su validez y exigibilidad."
+          ]
+        },
+        {
+          "proceso": "Gobierno de socios, distribuidores y operaciones tercerizadas",
+          "items": [
+            "Estructurar y validar los acuerdos societarios, contratos de distribución, franquicias y operaciones tercerizadas bajo marca, velando por la protección del negocio y el cumplimiento de cláusulas de reporte y salida."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Participar como integrante ampliado en el Comité de Finanzas y Riesgos y en el Comité de Gobierno del Dato e IA para aportar criterio legal sobre contratos de alto compromiso, privacidad, protección de datos y uso de inteligencia artificial.",
+            "Administrar el presupuesto anual de asesoría jurídica externa, honorarios de bufetes, registros de propiedad intelectual y gastos notariales y registrales del grupo."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Derecho (Abogado con habilitación profesional vigente) y posgrado (especialización o maestría) en Derecho Corporativo, Mercantil, Internacional o Propiedad Intelectual.",
+        "experiencia": "De 10 a 15 años en derecho corporativo, contratación internacional, propiedad intelectual y gobierno societario, incluyendo 5 años o más dirigiendo consultorías jurídicas o gerencias legales en grupos empresariales multipaís de retail, distribución o consumo masivo.",
+        "habilidades": [
+          "Derecho societario multipaís, contratación mercantil internacional, franquicias, licencias y distribución",
+          "Propiedad intelectual, registro y defensa de marcas, protección de datos y cumplimiento regulatorio",
+          "Gestión de litigios, resolución alternativa de conflictos y coordinación de bufetes externos internacionales",
+          "Redacción jurídica de alta precisión, negociación contractual compleja y análisis de riesgos legales",
+          "Excel y Lark (gestión documental y control de vencimientos contractuales): intermedio",
+          "Odoo (ERP): básico (consulta)",
+          "Herramientas de IA aplicadas a revisión documental, síntesis normativa y control de contratos: intermedio",
+          "Inglés: avanzado (redacción y negociación de contratos internacionales con fábricas, casas matrices y licenciantes)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Simple (equipos asignados al cargo o de apoyo)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Presidencia y Junta Directiva",
+          "Comité de Finanzas y Riesgos y Comité de Gobierno del Dato e IA (formato ampliado)",
+          "Direcciones Corporativas (Comercial, Compras, Cadena de Suministro, Innovación y Desarrollo de Productos, Diseño y Estrategia de Marca, Finanzas y Desarrollo Corporativo)",
+          "Gerencias Corporativas de Staff (Tecnología, Gobernanza del Dato y Cumplimiento, Gobierno de IA y PMO) y Coordinación de Relaciones Corporativas",
+          "Gerencias País de Administración y Finanzas y de Recursos Humanos"
+        ],
+        "externas": [
+          "Bufetes jurídicos externos y asesores laborales, tributarios y registrales en cada país de operación",
+          "Registros mercantiles, notarías, oficinas de propiedad intelectual y entes reguladores o fiscalizadores",
+          "Representantes legales de casas matrices de marcas representadas, licenciantes, fábricas, socios, franquiciados y arrendadores"
+        ]
+      },
+      "marco_normativo": [
+        "Legislación mercantil, societaria, civil, laboral, aduanera, de protección al consumidor y de protección de datos vigente en cada país donde opera Grupo Kenex",
+        "Convenios y normativa nacional e internacional de propiedad intelectual, marcas, derechos de autor y comercio exterior",
+        "Estatutos societarios, protocolo familiar, política jurídica corporativa y matriz de delegación de firmas de Grupo Kenex"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta responsabilidad por la exposición legal, patrimonial y reputacional del grupo, manejo de contingencias y fiscalizaciones con plazos perentorios, confidencialidad estricta y coordinación simultánea en varias jurisdicciones.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, lectura intensiva de documentación extensa y uso continuo de pantalla."
+      },
+      "notas": [
+        "Cargo incorporado desde la Estructura Organizativa To-Be (unidad de staff sobre la línea de la Presidencia, sin réplica por país) con código nuevo 5010 en serie de gerencias corporativas.",
+        "En el manual de procesos To-Be (Macro 18) consolida las responsabilidades asignadas a la asesoría jurídica corporativa y la articulación de bufetes externos locales; el trabajo especializado por país se contrata externamente.",
+        "No registra reportes directos en la estructura To-Be actual («Personas: Ninguna»); en caso de formalizarse una posición interna de asistencia jurídica o abogado de apoyo a tiempo parcial en nómina, actualizar «supervisa_a» y el factor «Personas»."
+      ]
+    },
+    "coordinador-relaciones-corporativas": {
+      "denominacion": "Coordinador(a) de Relaciones Corporativas",
+      "nombre_v6": "Coordinador(a) de Relaciones Corporativas",
+      "codigo": "3524",
+      "escalon": "Coordinador(a) I",
+      "apellido": "Corporativo",
+      "familias": [
+        "Dirección Corporativa"
+      ],
+      "unidad": "Presidencia · Coordinación de Relaciones Corporativas",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Presidente(a) · CEO",
+      "supervisa_a": [],
+      "objetivo": "Coordinar la agenda y el despacho ejecutivo de la Presidencia, el registro y seguimiento de los acuerdos de los órganos de gobierno, la comunicación institucional interna y externa con una sola voz y las relaciones públicas y gremiales de Grupo Kenex, asegurando alineación ejecutiva, trazabilidad de decisiones y coherencia reputacional en todos los países.",
+      "responsabilidades": [
+        {
+          "proceso": "Preparación y conducción de las sesiones de los órganos de gobierno",
+          "items": [
+            "Coordinar el calendario anual, las convocatorias y la logística en las distintas zonas horarias para las sesiones de la Junta Directiva, el Comité Directivo y los órganos de gobierno que convoque la Presidencia.",
+            "Integrar la agenda priorizada en formato ejecutivo con los insumos de las direcciones corporativas, circular oportunamente los soportes previos y levantar la minuta formal de cada sesión."
+          ]
+        },
+        {
+          "proceso": "Registro, seguimiento y cierre de los acuerdos de gobierno",
+          "items": [
+            "Documentar en el registro oficial todas las decisiones adoptadas en sesiones de gobierno o fuera de sesión, precisando responsable, plazo, entregable esperado y nivel de urgencia.",
+            "Comunicar las conclusiones a los responsables, realizar seguimiento periódico de cumplimiento con las direcciones y la PMO, y reportar a la Presidencia los acuerdos cerrados o que requieran reescalamiento."
+          ]
+        },
+        {
+          "proceso": "Gobierno de la relación familia-empresa",
+          "items": [
+            "Coordinar la convocatoria, preparación documental y registro de actas de las sesiones del Consejo de Familia y de la asamblea anual de accionistas bajo los lineamientos de la Presidencia y del protocolo familiar.",
+            "Custodiar de forma confidencial las versiones vigentes de la documentación de gobierno corporativo y familiar en los repositorios oficiales autorizados."
+          ]
+        },
+        {
+          "proceso": "Comunicación institucional interna y gestión de la cultura",
+          "items": [
+            "Actuar como canal único de comunicación institucional del grupo, recibiendo los requerimientos de las direcciones sobre hitos, proyectos, talento o cambios organizativos para redactar y emitir mensajes con una sola voz.",
+            "Coordinar la difusión homogénea de comunicados corporativos en todos los países, apoyar la organización del encuentro anual con el personal y visitas institucionales, y gestionar los canales internos oficiales del grupo."
+          ]
+        },
+        {
+          "proceso": "Gestión de la identidad y del sistema de marca",
+          "items": [
+            "Velar por que todos los comunicados institucionales, presentaciones corporativas y piezas de relaciones públicas de Grupo Kenex respeten la identidad corporativa y el manual de marca vigente, distinguiendo la comunicación del grupo de la comunicación comercial de sus marcas."
+          ]
+        },
+        {
+          "proceso": "Gestión de solicitudes y tráfico creativo",
+          "items": [
+            "Canalizar mediante el formulario único las solicitudes de diseño gráfico o audiovisual para comunicaciones institucionales ante Diseño y Estrategia de Marca, verificando contenido, tono corporativo y fechas de publicación antes de su difusión."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Coordinar la agenda ejecutiva, la correspondencia de alto nivel y el despacho diario de la Presidencia, filtrando prioridades y asegurando respuesta oportuna a direcciones y actores externos.",
+            "Gestionar las relaciones públicas corporativas y atender los vínculos institucionales del grupo con cámaras empresariales, gremios y organizaciones aliadas bajo la supervisión de la Presidencia.",
+            "Integrar el Comité de Cultura Organizacional en su formato principal junto con Desarrollo Corporativo, Formación y Diseño y Estrategia de Marca."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Comunicación Social, Relaciones Públicas, Administración de Empresas, Relaciones Internacionales o carrera afín.",
+        "experiencia": "De 5 a 7 años en comunicación corporativa, relaciones públicas, secretaría ejecutiva de juntas directivas o coordinación de despacho presidencial en empresas medianas o grupos multipaís.",
+        "habilidades": [
+          "Redacción ejecutiva e institucional, elaboración de actas de gobierno y vocería escrita corporativa",
+          "Gestión de relaciones públicas, protocolo empresarial y vinculación con cámaras y gremios",
+          "Planificación de agenda ejecutiva multipaís, gestión de comunicaciones internas y seguimiento de acuerdos",
+          "Lark (documentos, calendarios, seguimiento de acuerdos y canales internos) y Excel: intermedio",
+          "Herramientas de presentación ejecutiva y gestión de piezas comunicacionales: intermedio",
+          "Herramientas de IA aplicadas a redacción institucional, síntesis de minutas y planificación editorial: intermedio",
+          "Inglés: intermedio-avanzado (coordinación y comunicaciones con actores internacionales)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Ninguna",
+        "Equipos": "Simple (equipos asignados al cargo o de apoyo)",
+        "Gestión de procesos": "De supervisión y coordinación",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Presidencia, Junta Directiva y Consejo de Familia",
+          "Comité Directivo y Comité de Cultura Organizacional",
+          "Direcciones Corporativas y Gerencias Corporativas de Staff (PMO, Tecnología y Gobierno de IA)",
+          "Consultoría Jurídica y Dirección de Diseño y Estrategia de Marca (piezas institucionales)",
+          "Equipos de Recursos Humanos y Mercadeo en todos los países (despliegue interno)"
+        ],
+        "externas": [
+          "Cámaras empresariales, asociaciones gremiales y grupos empresariales",
+          "Medios de comunicación institucionales, agencias de relaciones públicas y organizadores de eventos corporativos",
+          "Despachos ejecutivos de casas matrices, socios estratégicos y entidades institucionales"
+        ]
+      },
+      "marco_normativo": [
+        "Estatutos societarios, protocolo familiar y lineamientos de gobierno corporativo de Grupo Kenex",
+        "Políticas internas de comunicación institucional, manejo de crisis reputacional, confidencialidad y resguardo documental",
+        "Manual de identidad corporativa y lineamientos de uso de marca de Grupo Kenex"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel; desplazamientos ocasionales a eventos o sedes institucionales.",
+        "Psicosociales": "Alta exigencia de confidencialidad, manejo simultáneo de prioridades ejecutivas de la Presidencia, coordinación en múltiples husos horarios y plazos ajustados para comunicaciones o sesiones de gobierno.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso intensivo de teclado y pantalla y fatiga visual."
+      },
+      "notas": [
+        "Cargo incorporado desde la Estructura Organizativa To-Be (unidad sobre la línea de la Presidencia, al costado opuesto de Consultoría Jurídica) con código nuevo 3524 en escalón Coordinador(a) I corporativo.",
+        "Evoluciona el rol previo de asistencia ejecutiva a la Presidencia sumando formalmente la comunicación institucional interna y externa, las relaciones públicas y los vínculos con grupos empresariales; la comunicación comercial de marcas permanece en Mercadeo y en Diseño y Estrategia de Marca.",
+        "No supervisa posiciones en línea directa («Personas: Ninguna»); ejerce coordinación transversal con las direcciones para el seguimiento de acuerdos y la emisión unificada de mensajes corporativos."
+      ]
+    },
+    "gerente-gobierno-ia": {
+      "denominacion": "Gerente Corporativo(a) de Gobierno de IA",
+      "nombre_v6": "Gerente Corporativo(a) de Gobierno de IA",
+      "codigo": "5012",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Sistemas, Tecnología y Datos"
+      ],
+      "unidad": "Presidencia · Gobierno de IA",
+      "estado": "borrador",
+      "situacion": "Sin ocupantes hoy",
+      "reporta_a": "Presidente(a) · CEO",
+      "supervisa_a": [],
+      "objetivo": "Dirigir el gobierno de la inteligencia artificial y la inteligencia de negocio (BI) de Grupo Kenex en todos los países, fijando la política y los estándares éticos y de calidad del dato, liderando el Comité de Gobierno del Dato e IA y convirtiendo los datos certificados en tableros, modelos analíticos y soluciones de automatización que generen valor medible sin comprometer la seguridad ni la integridad de la información.",
+      "responsabilidades": [
+        {
+          "proceso": "Gobierno de la adopción de inteligencia artificial y de la información del grupo",
+          "items": [
+            "Definir y mantener vigente la política corporativa de adopción de inteligencia artificial, criterios éticos, niveles de autonomía permitidos y lineamientos de uso responsable de datos en todas las unidades y países.",
+            "Velar por el principio de certificar el dato antes de habilitar cualquier agente o automatización, auditando el cumplimiento de la política y nivelando las expectativas ejecutivas sobre el alcance y retorno de la IA."
+          ]
+        },
+        {
+          "proceso": "Identificación, priorización y aprobación de casos de uso de IA y automatización",
+          "items": [
+            "Mantener el inventario único de casos de uso de IA y automatización propuestos y activos en el grupo, evaluando su valor de negocio, viabilidad, calidad de datos requeridos y perfil de riesgo.",
+            "Someter al Comité de Gobierno del Dato e IA la priorización, aprobación y definición del nivel de autonomía de cada caso de uso, determinando su vía de construcción y remitiendo los aprobados a Tecnología para revisión técnica e implantación."
+          ]
+        },
+        {
+          "proceso": "Formación y certificación en competencias digitales y de inteligencia artificial",
+          "items": [
+            "Definir junto con Desarrollo Corporativo y Formación los contenidos técnicos, niveles de habilitación y criterios de certificación en inteligencia artificial y analítica para los distintos escalones del grupo.",
+            "Acompañar la adopción real de las herramientas autorizadas, midiendo el uso efectivo frente a la formación impartida y promoviendo buenas prácticas a través de la red corporativa de constructores."
+          ]
+        },
+        {
+          "proceso": "Captación y normalización de datos de origen",
+          "items": [
+            "Establecer los estándares de normalización, homologación de nomenclaturas de producto y reglas de integración que deben cumplir las fuentes internas y de terceros para alimentar la fuente única de la verdad.",
+            "Articular con Tecnología, Gobernanza del Dato y Cumplimiento la disponibilidad controlada, oportuna y segura de las extracciones de datos desde el ERP, puntos de venta y plataformas digitales."
+          ]
+        },
+        {
+          "proceso": "Control de calidad y gobierno de la fuente de la verdad",
+          "items": [
+            "Definir las reglas de calidad, validación de integridad y diccionario oficial de medidas e indicadores del repositorio corporativo, asegurando que exista una sola cifra oficial por dominio de negocio.",
+            "Someter a decisión del Comité de Gobierno del Dato e IA la resolución de discrepancias sobre definiciones oficiales y dueños de dato, monitoreando la corrección de defectos en el origen."
+          ]
+        },
+        {
+          "proceso": "Gestión del calendario de entrega de datos con las fuentes",
+          "items": [
+            "Gobernar el calendario corporativo de entrega de información y las plantillas mínimas exigidas a cuentas de terceros y áreas internas, escalando ante las gerencias comerciales o funcionales los incumplimientos recurrentes que afecten la visibilidad del negocio."
+          ]
+        },
+        {
+          "proceso": "Desarrollo de modelos analíticos y reglas de negocio",
+          "items": [
+            "Dirigir el diseño, validación estadística y calibración periódica de los modelos analíticos de proyección de demanda, salud de inventario y desempeño comercial junto con las áreas usuarias.",
+            "Asegurar la documentación rigurosa de heurísticas, supuestos y límites de cada modelo antes de su pase a producción y uso en decisiones ejecutivas."
+          ]
+        },
+        {
+          "proceso": "Construcción, publicación y mantenimiento de tableros",
+          "items": [
+            "Priorizar y gobernar la cartera única de productos analíticos y tableros corporativos por área y país, definiendo frecuencias de actualización, arquitectura visual y criterios de acceso por rol.",
+            "Coordinar con Tecnología la administración de la capacidad de cómputo, las licencias analíticas y el desempeño sostenido del entorno de inteligencia de negocio."
+          ]
+        },
+        {
+          "proceso": "Documentación, habilitación y medición del uso de los productos analíticos",
+          "items": [
+            "Asegurar que cada tablero o modelo liberado cuente con manual de usuario, diccionario de medidas y habilitación a usuarios clave en los países.",
+            "Medir periódicamente la adopción real de los productos analíticos en la plataforma para impulsar acciones de refuerzo o retirar reportes en desuso."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Liderar y convocar el Comité de Gobierno del Dato e IA, asegurando la separación de funciones entre la aprobación de usos de IA (Gobierno de IA) y su implantación y operación técnica (Tecnología, Gobernanza del Dato y Cumplimiento).",
+            "Dirigir por misiones el trabajo de la red corporativa de constructores de IA con base en las prioridades del Comité, emitiendo retroalimentación escrita sobre su desempeño al jefe funcional de cada participante sin duplicar líneas de mando.",
+            "Administrar el presupuesto de herramientas analíticas, consultorías especializadas en datos e IA y pilotos aprobados por el Comité y la Presidencia."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Ingeniería de Sistemas, Ciencias de la Computación, Ciencia de Datos, Estadística, Ingeniería Industrial o carrera afín, y posgrado (especialización o maestría) en Inteligencia Artificial, Analítica de Datos, Gobierno de Datos o Transformación Digital.",
+        "experiencia": "De 10 a 15 años en inteligencia de negocio, gobierno de datos, analítica avanzada o adopción empresarial de inteligencia artificial, incluyendo 5 años o más dirigiendo áreas de datos, analítica o transformación digital en empresas comerciales, de retail o grupos multipaís.",
+        "habilidades": [
+          "Gobierno de inteligencia artificial (marcos éticos, gestión de riesgos, niveles de autonomía y evaluación de retorno)",
+          "Gobierno del dato, calidad de información, diccionarios de indicadores y arquitectura de inteligencia de negocio (BI)",
+          "Modelado analítico, estadística aplicada, procesos ETL y diseño de soluciones de automatización y agentes de IA",
+          "Power BI (o plataforma BI equivalente), SQL y modelado de datos: avanzado",
+          "Excel avanzado, Lark: intermedio y Odoo (ERP): básico (entendimiento de estructura de datos)",
+          "Herramientas y ecosistemas de IA generativa y agentes empresariales: avanzado",
+          "Inglés: avanzado (lectura técnica, evaluación de plataformas y relación con partners internacionales)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Presidencia y Junta Directiva",
+          "Comité de Gobierno del Dato e IA (que lidera y convoca) y Comité Directivo",
+          "Gerencia Corporativa de Tecnología, Gobernanza del Dato y Cumplimiento (par operativo e implantador)",
+          "Direcciones Corporativas (Comercial, Finanzas, Compras, Cadena de Suministro, Innovación y Desarrollo de Productos, Diseño y Estrategia de Marca y Desarrollo Corporativo) y PMO",
+          "Consultoría Jurídica (privacidad y cumplimiento) y red corporativa de constructores de IA en todos los países"
+        ],
+        "externas": [
+          "Proveedores y partners de plataformas de inteligencia de negocio, analítica avanzada e inteligencia artificial",
+          "Consultores especializados en gobierno del dato, ética de IA y arquitectura analítica",
+          "Comunidades técnicas y referentes de mejores prácticas en adopción responsable de IA"
+        ]
+      },
+      "marco_normativo": [
+        "Política corporativa de gobierno de inteligencia artificial, gobierno del dato y uso responsable de herramientas digitales de Grupo Kenex",
+        "Leyes de protección de datos personales, privacidad, propiedad intelectual y seguridad de la información vigentes en los países de operación",
+        "Marcos internacionales de referencia en gestión de riesgos de IA y gobierno de datos, y políticas internas de seguridad tecnológica y matriz de aprobación"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta exigencia analítica y estratégica, presión por confiabilidad de cifras ejecutivas y decisiones de adopción tecnológica transversal, coordinación simultánea con múltiples áreas y países.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso continuo de múltiples pantallas y fatiga visual."
+      },
+      "notas": [
+        "Cargo incorporado desde la Estructura Organizativa To-Be (gerencia corporativa de staff que reporta directamente a la Presidencia, al lado de Tecnología, Gobernanza del Dato y Cumplimiento) con código nuevo 5012.",
+        "Posición sin ocupante actual («Sin ocupantes hoy»); concentra tanto el gobierno de IA (Macro 5) como la inteligencia de negocio corporativa (Macro 15) bajo el principio de separación de funciones: aprueba los usos de IA junto con el Comité, mientras Tecnología los implanta y opera.",
+        "No cuenta con reportes jerárquicos directos iniciales («Personas: Ninguna»); conduce por misiones la red de constructores de IA sin alterar su dependencia orgánica. Validar a futuro la adscripción de analistas de BI."
+      ]
+    },
+    "gerente-desarrollo-calidad-productos": {
+      "denominacion": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+      "nombre_v6": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+      "codigo": "5013",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Innovación y Producto"
+      ],
+      "unidad": "Dirección de Innovación y Desarrollo de Productos · Desarrollo y Calidad de Productos",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) de Innovación y Desarrollo de Productos",
+      "supervisa_a": [
+        "Coordinador(a) Corporativo(a) de Diseño Industrial"
+      ],
+      "objetivo": "Dirigir el desarrollo integral, el diseño físico, digital y de empaque, la validación de muestras, las licencias de marca de terceros y el aseguramiento de calidad en mercado de los productos de marca propia de Grupo Kenex, actuando como dueño único de la especificación para entregar productos listos para compra y lanzamiento que cumplan el sistema de marca, los costos objetivo y los estándares de calidad.",
+      "responsabilidades": [
+        {
+          "proceso": "Generación y evaluación de oportunidades de producto",
+          "items": [
+            "Recibir y analizar el brief de consumidor entregado por Mercadeo junto con oportunidades de fabricantes, evaluando viabilidad de diseño, costos estimados, empaque, licencias y calendario de desarrollo.",
+            "Proponer anualmente el plan de productos nuevos y sus fechas de desarrollo para someter la colección al Comité Comercial y habilitar el calendario de lanzamientos."
+          ]
+        },
+        {
+          "proceso": "Diseño y especificación del producto",
+          "items": [
+            "Dirigir la elaboración de especificaciones completas de producto y colecciones —variantes, materiales, colores, acabados, empaques, manuales y costos objetivo— integrando las especificaciones técnicas de Innovación y Tecnología de Productos y el sistema de marca de Diseño y Estrategia de Marca.",
+            "Firmar y cerrar el paquete definitivo de diseño y especificación que se entrega a fábrica y a Compras Cubitt, asegurando que ningún área modifique especificaciones sin validación formal de la gerencia."
+          ]
+        },
+        {
+          "proceso": "Gestión de muestras y aprobación del producto",
+          "items": [
+            "Gobernar el registro, trazabilidad y evaluación integral de cada muestra física recibida de fábrica contra la lista de verificación de diseño, calidad, empaque y pruebas técnicas.",
+            "Consolidar las iteraciones de mejora con fábrica hasta la aprobación final y congelamiento de especificación para producción, definiendo además la disposición ordenada de las muestras descartadas."
+          ]
+        },
+        {
+          "proceso": "Gestión de licencias de marca de terceros",
+          "items": [
+            "Proponer modelos, colecciones y personajes bajo licencias de propiedad intelectual de terceros con base en el desempeño histórico de ventas y rentabilidad de cada licencia.",
+            "Conducir el proceso de presentación de artes y muestras ante el licenciante hasta obtener su aprobación formal, controlando el cumplimiento de las condiciones de uso durante la producción y la disposición de unidades no aprobadas."
+          ]
+        },
+        {
+          "proceso": "Diseño de producto digital (webs, correos y app)",
+          "items": [
+            "Dirigir el diseño de experiencia e interfaz de usuario (UX/UI) de las aplicaciones móviles, interfaces de relojes, correos transaccionales y sitios web del grupo en coherencia con el manual de marca.",
+            "Aprobar prototipos y pruebas de usabilidad antes de su entrega a Innovación y Tecnología de Productos o a Tecnología para implementación, verificando el resultado final y manteniendo actualizado el sistema de diseño digital."
+          ]
+        },
+        {
+          "proceso": "Gestión de lanzamientos de producto",
+          "items": [
+            "Crear y gobernar los códigos maestros de producto nuevo y conducir el lanzamiento desde el desarrollo hasta la llegada de la mercancía, emitiendo el aviso formal a Comercial y Mercadeo para la apertura de preventa.",
+            "Cerrar cada lanzamiento con una retrospectiva conjunta frente a Comercial y Mercadeo contrastando el costo total de desarrollo contra el desempeño real de ventas."
+          ]
+        },
+        {
+          "proceso": "Gestión de casos técnicos y reporte de calidad con fábrica",
+          "items": [
+            "Analizar los reportes consolidados de fallas recurrentes por producto, serial y lote remitidos por la gerencia corporativa de Postventa para identificar problemas estructurales de fabricación o diseño.",
+            "Gestionar ante las fábricas los reclamos de calidad por lote, las acciones correctivas para próximas producciones y las propuestas de mejora de especificación o descontinuación de referencias ante el Comité Comercial."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Dirigir, desarrollar y evaluar a la Coordinación Corporativa de Diseño Industrial y coordinar el trabajo del personal interno y freelancers de diseño gráfico, empaque y diseño digital asignados a la unidad.",
+            "Participar en el Comité Comercial en formato ampliado y asegurar el relevo oportuno de especificaciones aprobadas hacia Compras Cubitt y de atributos de producto hacia Mercadeo.",
+            "Administrar el presupuesto anual de desarrollo de muestras, diseño externo, empaques, pruebas de calidad y regalías o aprobaciones asociadas a licencias de producto."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Diseño Industrial, Ingeniería Industrial, Ingeniería de Producción, Administración o carrera afín, y posgrado (especialización o maestría) en Gestión de Producto, Calidad, Innovación o Administración de Empresas.",
+        "experiencia": "De 10 a 15 años en desarrollo de productos de consumo, electrónica o accesorios, aseguramiento de calidad con fábricas internacionales y gestión de lanzamientos, incluyendo 5 años o más dirigiendo áreas de desarrollo de producto, diseño o calidad.",
+        "habilidades": [
+          "Gestión integral del ciclo de vida de producto físico y digital (especificaciones, empaque, UX/UI, muestras y lanzamientos)",
+          "Aseguramiento de calidad con fabricantes asiáticos, análisis de fallas por lote y gestión de acciones correctivas",
+          "Administración de licencias de marca de terceros, costos de desarrollo y calendarios de colección",
+          "Excel intermedio-avanzado y Lark (control de muestras, lanzamientos y flujos de aprobación): intermedio",
+          "Odoo (ERP): intermedio (creación y consulta de códigos y maestros de producto)",
+          "Tableros de gestión (Power BI) y herramientas de revisión de diseño (Figma / archivos de especificaciones): intermedio",
+          "Herramientas de IA aplicadas a análisis de calidad, documentación técnica y seguimiento de lanzamientos: intermedio",
+          "Inglés: avanzado (coordinación técnica directa con fábricas en Asia y licenciantes internacionales)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Media (equipos de una unidad o coordinación)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Equipos responsables de un subproceso",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Innovación y Desarrollo de Productos",
+          "Coordinación Corporativa de Diseño Industrial y colaboradores internos o freelancers de diseño gráfico, empaque y UX/UI",
+          "Gerencia Corporativa de Innovación y Tecnología de Productos (especificaciones técnicas y desarrollo de app)",
+          "Dirección de Diseño y Estrategia de Marca (sistema de marca) y Dirección de Compras (Compras Cubitt)",
+          "Gerencias Corporativas de Mercadeo, E-commerce y Growth, Postventa, Tecnología y PMO, y Comité Comercial ampliado"
+        ],
+        "externas": [
+          "Fábricas y proveedores de manufactura y empaque en origen internacional",
+          "Empresas licenciantes de marcas y propiedades intelectuales de terceros",
+          "Diseñadores digitales freelance, laboratorios de ensayo y proveedores de prototipado y certificaciones"
+        ]
+      },
+      "marco_normativo": [
+        "Normas técnicas de calidad, etiquetado, empaque y certificación aplicables a productos electrónicos y accesorios en los mercados de destino",
+        "Contratos de licencias de propiedad intelectual de terceros, acuerdos de confidencialidad y manuales de marca de Grupo Kenex",
+        "Políticas internas de desarrollo de producto, manejo y disposición de muestras, creación de códigos maestros y gestión de lanzamientos"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel; exposición eventual a entornos fabriles durante visitas a plantas en el exterior.",
+        "Psicosociales": "Alta responsabilidad por la calidad y puntualidad de los lanzamientos de marca propia, coordinación simultánea con múltiples áreas y husos horarios de Asia, y presión por resolución de fallas por lote.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, revisión visual detallada de muestras y pantallas, y fatiga asociada a viajes internacionales eventuales."
+      },
+      "notas": [
+        "Cargo incorporado desde la Estructura Organizativa To-Be (gerencia corporativa de la Dirección de Innovación y Desarrollo de Productos) con código nuevo 5013 en la familia «Innovación y Producto».",
+        "Concentra la propiedad única de la especificación del producto —físico, empaque y diseño digital UX/UI (proceso 16.12)— aplicando el sistema de marca que fija Diseño y Estrategia de Marca; la inteligencia de mercado corresponde a Mercadeo y la orden a fábrica a Compras Cubitt.",
+        "Supervisa directamente a la Coordinación Corporativa de Diseño Industrial («Personas: Equipos responsables de un subproceso») y coordina recursos internos de diseño gráfico y freelancers de diseño digital; puede escalar en subunidades por categoría de producto."
+      ]
+    },
+    "gerente-innovacion-tecnologia-productos": {
+      "denominacion": "Gerente Corporativo(a) de Innovación y Tecnología de Productos",
+      "nombre_v6": "Gerente Corporativo(a) de Innovación y Tecnología de Productos",
+      "codigo": "5015",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Innovación y Producto"
+      ],
+      "unidad": "Dirección de Innovación y Desarrollo de Productos · Innovación y Tecnología de Productos",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) de Innovación y Desarrollo de Productos",
+      "supervisa_a": [],
+      "objetivo": "Dirigir la estrategia tecnológica, la arquitectura de hardware, firmware y aplicaciones móviles, y la cartera de innovación de los productos conectados de Grupo Kenex, fijando las especificaciones técnicas de cada desarrollo, homologando capacidades tecnológicas de fabricantes y patrocinando los proyectos de innovación hasta el piloto para asegurar productos confiables, competitivos y escalables.",
+      "responsabilidades": [
+        {
+          "proceso": "Generación y evaluación de oportunidades de producto",
+          "items": [
+            "Investigar tendencias tecnológicas emergentes, sensores, chipsets, plataformas de conectividad y ecosistemas de bienestar para proponer innovaciones de producto alineadas con las tendencias de consumo suministradas por Mercadeo.",
+            "Evaluar la factibilidad técnica, madurez tecnológica, costos de ingeniería y riesgos de desarrollo de las oportunidades propuestas antes de su aprobación en el portafolio de producto."
+          ]
+        },
+        {
+          "proceso": "Sourcing y homologación de fábricas de desarrollo",
+          "items": [
+            "Evaluar técnicamente la capacidad de ingeniería electrónica, desarrollo de firmware, control de calidad de software y laboratorios de prueba de fábricas y socios ODM en origen.",
+            "Emitir el dictamen de homologación tecnológica de nuevos fabricantes y socios de desarrollo, velando por reducir riesgos de dependencia tecnológica y asegurar continuidad de suministro de componentes."
+          ]
+        },
+        {
+          "proceso": "Diseño y especificación del producto",
+          "items": [
+            "Definir y firmar la arquitectura y las especificaciones técnicas de cada producto —electrónica, sensores, autonomía, conectividad, firmware y requisitos de seguridad— entregándolas a Desarrollo y Calidad de Productos para su integración en el paquete de diseño.",
+            "Establecer los protocolos de validación técnica y criterios de aceptación de precisión, desempeño y fiabilidad en condiciones reales de uso antes de aprobar un desarrollo para producción."
+          ]
+        },
+        {
+          "proceso": "Desarrollo y evolución del software y de la aplicación de marca",
+          "items": [
+            "Definir la hoja de ruta tecnológica y priorizar el desarrollo evolutivo de la aplicación móvil de las marcas y del firmware de los dispositivos conectados, integrando el diseño UX/UI provisto por Desarrollo y Calidad de Productos.",
+            "Dirigir las pruebas técnicas previas a cada liberación, la integración con ecosistemas y plataformas deportivas de terceros, y la estrategia de resguardo y progresiva independencia del código fuente frente a proveedores externos."
+          ]
+        },
+        {
+          "proceso": "Planificación, ejecución y cierre de proyectos",
+          "items": [
+            "Actuar como patrocinador técnico de los proyectos de innovación de producto gestionados por la PMO desde la idea hasta el piloto, definiendo alcance, criterios de éxito y aceptación de entregables técnicos sin duplicar la gestión operativa del proyecto.",
+            "Sustentar con resultados de pilotos y validación técnica las decisiones de inversión e incorporación de nuevos productos a la colección ante la Dirección y el Comité Comercial."
+          ]
+        },
+        {
+          "proceso": "Gestión de proveedores y partners tecnológicos",
+          "items": [
+            "Identificar, evaluar y gestionar proveedores especializados de ingeniería electrónica, desarrollo de firmware, software móvil, nube de dispositivos y laboratorios de validación técnica de producto.",
+            "Definir junto con Consultoría Jurídica y Compras los niveles de servicio técnico, acuerdos de confidencialidad, propiedad intelectual del código y planes de salida en contratos con partners tecnológicos de producto."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Coordinar con Tecnología, Gobernanza del Dato y Cumplimiento los controles de ciberseguridad, privacidad y protección de datos cuando un producto o aplicación se conecte con sistemas o datos de clientes del grupo, y con Gobierno de IA cuando incorpore funciones de inteligencia artificial.",
+            "Administrar el presupuesto de investigación tecnológica, prototipado electrónico, desarrollo de software de producto y certificaciones técnicas, rindiendo cuentas a la Dirección de Innovación y Desarrollo de Productos."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Ingeniería Electrónica, Ingeniería en Computación, Ingeniería de Sistemas, Ingeniería Mecatrónica o carrera afín, y posgrado (especialización o maestría) en Gestión de Innovación, Arquitectura de Software, Electrónica de Consumo o Dirección Tecnológica.",
+        "experiencia": "De 10 a 15 años en ingeniería de productos electrónicos de consumo conectados (wearables, IoT, audio), firmware y aplicaciones móviles, incluyendo 5 años o más dirigiendo áreas de tecnología de producto, I+D o equipos de ingeniería del prototipo al mercado.",
+        "habilidades": [
+          "Arquitectura integral de productos conectados (electrónica, sensores biométricos, conectividad BLE/Wi-Fi, firmware y apps iOS/Android)",
+          "Validación técnica, protocolos de prueba de precisión y fiabilidad (estándares IEEE para wearables) y certificaciones internacionales (FCC, CE, RoHS)",
+          "Gestión de partners ODM/OEM de ingeniería en Asia, propiedad intelectual de software y gobierno técnico de pilotos con PMO",
+          "Excel intermedio y Lark (gestión de proyectos y documentación técnica): intermedio",
+          "Herramientas de gestión de ciclo de desarrollo de software (repositorios de código, seguimiento de incidencias y versiones): avanzado",
+          "Herramientas de IA aplicadas a investigación tecnológica, prototipado y análisis de telemetría o desempeño de producto: avanzado",
+          "Inglés: avanzado (interlocución técnica directa con equipos de ingeniería, ODM y laboratorios internacionales)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Media (equipos de una unidad o coordinación)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Innovación y Desarrollo de Productos",
+          "Gerencia Corporativa de Desarrollo y Calidad de Productos (especificaciones técnicas, diseño UX/UI de la app y pruebas de muestras)",
+          "PMO (patrocinio de proyectos de innovación de la idea al piloto)",
+          "Gerencias Corporativas de Tecnología, Gobernanza del Dato y Cumplimiento (privacidad y seguridad) y Gobierno de IA (funciones de IA en producto)",
+          "Gerencias Corporativas de Mercadeo (Insights y ROI), Compras (Compras Cubitt) y Postventa (fallas de firmware y software)"
+        ],
+        "externas": [
+          "Fábricas ODM/OEM y equipos de ingeniería de hardware y firmware en Asia",
+          "Proveedores y desarrolladores externos de aplicaciones móviles, servicios en la nube y plataformas de ecosistemas deportivos",
+          "Laboratorios internacionales de certificación técnica y pruebas de dispositivos electrónicos de consumo"
+        ]
+      },
+      "marco_normativo": [
+        "Estándares técnicos internacionales de dispositivos electrónicos de consumo y wearables (seguridad eléctrica, compatibilidad electromagnética, baterías de litio, radiofrecuencia)",
+        "Normativa de privacidad, protección de datos de usuarios de aplicaciones móviles y requisitos de tiendas digitales (App Store / Google Play)",
+        "Contratos de propiedad intelectual de software y firmware, acuerdos de confidencialidad y políticas corporativas de seguridad tecnológica y gobierno de IA de Grupo Kenex"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina y banco de pruebas; exposición eventual a entornos fabriles y equipos electrónicos en prueba durante visitas técnicas.",
+        "Psicosociales": "Alta responsabilidad técnica por el desempeño y fiabilidad tecnológica de los productos conectados, presión por plazos de pilotos y lanzamientos, coordinación en husos horarios internacionales y viajes periódicos al exterior.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso continuo de pantallas para revisión técnica y código, y fatiga asociada a traslados aéreos prolongados."
+      },
+      "notas": [
+        "Cargo incorporado desde la Estructura Organizativa To-Be (gerencia corporativa de la Dirección de Innovación y Desarrollo de Productos, equivalente al rol de CTO de producto) con código nuevo 5015 en la familia «Innovación y Producto».",
+        "Su ámbito es exclusivamente la tecnología incorporada en los productos y su aplicación móvil, diferenciándose claramente de Tecnología, Gobernanza del Dato y Cumplimiento (sistemas corporativos y TI del grupo) y de la PMO (gestión operativa de proyectos).",
+        "No registra reportes jerárquicos directos iniciales («Personas: Ninguna»); actúa como autoridad técnica y patrocinador de pilotos gestionados con la PMO y coordina equipos de ingeniería de proveedores externos."
+      ]
+    },
+    "coordinador-diseno-industrial": {
+      "denominacion": "Coordinador(a) Corporativo(a) de Diseño Industrial",
+      "nombre_v6": "Coordinador(a) Corporativo(a) de Diseño Industrial",
+      "codigo": "3525",
+      "escalon": "Coordinador(a) I",
+      "apellido": "Corporativo",
+      "familias": [
+        "Innovación y Producto"
+      ],
+      "unidad": "Dirección de Innovación y Desarrollo de Productos · Diseño Industrial",
+      "estado": "borrador",
+      "situacion": "Sin ocupantes hoy",
+      "reporta_a": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+      "supervisa_a": [],
+      "objetivo": "Coordinar y ejecutar el diseño industrial de los productos físicos de marca propia de Grupo Kenex —relojes, dispositivos de audio, correas, termos y accesorios—, desarrollando propuestas de forma, materiales, colores y acabados, elaborando las especificaciones técnicas de diseño para fábrica y verificando muestras físicas bajo el sistema de marca vigente y el calendario de lanzamientos.",
+      "responsabilidades": [
+        {
+          "proceso": "Diseño y especificación del producto",
+          "items": [
+            "Traducir el brief de producto en propuestas de diseño industrial —bocetos, modelado 3D, ergonomía, proporciones, materiales, texturas, colores y acabados— para relojes, audio y accesorios de la marca propia.",
+            "Elaborar los paquetes de especificaciones de diseño industrial, planos técnicos, fichas CMF (color, material y acabado) y archivos CAD que se entregan a fábrica para cotización, desarrollo de moldes y muestreo.",
+            "Ajustar propuestas de diseño en conjunto con fábricas e Innovación y Tecnología de Productos para garantizar factibilidad de manufactura, compatibilidad con componentes internos y cumplimiento del costo objetivo."
+          ]
+        },
+        {
+          "proceso": "Gestión de muestras y aprobación del producto",
+          "items": [
+            "Inspeccionar dimensional, estética y ergonómicamente las muestras físicas recibidas de fábrica frente a los planos técnicos, códigos de color y acabados aprobados en el paquete de diseño.",
+            "Documentar observaciones detalladas de ajuste visual, tolerancias, texturas o acabados para la iteración con fábrica hasta validar la conformidad del diseño previo a la aprobación final de la Gerencia."
+          ]
+        },
+        {
+          "proceso": "Gestión de la identidad y del sistema de marca",
+          "items": [
+            "Aplicar rigurosamente el manual de marca, el lenguaje formal y el sistema de diseño definido por la Dirección de Diseño y Estrategia de Marca en cada producto físico y accesorio desarrollado.",
+            "Someter oportunamente las propuestas de forma, identidad visual sobre producto y acabados a las revisiones de coherencia de marca acordadas con Diseño y Estrategia de Marca antes del cierre de especificación."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Mantener ordenada y actualizada la biblioteca corporativa de archivos CAD, modelos 3D, fichas de materiales, muestrarios de color y estándares ergonómicos de la marca propia.",
+            "Investigar tendencias internacionales de diseño industrial, nuevos materiales, acabados sostenibles y procesos de manufactura para enriquecer las colecciones de la unidad.",
+            "Coordinar con el equipo de empaque y diseño gráfico de la gerencia la coherencia física y dimensional entre cada producto y su empaque."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Diseño Industrial, Ingeniería de Diseño de Producto o carrera afín.",
+        "experiencia": "De 5 a 7 años en diseño industrial de productos de consumo, electrónica portátil, relojería, audio o accesorios, incluyendo experiencia en modelado 3D, definición CMF y coordinación técnica con fábricas o proveedores de prototipado.",
+        "habilidades": [
+          "Diseño industrial de productos de consumo, ergonomía, diseño para manufactura (DFM) y definición de color, material y acabado (CMF)",
+          "Modelado 3D paramétrico y de superficies (SolidWorks, Rhino, Fusion 360 o equivalente) y renderizado fotorrealista (KeyShot o Blender)",
+          "Elaboración de planos técnicos de fabricación, tolerancias dimensionales, fichas técnicas de producto y revisión de muestras de moldes",
+          "Suite gráfica (Adobe Illustrator / Photoshop) para fichas visuales y documentación de diseño: intermedio",
+          "Lark y Excel (control de especificaciones, versiones y seguimiento de muestras): intermedio",
+          "Herramientas de IA aplicadas a exploración conceptual, moodboards e ideación industrial: intermedio",
+          "Inglés: intermedio-avanzado (lectura y elaboración de especificaciones técnicas y comunicación con fábricas en Asia)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Manejo general de bienes",
+        "Equipos": "Simple (equipos asignados al cargo o de apoyo)",
+        "Gestión de procesos": "De supervisión y coordinación",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Esmero con el cliente",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Gerencia Corporativa de Desarrollo y Calidad de Productos",
+          "Gerencia Corporativa de Innovación y Tecnología de Productos (compatibilidad entre diseño físico y componentes electrónicos)",
+          "Dirección de Diseño y Estrategia de Marca (alineación con el sistema de marca)",
+          "Equipos de diseño gráfico, empaque y diseño digital de la unidad, y Compras Cubitt (traspaso de especificaciones)"
+        ],
+        "externas": [
+          "Equipos de diseño e ingeniería de manufactura de fábricas en origen internacional",
+          "Proveedores de prototipado rápido, impresión 3D y muestrarios de materiales y acabados"
+        ]
+      },
+      "marco_normativo": [
+        "Manual de marca, sistema de diseño y lineamientos de propiedad industrial de Grupo Kenex",
+        "Estándares de ergonomía, seguridad física de materiales en contacto con la piel y regulaciones de productos de consumo en los mercados de destino",
+        "Políticas internas de desarrollo de producto, confidencialidad de diseños inéditos y control de muestras"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina o taller de prototipos, caídas al mismo nivel.",
+        "Mecánicos": "Cortes leves, pinchazos o golpes menores durante la manipulación de herramientas de medición, maquetas, prototipos físicos o muestras en revisión.",
+        "Psicosociales": "Presión por plazos de entrega de paquetes de diseño frente al calendario de lanzamientos, iteraciones técnicas con fábricas en distintos husos horarios y exigencia de precisión estética y dimensional.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, movimientos repetitivos de mano y muñeca en modelado CAD y fatiga visual por trabajo de detalle en pantalla."
+      },
+      "notas": [
+        "Cargo incorporado desde la Estructura Organizativa To-Be (coordinación corporativa creada dentro de Desarrollo y Calidad de Productos) con código nuevo 3525 en escalón Coordinador(a) I y familia «Innovación y Producto».",
+        "Posición sin titular confirmado en su ubicación definitiva («Sin ocupantes hoy»); integra formalmente el diseño del producto físico bajo el mismo calendario de desarrollo de producto, aplicando el sistema de marca de Diseño y Estrategia de Marca.",
+        "No registra reportes directos en la estructura inicial («Personas: Ninguna»); en caso de asignarse personal interno de diseño industrial bajo su mando, actualizar «supervisa_a» y el factor «Personas»."
+      ]
+    },
+    "coordinador-compras": {
+      "denominacion": "Coordinador(a) de Compras",
+      "nombre_v6": "Coordinador(a) de Compras",
+      "codigo": "3526",
+      "escalon": "Coordinador(a) I",
+      "apellido": "Corporativo",
+      "familias": [
+        "Compras y Abastecimiento"
+      ],
+      "unidad": "Dirección de Compras · Compras Casio / Compras Cubitt / Compras Internas · Procura",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) de Compras",
+      "supervisa_a": [],
+      "objetivo": "Coordinar y ejecutar el proceso integral de compras de su frente asignado —marca representada (Casio), marca propia (Cubitt) o procura local por país— dentro de la Dirección de Compras de Grupo Kenex, asegurando la disponibilidad oportuna de productos, repuestos, bienes y servicios, condiciones comerciales competitivas, gestión estructurada de proveedores y estricto apego a la política única de compras del grupo.",
+      "responsabilidades": [
+        {
+          "proceso": "Gobierno, política y control de compras",
+          "items": [
+            "Aplicar rigurosamente la política corporativa de compras, la matriz de aprobación por monto y tipo y las reglas de cotización y expediente en todas las adquisiciones bajo su ámbito.",
+            "Registrar oportunamente órdenes de compra, condiciones pactadas y actualizaciones de estatus en el ERP y en Lark, reportando desviaciones de costo, plazo o alcance a la Dirección Corporativa de Compras.",
+            "Consolidar los indicadores operativos de cumplimiento de órdenes, tiempos de ciclo y desempeño de gasto de su frente para alimentar el tablero de control de la dirección."
+          ]
+        },
+        {
+          "proceso": "Gestión del ciclo de vida del proveedor (SRM)",
+          "items": [
+            "Mantener actualizado el expediente documental, comercial y técnico de los proveedores asignados a su cartera y verificar la vigencia de requisitos de homologación.",
+            "Recopilar periódicamente los datos de cumplimiento en entregas, calidad, precios y nivel de servicio para sustentar el scorecard de evaluación de proveedores y proponer planes de mejora, renovación o sustitución."
+          ]
+        },
+        {
+          "proceso": "Devoluciones y no conformidades a proveedor",
+          "items": [
+            "Abrir y conducir formalmente los reclamos ante proveedores cuando Cadena de Suministro o las unidades usuarias documenten defectos, faltantes o incumplimientos atribuibles al proveedor.",
+            "Dar seguimiento a cada caso hasta concretar la reposición de mercancía, nota de crédito o devolución acordada y cerrar la no conformidad en coordinación con Administración y Finanzas."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Articular con Planificación de Compras y Reabastecimiento, Cadena de Suministro y Administración y Finanzas la entrega oportuna de documentos de embarque, instrucciones de pago y soportes de cierre.",
+            "Resguardar la confidencialidad de precios negociados, especificaciones técnicas, acuerdos comerciales y datos de proveedores del grupo."
+          ]
+        }
+      ],
+      "matices": [
+        {
+          "unidad": "Compras Casio (Corporativo)",
+          "codigo": "3526",
+          "reporta_a": "Director(a) Corporativo(a) de Compras",
+          "responsabilidades": [
+            {
+              "proceso": "Compra internacional a marca representada (Casio)",
+              "items": [
+                "Recibir la hoja de pedido y las asignaciones mensuales de la casa matriz Casio, validar las cantidades de catálogo y repuestos contra el plan de suministro aprobado por país y consolidar la propuesta de compra para autorización de la Dirección Corporativa de Compras.",
+                "Confirmar la orden de compra ante la casa matriz, coordinar las cotizaciones de flete y las instrucciones de pago con Administración y Finanzas dentro del calendario pactado.",
+                "Dar seguimiento integral a cada pedido hasta el embarque hacia el hub de Kenex Panamá y transferir oportunamente el aviso de embarque y la documentación comercial a Cadena de Suministro."
+              ]
+            },
+            {
+              "proceso": "Gestión del ciclo de vida del proveedor (SRM)",
+              "items": [
+                "Sostener la relación operativa periódica con la casa matriz Casio y sus proveedores autorizados de repuestos, monitoreando asignaciones, tiempos de despacho, novedades de catálogo y cumplimiento de acuerdos comerciales."
+              ]
+            },
+            {
+              "proceso": "Devoluciones y no conformidades a proveedor",
+              "items": [
+                "Gestionar ante la casa matriz los expedientes de faltantes, mercancía defectuosa o discrepancias en embarque respaldados por el acta de recepción del hub hasta obtener la reposición o nota de crédito correspondiente."
+              ]
+            }
+          ]
+        },
+        {
+          "unidad": "Compras Cubitt (Corporativo)",
+          "codigo": "3526",
+          "reporta_a": "Director(a) Corporativo(a) de Compras",
+          "responsabilidades": [
+            {
+              "proceso": "Compra internacional a marca propia (Cubitt)",
+              "items": [
+                "Emitir y negociar las órdenes de producción de producto terminado, repuestos y material POP en origen con las fábricas asignadas con base en las muestras y especificaciones aprobadas por Innovación y Desarrollo de Productos.",
+                "Negociar precios, cantidades mínimas de orden, cronogramas de fabricación, anticipos y modalidad de envío (marítimo o aéreo) dentro de los techos financieros aprobados.",
+                "Seguir cada orden durante su fabricación hasta el embarque y mantener actualizada la información de salidas hacia el hub de Kenex Panamá —detalle de referencias, buque o vuelo y fecha estimada de llegada— en coordinación estrecha con Cadena de Suministro."
+              ]
+            },
+            {
+              "proceso": "Sourcing y homologación de fábricas de desarrollo",
+              "items": [
+                "Gestionar el contacto operativo con fabricantes en origen y apoyar la búsqueda, calificación y homologación de nuevas fábricas para las categorías de marca propia junto con Innovación y Desarrollo de Productos y el enlace de sourcing en origen.",
+                "Validar condiciones comerciales, capacidad productiva, cumplimiento de muestras y requisitos documentales previos a la incorporación de una fábrica a la cartera aprobada."
+              ]
+            },
+            {
+              "proceso": "Gestión del ciclo de vida del proveedor (SRM)",
+              "items": [
+                "Evaluar continuamente el desempeño de las fábricas en cumplimiento de tiempos de producción, calidad de lotes y competitividad de costos, alertando riesgos de dependencia o incumplimiento recurrente."
+              ]
+            },
+            {
+              "proceso": "Devoluciones y no conformidades a proveedor",
+              "items": [
+                "Conducir los reclamos ante fábricas por defectos de calidad, desviaciones respecto a muestras aprobadas o faltantes en embarque, formalizando acuerdos de refabricación, reposición o nota de crédito."
+              ]
+            }
+          ]
+        },
+        {
+          "unidad": "Compras Internas · Procura (País)",
+          "codigo": "3526",
+          "reporta_a": "Director(a) Corporativo(a) de Compras",
+          "responsabilidades": [
+            {
+              "proceso": "Compra local de bienes y servicios por país",
+              "items": [
+                "Centralizar y ejecutar la compra local de insumos y material de oficina, material POP local, mobiliario, equipos informáticos y servicios que sostienen sedes, tiendas y bodegas del país, evitando adquisiciones dispersas por área.",
+                "Solicitar cotizaciones comparativas y muestras según los umbrales de la política única de compras, gestionar la aprobación correspondiente, emitir la orden en el ERP local y entregar el expediente completo a Administración y Finanzas para el pago."
+              ]
+            },
+            {
+              "proceso": "Gestión del ciclo de vida del proveedor (SRM)",
+              "items": [
+                "Calificar, homologar y mantener actualizada la cartera de proveedores locales por rubro en el país, evaluando calidad, plazos de entrega, condiciones de crédito y competitividad de precios."
+              ]
+            },
+            {
+              "proceso": "Gestión de contratistas y proveedores de servicios generales",
+              "items": [
+                "Articular con la Coordinación País de Servicios Generales la búsqueda, cotización comparativa, calificación y contratación formal de contratistas de mantenimiento, limpieza, obra civil y montaje de tiendas conforme a la matriz de aprobación y a los estándares contractuales del grupo."
+              ]
+            }
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Administración de Empresas, Comercio Internacional, Ingeniería Industrial o carrera afín.",
+        "experiencia": "De 5 a 7 años en gestión de compras internacionales, abastecimiento de marcas propias o representadas, sourcing de proveedores o procura corporativa de bienes y servicios en empresas comerciales, de distribución o retail.",
+        "habilidades": [
+          "Gestión del ciclo de compras, cotización comparativa, negociación comercial y control de órdenes",
+          "Comercio exterior, Incoterms, logística de embarque y seguimiento de producción en origen (en Compras Casio y Compras Cubitt)",
+          "Gestión del ciclo de vida de proveedores (SRM), homologación, evaluación por scorecard y manejo de reclamos (NCR)",
+          "Procura local de insumos, mobiliario, material POP, equipos y contratación de servicios (en Compras Internas · Procura)",
+          "Excel avanzado (cuadros comparativos, costos y seguimiento de órdenes)",
+          "Odoo (ERP) y Lark: intermedio",
+          "Tableros de gestión (Power BI): intermedio (lectura e interpretación)",
+          "Herramientas de IA aplicadas a análisis de cotizaciones, redacción comercial y seguimiento de compras: intermedio",
+          "Inglés: avanzado (en Compras Casio y Compras Cubitt) o intermedio deseable (en Compras Internas · Procura)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Manejo general de bienes",
+        "Equipos": "Simple (equipos asignados al cargo o de apoyo)",
+        "Gestión de procesos": "De supervisión y coordinación",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Esmero con el cliente",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Compras",
+          "Coordinación Corporativa de Planificación de Compras y Reabastecimiento",
+          "Dirección Corporativa de Cadena de Suministros, Operaciones y Logística y Tráfico e Importaciones",
+          "Dirección Corporativa de Innovación y Desarrollo de Productos (especificaciones y muestras en Cubitt)",
+          "Dirección de Administración y Finanzas (presupuesto, anticipos y pagos) y Coordinación País de Servicios Generales (en Procura)"
+        ],
+        "externas": [
+          "Casa matriz de marca representada (Casio) y proveedores autorizados de repuestos",
+          "Fábricas proveedoras en origen (Asia y otras regiones) y agentes de sourcing (en Cubitt)",
+          "Proveedores locales de insumos, mobiliario, equipos, material POP y contratistas de servicios (en Compras Internas · Procura)"
+        ]
+      },
+      "marco_normativo": [
+        "Política corporativa única de compras, matriz de aprobación y código de ética en la relación con proveedores de Grupo Kenex",
+        "Normativa de comercio internacional, Incoterms, contratación mercantil y requisitos documentales de importación vigentes",
+        "Políticas internas de control presupuestario, propiedad intelectual sobre desarrollos propios y confidencialidad comercial"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel y desplazamientos ocasionales para visitas a proveedores o verificación de entregas.",
+        "Psicosociales": "Carga mental por cumplimiento de calendarios mensuales de pedido, negociación en distintos husos horarios (Asia y región), gestión simultánea de órdenes y presión por disponibilidad oportuna de producto o insumos.",
+        "Disergonómicos": "Posturas sedentarias prolongadas y uso intensivo de teclado, ratón y pantallas durante la jornada laboral."
+      },
+      "riesgos_nota": "En «Compras Casio (Corporativo)» y «Compras Cubitt (Corporativo)» predomina el trabajo en oficina con coordinación internacional en distintos husos horarios y viajes eventuales a ferias o fábricas; en «Compras Internas · Procura (País)» se añaden desplazamientos locales ocasionales para evaluación de proveedores, muestras o verificación de suministros.",
+      "notas": [
+        "Cargo nuevo del catálogo (código 3526, escalón Coordinador(a) I) que consolida bajo una sola ficha con matices las tres coordinaciones de ejecución de compra definidas en estructura-tobe-datos.js dentro de la Dirección de Compras: Compras Casio (Corporativo), Compras Cubitt (Corporativo) y Compras Internas · Procura (País).",
+        "Aunque el cargo matriz adopta apellido «Corporativo» por el alcance regional de los frentes de marca, el matiz «Compras Internas · Procura (País)» opera con alcance local por país aplicando la política única corporativa de compras; la Dirección de Finanzas mantiene la ejecución del pago.",
+        "En estructura-tobe-datos.js se prevé que Compras Internas · Procura pueda contar con apoyo analítico local a medida que se consolide la centralización de compras por país; validar la eventual incorporación de un Analista de Compras en `supervisa_a` cuando se formalice."
+      ]
+    },
+    "coordinador-planificacion-compras": {
+      "denominacion": "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento",
+      "nombre_v6": "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento",
+      "codigo": "3527",
+      "escalon": "Coordinador(a) I",
+      "apellido": "Corporativo",
+      "familias": [
+        "Compras y Abastecimiento"
+      ],
+      "unidad": "Dirección de Compras · Planificación de Compras y Reabastecimiento",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) de Compras",
+      "supervisa_a": [],
+      "objetivo": "Planificar las compras que cada país realiza al hub de Kenex Panamá y programar el reabastecimiento y la distribución hacia países, canales y puntos de venta con base en el inventario cuadrado, las metas comerciales y el comportamiento de ventas, asegurando cobertura óptima de surtido, equilibrio de stock entre mercados y emisión oportuna de las órdenes de reparto para su ejecución por Cadena de Suministro.",
+      "responsabilidades": [
+        {
+          "proceso": "Planificación de demanda y S&OP",
+          "items": [
+            "Consolidar mensualmente el inventario cuadrado entregado por la Gerencia Corporativa de Inventario, la mercancía en tránsito y el histórico de sell-in y sell-out por referencia, país y canal.",
+            "Elaborar las propuestas cuantitativas de necesidad de compra y cobertura para la sesión mensual de S&OP partiendo de las metas comerciales de país, canal y tienda, integrando alertas de quiebre y sobrestock.",
+            "Traducir el plan único de suministro aprobado en requerimientos estructurados de compra por marca y en parámetros de asignación para el período."
+          ]
+        },
+        {
+          "proceso": "Asignación de inventario y planificación de la preventa por mercado",
+          "items": [
+            "Distribuir el inventario disponible y planificado en el hub entre mercados y canales conforme al forecast aprobado, reservando stock para cuentas clave, lanzamientos y campañas comerciales.",
+            "Registrar y controlar la preventa comprometida contra contenedores en tránsito, verificando que no exceda las unidades confirmadas ni afecte el colchón de cobertura objetivo.",
+            "Presentar alternativas de reasignación ante la Dirección Corporativa de Compras y el Comité Comercial cuando la demanda de un mercado supere su cuota asignada."
+          ]
+        },
+        {
+          "proceso": "Gestión de reposición inter-compañía (país-hub)",
+          "items": [
+            "Planificar periódicamente cuánto de cada modelo y color necesita comprar cada país al hub de Kenex Panamá según venta, rotación, tránsito activo y cobertura objetivo.",
+            "Depurar los pedidos sugeridos corrigiendo distorsiones por quiebres históricos o estacionalidad y someter la asignación inter-compañía a aprobación conforme a la política de compras.",
+            "Emitir formalmente la orden de reparto hacia la Coordinación Corporativa de Despacho de Cadena de Suministro y dar seguimiento hasta recibir la confirmación de entrega por país."
+          ]
+        },
+        {
+          "proceso": "Gestión de reposición a punto de venta",
+          "items": [
+            "Calcular y consolidar las propuestas de reposición hacia los canales comerciales y puntos de venta de cada país a partir de ventas recientes, rotación ABC y disponibilidad real.",
+            "Emitir las órdenes de reparto aprobadas hacia Operaciones y Logística indicando qué sale, hacia dónde, en qué cantidad y en qué fecha, sin asumir la ejecución física del movimiento."
+          ]
+        },
+        {
+          "proceso": "Reposición de tiendas y kioscos",
+          "items": [
+            "Generar semanalmente el sugerido de reposición por tienda y kiosco integrando inventario cuadrado, velocidad de venta y reglas comerciales por punto de venta.",
+            "Incorporar los ajustes de capacidad física o demanda puntual validados con las supervisiones comerciales locales antes de liberar la orden definitiva de reparto a despacho."
+          ]
+        },
+        {
+          "proceso": "Transferencias entre tiendas dentro del país",
+          "items": [
+            "Planificar y recomendar transferencias de rebalanceo de inventario entre puntos de venta de un mismo país para cerrar quiebres urgentes, optimizar rotación y reducir capital inmovilizado.",
+            "Emitir la instrucción de traslado correspondiente para su ejecución por Operaciones y Logística y verificar el cierre reflejado en el sistema."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Ejecutar la carga y el mantenimiento actualizado del maestro de precios en el ERP conforme a las listas aprobadas por la Dirección Comercial y Finanzas.",
+            "Resolver oportunamente las devoluciones de orden de reparto reportadas por la Coordinación Corporativa de Despacho cuando existan faltantes de stock o necesidad de ajustar asignaciones.",
+            "Mantener visibilidad regional de indicadores de nivel de servicio de abastecimiento, quiebres de stock y cumplimiento del plan de reparto."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Ingeniería Industrial, Administración, Economía, Logística, Estadística o carrera afín.",
+        "experiencia": "De 5 a 7 años en planificación de compras, abastecimiento multipaís, modelos de reposición de retail y distribución, análisis de demanda y gestión de cobertura de surtido en empresas comerciales o de consumo masivo.",
+        "habilidades": [
+          "Planificación de compras, modelos de reabastecimiento (país-hub y punto de venta), clasificación ABC y S&OP",
+          "Análisis de rotación, cobertura de inventario, sell-in/sell-out y asignación de stock por canal y mercado",
+          "Administración de catálogos, maestros de productos y carga de listas de precios en ERP",
+          "Excel avanzado (modelos de proyección, cruces de grandes volúmenes de datos, tablas dinámicas y fórmulas avanzadas)",
+          "Odoo (ERP) y Lark: avanzado en módulos de compras, inventarios y listas de precios",
+          "Tableros de gestión (Power BI): intermedio-avanzado (análisis y cruce de indicadores)",
+          "Herramientas de IA aplicadas a proyección de demanda, análisis de series y optimización de surtido: intermedio",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Manejo general de bienes",
+        "Equipos": "Simple (equipos asignados al cargo o de apoyo)",
+        "Gestión de procesos": "De supervisión y coordinación",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Esmero con el cliente",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Compras y coordinaciones de Compras Casio y Compras Cubitt",
+          "Gerencia Corporativa de Inventario (recepción de inventario cuadrado como base única de planificación)",
+          "Coordinación Corporativa de Despacho y Gerencias de Operaciones y Logística (envío de órdenes de reparto y confirmación de entregas)",
+          "Gerencia Corporativa de Planificación de la Demanda y Nuevos Mercados, Gerentes Comerciales, Retail y E-Commerce",
+          "Dirección de Administración y Finanzas y Tecnología y Sistemas (precios, costos y datos maestros)"
+        ],
+        "externas": [
+          "Proveedores de soporte funcional de ERP o herramientas de planificación (de forma puntual en coordinación con Tecnología)"
+        ]
+      },
+      "marco_normativo": [
+        "Política corporativa de compras, reglas de asignación de stock y calendario S&OP de Grupo Kenex",
+        "Lineamientos corporativos de fijación y carga de precios, márgenes y control de preventas",
+        "Políticas de gobernanza de datos maestros, seguridad de la información y trazabilidad en ERP"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina y caídas al mismo nivel.",
+        "Psicosociales": "Alta carga mental y presión por cortes semanales de reposición, ciclos mensuales de S&OP, atención simultánea a requerimientos de múltiples países y canales, y prevención de quiebres de stock en temporadas pico.",
+        "Disergonómicos": "Posturas sedentarias prolongadas y uso intensivo de teclado, ratón y múltiples pantallas de análisis."
+      },
+      "notas": [
+        "Cargo nuevo del catálogo (código 3527, escalón Coordinador(a) I, apellido Corporativo), correspondiente a la unidad «Planificación de Compras y Reabastecimiento» de la Dirección de Compras en estructura-tobe-datos.js.",
+        "Frontera operativa clave del modelo To-Be: esta coordinación decide el plan de compra país-hub y la orden de reparto (qué sale, a dónde, cuánto y cuándo), pero no ejecuta el movimiento físico (responsabilidad de Coordinación Corporativa de Despacho) ni controla ni cuenta el inventario físico (responsabilidad de Gerencia Corporativa de Inventario, que le entrega el inventario cuadrado).",
+        "Mantiene actualmente la carga y actualización de precios en el sistema; en estructura-tobe-datos.js figura como decisión pendiente confirmar si la administración de precios permanece en esta coordinación o se transfiere al área Comercial."
+      ]
+    },
+    "gerente-corporativo-operaciones-logistica": {
+      "denominacion": "Gerente Corporativo(a) de Operaciones y Logística",
+      "nombre_v6": "Gerente Corporativo(a) de Operaciones y Logística",
+      "codigo": "5017",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Logística, Bodega y Abastecimiento"
+      ],
+      "unidad": "Dirección de Cadena de Suministro · Operaciones y Logística Corporativa",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) de Cadena de Suministros",
+      "supervisa_a": [
+        "Coordinador(a) Corporativo(a) de Despacho",
+        "Gerente de Operaciones y Logística"
+      ],
+      "objetivo": "Dirigir la operación corporativa de logística internacional, el almacén principal (hub) y la red de operaciones logísticas de país de Grupo Kenex, asegurando el cumplimiento integral de la promesa de entrega desde el embarque en origen hasta la recepción en países, tiendas y clientes, la estandarización operativa entre bodegas y la eficiencia del costo logístico conforme a la estrategia de la Dirección de Cadena de Suministros.",
+      "responsabilidades": [
+        {
+          "proceso": "Gobierno logístico, KPIs y excelencia operativa",
+          "items": [
+            "Traducir la estrategia de Cadena de Suministro en estándares operativos comunes, procedimientos unificados y niveles de servicio (OTIF, tiempos de preparación, dock-to-stock y costo logístico) para el hub y todas las bodegas país.",
+            "Replicar las mejores prácticas de operación de almacén, uso de WMS y productividad logística del hub principal hacia las operaciones de cada país, reduciendo la variabilidad operativa regional.",
+            "Analizar mensualmente el desempeño consolidado del tablero logístico multipaís, resolver brechas en las interfaces con Compras, Comercial y Finanzas y rendir cuentas ante la Dirección Corporativa de Cadena de Suministros."
+          ]
+        },
+        {
+          "proceso": "Tráfico e importaciones",
+          "items": [
+            "Dirigir la operación regional de transporte internacional marítimo y aéreo, consolidación de carga y gestión de agentes de carga, navieras y corredores aduanales desde origen hasta el hub y los países destino.",
+            "Supervisar el cumplimiento de tiempos de tránsito, trámites de nacionalización y permisología específica por país, optimizando costos de flete, almacenaje portuario y demoras."
+          ]
+        },
+        {
+          "proceso": "Recepción de mercancía importada y costeo en destino",
+          "items": [
+            "Establecer y supervisar el cumplimiento de los estándares de programación de arribos, descarga, recepción ágil por tramos y liberación oportuna de mercancía en el hub y en las bodegas país.",
+            "Asegurar la consistencia operativa del costeo provisional y definitivo en destino (landed cost) en coordinación con Administración y Finanzas para resguardar la integridad de los costos y márgenes."
+          ]
+        },
+        {
+          "proceso": "Preparación de pedidos (picking, packing y embalaje)",
+          "items": [
+            "Definir y supervisar los estándares regionales de preparación de pedidos en WMS, control de calidad en embalaje y cumplimiento de acuerdos de nivel de servicio para pedidos regulares, urgentes y de reposición regional.",
+            "Planificar la capacidad instalada, dotación y equipamiento del hub y de las bodegas país para absorber picos estacionales y lanzamientos de alto volumen."
+          ]
+        },
+        {
+          "proceso": "Facturación logística y transferencia a despacho",
+          "items": [
+            "Garantizar la estandarización y el control del paso de pedidos verificados a facturación logística y su entrega documental completa a despacho, eliminando reprocesos y discrepancias entre almacén y administración."
+          ]
+        },
+        {
+          "proceso": "Despacho y última milla",
+          "items": [
+            "Responder como dueño único de la promesa de entrega regional, asegurando la ejecución oportuna de las órdenes de reparto emitidas por Planificación de Compras y Reabastecimiento hacia países, tiendas, mayoristas y clientes web.",
+            "Definir criterios corporativos para la gestión de flota propia, contratación y evaluación de operadores de última milla y couriers, seguridad en ruta y trazabilidad de confirmación de entregas."
+          ]
+        },
+        {
+          "proceso": "Gestión de logística inversa (garantías y devoluciones de cliente)",
+          "items": [
+            "Establecer los lineamientos operativos regionales de recepción, segregación física y trazabilidad de devoluciones, garantías y mercancía no recuperable en las bodegas del grupo en coordinación con Postventa.",
+            "Supervisar el cumplimiento de los cortes de procesamiento y la disposición ordenada de mercancía de desecho o baja contable."
+          ]
+        },
+        {
+          "proceso": "Traslados internos entre bodegas y áreas",
+          "items": [
+            "Asegurar reglas claras de autorización, registro y control operativo para traslados internos entre bodegas, tiendas y áreas internas en todos los países, evitando movimientos sin trazabilidad."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Dirigir, desarrollar y evaluar a la Coordinación Corporativa de Despacho y a las Gerencias País de Operaciones y Logística bajo una línea única corporativa, asegurando que los canales comerciales reciban un servicio ágil sin duplicidad de mando.",
+            "Operar el almacén principal y las bodegas país bajo la norma corporativa de control de inventario fijada por la Gerencia Corporativa de Inventario, garantizando la disciplina de conteos y registros.",
+            "Formular y controlar el presupuesto corporativo de operaciones logísticas, transporte, infraestructura de almacenes y equipamiento, negociando contratos regionales con operadores estratégicos."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Ingeniería Industrial, Logística, Administración, Comercio Internacional o carrera afín, y posgrado (especialización o maestría) en Cadena de Suministro (Supply Chain), Operaciones o Gerencia.",
+        "experiencia": "De 10 a 15 años en gestión logística internacional, operaciones de centros de distribución (hub), comercio exterior y distribución multipaís, incluyendo 5 años o más dirigiendo áreas operativas de logística y almacenes en empresas comerciales, de distribución o retail.",
+        "habilidades": [
+          "Dirección de operaciones logísticas multipaís, gestión de centros de distribución (hub) y excelencia operativa",
+          "Comercio exterior, importaciones, regímenes de zona libre, Incoterms, negociación de fletes internacionales y costeo en destino",
+          "Sistemas de gestión de almacenes (WMS), logística inversa, gestión de flotas, última milla y seguridad industrial en bodegas",
+          "Gestión presupuestaria, negociación con operadores logísticos y análisis de indicadores logísticos (OTIF, fill rate, costo logístico)",
+          "Excel avanzado",
+          "Odoo (ERP) y Lark: intermedio",
+          "Tableros de gestión (Power BI): intermedio (lectura e interpretación ejecutiva)",
+          "Herramientas de IA aplicadas a optimización logística, productividad operativa y análisis de capacidad: intermedio",
+          "Inglés: avanzado"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Equipos de un área o dirección",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Cadena de Suministros",
+          "Gerencia Corporativa de Inventario (aplicación de la norma de control de inventario en todas las bodegas)",
+          "Coordinación Corporativa de Despacho y Gerencias País de Operaciones y Logística",
+          "Dirección Corporativa de Compras y Coordinación Corporativa de Planificación de Compras y Reabastecimiento",
+          "Dirección Corporativa Comercial (Ventas al Mayor, Retail, E-Commerce y Postventa), Administración y Finanzas y Tecnología y Sistemas"
+        ],
+        "externas": [
+          "Navieras, aerolíneas, freight forwarders y agentes aduanales en origen, hub y países destino",
+          "Empresas de transporte terrestre, couriers y operadores de última milla",
+          "Proveedores de infraestructura de bodega, estanterías, montacargas, WMS y seguros de carga",
+          "Autoridades portuarias, aduanales y de zonas francas"
+        ]
+      },
+      "marco_normativo": [
+        "Normativa aduanera, portuaria, de zonas francas y de comercio exterior vigente en el hub y en los países de operación",
+        "Normativa de seguridad y salud ocupacional, manejo de cargas y seguridad industrial aplicable a centros de distribución y transporte",
+        "Políticas corporativas de Cadena de Suministro, control de inventarios, compras, costeo y matriz de aprobación de Grupo Kenex"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Ruido ambiental, calor y humedad en muelles, contenedores y bodegas, caídas al mismo y distinto nivel durante inspecciones en almacenes; condiciones de oficina en trabajo gerencial.",
+        "Mecánicos": "Tránsito de montacargas, transpaletas y carga apilada durante recorridos de supervisión en centros de distribución y desplazamientos vehiculares.",
+        "Psicosociales": "Alta responsabilidad por la continuidad del abastecimiento regional y la promesa de entrega en múltiples países, gestión de contingencias portuarias o aduanales, jornadas extendidas y viajes frecuentes.",
+        "Disergonómicos": "Alternancia entre posturas sedentarias prolongadas frente a pantalla, recorridos extendidos de pie en almacenes y fatiga por traslados entre países."
+      },
+      "notas": [
+        "Cargo nuevo del catálogo (código 5017, escalón Gerente, apellido Corporativo), correspondiente a la gerencia corporativa de «Operaciones y Logística» dentro de la Dirección de Cadena de Suministro en estructura-tobe-datos.js.",
+        "En el modelo To-Be ejerce una línea de mando única sobre la Coordinación Corporativa de Despacho y las Gerencias País de Operaciones y Logística (código 4513), mientras los canales comerciales de cada país actúan como clientes internos de servicio.",
+        "Trabaja de forma coordinada e independiente respecto a la Gerencia Corporativa de Inventario (5018): esta gerencia ejecuta la operación física de bodegas y movimientos bajo la norma de inventario que fija Inventario."
+      ]
+    },
+    "gerente-corporativo-inventario": {
+      "denominacion": "Gerente Corporativo(a) de Inventario",
+      "nombre_v6": "Gerente Corporativo(a) de Inventario",
+      "codigo": "5018",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Logística, Bodega y Abastecimiento"
+      ],
+      "unidad": "Dirección de Cadena de Suministro · Inventario",
+      "estado": "borrador",
+      "situacion": "Sin ocupantes hoy",
+      "reporta_a": "Director(a) Corporativo(a) de Cadena de Suministros",
+      "supervisa_a": [],
+      "objetivo": "Dirigir la estrategia corporativa y el sistema independiente de control de inventarios de Grupo Kenex en el hub principal, las bodegas país, las tiendas y los almacenes de comercio electrónico, definiendo políticas de cobertura, mínimos, conteos y conciliación para asegurar la exactitud del stock físico frente al sistema y entregar inventario cuadrado como base única de decisión a Compras, Comercial y Finanzas.",
+      "responsabilidades": [
+        {
+          "proceso": "Gestión y control de inventarios",
+          "items": [
+            "Diseñar y mantener la norma corporativa de control de inventarios, clasificación ABC, cadencia de conteos cíclicos, inventarios generales semestrales y umbrales de tolerancia y ajuste aplicables al hub y a todas las bodegas país.",
+            "Auditar periódicamente la exactitud del inventario físico contra el ERP y el WMS, liderando la investigación de diferencias recurrentes y determinando sus causas raíz (recepción, movimiento, facturación, traslado o merma).",
+            "Validar los ajustes de inventario conforme a la matriz de aprobación, coordinar su registro contable con Administración y Finanzas y presentar los reportes de inventario conciliado y mermas ante la Dirección de Cadena de Suministros y la Junta Directiva."
+          ]
+        },
+        {
+          "proceso": "Planificación de demanda y S&OP",
+          "items": [
+            "Definir la estrategia corporativa de cobertura y niveles mínimos y máximos de inventario por país, marca y bodega, vigilando permanentemente la relación inventario-venta para evitar quiebres y sobreinventario.",
+            "Entregar oportunamente el inventario cuadrado y depurado por referencia y ubicación a la Coordinación Corporativa de Planificación de Compras y Reabastecimiento como base única y confiable para el ciclo mensual de S&OP y el plan de reparto."
+          ]
+        },
+        {
+          "proceso": "Inventarios selectivos y general de tienda",
+          "items": [
+            "Establecer el estándar corporativo de conteos selectivos semanales y de inventario general anual en tiendas y kioscos —incluyendo conteos previos y posteriores a temporadas comerciales fuertes— impulsando el uso homologado de WMS y dispositivos móviles en todos los países.",
+            "Consolidar el registro histórico de diferencias y mermas de puntos de venta para identificar patrones de riesgo y proponer controles preventivos junto con Retail y Finanzas."
+          ]
+        },
+        {
+          "proceso": "Reposición e inventario del almacén e-commerce",
+          "items": [
+            "Definir las reglas de segregación, conciliación mensual y sincronización de stock de los almacenes de comercio electrónico frente a los almacenes principales y canales digitales para prevenir sobreventas y descuadres.",
+            "Auditar la exactitud de inventario de las operaciones web multipaís y validar los criterios de reserva de seguridad para campañas y fechas de alta demanda digital."
+          ]
+        },
+        {
+          "proceso": "Gobierno logístico, KPIs y excelencia operativa",
+          "items": [
+            "Definir y monitorear los indicadores corporativos de salud de inventario —exactitud de inventario (inventory accuracy), días de cobertura, rotación, stock de lenta rotación u obsoleto y tasa de merma— en el tablero ejecutivo regional.",
+            "Asegurar la eliminación de inventarios paralelos entre áreas, promoviendo una fuente única de verdad en el ERP y el WMS y liderando planes de mejora continua en disciplina transaccional."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Preservar la independencia del control de inventario respecto a la operación física de bodegas, articulando con Operaciones y Logística para que los equipos de almacén ejecuten conteos y movimientos conforme a la norma corporativa.",
+            "Administrar el presupuesto de la gerencia y estructurar el plan de incorporación y desarrollo del equipo analítico de inventario previsto en el crecimiento de la unidad.",
+            "Participar en los comités de S&OP, Calidad y Mejora Continua y Finanzas y Riesgos aportando análisis de capital de trabajo inmovilizado, antigüedad de stock y riesgos de merma."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Ingeniería Industrial, Logística, Administración, Estadística o carrera afín, y posgrado (especialización o maestría) en Cadena de Suministro, Gestión de Inventarios, Operaciones o Gerencia.",
+        "experiencia": "De 10 a 15 años en gestión estratégica de inventarios, control de stock multipaís, auditoría de almacenes y cadena de suministro, incluyendo 5 años o más dirigiendo áreas de inventario, control de operaciones o suministro en empresas comerciales, de distribución o retail.",
+        "habilidades": [
+          "Estrategia de inventarios, cálculo de coberturas, stocks de seguridad, rotación, obsolescencia y clasificación ABC",
+          "Diseño y gobierno de sistemas de conteos cíclicos, inventarios generales (World-to-Work), auditoría transaccional y control de mermas",
+          "Conciliación física-contable de inventarios y gobierno de datos maestros de stock en entornos multialmacén y omnicanal",
+          "Excel avanzado (modelamiento de inventarios, auditoría de grandes bases y conciliaciones)",
+          "Odoo (ERP), WMS y Lark: avanzado en módulos de inventario y trazabilidad",
+          "Tableros de gestión (Power BI): avanzado (diseño e interpretación de KPIs de inventario)",
+          "Herramientas de IA aplicadas a detección de anomalías de stock, análisis de cobertura y previsión de quiebres: intermedio",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Cadena de Suministros",
+          "Gerencia Corporativa de Operaciones y Logística y Gerencias País de Operaciones y Logística (cumplimiento de la norma de inventario)",
+          "Dirección Corporativa de Compras y Coordinación Corporativa de Planificación de Compras y Reabastecimiento (entrega de inventario cuadrado)",
+          "Gerencias de Retail, E-Commerce, Ventas al Mayor y Postventa (inventarios de tiendas, bodegas web y garantías)",
+          "Dirección de Administración y Finanzas (Contabilidad y control de ajustes), Tecnología y Sistemas y Gobierno del Dato"
+        ],
+        "externas": [
+          "Auditores externos (soporte en tomas físicas y validación de saldos de inventario)",
+          "Proveedores de soluciones WMS, captura móvil o servicios especializados de conteo físico (cuando aplique)"
+        ]
+      },
+      "marco_normativo": [
+        "Norma corporativa de control de inventarios, conteos cíclicos, ajustes y bajas contables de Grupo Kenex",
+        "Normas internacionales de información financiera aplicables a valuación, deterioro y control de inventarios",
+        "Políticas corporativas de gobernanza del dato, trazabilidad en ERP/WMS y matriz de aprobación"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas en oficina; exposición eventual a ruido, calor y caídas al mismo o distinto nivel durante auditorías físicas en bodegas y centros de distribución.",
+        "Mecánicos": "Exposición eventual al tránsito de montacargas, transpaletas y mercancía apilada durante inspecciones y conteos de verificación en almacén.",
+        "Psicosociales": "Alta responsabilidad por la confiabilidad de cifras de inventario de alto valor financiero, cierres periódicos de auditoría, investigación de discrepancias sensibles y viajes entre países.",
+        "Disergonómicos": "Posturas sedentarias prolongadas frente a pantallas de análisis alternadas con recorridos de pie durante verificaciones físicas en bodegas y tiendas."
+      },
+      "notas": [
+        "Cargo nuevo del catálogo (código 5018, escalón Gerente, apellido Corporativo, situación «Sin ocupantes hoy»), correspondiente a la gerencia corporativa de «Inventario» creada en estructura-tobe-datos.js dentro de la Dirección de Cadena de Suministro.",
+        "Principio de segregación de funciones del modelo To-Be: reporta directamente a la Dirección Corporativa de Cadena de Suministros al lado de Operaciones y Logística, de modo que quien controla el inventario no depende de quien lo mueve físicamente. Entrega el inventario cuadrado a Planificación de Compras y Reabastecimiento (Compras) y no administra el maestro de precios.",
+        "Actualmente figura sin reportes directos (`supervisa_a: []`); en estructura-tobe-datos.js se contempla incorporar un Analista de Inventario bajo esta gerencia, momento en el cual deberá actualizarse `supervisa_a` y el factor `Personas`."
+      ]
+    },
+    "coordinador-despacho": {
+      "denominacion": "Coordinador(a) Corporativo(a) de Despacho",
+      "nombre_v6": "Coordinador(a) Corporativo(a) de Despacho",
+      "codigo": "3528",
+      "escalon": "Coordinador(a) I",
+      "apellido": "Corporativo",
+      "familias": [
+        "Logística, Bodega y Abastecimiento"
+      ],
+      "unidad": "Dirección de Cadena de Suministro · Despacho",
+      "estado": "borrador",
+      "situacion": "Sin ocupantes hoy",
+      "reporta_a": "Gerente Corporativo(a) de Operaciones y Logística",
+      "supervisa_a": [
+        "Analista de Tráfico y Despacho"
+      ],
+      "objetivo": "Coordinar la ejecución física y documental de los despachos desde el almacén principal (hub) hacia los países, tiendas y clientes de Grupo Kenex con base en las órdenes de reparto emitidas por Planificación de Compras y Reabastecimiento, asegurando la correcta preparación, cubicaje, embarque, programación de transporte, confirmación de entregas y estandarización de las prácticas de despacho con las operaciones país.",
+      "responsabilidades": [
+        {
+          "proceso": "Preparación de pedidos (picking, packing y embalaje)",
+          "items": [
+            "Recibir las órdenes de reparto aprobadas por Planificación de Compras y Reabastecimiento y programar las olas de picking, packing, verificación de calidad y embalaje en el hub principal dentro de los acuerdos de nivel de servicio.",
+            "Verificar la integridad física, etiquetado y cubicaje de cada despacho antes de su pase a zona de carga, coordinando con bodega la atención prioritaria de pedidos urgentes y de temporada."
+          ]
+        },
+        {
+          "proceso": "Facturación logística y transferencia a despacho",
+          "items": [
+            "Asegurar el cotejo exacto entre los pedidos pistoleados por almacén y las órdenes originales —cantidades, referencias y colores— antes de emitir la factura o documento de transferencia inter-compañía.",
+            "Verificar que cada despacho cuente con su paquete documental completo (factura, lista de empaque, guías y permisología aplicable) previo a la liberación física hacia tránsito."
+          ]
+        },
+        {
+          "proceso": "Despacho y última milla",
+          "items": [
+            "Programar y coordinar el transporte terrestre, aéreo, marítimo o courier desde el hub hacia países, tiendas y clientes, asignando rutas, consolidaciones y ventanas de carga.",
+            "Dar seguimiento activo a cada despacho hasta la entrega efectiva y remitir oportunamente la confirmación formal de entrega a Planificación de Compras y Reabastecimiento y a las áreas solicitantes.",
+            "Acordar y desplegar junto con las gerencias país de Operaciones y Logística procedimientos comunes de despacho, trazabilidad y registro en Lark y ERP."
+          ]
+        },
+        {
+          "proceso": "Tráfico e importaciones",
+          "items": [
+            "Coordinar con agentes de carga, navieras, aerolíneas y corredores aduanales la reserva de espacio, consolidación de contenedores o carga aérea y liquidación aduanal de los embarques que salen del hub hacia las filiales.",
+            "Entregar oportunamente el aviso de embarque y la documentación aduanal completa a las coordinaciones logísticas de los países destino para agilizar su nacionalización y recepción."
+          ]
+        },
+        {
+          "proceso": "Traslados internos entre bodegas y áreas",
+          "items": [
+            "Coordinar la ejecución física, documentación y seguimiento de traslados aprobados entre bodegas del hub, tiendas y áreas internas, asegurando su registro exacto en el ERP y el cierre de entregas."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Devolver de inmediato a Planificación de Compras y Reabastecimiento cualquier orden de reparto que presente insuficiencia de stock o requiera modificación de cantidades o destinos, sin alterar unilateralmente la asignación.",
+            "Planificar, asignar y evaluar el desempeño operativo y técnico del Analista de Tráfico y Despacho a su cargo.",
+            "Reportar semanalmente a la Gerencia Corporativa de Operaciones y Logística los indicadores de cumplimiento de despacho, tiempos de ciclo, costos de transporte e incidencias en tránsito."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Ingeniería Industrial, Logística, Comercio Exterior, Administración o carrera afín.",
+        "experiencia": "De 5 a 7 años en coordinación de despachos, preparación de pedidos, tráfico internacional, gestión de transporte y operación de centros de distribución (hub), incluyendo 1 a 2 años conduciendo equipos de tráfico o soporte logístico.",
+        "habilidades": [
+          "Coordinación de operaciones de despacho, cubicaje de contenedores, consolidación de carga y última milla",
+          "Tráfico internacional, documentación de exportación/reexportación, zonas francas e interlocución con operadores de carga",
+          "Operación de sistemas de gestión de almacenes (WMS), control de SLA de despacho y trazabilidad de entregas",
+          "Excel avanzado (programación de despachos, cubicaje y seguimiento de KPIs)",
+          "Odoo (ERP) y Lark: intermedio",
+          "Tableros de gestión (Power BI): intermedio (lectura e interpretación)",
+          "Herramientas de IA aplicadas a programación de rutas, seguimiento de embarques y reportes operativos: intermedio",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Manejo general de bienes",
+        "Equipos": "Media (equipos de una unidad o coordinación)",
+        "Gestión de procesos": "De supervisión y coordinación",
+        "Personas": "Un equipo responsable de una función",
+        "Atención a clientes": "Esmero con el cliente",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Gerencia Corporativa de Operaciones y Logística",
+          "Analista de Tráfico y Despacho y supervisión de bodega del hub",
+          "Coordinación Corporativa de Planificación de Compras y Reabastecimiento (recepción de órdenes de reparto y confirmación de entregas)",
+          "Gerencias País de Operaciones y Logística y Coordinaciones de Operaciones e Importaciones",
+          "Gerencia Corporativa de Inventario, Facturación y equipos comerciales de los países"
+        ],
+        "externas": [
+          "Navieras, aerolíneas, agentes de carga (freight forwarders) y corredores aduanales",
+          "Empresas de transporte terrestre, couriers y operadores de última milla"
+        ]
+      },
+      "marco_normativo": [
+        "Políticas corporativas de despacho, preparación de pedidos, seguridad de carga y control documental de Grupo Kenex",
+        "Normativa aduanera, de reexportación, regímenes de zona libre y transporte de carga vigente",
+        "Normativa de seguridad y salud ocupacional aplicable a muelles de carga y operaciones de almacén"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas en oficina; exposición periódica a ruido, calor y caídas al mismo o distinto nivel durante verificaciones en muelles de despacho y bodega.",
+        "Mecánicos": "Exposición ocasional al tránsito de montacargas, transpaletas, vehículos de carga y caída de mercancía durante la supervisión de cargue y despacho.",
+        "Psicosociales": "Carga mental por cumplimiento estricto de ventanas de embarque, cortes diarios de despacho, coordinación con operadores externos y picos de volumen en temporadas comerciales.",
+        "Disergonómicos": "Alternancia entre posturas sedentarias prolongadas frente a pantalla y desplazamientos frecuentes de pie en áreas de empaque y muelles."
+      },
+      "notas": [
+        "Cargo nuevo del catálogo (código 3528, escalón Coordinador(a) I, apellido Corporativo, situación «Sin ocupantes hoy»), correspondiente a la unidad «Despacho» dentro de Operaciones y Logística Corporativa en estructura-tobe-datos.js.",
+        "Frontera operativa clave del modelo To-Be: ejecuta el movimiento físico y documental del despacho (preparar, cargar, transportar, embarcar y confirmar entrega), pero no decide qué mercancía va a cada país o tienda; ante cualquier faltante o cambio requerido devuelve la orden a Planificación de Compras y Reabastecimiento (3527).",
+        "Supervisa al Analista de Tráfico y Despacho (2017) en el frente corporativo/hub y articula con las gerencias país de Operaciones y Logística para mantener estándares comunes de despacho."
+      ]
+    },
+    "coordinador-servicios-generales": {
+      "denominacion": "Coordinador(a) País de Servicios Generales",
+      "nombre_v6": "Coordinador(a) País de Servicios Generales",
+      "codigo": "3529",
+      "escalon": "Coordinador(a) I",
+      "apellido": "País",
+      "familias": [
+        "Logística, Bodega y Abastecimiento"
+      ],
+      "unidad": "Operaciones y Logística País · Servicios Generales",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Gerente de Operaciones y Logística",
+      "supervisa_a": [],
+      "objetivo": "Coordinar el mantenimiento preventivo y correctivo de oficinas, bodegas y tiendas, la administración de servicios de sede, suministros internos, mensajería administrativa, seguridad física y supervisión en sitio de contratistas en el país, garantizando la continuidad operativa, seguridad y adecuadas condiciones físicas de todas las instalaciones de Grupo Kenex.",
+      "responsabilidades": [
+        {
+          "proceso": "Mantenimiento de infraestructura e instalaciones",
+          "items": [
+            "Planificar y coordinar el mantenimiento preventivo y la atención oportuna de fallas en oficinas, bodegas y puntos de venta, abarcando sistema eléctrico, alumbrado, climatización, circuito cerrado de televisión, alarmas contra incendio e intrusión e infraestructura general.",
+            "Ejecutar directamente intervenciones menores dentro de su alcance técnico o activar y supervisar contratistas especializados cuando el trabajo requiera terceros, verificando que cada instalación quede plenamente operativa."
+          ]
+        },
+        {
+          "proceso": "Gestión de la sede y relación con el arrendador o condominio",
+          "items": [
+            "Atender la relación operativa con la administración de edificios, parques industriales y centros comerciales donde operan las sedes y bodegas del país, coordinando permisos de trabajo e intervenciones en áreas comunes.",
+            "Dar seguimiento mensual al cumplimiento de cuotas de condominio, servicios básicos (agua, electricidad, aseo, telecomunicaciones de respaldo) y gestión de contingencias de suministro para evitar interrupciones."
+          ]
+        },
+        {
+          "proceso": "Mantenimiento e incidencias de infraestructura de tienda",
+          "items": [
+            "Atender y resolver oportunamente las incidencias físicas de tiendas y kioscos —vitrinas, pisos, iluminación, señalización, sistemas de alarma, cámaras en coordinación con TI y órdenes de chequeo del centro comercial.",
+            "Llevar el calendario y control de vigencia de permisos municipales, certificaciones de bomberos y requisitos de operación exigidos por las administraciones de centros comerciales."
+          ]
+        },
+        {
+          "proceso": "Gestión de suministros de oficina y consumibles",
+          "items": [
+            "Controlar el inventario interno de insumos de oficina, papelería, consumibles y material de limpieza de cada sede, detectando oportunamente las necesidades de reposición.",
+            "Canalizar las requisiciones de compra a través de Compras Internas · Procura, recibir y verificar los suministros en el depósito interno y entregarlos con control a las áreas solicitantes."
+          ]
+        },
+        {
+          "proceso": "Mensajería, correspondencia y transporte administrativo",
+          "items": [
+            "Programar y controlar las rutas diarias de mensajería y transporte administrativo para la distribución de correspondencia, documentación ante bancos y entes públicos y recolección de soportes y valores desde puntos de venta hacia la sede principal.",
+            "Verificar el registro de constancias de entrega y el cumplimiento de normas de seguridad y tiempos en cada movimiento administrativo."
+          ]
+        },
+        {
+          "proceso": "Seguridad física y control de acceso a las sedes",
+          "items": [
+            "Administrar las rutinas de apertura y cierre de instalaciones, custodia controlada de llaves y claves de acceso y operatividad de las centrales de alarma de intrusión e incendio.",
+            "Coordinar con la vigilancia del inmueble o servicios de monitoreo externo la respuesta inmediata y el reporte documentado ante cualquier evento o incidente de seguridad."
+          ]
+        },
+        {
+          "proceso": "Gestión de contratistas y proveedores de servicios generales",
+          "items": [
+            "Definir el alcance técnico de los trabajos de obra civil, plomería, pintura, limpieza, mantenimiento general o montaje de tienda y solicitar cotizaciones comparativas en articulación con Compras Internas · Procura.",
+            "Supervisar en sitio la ejecución de los contratistas, exigir el cumplimiento de normas de seguridad y calidad, emitir la recepción conforme del trabajo y entregar la documentación a Administración y Finanzas para el trámite de pago."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Mantener actualizado el registro de incidencias, cronogramas de mantenimiento preventivo, expedientes de contratistas y presupuestos ejecutados de servicios generales del país.",
+            "Apoyar a Operaciones y Logística y a PMO en las adecuaciones físicas, aperturas, remodelaciones o cierres de tiendas, bodegas y oficinas en el país."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Administración, Ingeniería Industrial, Ingeniería Civil, Arquitectura o carrera afín.",
+        "experiencia": "De 5 a 7 años en administración de servicios generales, mantenimiento de instalaciones, supervisión de contratistas, seguridad física y soporte a múltiples sedes o tiendas en empresas comerciales, de distribución o retail.",
+        "habilidades": [
+          "Mantenimiento preventivo y correctivo de instalaciones eléctricas, climatización, CCTV, alarmas e infraestructura física",
+          "Supervisión de contratistas de mantenimiento, limpieza, obra civil y adecuación de puntos de venta",
+          "Gestión administrativa de sedes, relación con arrendadores y centros comerciales, permisos municipales y de bomberos",
+          "Control de inventarios de suministros de oficina, logística de mensajería y protocolos de seguridad física",
+          "Excel intermedio (cronogramas de mantenimiento, control de presupuestos e inventarios de insumos)",
+          "Odoo (ERP) y Lark: intermedio",
+          "Herramientas de IA aplicadas a planificación de mantenimiento, redacción de reportes y control de incidencias: básico-intermedio",
+          "Licencia de conducir vigente y conocimiento de normativa local de seguridad ocupacional"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Manejo general de bienes",
+        "Equipos": "Media (equipos de una unidad o coordinación)",
+        "Gestión de procesos": "De supervisión y coordinación",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Esmero con el cliente",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Gerencia de Operaciones y Logística (país)",
+          "Coordinación de Compras Internas · Procura (solicitud y contratación de contratistas e insumos)",
+          "Gerencia de Administración y Finanzas (trámite de pagos de contratistas, condominios y servicios)",
+          "Gerentes y Supervisores de Tienda, Bodegas, Soporte Técnico de TI, Visual Merchandising y PMO"
+        ],
+        "externas": [
+          "Contratistas de mantenimiento eléctrico, climatización, obra civil, plomería, pintura, limpieza y seguridad",
+          "Administraciones de edificios, centros comerciales y arrendadores de locales y bodegas",
+          "Empresas de servicios públicos, monitoreo de alarmas, mensajería externa y autoridades municipales o de bomberos"
+        ]
+      },
+      "marco_normativo": [
+        "Normativa nacional y municipal de seguridad industrial, prevención de incendios, higiene y salud ocupacional aplicable a oficinas, tiendas y bodegas",
+        "Reglamentos internos de centros comerciales, parques industriales y contratos de arrendamiento vigentes",
+        "Política corporativa única de compras, matriz de aprobación y lineamientos de seguridad física y control de activos de Grupo Kenex"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Exposición a ruido, polvo, cambios de temperatura, riesgo eléctrico en inspecciones de tableros o luminarias y caídas al mismo o distinto nivel en techos, bodegas y áreas en mantenimiento.",
+        "Químicos": "Exposición ocasional a productos de limpieza, solventes, pinturas o gases durante la supervisión de trabajos de mantenimiento y adecuación.",
+        "Mecánicos": "Riesgo en manipulación de herramientas menores, trabajos cercanos a escaleras o equipos en reparación y accidentes viales durante desplazamientos entre sedes, bodegas y tiendas.",
+        "Psicosociales": "Carga mental por atención simultánea de emergencias de infraestructura en múltiples puntos de venta y sedes, disponibilidad ante alarmas o fallas fuera de horario y coordinación de varios contratistas.",
+        "Disergonómicos": "Desplazamientos frecuentes de pie, levantamiento eventual de suministros o materiales y posturas forzadas durante inspecciones técnicas, alternados con trabajo administrativo en oficina."
+      },
+      "notas": [
+        "Cargo nuevo del catálogo (código 3529, escalón Coordinador(a) I, apellido País), correspondiente a la unidad «Servicios Generales» ubicada bajo la Gerencia País de Operaciones y Logística en estructura-tobe-datos.js.",
+        "En el modelo To-Be se formaliza esta coordinación en cada país bajo Operaciones y Logística (anteriormente dispersa en Administración o Recursos Humanos), separando la gestión operativa y supervisión en sitio (Servicios Generales) de la compra formal de servicios e insumos (Compras Internas · Procura) y del pago a proveedores (Administración y Finanzas).",
+        "Supervisa operativamente en sitio a contratistas externos y personal motorizado o de apoyo asignado a rutas administrativas; validar por país si en adelante tendrá personal propio de mantenimiento o mensajería en nómina para actualizar `supervisa_a` y el factor `Personas`."
+      ]
+    },
+    "gerente-planificacion-demanda": {
+      "denominacion": "Gerente Corporativo(a) de Planificación de la Demanda y Nuevos Mercados",
+      "nombre_v6": "Gerente Corporativo(a) de Planificación de la Demanda y Nuevos Mercados",
+      "codigo": "5019",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Comercial (Mayoreo / KAM / Cubitt)"
+      ],
+      "unidad": "Dirección Comercial · Planificación de la Demanda y Nuevos Mercados",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "supervisa_a": [],
+      "objetivo": "Dirigir la planificación de la demanda de la marca propia Cubitt, consolidar el plan regional de demanda de todas las marcas del grupo, asignar las metas comerciales por país, canal y tienda, y estructurar el estudio y la entrada a nuevos mercados y canales de Grupo Kenex, asegurando una línea base única y confiable para la toma de decisiones comerciales, financieras y de abastecimiento.",
+      "responsabilidades": [
+        {
+          "proceso": "Inteligencia de mercado y análisis competitivo",
+          "items": [
+            "Definir, contratar y analizar junto con Mercadeo las fuentes externas de datos de sell-out, precios competitivos y tendencias por categoría y país para sustentar las proyecciones de demanda y expansión.",
+            "Elaborar estudios de viabilidad comercial de nuevos países y canales donde el grupo aún no opera, identificando el formato de entrada óptimo y el potencial de volumen y rentabilidad."
+          ]
+        },
+        {
+          "proceso": "Construcción y aprobación del forecast comercial regional",
+          "items": [
+            "Construir el forecast anual y mensualizado de demanda de Cubitt por país, canal, cliente y familia de producto con base en históricos de venta, cobertura y metas de crecimiento.",
+            "Integrar la proyección de demanda de Casio generada por la Gerencia Corporativa de Marca Casio para consolidar el plan único de demanda regional de Grupo Kenex ante el Comité Comercial.",
+            "Desagregar y asignar las metas anuales y trimestrales aprobadas por país, canal y punto de venta, entregando a las unidades de Ventas el plan comercial sin asumir su dirección operativa."
+          ]
+        },
+        {
+          "proceso": "Definición de la política de precios y de márgenes por mercado",
+          "items": [
+            "Modelar escenarios de precios de referencia, márgenes objetivo y elasticidad competitiva por país y canal para soportar las decisiones de política comercial de la Dirección Corporativa Comercial.",
+            "Evaluar la estructura de precios y rentabilidad esperada al diseñar el ingreso a nuevos mercados o tipologías de canal."
+          ]
+        },
+        {
+          "proceso": "Planificación del portafolio comercial y depuración del surtido",
+          "items": [
+            "Analizar la rotación, el aporte al Pareto y el ciclo de vida de cada referencia, modelo y color para proponer incorporaciones, refuerzos y depuraciones de surtido por mercado.",
+            "Definir el peso planificado por categoría y variante que orienta el desarrollo de colecciones y el plan anual de compras."
+          ]
+        },
+        {
+          "proceso": "Asignación de inventario y planificación de la preventa por mercado",
+          "items": [
+            "Establecer los criterios de distribución y cobertura objetivo del inventario planificado entre países y canales conforme al forecast aprobado y a las prioridades estratégicas.",
+            "Incorporar en los modelos de demanda el registro de demanda no atendida y las preventas comprometidas contra tránsito para recalibrar cuotas y recomendaciones de asignación."
+          ]
+        },
+        {
+          "proceso": "Consolidación del desempeño comercial regional y ajuste del plan",
+          "items": [
+            "Monitorear mensualmente el cumplimiento consolidado de ventas y demanda por país, canal, marca y familia frente al plan aprobado, proyectando cierres y detectando brechas relevantes.",
+            "Proponer ajustes trimestrales al forecast, a la mezcla de surtido o a la distribución de metas en el Comité Comercial."
+          ]
+        },
+        {
+          "proceso": "Planificación de demanda y S&OP",
+          "items": [
+            "Consolidar el estado de inventarios, sell-in, sell-out y proyección de demanda por SKU, país y canal como insumo central de la sesión mensual de S&OP.",
+            "Alinear con Compras, Cadena de Suministro y Finanzas el plan único de demanda y suministro aprobado, distinguiendo la planificación de metas comerciales de la reposición operativa de tiendas."
+          ]
+        },
+        {
+          "proceso": "Gobierno de socios, distribuidores y operaciones tercerizadas",
+          "items": [
+            "Preparar el modelo comercial, las metas iniciales y el plan de despliegue gradual para la entrada a nuevos mercados mediante grandes superficies, socios locales, distribuidores o tiendas propias.",
+            "Integrar los reportes de venta e inventario de socios, distribuidores y mercados emergentes al tablero consolidado de demanda regional."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Estandarizar metodologías, plantillas y modelos analíticos de proyección de demanda en coordinación con Tecnología y Gobierno de IA.",
+            "Acompañar la etapa inicial de apertura comercial de nuevos mercados hasta su transferencia ordenada a las gerencias de canal y gerencias país correspondientes."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Ingeniería Industrial, Economía, Administración, Estadística o carrera afín, y posgrado (especialización o maestría) en Planificación de la Demanda, Inteligencia Comercial, Cadena de Suministro o Gerencia.",
+        "experiencia": "De 10 a 15 años en planificación de la demanda, planeación comercial, S&OP, inteligencia de mercado y desarrollo de nuevos mercados en empresas multipaís de consumo masivo, retail o electrónica de consumo.",
+        "habilidades": [
+          "Modelado estadístico de demanda, forecasting multicanal, S&OP y planificación de surtido",
+          "Evaluación financiera y comercial de nuevos mercados, casos de negocio y modelos de entrada",
+          "Análisis de sell-in, sell-out, rotación, cobertura de inventario, precios y márgenes",
+          "Excel avanzado y modelado analítico de datos",
+          "Tableros de gestión (Power BI): avanzado (diseño y análisis)",
+          "Odoo (ERP) y Lark: intermedio",
+          "Herramientas de IA aplicadas a proyecciones de demanda y análisis de mercado: intermedio",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Media (equipos de una unidad o coordinación)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa Comercial y Comité Comercial",
+          "Gerencia Corporativa de Marca Casio y Gerencia Corporativa Comercial (Ventas)",
+          "Gerencias de Unidad de Negocio de Ventas al Mayor, Retail y E-commerce y Growth",
+          "Dirección de Compras (Planificación de Compras y Reabastecimiento) y Dirección de Cadena de Suministro (Inventario)",
+          "Dirección de Innovación y Desarrollo de Productos, Mercadeo (Insights y ROI), Finanzas y Gobierno de IA"
+        ],
+        "externas": [
+          "Proveedores externos de fuentes de inteligencia de mercado, auditorías de retail y datos de sell-out",
+          "Potenciales socios comerciales, cadenas y distribuidores en mercados objetivo de expansión",
+          "Consultores locales y cámaras de comercio en países bajo evaluación comercial"
+        ]
+      },
+      "marco_normativo": [
+        "Políticas corporativas de planificación comercial, S&OP, precios, márgenes y asignación de inventario de Grupo Kenex",
+        "Lineamientos de gobierno del dato, confidencialidad y contratación de fuentes de información externa",
+        "Normativa comercial, arancelaria y de entrada a mercados aplicable en los países donde opera o proyecta expandirse el grupo"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta responsabilidad por la exactitud del forecast regional y la viabilidad de nuevos mercados, presión en cierres de planificación y S&OP, y viajes periódicos de prospección.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso intensivo de pantallas y teclado, y fatiga visual."
+      },
+      "notas": [
+        "Cargo incorporado al catálogo optimizado desde la estructura organizativa To-Be (código 5019). Se clasifica en el escalón «Gerente» con apellido «Corporativo» por su reporte directo a la Dirección Corporativa Comercial y alcance regional.",
+        "Esta gerencia fija y reparte las metas comerciales y planifica la demanda de Cubitt consolidando también la de Casio; se distingue claramente de Planificación de Compras y Reabastecimiento (en la Dirección de Compras), que compra al hub de Panamá y planifica el reabastecimiento físico de tiendas.",
+        "En estructura-tobe-datos.js permanecen abiertas las decisiones sobre mantener Planificación de la Demanda y Nuevos Mercados en una sola unidad o dividirla en dos, así como confirmar su denominación definitiva frente a «Planificación Comercial»."
+      ]
+    },
+    "gerente-marca-casio": {
+      "denominacion": "Gerente Corporativo(a) de Marca Casio",
+      "nombre_v6": "Gerente Corporativo(a) de Marca Casio",
+      "codigo": "5020",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Comercial (Mayoreo / KAM / Cubitt)"
+      ],
+      "unidad": "Dirección Comercial · Marca Casio",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "supervisa_a": [],
+      "objetivo": "Dirigir la estrategia regional de la marca representada Casio en Grupo Kenex, traduciendo los lineamientos de la casa matriz en el plan anual de marca, el presupuesto de coinversión, las normas de gestión para los países y la planificación de la demanda por modelo, país y canal, para maximizar el posicionamiento, el cumplimiento de acuerdos con la casa matriz y el desempeño comercial de la marca.",
+      "responsabilidades": [
+        {
+          "proceso": "Construcción y aprobación del forecast comercial regional",
+          "items": [
+            "Planificar la demanda regional de Casio por línea de producto, modelo, país y canal en coherencia con el catálogo y los compromisos anuales acordados con la casa matriz.",
+            "Entregar oportunamente el plan de demanda de Casio a la Gerencia Corporativa de Planificación de la Demanda y Nuevos Mercados para su consolidación en el plan de demanda del grupo."
+          ]
+        },
+        {
+          "proceso": "Planificación del portafolio comercial y depuración del surtido",
+          "items": [
+            "Evaluar los lanzamientos de catálogo, ediciones especiales y discontinuaciones comunicados por la casa matriz para definir el surtido óptimo de Casio por país y canal.",
+            "Recomendar en el Comité Comercial ajustes de mezcla, refuerzos de referencias clave y planes de salida para referencias de baja rotación de la marca."
+          ]
+        },
+        {
+          "proceso": "Planificación del calendario promocional y de campañas comerciales",
+          "items": [
+            "Estructurar el calendario regional de lanzamientos, temporadas clave y campañas comerciales de Casio integrando los lineamientos globales de la casa matriz con las prioridades de cada país.",
+            "Coordinar con Ventas y Compras la disponibilidad de inventario y el apoyo promocional requeridos para cada hito del calendario de la marca."
+          ]
+        },
+        {
+          "proceso": "Consolidación del desempeño comercial regional y ajuste del plan",
+          "items": [
+            "Analizar mensualmente el desempeño de sell-in, sell-out, participación y cumplimiento de metas de Casio por país, canal y línea de producto.",
+            "Preparar y sustentar los informes periódicos de gestión, inversión y resultados exigidos por la casa matriz de Casio y por la Dirección Corporativa Comercial."
+          ]
+        },
+        {
+          "proceso": "Planificación del plan anual de mercadeo y del presupuesto",
+          "items": [
+            "Elaborar el plan anual de mercadeo de Casio para la región y negociar con la casa matriz los presupuestos de coinversión, fondos de apoyo y metas asociadas.",
+            "Administrar y controlar la ejecución del presupuesto regional y los soportes documentales exigidos por la casa matriz para el reconocimiento de la coinversión."
+          ]
+        },
+        {
+          "proceso": "Desarrollo y ejecución de campañas",
+          "items": [
+            "Estructurar el paquete regional de campañas de Casio a partir de los activos, guías de comunicación y prioridades globales definidas por la casa matriz.",
+            "Emitir los lineamientos de ejecución, tono y mezcla de medios para las campañas regionales de la marca, verificando el cumplimiento de estándares de identidad."
+          ]
+        },
+        {
+          "proceso": "Adaptación local y despliegue por país de la comunicación regional",
+          "items": [
+            "Emitir las normas e indicaciones de gestión de Marca Casio hacia las coordinaciones de Marca Casio adscritas a Mercadeo país, asegurando consistencia en la ejecución local.",
+            "Validar las adaptaciones locales de piezas, activaciones y evidencias de despliegue remitidas por los países antes de consolidar el reporte a la casa matriz."
+          ]
+        },
+        {
+          "proceso": "Gestión de franquicias Casio",
+          "items": [
+            "Acompañar la relación estratégica con las franquicias Casio en lo referente a estándares de marca, remodelaciones, provisión de material POP y marquesinas, y capacitación de producto.",
+            "Elevar y gestionar ante la casa matriz las solicitudes de presupuestos de apoyo y planes de renovación para la red de franquicias vigentes."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Actuar como enlace técnico-comercial y de marca ante la casa matriz de Casio en coordinación con la Dirección Corporativa Comercial y la Dirección de Compras (Compras Casio).",
+            "Velar por el cumplimiento estricto de los acuerdos de representación, guías de marca y políticas de exhibición de Casio en tiendas propias, franquicias y canales digitales."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Mercadeo, Administración, Comercio Internacional, Publicidad o carrera afín, y posgrado (especialización o maestría) en Gerencia de Marca, Dirección Comercial o Mercadeo.",
+        "experiencia": "De 10 a 15 años en gestión de marcas internacionales representadas (brand management), planificación de demanda y mercadeo regional en electrónica de consumo, relojería o retail multipaís.",
+        "habilidades": [
+          "Brand management regional, gestión de contratos de representación y negociación de coinversión con casas matrices",
+          "Planificación de demanda por catálogo, gestión de surtido y análisis de sell-in y sell-out",
+          "Planificación de campañas de mercadeo, trade marketing, estándares de exhibición y franquicias",
+          "Excel intermedio-avanzado y manejo de presupuestos de coinversión",
+          "Odoo (ERP) y Lark: intermedio",
+          "Tableros de gestión (Power BI): intermedio (lectura e interpretación)",
+          "Herramientas de IA aplicadas a análisis de portafolio y documentación ejecutiva: intermedio",
+          "Inglés: avanzado (interlocución fluida con casa matriz)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Media (equipos de una unidad o coordinación)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa Comercial y Comité Comercial",
+          "Gerencia Corporativa de Planificación de la Demanda y Nuevos Mercados",
+          "Dirección de Compras (Coordinación de Compras Casio) y Gerencia Corporativa Comercial (Ventas)",
+          "Mercadeo corporativo, Visual Merchandising y Coordinaciones de Marca Casio en Mercadeo país",
+          "Gerencias de Unidad de Negocio de Retail, E-commerce y Growth y Postventa"
+        ],
+        "externas": [
+          "Casa matriz de Casio (Japón y oficinas regionales de la marca)",
+          "Franquiciados de la marca Casio y clientes clave seleccionados",
+          "Agencias locales de medios, producción y activaciones vinculadas a campañas de Casio"
+        ]
+      },
+      "marco_normativo": [
+        "Acuerdos de distribución, lineamientos globales de marca, manuales de identidad y políticas de coinversión de Casio",
+        "Políticas corporativas comerciales, de planificación de demanda, precios, presupuestos y mercadeo de Grupo Kenex",
+        "Contratos de franquicia Casio y normativa de propiedad intelectual y publicidad aplicable en los países donde opera el grupo"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta responsabilidad por el cumplimiento de metas y estándares ante la casa matriz, coordinación en múltiples husos horarios, cierres de coinversión y viajes regionales e internacionales.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso continuo de pantallas y fatiga asociada a traslados frecuentes."
+      },
+      "notas": [
+        "Cargo incorporado al catálogo optimizado desde la estructura organizativa To-Be (código 5020; anteriormente denominado Brand Management). Reporta directamente a la Dirección Corporativa Comercial.",
+        "Esta gerencia planifica el mercadeo regional y la demanda de la marca Casio, pero no dirige operativamente a la fuerza de ventas ni a los equipos locales: se relaciona funcionalmente por norma con las coordinaciones de Marca Casio ubicadas dentro de Mercadeo país."
+      ]
+    },
+    "gerente-pais": {
+      "denominacion": "Gerente País",
+      "nombre_v6": "Gerente País",
+      "codigo": "5021",
+      "escalon": "Gerente",
+      "apellido": "País",
+      "familias": [
+        "Comercial (Mayoreo / KAM / Cubitt)"
+      ],
+      "unidad": "Dirección Comercial · Gerencia País (CO / US / GT)",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "supervisa_a": [],
+      "objetivo": "Coordinar la ejecución comercial integral y la articulación operativa de Grupo Kenex en el mercado asignado (filiales propias o mercados con operación tercerizada), enlazando a los equipos locales y operadores con la Dirección Corporativa Comercial y las áreas regionales para asegurar el cumplimiento de resultados, la coherencia operativa y, cuando corresponda, el respaldo de la representación legal local.",
+      "responsabilidades": [
+        {
+          "proceso": "Gobierno de socios, distribuidores y operaciones tercerizadas",
+          "items": [
+            "Supervisar el cumplimiento de los acuerdos operativos, metas comerciales y niveles de servicio en mercados operados mediante terceros o alianzas locales.",
+            "Coordinar con el operador local los asuntos de inventario, reposición, logística, exhibición y reportería periódica conforme a los estándares definidos por Grupo Kenex."
+          ]
+        },
+        {
+          "proceso": "Consolidación del desempeño comercial regional y ajuste del plan",
+          "items": [
+            "Participar en la planificación comercial mensual del país junto con las áreas regionales de Comercial, Retail, Marketplace y Mercadeo para alinear prioridades y presupuestos.",
+            "Recibir, analizar y dar seguimiento a los informes de resultados comerciales y financieros del mercado asignado, elevando alertas y propuestas de ajuste a la Dirección Corporativa Comercial."
+          ]
+        },
+        {
+          "proceso": "Torre de control retail regional y consolidación de KPIs",
+          "items": [
+            "Dar seguimiento a los indicadores clave de desempeño de las tiendas y puntos de venta del país (ventas, conversión, ticket promedio y cobertura) para impulsar acciones oportunas de mejora.",
+            "Asegurar la entrega oportuna y confiable de la información operativa del mercado para su integración en los tableros regionales."
+          ]
+        },
+        {
+          "proceso": "Gestión de socios y partners regionales retail",
+          "items": [
+            "Mantener una interlocución continua con operadores, socios y aliados comerciales del país para trasladar estándares regionales de metas, servicio, exhibición y seguimiento.",
+            "Monitorear la rentabilidad operativa por punto de venta o acuerdo y proponer ajustes comerciales ante desviaciones frente al plan."
+          ]
+        },
+        {
+          "proceso": "Adaptación local y despliegue por país de la comunicación regional",
+          "items": [
+            "Coordinar con los equipos locales la ejecución oportuna de actividades de Mercadeo, eventos y Visual Merchandising alineadas con el calendario comercial del país.",
+            "Apoyar a Mercadeo regional en la revisión de requisitos regulatorios y comerciales locales aplicables a promociones, presupuestos de eventos y comunicaciones."
+          ]
+        },
+        {
+          "proceso": "Gestión de la estructura societaria y de las representaciones legales",
+          "items": [
+            "Ejercer la representación legal de la filial local cuando le haya sido formalmente otorgada, suscribiendo actos y gestiones dentro de los límites de poder y la matriz de aprobación del grupo.",
+            "Coordinar con Consultoría Jurídica, Finanzas y los bufetes locales la atención oportuna de obligaciones societarias, regulatorias, permisos y gestiones ante entidades del país."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Servir de enlace ejecutivo entre los equipos funcionales del país y las gerencias corporativas para destrabar asuntos transversales que involucren logística local, administración, mercadeo y ventas.",
+            "Revisar presupuestos locales de eventos, iniciativas comerciales y gastos operativos del mercado dentro de su ámbito de coordinación antes de su aprobación correspondiente."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Administración de Empresas, Ingeniería Industrial, Economía, Comercio Internacional o carrera afín, y posgrado (especialización o maestría) en Dirección Comercial, Administración o Gerencia.",
+        "experiencia": "De 10 a 15 años en gestión comercial, dirección operativa de filiales o desarrollo de negocios en retail, consumo masivo o distribución, incluyendo experiencia coordinando equipos multidisciplinarios y operadores locales.",
+        "habilidades": [
+          "Gestión comercial integral de país, coordinación interáreas y supervisión de operadores tercerizados",
+          "Lectura de estados de resultados (P&L) de filial, control presupuestario y análisis de KPIs comerciales",
+          "Conocimiento práctico del marco mercantil, tributario, aduanero y regulatorio del país de operación",
+          "Negociación con aliados comerciales, centros comerciales, proveedores logísticos y actores locales",
+          "Excel intermedio y lectura ejecutiva de tableros de gestión (Power BI)",
+          "Odoo (ERP) y Lark: intermedio",
+          "Herramientas de IA aplicadas a seguimiento de gestión y análisis ejecutivo: intermedio",
+          "Inglés: intermedio (avanzado en mercados de habla inglesa)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Media (equipos de una unidad o coordinación)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa Comercial y Gerencia Corporativa Comercial (Ventas)",
+          "Gerencias de Unidad de Negocio (Retail, Ventas al Mayor, E-commerce y Growth, Postventa)",
+          "Equipos funcionales locales del país (Comercial, Logística, Mercadeo, Visual Merchandising y Administración)",
+          "Direcciones Corporativas de Cadena de Suministro, Finanzas, Desarrollo Corporativo y Consultoría Jurídica"
+        ],
+        "externas": [
+          "Operadores tercerizados, socios comerciales y aliados estratégicos en el país",
+          "Bufetes jurídicos locales, administradores de centros comerciales y operadores logísticos",
+          "Entidades gubernamentales, cámaras de comercio y autoridades regulatorias locales"
+        ]
+      },
+      "marco_normativo": [
+        "Políticas corporativas comerciales, de gobierno de socios, matriz de aprobación y cumplimiento de Grupo Kenex",
+        "Estatutos societarios y poderes de representación legal de la entidad local cuando aplique",
+        "Legislación mercantil, tributaria, aduanera, laboral y de protección al consumidor vigente en el país asignado"
+      ],
+      "riesgos_laborales": {
+        "Biológicos": "Contacto frecuente con público general durante visitas a tiendas, centros comerciales y reuniones externas.",
+        "Físicos": "Iluminación y temperatura inadecuadas en oficina, desplazamientos urbanos y traslados frecuentes a tiendas y bodegas, caídas al mismo nivel.",
+        "Psicosociales": "Alta responsabilidad por la coordinación transversal del mercado y la representación institucional local, manejo de incidencias simultáneas y viajes periódicos a casa matriz.",
+        "Disergonómicos": "Combinación de posturas sedentarias prolongadas en oficina con recorridos frecuentes en visitas operativas y traslados."
+      },
+      "notas": [
+        "Cargo incorporado al catálogo optimizado desde la estructura organizativa To-Be (código 5021). Aplica con alcance adaptado a la realidad de cada mercado donde opera esta figura (filial propia en Colombia, operación en Estados Unidos y supervisión de operación tercerizada en Guatemala).",
+        "En estructura-tobe-datos.js se mantiene como decisión abierta precisar el alcance definitivo de la Gerencia País, su articulación exacta con las gerencias funcionales locales (para evitar doble línea de mando) y su posible extensión a otros mercados."
+      ]
+    },
+    "gun-ventas-mayor": {
+      "denominacion": "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "nombre_v6": "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "codigo": "4810",
+      "escalon": "Gerente de unidad de negocio",
+      "apellido": "Corporativo",
+      "familias": [
+        "Comercial (Mayoreo / KAM / Cubitt)"
+      ],
+      "unidad": "Dirección Comercial · Ventas · Ventas al Mayor",
+      "estado": "borrador",
+      "situacion": "Sin ocupantes hoy",
+      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "supervisa_a": [
+        "Gerente Comercial"
+      ],
+      "objetivo": "Dirigir la estrategia regional, el gobierno de política comercial y el desempeño integral de la unidad de negocio de Ventas al Mayor de la marca Cubitt en todos los países donde opera Grupo Kenex y en los mercados de exportación sin operación propia, asegurando el cumplimiento de cuotas, la rentabilidad por cuenta y el desarrollo sostenido de las gerencias país del canal.",
+      "responsabilidades": [
+        {
+          "proceso": "Planificación comercial anual y trimestral",
+          "items": [
+            "Definir junto con las gerencias país el plan comercial anual y trimestral del canal mayorista de Cubitt por país, vendedor y tipología de cliente.",
+            "Desplegar las cuotas mensuales y trimestrales del canal y ejecutar reajustes periódicos en función del avance de ventas, estacionalidad y lanzamientos."
+          ]
+        },
+        {
+          "proceso": "Construcción y aprobación del forecast comercial regional",
+          "items": [
+            "Consolidar y validar los requerimientos de demanda del canal mayorista de todos los países y mercados regionales de exportación como insumo del forecast regional.",
+            "Sustentar ante Planificación de la Demanda y el Comité Comercial los supuestos de crecimiento, cartera activa y nuevos clientes del canal."
+          ]
+        },
+        {
+          "proceso": "Segmentación de clientes y gobierno de política comercial",
+          "items": [
+            "Mantener actualizada la segmentación regional de clientes mayoristas de Cubitt por volumen, frecuencia y formato de canal (cadenas, grandes superficies, distribuidores y clientes corporativos).",
+            "Velar por la aplicación homogénea de listas de precios, matrices de descuento, condiciones de crédito y esquemas de comisiones del canal en todos los países."
+          ]
+        },
+        {
+          "proceso": "Gestión de preventa contra tránsito y demanda no cumplida",
+          "items": [
+            "Establecer reglas regionales de asignación de preventas contra embarques confirmados para evitar concentración excesiva de inventario en un solo cliente.",
+            "Asegurar la captura sistemática de la demanda no atendida en todos los países del canal mayorista para retroalimentar el ciclo de S&OP."
+          ]
+        },
+        {
+          "proceso": "Gestión de cuentas clave y grandes superficies (KAM)",
+          "items": [
+            "Liderar la estrategia regional y acompañar la negociación de acuerdos anuales con grandes superficies, cadenas y distribuidores ancla de Cubitt.",
+            "Coordinar con Cuentas Clave y Trade, Visual Merchandising y las gerencias país los planes de exhibición, promotoría, semanas de cobertura y activaciones en cuentas clave."
+          ]
+        },
+        {
+          "proceso": "Gestión de venta corporativa",
+          "items": [
+            "Estructurar los lineamientos comerciales, márgenes mínimos y tiempos de respuesta para cotizaciones de venta corporativa y proyectos de co-branding o personalización de producto.",
+            "Aprobar propuestas corporativas de alto volumen y coordinar con Compras, Mercadeo y Desarrollo de Productos la viabilidad de producción especial."
+          ]
+        },
+        {
+          "proceso": "Gestión de línea blanca / marca privada",
+          "items": [
+            "Evaluar y conducir las oportunidades comerciales de fabricación bajo marca privada para clientes estratégicos, articulando el brief con Desarrollo de Productos y el costeo con Compras.",
+            "Asegurar la formalización de proformas, condiciones de pago, plazos de entrega y rentabilidad objetivo en cada proyecto de línea blanca."
+          ]
+        },
+        {
+          "proceso": "Reportería comercial y toma de decisión basada en data",
+          "items": [
+            "Consolidar y analizar semanal y mensualmente los indicadores de venta al mayor por país, cartera, familia de producto, cobranza y proyección de cierre.",
+            "Conducir sesiones semanales de seguimiento con los Gerentes Comerciales país y presentar el desempeño y planes de acción del canal a la Gerencia Corporativa Comercial."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Atender y desarrollar directamente la cartera de distribuidores mayoristas de Cubitt en Centroamérica, el Caribe y demás mercados regionales sin operación propia despachados desde Panamá.",
+            "Dirigir, desarrollar y evaluar el desempeño de los Gerentes Comerciales país, homologando estándares y mejores prácticas de venta B2B."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Administración, Mercadeo, Comercio Internacional, Economía o carrera afín, y posgrado (especialización o maestría) en Dirección Comercial, Ventas B2B o Gerencia.",
+        "experiencia": "De 8 a 12 años en gestión comercial B2B, distribución mayorista y cuentas clave (KAM), incluyendo experiencia dirigiendo equipos comerciales multipaís y mercados de exportación en consumo masivo o electrónica.",
+        "habilidades": [
+          "Gestión de canales mayoristas (wholesale), distribuidores internacionales y negociación con grandes superficies",
+          "Gobierno de políticas de precios, descuentos, crédito comercial, preventa y comisiones",
+          "Gestión de negocios B2B especializados (venta corporativa, co-branding y proyectos de marca privada)",
+          "Excel intermedio-avanzado y análisis de márgenes y rentabilidad por cliente",
+          "Odoo (ERP) y Lark: intermedio",
+          "Tableros de gestión (Power BI): intermedio (lectura e interpretación)",
+          "Herramientas de IA aplicadas a seguimiento de cartera y análisis comercial: intermedio",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Equipos de un área o dirección",
+        "Atención a clientes": "Excepcional",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Gerencia Corporativa Comercial (Ventas) y Dirección Corporativa Comercial",
+          "Gerentes Comerciales país (Ventas al Mayor)",
+          "Gerencia Corporativa de Planificación de la Demanda y Nuevos Mercados",
+          "Dirección de Compras, Cadena de Suministro (Inventario y Logística), Innovación y Desarrollo de Productos y Finanzas (Crédito y Cobranza)",
+          "Mercadeo (Cuentas Clave y Trade y Visual Merchandising) y Postventa"
+        ],
+        "externas": [
+          "Distribuidores mayoristas regionales de Cubitt en Centroamérica, el Caribe y mercados de exportación",
+          "Directivos comerciales de grandes superficies, cadenas y cuentas clave",
+          "Clientes corporativos y aliados de proyectos de marca privada"
+        ]
+      },
+      "marco_normativo": [
+        "Políticas comerciales, de segmentación, precios, descuentos, crédito, cobranza y comisiones de Grupo Kenex",
+        "Normativa de comercio exterior, exportación desde zona franca y acuerdos comerciales regionales",
+        "Contratos de distribución mayorista, consignación, marca privada y confidencialidad vigentes"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta responsabilidad por metas regionales de venta al mayor y margen del canal, negociaciones exigentes con grandes cadenas y viajes frecuentes entre países.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso continuo de pantallas y fatiga por traslados aéreos y terrestres frecuentes."
+      },
+      "notas": [
+        "Cargo incorporado al catálogo optimizado desde la estructura organizativa To-Be (código 4810, escalón «Gerente de unidad de negocio», apellido «Corporativo»). Actualmente figura sin ocupante confirmado («Sin ocupantes hoy»).",
+        "Conforme a estructura-tobe-datos.js, el canal Ventas al Mayor atiende exclusivamente la marca propia Cubitt tanto a nivel regional como en los países.",
+        "Permanece como decisión organizativa abierta definir junto con la Dirección Comercial la frontera operativa exacta entre la cartera regional de exportación de Cubitt y la cartera atendida por cada país."
+      ]
+    },
+    "gun-retail": {
+      "denominacion": "Gerente de Unidad de Negocio de Retail",
+      "nombre_v6": "Gerente de Unidad de Negocio de Retail",
+      "codigo": "4811",
+      "escalon": "Gerente de unidad de negocio",
+      "apellido": "Corporativo",
+      "familias": [
+        "Retail - Tiendas"
+      ],
+      "unidad": "Dirección Comercial · Ventas · Retail",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "supervisa_a": [
+        "Gerente de Ventas"
+      ],
+      "objetivo": "Dirigir la línea rectora, la estrategia comercial, la rentabilidad y el estándar operativo de toda la red de tiendas y kioscos propios, franquicias Cubitt y formatos retail asociados de Grupo Kenex en la región, asegurando una experiencia homogénea de servicio, la disciplina en indicadores de punto de venta, la ejecución ordenada de aperturas y remodelaciones y el desarrollo de las gerencias país de Retail.",
+      "responsabilidades": [
+        {
+          "proceso": "Planificación comercial retail y forecast por tienda",
+          "items": [
+            "Consolidar y validar el forecast anual y mensual de ventas retail de todos los países propios, franquicias y socios en coordinación con Planificación de la Demanda.",
+            "Revisar el despliegue individualizado de metas por tienda y proponer reajustes regionales ante cambios de tráfico, aperturas o estacionalidad."
+          ]
+        },
+        {
+          "proceso": "Torre de control retail regional y consolidación de KPIs",
+          "items": [
+            "Dirigir la evolución y operación de la Torre de Control retail regional consolidando ventas, conversión, ticket promedio, unidades por transacción (UPT), cobertura de inventario y dotación por país.",
+            "Evaluar semanal y mensualmente el desempeño de cada país y tienda, acordando planes correctivos con las gerencias país de Retail."
+          ]
+        },
+        {
+          "proceso": "Supervisión y visitas periódicas a tiendas",
+          "items": [
+            "Definir el modelo común de supervisión de puntos de venta, rutinas operativas, protocolo de servicio al cliente y formación de equipos de tienda para todos los países.",
+            "Realizar visitas periódicas de calibración a las redes de tiendas de los distintos países para verificar estándares, acompañar a los gerentes locales y homologar buenas prácticas."
+          ]
+        },
+        {
+          "proceso": "Apertura de tienda o kiosco propio",
+          "items": [
+            "Evaluar nuevas ubicaciones y sustentar el análisis comercial y financiero de cada propuesta de apertura (proyección de ventas, gastos, margen y retorno) ante la Dirección Comercial y Finanzas.",
+            "Acompañar la ejecución de cada proyecto de apertura junto con la PMO, Visual Merchandising, Sistemas y las gerencias país hasta la puesta en marcha conforme al formato estándar."
+          ]
+        },
+        {
+          "proceso": "Remodelación y renovación de imagen de tienda",
+          "items": [
+            "Planificar y priorizar el calendario regional de remodelaciones y renovaciones de imagen agrupando intervenciones para maximizar el retorno y minimizar interrupciones de venta.",
+            "Validar junto con Visual Merchandising y la PMO la alineación de cada punto renovado con el estándar visual y operativo del grupo."
+          ]
+        },
+        {
+          "proceso": "Gestión de franquicias Cubitt",
+          "items": [
+            "Estructurar y operar el modelo regional de franquicias Cubitt, incluyendo estándares operativos, protocolo de reportería obligatoria, transferencia de herramientas de gestión y acompañamiento continuo.",
+            "Supervisar el cumplimiento contractual y de imagen de los franquiciados, coordinando auditorías y planes de mejora."
+          ]
+        },
+        {
+          "proceso": "Gestión de socios y partners regionales retail",
+          "items": [
+            "Coordinar operativamente las unidades retail gestionadas con socios y partners regionales, monitoreando su estado de resultados (P&L) por punto de venta y su cobertura de inventario.",
+            "Trasladar estándares regionales de metas, seguimiento, esquemas de incentivos y experiencia en tienda a los operadores asociados."
+          ]
+        },
+        {
+          "proceso": "Auditoría de tienda y autoauditoría del gerente",
+          "items": [
+            "Establecer el sistema regional de auditoría y autoauditoría de tiendas para verificar estándar operativo, mantenimiento, exhibición y cumplimiento normativo en todos los mercados.",
+            "Dar seguimiento a los planes de cierre de hallazgos críticos y validar el cumplimiento de los ciclos de inspección."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Asegurar la ejecución en tienda de las campañas comerciales y coordinar los servicios de montaje de Visual Merchandising con Mercadeo para su mantenimiento diario en sala.",
+            "Impulsar la homologación regional de esquemas de comisiones e incentivos de tienda atados a KPIs clave en coordinación con Desarrollo Corporativo y Finanzas.",
+            "Dirigir, formar y evaluar el desempeño de los Gerentes de Ventas país de Retail, liberando a la Gerencia Corporativa Comercial de la operatividad diaria de tiendas."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Administración de Empresas, Mercadeo, Ingeniería Industrial o carrera afín, y posgrado (especialización o maestría) en Retail Management, Dirección Comercial o Gerencia.",
+        "experiencia": "De 8 a 12 años en dirección de cadenas de tiendas y gestión regional de retail en moda, accesorios, relojería o electrónica de consumo, incluyendo liderazgo de operaciones multitienda en más de un país y expansión de formatos.",
+        "habilidades": [
+          "Dirección regional de retail multitienda, rentabilidad por metro cuadrado y gobierno de KPIs (conversión, ticket promedio, UPT, VPT)",
+          "Expansión de tiendas, evaluación financiera de locales (payback), remodelaciones y modelos de franquicia",
+          "Estándares de operación de tienda, experiencia al cliente, control de inventarios y esquemas de incentivos retail",
+          "Excel intermedio-avanzado y lectura de P&L por punto de venta",
+          "Tableros de gestión (Power BI / Torre de Control): intermedio-avanzado",
+          "Odoo (ERP / POS) y Lark: intermedio",
+          "Herramientas de IA aplicadas a analítica de retail y seguimiento operativo: intermedio",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Equipos de un área o dirección",
+        "Atención a clientes": "Excepcional",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Gerencia Corporativa Comercial (Ventas) y Dirección Corporativa Comercial",
+          "Gerentes de Ventas país (Retail) y Gerentes País en mercados con operación asociada",
+          "Gerencia Corporativa de Planificación de la Demanda y Nuevos Mercados y Gerencia Corporativa de Marca Casio",
+          "PMO (aperturas y remodelaciones), Mercadeo (Visual Merchandising y campañas), Compras (Reabastecimiento), Cadena de Suministro (Inventario), Postventa, Finanzas y Desarrollo Corporativo"
+        ],
+        "externas": [
+          "Franquiciados de Cubitt y socios u operadores retail regionales",
+          "Directivos y gerentes comerciales de grupos de centros comerciales en la región",
+          "Proveedores especializados de arquitectura comercial, mobiliario y auditoría de punto de venta"
+        ]
+      },
+      "marco_normativo": [
+        "Políticas corporativas de operación de tiendas, inventarios, manejo de efectivo, comisiones, auditoría y servicio al cliente de Grupo Kenex",
+        "Contratos de franquicia Cubitt, acuerdos con socios retail y contratos de arrendamiento en centros comerciales",
+        "Normativa comercial, laboral, fiscal de punto de venta, municipal y de protección al consumidor vigente en los países donde opera la red"
+      ],
+      "riesgos_laborales": {
+        "Biológicos": "Contacto frecuente con público general durante visitas de auditoría y supervisión a tiendas y centros comerciales.",
+        "Físicos": "Iluminación y temperatura inadecuadas, caídas al mismo nivel en tiendas, bodegas o locales en obra de apertura y remodelación.",
+        "Mecánicos": "Exposición eventual a golpes o cortes durante inspecciones en locales en proceso de montaje o remodelación.",
+        "Psicosociales": "Alta responsabilidad por resultados de la red regional de tiendas, aperturas simultáneas, coordinación multipaís y viajes frecuentes.",
+        "Disergonómicos": "Posturas sedentarias prolongadas combinadas con largos recorridos a pie en centros comerciales y traslados frecuentes."
+      },
+      "notas": [
+        "Cargo incorporado al catálogo optimizado desde la estructura organizativa To-Be (código 4811, escalón «Gerente de unidad de negocio», apellido «Corporativo»).",
+        "Asume la línea rectora regional de tiendas y kioscos propios, franquicias Cubitt y socios retail, supervisando a los Gerentes de Ventas país (código 4521) y descargando a la Gerencia Corporativa Comercial de tareas operativas de tienda."
+      ]
+    },
+    "gun-ecommerce-growth": {
+      "denominacion": "Gerente de Unidad de Negocio de E-commerce y Growth",
+      "nombre_v6": "Gerente de Unidad de Negocio de E-commerce y Growth",
+      "codigo": "4812",
+      "escalon": "Gerente de unidad de negocio",
+      "apellido": "Corporativo",
+      "familias": [
+        "E-commerce y Ventas Web"
+      ],
+      "unidad": "Dirección Comercial · Ventas · E-commerce y Growth",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "supervisa_a": [
+        "Gerente de E-Commerce"
+      ],
+      "objetivo": "Dirigir la estrategia regional, el crecimiento rentable y la línea rectora de todos los canales digitales de venta de Grupo Kenex —sitios propios, marketplaces en Latinoamérica y Estados Unidos, ventas asistidas y ventas en vivo—, integrando la optimización de conversión (CRO), la pauta de performance y la gestión de CRM y recompra para maximizar las ventas en línea, controlar el costo de adquisición y consolidar la operación de las gerencias país de E-commerce.",
+      "responsabilidades": [
+        {
+          "proceso": "Planificación comercial de e-commerce y forecast por canal",
+          "items": [
+            "Construir y consolidar el forecast anual y trimestral de ventas digitales por país y subcanal (sitios propios, marketplaces, chat y ventas en vivo) en coordinación con Planificación de la Demanda.",
+            "Planificar y administrar el presupuesto regional de pauta de performance para adquisición y conversión, asegurando su consolidación presupuestaria con Finanzas y su sincronización con la pauta de marca de Mercadeo."
+          ]
+        },
+        {
+          "proceso": "Onboarding y expansión de marketplaces",
+          "items": [
+            "Evaluar y priorizar la expansión hacia nuevos marketplaces en Latinoamérica y Estados Unidos, definiendo el caso de negocio, criterios de margen y requisitos técnicos de integración.",
+            "Fijar el estándar regional de incorporación, publicación de catálogos, pruebas de flujo y reactivación de cuentas de marketplaces."
+          ]
+        },
+        {
+          "proceso": "Gestión operativa de sitios propios Shopify",
+          "items": [
+            "Establecer la línea rectora de operación, arquitectura comercial, catálogo, promociones y medios de pago de las tiendas propias en Shopify para todos los países.",
+            "Liderar la hoja de ruta de optimización de conversión (CRO), pruebas A/B y mejoras de experiencia de compra en los sitios propios."
+          ]
+        },
+        {
+          "proceso": "Gestión operativa de marketplaces LATAM",
+          "items": [
+            "Definir estándares regionales de operación, participación en campañas estructurales, niveles de servicio y reputación en los marketplaces de Latinoamérica.",
+            "Supervisar junto con las gerencias país la sincronización de inventarios y el control de sobreventa entre marketplaces y sitios propios."
+          ]
+        },
+        {
+          "proceso": "Gestión operativa de marketplaces USA",
+          "items": [
+            "Dirigir la estrategia comercial, la rentabilidad por plataforma y la optimización de publicidad y posicionamiento en los marketplaces de Estados Unidos.",
+            "Alinear con la gerencia local y agencias especializadas las políticas de catálogo, reposición a centros logísticos de terceros (FBA), devoluciones y salud de cuentas."
+          ]
+        },
+        {
+          "proceso": "Planificación de temporadas altas y capacidad operativa",
+          "items": [
+            "Establecer el marco regional de preparación anticipada para temporadas pico digitales (Black Friday, cierre de año y eventos de marketplaces), integrando proyección de demanda, inventario, pauta y capacidad de atención y despacho.",
+            "Transferir mejores prácticas de dimensionamiento operativo entre países para sostener niveles de servicio durante picos de volumen."
+          ]
+        },
+        {
+          "proceso": "Reportería y KPIs de e-commerce",
+          "items": [
+            "Diseñar y operar el tablero regional de KPIs digitales consolidando ventas por canal, tasa de conversión, costo de adquisición (CAC), retorno de inversión publicitaria (ROAS), recompra, tasa de devolución y niveles de servicio.",
+            "Presentar mensualmente los resultados y el P&L del canal digital a la Gerencia Corporativa Comercial y la Dirección Comercial, liderando planes de optimización."
+          ]
+        },
+        {
+          "proceso": "Desarrollo y ejecución de campañas",
+          "items": [
+            "Planificar y ejecutar las campañas de pauta de performance, audiencias, automatizaciones de correo y programas de CRM orientados a conversión y recompra.",
+            "Articular el calendario de campañas digitales de conversión con las campañas de posicionamiento y lanzamientos lideradas por Mercadeo."
+          ]
+        },
+        {
+          "proceso": "Diseño de producto digital (webs, correos y app)",
+          "items": [
+            "Priorizar los requerimientos funcionales y de experiencia de compra para sitios web, correos automatizados y flujos digitales con base en analítica de comportamiento y conversión.",
+            "Validar desde la perspectiva de negocio los prototipos UX/UI elaborados por Desarrollo y Calidad de Productos y coordinar su implementación técnica con Tecnología."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Gobernar la estrategia de CRM, segmentación de bases de clientes digitales, automatizaciones de ciclo de vida y palancas de retención y recompra en todos los mercados.",
+            "Dirigir, desarrollar y evaluar el desempeño de los Gerentes de E-Commerce país, articulando además la separación ordenada entre venta digital y atención postventa junto con la unidad de Postventa."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Mercadeo, Administración, Ingeniería, Comunicación o carrera afín, y posgrado (especialización o maestría) en Comercio Electrónico, Growth Marketing, Negocios Digitales o Gerencia.",
+        "experiencia": "De 8 a 12 años en comercio electrónico, growth marketing, pauta digital de performance y gestión de marketplaces multipaís, incluyendo experiencia liderando equipos regionales de e-commerce y estrategias de CRO y CRM.",
+        "habilidades": [
+          "Estrategia multicanal de e-commerce (Shopify, marketplaces LATAM y Estados Unidos, venta asistida y en vivo)",
+          "Growth marketing: pauta de performance (Meta Ads, Google Ads, Amazon Ads), atribución, ROAS, CAC y embudos de conversión",
+          "Optimización de conversión (CRO), analítica digital (GA4 y herramientas de mapas de calor), CRM y marketing de retención",
+          "Excel intermedio-avanzado y lectura de P&L de canales digitales",
+          "Tableros de gestión (Power BI y plataformas analíticas de marketplaces): intermedio-avanzado",
+          "Odoo (ERP) y Lark: intermedio",
+          "Herramientas de IA aplicadas a segmentación, automatización, análisis de conversión y proyección de demanda: intermedio",
+          "Inglés: avanzado (gestión de marketplaces y agencias en Estados Unidos)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Equipos de un área o dirección",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Gerencia Corporativa Comercial (Ventas) y Dirección Corporativa Comercial",
+          "Gerentes de E-Commerce país (LATAM y Estados Unidos)",
+          "Mercadeo (pauta de marca, calendario de campañas, Insights y ROI y Social y Contenido)",
+          "Innovación y Desarrollo de Productos (diseño UX/UI web y correos) y Tecnología, Gobernanza del Dato y Cumplimiento (implementación y datos)",
+          "Planificación de la Demanda y Nuevos Mercados, Finanzas (consolidación de pauta y pagos), Cadena de Suministro y Postventa"
+        ],
+        "externas": [
+          "Plataformas de comercio electrónico (Shopify) y ejecutivos de marketplaces de Latinoamérica y Estados Unidos",
+          "Agencias especializadas en pauta de performance, gestión de Amazon/marketplaces, CRO y CRM",
+          "Proveedores de pasarelas de pago, herramientas de analítica digital y operadores de última milla"
+        ]
+      },
+      "marco_normativo": [
+        "Políticas corporativas comerciales, de precios, pauta digital, validación de pagos, devoluciones y gobierno del dato de Grupo Kenex",
+        "Términos de servicio, políticas de desempeño, publicidad y acuerdos de nivel de servicio de marketplaces y plataformas digitales",
+        "Normativa de comercio electrónico, protección de datos personales, publicidad digital, facturación fiscal y protección al consumidor vigente en los países donde opera el grupo"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta responsabilidad por metas regionales de venta digital y retorno de inversión publicitaria, presión durante campañas masivas y temporadas pico, y coordinación en múltiples zonas horarias.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso continuo de pantallas, teclado y ratón, y fatiga visual."
+      },
+      "notas": [
+        "Cargo incorporado al catálogo optimizado desde la estructura organizativa To-Be (código 4812, escalón «Gerente de unidad de negocio», apellido «Corporativo»).",
+        "Reúne la dirección regional de canales digitales con la pauta de performance, la conversión (CRO) y el CRM; la pauta de marca corresponde a Mercadeo, el diseño UX/UI a Desarrollo y Calidad de Productos y la implementación técnica a Tecnología.",
+        "Supervisa funcional y jerárquicamente a los Gerentes de E-Commerce país (código 4520)."
+      ]
+    },
+    "gun-postventa": {
+      "denominacion": "Gerente de Unidad de Negocio de Postventa",
+      "nombre_v6": "Gerente de Unidad de Negocio de Postventa",
+      "codigo": "4813",
+      "escalon": "Gerente de unidad de negocio",
+      "apellido": "Corporativo",
+      "familias": [
+        "Postventa y Servicio al Cliente"
+      ],
+      "unidad": "Dirección Comercial · Ventas · Postventa",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "supervisa_a": [
+        "Gerente de Servicio al Cliente",
+        "Gerente de Servicio Técnico"
+      ],
+      "objetivo": "Dirigir la línea rectora regional de postventa de Grupo Kenex —abarcando atención omnicanal al cliente, garantías, devoluciones, servicio técnico y recuperación de clientes— en todos los países donde opera el grupo, estableciendo estándares homogéneos de servicio, controlando el impacto de las garantías sobre el margen comercial y retroalimentando a Producto y Comercial para sostener la satisfacción del cliente y la reputación de las marcas.",
+      "responsabilidades": [
+        {
+          "proceso": "Gestión de la atención omnicanal al cliente",
+          "items": [
+            "Definir la arquitectura operativa y los estándares corporativos de atención omnicanal para todos los canales digitales y presenciales del grupo, antes de parametrizar o seleccionar herramientas tecnológicas.",
+            "Establecer los criterios de clasificación de contactos, preguntas de entrada, plantillas de respuesta y reglas de bifurcación entre la ruta comercial y la ruta de soporte técnico en todos los países.",
+            "Supervisar el cumplimiento regional de los acuerdos de nivel de servicio (SLA) de primera respuesta, resolución y calidad de chats y llamadas, articulando con E-commerce la separación operativa entre venta en línea y atención al cliente."
+          ]
+        },
+        {
+          "proceso": "Gestión de garantías y reemplazo de producto de marca propia",
+          "items": [
+            "Gobernar las políticas y criterios homogéneos de elegibilidad, diagnóstico, reemplazo y auditoría de garantías de la marca propia para tiendas, oficinas y canales digitales en todos los países.",
+            "Velar por la trazabilidad integral en Odoo y en los registros compartidos de cada reemplazo ejecutado, verificando la conciliación con bodega de desecho y el control del impacto en el margen comercial.",
+            "Aprobar ajustes de procedimiento en los flujos de garantía cuando cambien las líneas de producto, los canales de venta o la normativa local de protección al consumidor."
+          ]
+        },
+        {
+          "proceso": "Gestión de casos técnicos y reporte de calidad con fábrica",
+          "items": [
+            "Consolidar regionalmente los patrones de fallas de hardware y software por referencia, serial y lote reportados por las gerencias país para su escalamiento oportuno ante Desarrollo y Calidad de Productos y las fábricas.",
+            "Monitorear el cumplimiento de los ciclos de diagnóstico y corrección de software con los fabricantes, así como la efectividad de las actualizaciones aplicadas antes de devolver producto al cliente.",
+            "Participar con Innovación y Desarrollo de Productos, Compras y Comercial en decisiones de cobertura extendida, revisión preventiva de inventario o retiro de lotes afectados por defectos recurrentes."
+          ]
+        },
+        {
+          "proceso": "Servicio técnico y reparación de marca representada",
+          "items": [
+            "Establecer los lineamientos regionales de operación, tiempos comprometidos y calidad técnica para los talleres de servicio técnico y relojería de la marca representada en cada país.",
+            "Validar criterios homogéneos de presupuestación fuera de garantía, abastecimiento de repuestos y control de órdenes de servicio, asegurando el cumplimiento de los estándares de la casa matriz."
+          ]
+        },
+        {
+          "proceso": "Gestión de garantías en mercados sin operación propia",
+          "items": [
+            "Dirigir el modelo de atención de garantías para clientes en países sin operación propia o con compras en tránsito, definiendo acuerdos operativos con agentes de servicio y esquemas de reposición periódica de stock.",
+            "Controlar los costos logísticos internacionales, la documentación de despacho y los tiempos de resolución de reemplazos en mercados remotos en coordinación con Logística y Finanzas."
+          ]
+        },
+        {
+          "proceso": "Escalamiento y recuperación del cliente insatisfecho",
+          "items": [
+            "Definir la matriz regional de niveles de escalamiento y los umbrales de autorización para soluciones excepcionales de recuperación ante casos críticos, reincidentes o de alta sensibilidad reputacional.",
+            "Evaluar y aprobar excepciones de alto impacto —como cambios de generación, reembolsos o compensaciones fuera de política— asegurando su registro documentado y el análisis de causa raíz para prevenir recurrencias."
+          ]
+        },
+        {
+          "proceso": "Gobierno del modelo de servicio, estándares y base de conocimiento",
+          "items": [
+            "Emitir y mantener actualizada la carta de garantía corporativa, los protocolos de atención, los guiones de comunicación y la base de conocimiento oficial en el wiki para países propios, socios y distribuidores.",
+            "Homologar los programas de inducción y evaluación de calidad del personal de postventa entre países, en coordinación con Desarrollo Corporativo y Formación.",
+            "Conducir la agenda regional de mejora continua del macroproceso de postventa y liderar la coordinación con PMO y Tecnología para la implantación de nuevas capacidades de servicio."
+          ]
+        },
+        {
+          "proceso": "Medición de la experiencia del cliente y reportería de postventa",
+          "items": [
+            "Definir el cuadro regional de indicadores de postventa —SLA de atención y reparación, índice de garantías sobre sell-out, reincidencia técnica, satisfacción y reputación digital— y supervisar sus tableros operativos.",
+            "Consolidar y presentar el reporte mensual de desempeño de postventa ante la Gerencia Corporativa Comercial, la Dirección Comercial y la Junta Directiva, cuantificando el costo de garantías y las tendencias por producto y país.",
+            "Traducir los hallazgos de experiencia del cliente en planes de acción conjuntos con Retail, E-commerce, Mercadeo e Innovación y Desarrollo de Productos."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Dirigir, desarrollar y evaluar el desempeño de las gerencias país de Servicio al Cliente y de Servicio Técnico, arbitrando prioridades y recursos entre países.",
+            "Administrar el presupuesto consolidado de la unidad de negocio de Postventa, velando por la eficiencia en costos de garantías, reembolsos, plataformas y servicio en mercados remotos.",
+            "Coordinar con Consultoría Jurídica y las gerencias país la atención de reclamos regulatorios relevantes ante entes de protección al consumidor."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Administración, Ingeniería Industrial, Mercadeo, Comunicación o carrera afín, y posgrado (especialización o maestría) en Experiencia del Cliente (CX), Gerencia de Operaciones, Calidad o Dirección de Negocios.",
+        "experiencia": "De 8 a 12 años en gestión de postventa, servicio al cliente omnicanal, políticas de garantía o soporte técnico en empresas de retail, consumo electrónico o distribución con operación en más de un país, incluyendo experiencia conduciendo equipos o gerencias país.",
+        "habilidades": [
+          "Diseño y gobierno de modelos de experiencia del cliente (CX), atención omnicanal y acuerdos de nivel de servicio (SLA)",
+          "Gestión regional de garantías, devoluciones, servicio técnico, análisis de fallas y control de impacto sobre margen",
+          "Negociación de soluciones críticas, manejo de crisis reputacionales y normativa comparada de protección al consumidor",
+          "Administración presupuestaria e indicadores de calidad y satisfacción de postventa",
+          "Excel intermedio a avanzado",
+          "Odoo (ERP), Lark y plataformas omnicanal de atención al cliente: intermedio",
+          "Tableros de gestión (Power BI): intermedio (lectura e interpretación ejecutiva)",
+          "Herramientas de IA aplicadas a clasificación de casos, análisis de sentimiento y aseguramiento de calidad: intermedio",
+          "Inglés: intermedio (interlocución técnica con fábricas y casas matrices)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Equipos de un área o dirección",
+        "Atención a clientes": "Excepcional",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Gerencia Corporativa Comercial y Dirección Corporativa Comercial",
+          "Gerencias país de Servicio al Cliente y de Servicio Técnico (y operaciones de postventa en otros países)",
+          "Gerencias de Unidad de Negocio de Retail, E-commerce y Growth, y Ventas al Mayor",
+          "Dirección de Innovación y Desarrollo de Productos (Desarrollo y Calidad de Productos) y Dirección de Compras",
+          "Cadena de Suministro (Operaciones y Logística e Inventario), Dirección de Finanzas, Tecnología, PMO y Consultoría Jurídica"
+        ],
+        "externas": [
+          "Fábricas y proveedores técnicos de la marca propia (escalamiento de calidad y correcciones de software)",
+          "Casa matriz de marcas representadas (estándares de servicio técnico y garantías)",
+          "Agentes externos de servicio en mercados sin operación propia y proveedores de plataformas omnicanal",
+          "Clientes clave o finales en escalamientos excepcionales y entes de protección al consumidor (con Consultoría Jurídica)"
+        ]
+      },
+      "marco_normativo": [
+        "Políticas corporativas de garantía, devoluciones, reembolsos, servicio técnico y disposición de producto defectuoso de Grupo Kenex",
+        "Normativa de protección y defensa del consumidor, comercio electrónico y privacidad de datos vigente en los países donde opera el grupo",
+        "Estándares técnicos y condiciones de garantía de marcas representadas y lineamientos internos de control presupuestario y confidencialidad"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina y visitas ocasionales a centros de servicio técnico o bodegas, caídas al mismo nivel.",
+        "Psicosociales": "Alta responsabilidad por la satisfacción del cliente, la reputación de las marcas y el impacto financiero de las garantías en varios países; desgaste emocional por escalamientos críticos, jornadas extendidas y viajes periódicos entre mercados.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso continuo de pantalla y dispositivos móviles, fatiga visual y traslados aéreos o terrestres."
+      },
+      "notas": [
+        "Posición incorporada al catálogo para cubrir la Gerencia de Unidad de Negocio de Postventa definida en estructura-tobe-datos.js (código 4813, bajo Dirección Comercial · Ventas · Postventa).",
+        "En el manual de procesos To-Be (Macro 11) concentra las responsabilidades asignadas a «Gerente de Postventa (corporativo)», mientras las gerencias país de Servicio al Cliente (4516) y Servicio Técnico (4517) ejecutan la operación local.",
+        "Validar con Comercial y Desarrollo Corporativo la convergencia en cada país entre las gerencias país separadas del catálogo V6 (4516 y 4517) y la gerencia país integrada de Postventa dibujada en estructura-tobe-datos.js."
+      ]
+    },
+    "gerente-diseno-creatividad": {
+      "denominacion": "Gerente Corporativo(a) de Diseño y Creatividad",
+      "nombre_v6": "Gerente Corporativo(a) de Diseño y Creatividad",
+      "codigo": "5016",
+      "escalon": "Gerente",
+      "apellido": "Corporativo",
+      "familias": [
+        "Marketing y Contenido"
+      ],
+      "unidad": "Dirección de Diseño y Estrategia de Marca · Creatividad y Contenido Audiovisual / Diseño de Identidad de Marca",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
+      "supervisa_a": [
+        "Analista de Contenido y Diseño"
+      ],
+      "objetivo": "Dirigir la ejecución creativa, el diseño de identidad visual o la producción audiovisual corporativa de las marcas de Grupo Kenex para todos los países, traduciendo los briefs aprobados de Mercadeo en conceptos, piezas y activos que cumplan fielmente el sistema de marca, ordenando el tráfico creativo y administrando la capacidad mixta interna y externa bajo estándares consistentes de calidad estética.",
+      "responsabilidades": [
+        {
+          "proceso": "Gestión de la identidad y del sistema de marca",
+          "items": [
+            "Asegurar la aplicación estricta del manual de marca, el territorio visual y el sistema de diseño corporativo en cada concepto, pieza o producción emitida para los distintos canales y países.",
+            "Participar con la Dirección Corporativa de Diseño y Estrategia de Marca en la actualización periódica del sistema de diseño, la curaduría de la biblioteca corporativa de activos y las auditorías semestrales de coherencia de marca.",
+            "Brindar inducción y lineamientos operativos sobre el uso correcto de la identidad de marca a diseñadores internos, equipos de mercadeo país, freelancers y proveedores creativos."
+          ]
+        },
+        {
+          "proceso": "Gestión de solicitudes y tráfico creativo",
+          "items": [
+            "Garantizar que todas las solicitudes creativas y de diseño ingresen por el formulario único de brief con objetivos claros, formatos definidos y plazos realistas alineados al calendario corporativo.",
+            "Planificar mensualmente la capacidad del equipo interno y los requerimientos de refuerzo con freelancers o productoras, anticipando cuellos de botella en temporadas altas y lanzamientos.",
+            "Supervisar el cumplimiento de los tiempos de respuesta, las rondas de revisión pactadas y la entrega formal de archivos finales con versiones y derechos documentados."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Conducir la gestión, formación técnica, asignación de cargas y evaluación de desempeño de los Analistas de Contenido y Diseño y especialistas creativos a su cargo.",
+            "Administrar el presupuesto operativo asignado a su unidad, validando cotizaciones y entregas de freelancers, productoras o proveedores dentro de la política corporativa de compras.",
+            "Trabajar en dupla permanente entre Creatividad y Contenido Audiovisual y Diseño de Identidad de Marca para asegurar una expresión unitaria de cada campaña desde el concepto hasta las piezas finales."
+          ]
+        }
+      ],
+      "matices": [
+        {
+          "unidad": "Creatividad y Contenido Audiovisual",
+          "codigo": "5016",
+          "reporta_a": "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
+          "responsabilidades": [
+            {
+              "proceso": "Desarrollo y ejecución de campañas",
+              "items": [
+                "Traducir el brief de negocio aprobado por Mercadeo en el concepto creativo rector, la narrativa y el territorio audiovisual de cada campaña y lanzamiento corporativo.",
+                "Presentar las propuestas creativas ante la Dirección Corporativa de Diseño y Estrategia de Marca y Mercadeo para asegurar calidad estética y cumplimiento del objetivo de negocio antes de iniciar producción."
+              ]
+            },
+            {
+              "proceso": "Gestión de solicitudes y tráfico creativo",
+              "items": [
+                "Clasificar y programar las solicitudes de conceptualización y contenido audiovisual contra el calendario de lanzamientos, coordinando la agenda de estudio, equipos técnicos y recursos externos.",
+                "Establecer el plan de rodajes y entregas de edición garantizando sincronización con Diseño de Identidad de Marca, Social y Contenido y Visual Merchandising."
+              ]
+            },
+            {
+              "proceso": "Producción central de contenido visual",
+              "items": [
+                "Dirigir de punta a punta la producción del contenido en video de las campañas corporativas y sus publicaciones en redes, desde el guion y el guion gráfico hasta el rodaje, la dirección y la edición final.",
+                "Coordinar con Visual Merchandising la reserva de muestras de producto, la complementariedad con producciones de fotografía, animación y 3D, y el archivo de piezas maestras con derechos vigentes en la biblioteca corporativa."
+              ]
+            }
+          ]
+        },
+        {
+          "unidad": "Diseño de Identidad de Marca",
+          "codigo": "5016",
+          "reporta_a": "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
+          "responsabilidades": [
+            {
+              "proceso": "Gestión de la identidad y del sistema de marca",
+              "items": [
+                "Custodiar operativamente el lenguaje gráfico, la tipografía, la composición y las reglas de aplicación del manual de marca en piezas de campaña, impresos, medios exteriores y activos digitales.",
+                "Diseñar y validar las piezas maestras de campaña —vallas, impresos, piezas digitales y publicaciones en redes— a partir del concepto creativo aprobado, verificando su fidelidad al sistema de marca."
+              ]
+            },
+            {
+              "proceso": "Gestión de solicitudes y tráfico creativo",
+              "items": [
+                "Administrar el flujo diario de tráfico creativo de la dirección, asignando cada solicitud aprobada a diseñadores internos o freelancers según especialidad, prioridad y capacidad disponible.",
+                "Llevar el control mensual de volumen atendido, tiempos de entrega y retrabajos para presentar la revisión de capacidad ante la Dirección Corporativa de Diseño y Estrategia de Marca."
+              ]
+            },
+            {
+              "proceso": "Adaptación local y despliegue por país de la comunicación regional",
+              "items": [
+                "Estructurar el paquete maestro de recursos gráficos, plantillas editables y guías de adaptación que se entrega a los equipos de Mercadeo país para cada campaña regional.",
+                "Definir qué elementos pueden adaptarse localmente a canales, formatos o marketplaces y revisar la coherencia visual de las adaptaciones críticas desplegadas por los países."
+              ]
+            }
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Diseño Gráfico, Comunicación Visual, Publicidad, Artes Audiovisuales o carrera afín, y posgrado (especialización o maestría) en Dirección Creativa, Dirección de Arte, Estrategia de Marca o Gerencia.",
+        "experiencia": "De 10 a 15 años en dirección creativa, dirección de arte, diseño de identidad de marca o producción audiovisual publicitaria, incluyendo 5 años o más dirigiendo áreas o equipos creativos en empresas de retail, consumo o agencias regionales.",
+        "habilidades": [
+          "Dirección creativa, conceptualización de campañas y storytelling multicanal (énfasis en Creatividad y Contenido Audiovisual)",
+          "Dirección de arte, diseño gráfico editorial y digital, sistemas de identidad visual y composición (énfasis en Diseño de Identidad de Marca)",
+          "Dirección y supervisión de producción audiovisual, guion, rodaje, edición, postproducción y gestión de estudio",
+          "Gestión de tráfico creativo, planificación de capacidad y coordinación de modelos mixtos con freelancers y productoras",
+          "Suite de diseño y producción audiovisual (Adobe Creative Cloud, Figma, herramientas de edición de video): avanzado",
+          "Excel y Lark: intermedio",
+          "Odoo (ERP): básico (consulta)",
+          "Herramientas de IA generativa y flujo creativo asistido por IA: intermedio a avanzado",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Equipos responsables de un subproceso",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Diseño y Estrategia de Marca",
+          "Analistas de Contenido y Diseño y equipo creativo interno",
+          "Dirección de Mercadeo y sus unidades corporativas (Social y Contenido, Visual Merchandising, Cuentas Clave y Trade, Insights y ROI)",
+          "Gerencias de Mercadeo país y equipos de diseño local (adaptación de paquetes regionales)",
+          "Desarrollo y Calidad de Productos (sistema de marca en producto y empaque) y Operaciones y Logística (muestras para producción)"
+        ],
+        "externas": [
+          "Productoras audiovisuales, estudios de grabación, videógrafos y directores de fotografía",
+          "Freelancers especializados en diseño gráfico, dirección de arte, edición, locución y postproducción",
+          "Agencias creativas y proveedores de licencias de tipografía, música y bancos de activos"
+        ]
+      },
+      "marco_normativo": [
+        "Normativa de propiedad intelectual, derechos de autor, derechos de imagen y uso de marcas vigente en los países donde opera Grupo Kenex",
+        "Regulaciones de publicidad veraz y lineamientos gráficos de marcas representadas y titulares de licencias",
+        "Políticas corporativas de identidad de marca, contratación de proveedores creativos, presupuestos y confidencialidad"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, equipos eléctricos, iluminación de estudio y cableado en locaciones de rodaje u oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta exigencia creativa y presión por fechas simultáneas de lanzamientos y campañas regionales; jornadas extendidas durante rodajes o cierres de campaña.",
+        "Disergonómicos": "Posturas sedentarias prolongadas frente a pantalla, uso intensivo de dispositivos de diseño y fatiga visual; posturas de pie prolongadas durante jornadas de rodaje."
+      },
+      "riesgos_nota": "En «Creatividad y Contenido Audiovisual» existe mayor exposición a riesgos físicos y jornadas variables en estudios o locaciones de rodaje; en «Diseño de Identidad de Marca» predomina el trabajo intensivo en oficina frente a monitores de precisión con alta carga visual y control de tráfico diario.",
+      "notas": [
+        "Posición incorporada al catálogo (código 5016) para cubrir las dos gerencias corporativas de la Dirección de Diseño y Estrategia de Marca definidas en estructura-tobe-datos.js: «Creatividad y Contenido Audiovisual» y «Diseño de Identidad de Marca».",
+        "Se redacta como cargo único con dos matices diferenciados porque ambas gerencias comparten escalón (Gerente · apellido Corporativo), línea de reporte y gobierno del sistema de marca, pero ejercen oficios técnicos distintos (concepto y video frente a dirección de arte, diseño de piezas y tráfico creativo).",
+        "En el manual de procesos To-Be (Macro 16) sus responsabilidades corresponden a los roles «Director(a) Creativo(a) · Creatividad y Contenido Audiovisual» y «Director(a) de Arte · Diseño de Identidad de Marca». Validar la adscripción orgánica definitiva de los estudios locales de video y de los diseñadores internos al desplegar las fases de la dirección."
+      ]
+    },
+    "gun-activacion-contenido": {
+      "denominacion": "Gerente de Unidad de Negocio de Activación y Contenido",
+      "nombre_v6": "Gerente de Unidad de Negocio de Activación y Contenido",
+      "codigo": "4814",
+      "escalon": "Gerente de unidad de negocio",
+      "apellido": "Corporativo",
+      "familias": [
+        "Marketing y Contenido"
+      ],
+      "unidad": "Dirección Comercial · Mercadeo · Social y Contenido / Cuentas Clave y Trade",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) de Mercadeo",
+      "supervisa_a": [
+        "Coordinador(a) de Mercadeo",
+        "Especialista de Mercadeo"
+      ],
+      "objetivo": "Dirigir la estrategia regional, la planificación y el desempeño de la activación de marca en canales digitales y sociales o en cuentas clave y trade marketing de Grupo Kenex, asegurando la ejecución coherente del plan anual de mercadeo en todos los países, el cumplimiento presupuestario y la generación medible de demanda, visibilidad y preferencia hacia las marcas del grupo.",
+      "responsabilidades": [
+        {
+          "proceso": "Planificación del plan anual de mercadeo y del presupuesto",
+          "items": [
+            "Contribuir a la formulación del plan anual de mercadeo y del presupuesto corporativo de inversión de su frente, distribuyendo recursos por marca, país, temporada y tipo de activación.",
+            "Alinear el calendario anual de contenido, alianzas o activaciones de trade con los lanzamientos de producto, las temporadas comerciales y las prioridades de los canales de venta.",
+            "Revisar trimestralmente la ejecución presupuestaria de su frente junto con la Dirección de Mercadeo, proponiendo reasignaciones hacia las acciones de mayor impacto y retorno."
+          ]
+        },
+        {
+          "proceso": "Reportería de mercadeo y medición del desempeño de marca",
+          "items": [
+            "Definir y monitorear los indicadores de desempeño de su unidad por marca y país —alcance, interacción, sentimiento, retorno de alianzas, sell-out asociado a activaciones y ejecución presupuestaria— en coordinación con Insights y ROI.",
+            "Preparar los análisis periódicos de resultados y aprendizajes de su frente para el tablero mensual de la Dirección de Mercadeo y los reportes exigidos por marcas representadas cuando corresponda.",
+            "Traducir las variaciones de desempeño detectadas en ajustes oportunos de calendario editorial, acuerdos con creadores o planes de activación con clientes clave."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Dirigir, desarrollar y evaluar el desempeño de los Coordinadores y Especialistas de Mercadeo asignados a su frente, fijando lineamientos de ejecución para las coordinaciones equivalentes en los países.",
+            "Articular permanentemente con Diseño y Estrategia de Marca, Visual Merchandising, E-commerce y Growth y los canales de Ventas para garantizar coherencia de marca y foco en la conversión comercial.",
+            "Asegurar que las contrataciones de creadores, agencias de relaciones públicas, eventos o activaciones cumplan las políticas corporativas de compras, derechos de imagen y control presupuestario."
+          ]
+        }
+      ],
+      "matices": [
+        {
+          "unidad": "Social y Contenido",
+          "codigo": "4814",
+          "reporta_a": "Director(a) de Mercadeo",
+          "responsabilidades": [
+            {
+              "proceso": "Gestión de contenido, redes sociales y comunidad",
+              "items": [
+                "Definir la estrategia regional de redes sociales, el calendario editorial maestro y los lineamientos de contenido ágil por marca y país, diferenciando el contenido rápido de las producciones centrales de video y fotografía.",
+                "Establecer estándares corporativos para la gestión de comunidad, el monitoreo de la reputación digital y la derivación oportuna de consultas comerciales o reclamos de postventa hacia E-commerce y Postventa."
+              ]
+            },
+            {
+              "proceso": "Gestión de influencers, embajadores y alianzas de marca",
+              "items": [
+                "Definir los criterios de selección, segmentación y contratación de creadores de contenido, influencers, embajadores, atletas y acciones de relaciones públicas para las marcas del grupo en todos los mercados.",
+                "Negociar acuerdos regionales de contraprestación y alcance, supervisar el calendario de publicaciones y medir el retorno e impacto de cada alianza en coordinación con Insights y ROI y las gerencias de Mercadeo país."
+              ]
+            },
+            {
+              "proceso": "Desarrollo y ejecución de campañas",
+              "items": [
+                "Traducir los briefs de campañas y lanzamientos aprobados en planes de despliegue social, contenidos orgánicos, colaboraciones con creadores y amplificación en relaciones públicas.",
+                "Coordinar con Diseño y Estrategia de Marca el suministro de piezas y video corporativo y con E-commerce y Growth la sincronización entre contenido orgánico y pauta de desempeño."
+              ]
+            }
+          ]
+        },
+        {
+          "unidad": "Cuentas Clave y Trade",
+          "codigo": "4814",
+          "reporta_a": "Director(a) de Mercadeo",
+          "responsabilidades": [
+            {
+              "proceso": "Gestión de mobiliario, POP y activaciones en punto de venta",
+              "items": [
+                "Estructurar el plan de exhibición, mobiliario, material POP, mesas de experiencia y activaciones presenciales con cada cuenta clave y cadena mayorista, sin asumir la negociación comercial de compras ni ventas.",
+                "Evaluar cada solicitud de mobiliario o activación contra el plan de compras del cliente y el ROI proyectado, gestionando las aprobaciones según monto y verificando el sell-out posterior a la instalación."
+              ]
+            },
+            {
+              "proceso": "Desarrollo y ejecución de campañas",
+              "items": [
+                "Diseñar y acordar con las cuentas clave el plan anual de mercadeo de canal —campañas conjuntas, trade marketing, eventos y esquemas de coinversión— en estricta alineación con Ventas al Mayor.",
+                "Coordinar con las gerencias de Mercadeo país y las coordinaciones de Trade y Activaciones la ejecución local, la documentación de evidencia y el cierre de coinversiones por campaña."
+              ]
+            },
+            {
+              "proceso": "Visual merchandising y ejecución de la imagen en punto de venta",
+              "items": [
+                "Canalizar hacia Visual Merchandising los requerimientos de exhibición, adaptación de mobiliario y cronogramas de montaje para cuentas clave y grandes superficies, asegurando la aplicación del estándar visual vigente.",
+                "Monitorear junto con Visual Merchandising y Ventas al Mayor la conservación de la imagen de marca en los puntos de venta de clientes mayoristas y proponer renovaciones priorizadas por desempeño comercial."
+              ]
+            }
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Mercadeo, Comunicación Social, Publicidad, Administración o carrera afín, y posgrado (especialización o maestría) en Mercadeo Digital, Trade Marketing, Gestión de Marca o Dirección de Negocios.",
+        "experiencia": "De 8 a 12 años en gestión de redes sociales, marketing de contenidos, alianzas con creadores y relaciones públicas, o en trade marketing y mercadeo de cuentas clave en empresas de retail, consumo masivo o marcas con operación en más de un país.",
+        "habilidades": [
+          "Estrategia de redes sociales, calendarios editoriales, gestión de comunidad, influencers y relaciones públicas (énfasis en Social y Contenido)",
+          "Trade marketing, planes de coinversión con cadenas, activaciones en punto de venta y exhibición en canal mayorista (énfasis en Cuentas Clave y Trade)",
+          "Planificación presupuestaria de mercadeo, evaluación de ROI de campañas y medición de salud de marca",
+          "Negociación con cuentas clave, creadores de contenido, agencias de eventos y socios comerciales",
+          "Excel intermedio y plataformas de gestión y analítica de redes sociales / trade: intermedio a avanzado",
+          "Odoo (ERP): básico (consulta) y Lark: intermedio",
+          "Tableros de gestión (Power BI): intermedio (lectura e interpretación)",
+          "Herramientas de IA aplicadas a ideación de contenido, escucha social y análisis de campañas: intermedio",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Alta (equipos de un área o que impactan a toda la organización)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Equipos responsables de un subproceso",
+        "Atención a clientes": "Atención especial",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección de Mercadeo y Gerencias de Mercadeo país",
+          "Coordinadores y Especialistas de Mercadeo asignados a su frente",
+          "Gerencias de Unidad de Negocio de Visual Merchandising, Insights y ROI, Ventas al Mayor, Retail, E-commerce y Growth, y Postventa",
+          "Dirección de Diseño y Estrategia de Marca (solicitudes de piezas y video corporativo) y Marca Casio",
+          "Dirección de Compras (Compras Internas · Procura) y Dirección de Finanzas (aprobación presupuestaria y coinversiones)"
+        ],
+        "externas": [
+          "Creadores de contenido, influencers, embajadores, atletas y agencias de relaciones públicas (en Social y Contenido)",
+          "Equipos de mercadeo y trade de cuentas clave, grandes superficies y clientes mayoristas (en Cuentas Clave y Trade)",
+          "Productoras de eventos, agencias de activaciones y proveedores de medios o plataformas digitales"
+        ]
+      },
+      "marco_normativo": [
+        "Normativa de publicidad, promociones comerciales, divulgación de pauta con creadores, protección al consumidor y privacidad de datos vigente en los países de operación",
+        "Políticas corporativas de identidad de marca, uso de derechos de imagen, compras, coinversión comercial y matriz de aprobación de Grupo Kenex",
+        "Términos de servicio de plataformas sociales y lineamientos de marca de casas matrices representadas"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, desplazamientos a puntos de venta, centros comerciales o locaciones de eventos, caídas al mismo nivel.",
+        "Psicosociales": "Alta exposición a la reputación digital o cumplimiento de cronogramas de lanzamientos y activaciones simultáneas en varios países; horarios variables por eventos y viajes periódicos.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso continuo de pantallas y dispositivos móviles, fatiga visual y recorridos extensos en visitas a tiendas o eventos."
+      },
+      "riesgos_nota": "En «Social y Contenido» predomina la exposición continua a pantallas, redes sociales y respuesta ante contingencias de reputación digital; en «Cuentas Clave y Trade» aumentan los desplazamientos a puntos de venta, grandes superficies y supervisión presencial de activaciones y eventos.",
+      "notas": [
+        "Posición incorporada al catálogo (código 4814) para cubrir dos gerencias de unidad de negocio de Mercadeo definidas en estructura-tobe-datos.js: «Social y Contenido» y «Cuentas Clave y Trade».",
+        "Se estructura como cargo único con dos matices diferenciados porque ambos frentes comparten escalón (Gerente de unidad de negocio · apellido Corporativo), línea de reporte y responsabilidad de activación de demanda, con procesos y contrapartes propios.",
+        "En «Cuentas Clave y Trade» se mantiene explícita la frontera To-Be: desarrolla la estrategia de marca, trade y coinversión para el canal mayorista sin negociar compras ni ventas, las cuales corresponden a Comercial. Validar con Mercadeo la línea definitiva de reporte funcional hacia las coordinaciones país de Social y Contenido y de Trade y Activaciones."
+      ]
+    },
+    "gun-insights-roi": {
+      "denominacion": "Gerente de Unidad de Negocio de Insights y ROI",
+      "nombre_v6": "Gerente de Unidad de Negocio de Insights y ROI",
+      "codigo": "4815",
+      "escalon": "Gerente de unidad de negocio",
+      "apellido": "Corporativo",
+      "familias": [
+        "Marketing y Contenido"
+      ],
+      "unidad": "Dirección Comercial · Mercadeo · Insights y ROI",
+      "estado": "borrador",
+      "situacion": "Sin ocupantes hoy",
+      "reporta_a": "Director(a) de Mercadeo",
+      "supervisa_a": [],
+      "objetivo": "Dirigir la inteligencia de mercado, la investigación del consumidor y la medición del retorno e incrementalidad de la inversión de mercadeo de Grupo Kenex en todos los países, generando evidencia cuantitativa y modelos analíticos confiables para orientar las decisiones de portafolio, precios, lanzamientos y asignación presupuestaria de Mercadeo, Innovación y Desarrollo de Productos y el Comité Comercial.",
+      "responsabilidades": [
+        {
+          "proceso": "Inteligencia de mercado y análisis competitivo",
+          "items": [
+            "Dirigir la contratación, integración y explotación de fuentes externas de sell-out, estudios de consumidor, encuestas y datos internos de ventas y de la aplicación para todas las categorías y países.",
+            "Elaborar análisis periódicos de participación de marca, ticket promedio, elasticidad y benchmarking de precios y propuestas de la competencia, identificando brechas y oportunidades de mercado.",
+            "Entregar la lectura estratégica del consumidor y los insumos cuantitativos para el brief de consumidor de productos nuevos, alimentando a Mercadeo, Innovación y Desarrollo de Productos y Planificación de la Demanda."
+          ]
+        },
+        {
+          "proceso": "Reportería de mercadeo y medición del desempeño de marca",
+          "items": [
+            "Diseñar y ejecutar metodologías rigurosas para medir el retorno de inversión (ROI), el costo de adquisición, la incrementalidad en ventas de cada campaña y la evolución de la salud de marca (reconocimiento, consideración y recompra).",
+            "Integrar mensualmente el tablero consolidado de marca e inversión por marca, país y canal para la Dirección de Mercadeo y la Junta Directiva, asegurando conciliación con Finanzas entre pauta de marca y pauta de desempeño.",
+            "Atender los requerimientos analíticos de desempeño exigidos por casas matrices de marcas representadas y sustentar recomendaciones de ajuste de inversión o mezcla de canales."
+          ]
+        },
+        {
+          "proceso": "Planificación del plan anual de mercadeo y del presupuesto",
+          "items": [
+            "Construir los supuestos cuantitativos de retorno esperado, potencial de mercado y desempeño histórico por marca, país y canal para fundamentar la propuesta anual de presupuesto de mercadeo.",
+            "Realizar evaluaciones previas con consumidores y análisis de viabilidad comercial antes de comprometer la inversión en lanzamientos mayores o entrada a nuevas categorías.",
+            "Acompañar las revisiones trimestrales del plan anual identificando oportunidades de reasignación presupuestaria hacia campañas, canales y mercados con mayor retorno incremental."
+          ]
+        },
+        {
+          "proceso": "Desarrollo de modelos analíticos y reglas de negocio",
+          "items": [
+            "Definir junto con Gobierno de IA y Tecnología las reglas de negocio, métricas oficiales y heurísticas de atribución, incrementalidad, segmentación de clientes y comportamiento de demanda.",
+            "Validar estadísticamente los modelos analíticos de mercadeo y consumidor contra series históricas antes de su puesta en producción, calibrando periódicamente su ajuste ante cambios de mercado."
+          ]
+        },
+        {
+          "proceso": "Construcción, publicación y mantenimiento de tableros",
+          "items": [
+            "Especificar los requerimientos funcionales, fuentes certificadas y frecuencias de actualización de los tableros corporativos de mercadeo, consumidor, competencia e inversión.",
+            "Velar por la consistencia metodológica, la documentación de indicadores y el aprovechamiento efectivo de los tableros publicados entre los equipos de Mercadeo, Comercial y Producto."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Participar como miembro ampliado en el Comité de Gobierno del Dato e IA, velando por la certificación oficial de las fuentes de datos comerciales, de consumidor y de inversión publicitaria.",
+            "Administrar el presupuesto asignado a estudios de mercado, paneles de consumidor, herramientas de escucha y fuentes externas de datos, evaluando la calidad técnica de cada proveedor.",
+            "Acompañar la formación analítica de los equipos de Mercadeo país para instalar una cultura de decisión basada en evidencia en todos los mercados del grupo."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Estadística, Economía, Ingeniería Industrial, Ciencia de Datos, Mercadeo o carrera afín, y posgrado (especialización o maestría) en Analítica de Mercadeo, Investigación de Mercados, Inteligencia de Negocios o Finanzas.",
+        "experiencia": "De 8 a 12 años en inteligencia de mercados, investigación del consumidor, analítica comercial y medición de retorno e incrementalidad de inversión publicitaria en empresas de retail, consumo masivo o comercio electrónico con operación en más de un país.",
+        "habilidades": [
+          "Investigación de mercados cuantitativa y cualitativa, estudios de marca (brand tracking) y análisis de sell-out y precios",
+          "Modelado econométrico y analítico de retorno publicitario (ROI/ROAS), atribución e incrementalidad de campañas",
+          "Gobierno de indicadores de negocio, estadística aplicada y traducción de datos en decisiones comerciales y de portafolio",
+          "Excel avanzado y modelado de datos (SQL / Python o herramientas analíticas equivalentes): intermedio a avanzado",
+          "Tableros de gestión (Power BI) y plataformas de analítica digital: avanzado",
+          "Odoo (ERP): básico (consulta) y Lark: intermedio",
+          "Herramientas de IA aplicadas a análisis de datos, encuestas y modelado predictivo: intermedio a avanzado",
+          "Inglés: intermedio a avanzado"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Media (equipos de una unidad o coordinación)",
+        "Gestión de procesos": "Gerenciales",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Esmero con el cliente",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección de Mercadeo y Gerencias de Mercadeo país",
+          "Gerencias de Unidad de Negocio de Social y Contenido, Cuentas Clave y Trade, Visual Merchandising y E-commerce y Growth",
+          "Gerencia Corporativa de Planificación de la Demanda y Nuevos Mercados y Comité Comercial",
+          "Dirección de Innovación y Desarrollo de Productos (Desarrollo y Calidad de Productos)",
+          "Gerencia Corporativa de Gobierno de IA, Gerencia de Tecnología y Sistemas, Dirección de Finanzas y Comité de Gobierno del Dato e IA"
+        ],
+        "externas": [
+          "Proveedores externos de data de sell-out, auditoría de retail e inteligencia competitiva",
+          "Agencias y consultoras de investigación de mercados, encuestas y paneles de consumidores",
+          "Proveedores de plataformas de analítica, atribución y medición publicitaria"
+        ]
+      },
+      "marco_normativo": [
+        "Normativa de protección de datos personales, privacidad digital y consentimiento en encuestas e investigación de consumidores vigente en los países de operación",
+        "Políticas corporativas de gobierno del dato, uso responsable de inteligencia artificial, seguridad de la información y confidencialidad de Grupo Kenex",
+        "Políticas internas de contratación de proveedores de estudios y control presupuestario"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta responsabilidad por la precisión analítica de recomendaciones de inversión y lanzamiento; carga mental elevada en cierres mensuales, ciclos presupuestarios y validaciones de portafolio.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso continuo de pantalla y teclado, fatiga visual."
+      },
+      "notas": [
+        "Posición nueva sin ocupantes hoy (código 4815), incorporada al catálogo para cubrir la Gerencia de Unidad de Negocio de Insights y ROI definida en estructura-tobe-datos.js dentro de Dirección Comercial · Mercadeo.",
+        "En estructura-tobe-datos.js figura como unidad nueva sin equipo subordinado inicial («supervisa_a: []»); validar en el despliegue si inicia como contribución individual de alcance regional o si incorpora posteriormente analistas de datos de mercadeo.",
+        "En el manual de procesos To-Be concentra el alcance regional de inteligencia de mercado (2.1), medición de retorno y salud de marca (16.8) y modelado analítico de mercadeo (15.4 y 15.5) en coordinación con Gobierno de IA."
+      ]
+    },
+    "coordinador-planificacion-financiera": {
+      "denominacion": "Coordinador(a) Corporativo(a) de Planificación y Control Financiero",
+      "nombre_v6": "Coordinador(a) Corporativo(a) de Planificación y Control Financiero",
+      "codigo": "3530",
+      "escalon": "Coordinador(a) I",
+      "apellido": "Corporativo",
+      "familias": [
+        "Administración y Finanzas"
+      ],
+      "unidad": "Dirección de Finanzas · Planificación y Control Financiero",
+      "estado": "borrador",
+      "situacion": "Sin ocupantes hoy",
+      "reporta_a": "Director(a) Corporativo(a) de Administración y Finanzas",
+      "supervisa_a": [],
+      "objetivo": "Coordinar y ejecutar la planificación financiera consolidada, la formulación y el control presupuestario (CAPEX y OPEX), el análisis de márgenes y rentabilidad, y la consolidación de los indicadores de gestión de Grupo Kenex en todos los países, aplicando un método homogéneo para suministrar información oportuna y confiable a la Dirección de Finanzas, al Comité de Finanzas y Riesgos y a la Junta Directiva.",
+      "responsabilidades": [
+        {
+          "proceso": "Planificación financiera y reporte de resultados a la dirección",
+          "items": [
+            "Consolidar semestral y anualmente la estimación de ingresos y gastos del grupo integrando el forecast comercial de Ventas y los planes de gasto de cada dirección y país bajo un método único.",
+            "Elaborar las proyecciones financieras, el análisis mensual de resultados consolidados, la evaluación de rentabilidad y márgenes por marca, país y canal, y la cuantificación del efecto cambiario con moneda y tasa fechada.",
+            "Preparar los análisis financieros de viabilidad para proyectos de expansión, aperturas de tienda, decisiones de precios o nuevos negocios solicitados por la Dirección de Finanzas."
+          ]
+        },
+        {
+          "proceso": "Gestión presupuestaria y control del gasto",
+          "items": [
+            "Coordinar el ciclo anual y semestral de formulación presupuestaria con todas las gerencias y países, verificando la correcta clasificación analítica por centro de costo, rubro, gasto operativo (OPEX) e inversión de capital (CAPEX).",
+            "Ejecutar el seguimiento mensual de lo ejecutado frente a lo presupuestado y a las órdenes internas, emitiendo reportes oportunos de desviaciones y alertando sobre sobreejecuciones a los dueños de presupuesto y a la Dirección de Finanzas.",
+            "Conciliar con Mercadeo y E-commerce la consolidación única de la inversión publicitaria de marca y de desempeño para evitar duplicidades y asegurar trazabilidad presupuestaria."
+          ]
+        },
+        {
+          "proceso": "Gestión del flujo de caja y ejecución de pagos",
+          "items": [
+            "Integrar la proyección de flujo de caja consolidado del grupo a partir de los reportes de tesorería de los países, compromisos de compra a fábrica, obligaciones fiscales, nómina y servicio de deuda.",
+            "Revisar la coherencia entre la programación de pagos relevantes, el presupuesto aprobado y la matriz de autorización, alertando tensiones de liquidez o descalces cambiarios a la Dirección de Finanzas."
+          ]
+        },
+        {
+          "proceso": "Reportería contable a la dirección y a terceros",
+          "items": [
+            "Revisar los paquetes de cierre contable remitidos por las gerencias país de Administración y Finanzas para elaborar el análisis de variaciones y el memorando ejecutivo previo al Comité de Finanzas y Riesgos.",
+            "Preparar análisis de rentabilidad por tienda y por canal mediante centros de costo, así como paquetes de información financiera y proyecciones requeridas por entidades bancarias para líneas de crédito o financiamiento."
+          ]
+        },
+        {
+          "proceso": "Despliegue de objetivos e indicadores de gestión del grupo",
+          "items": [
+            "Consolidar el cuadro corporativo de indicadores de gestión que traduce el plan estratégico a metas medibles por dirección y país, asegurando homogeneidad de fórmulas y fuentes.",
+            "Actualizar mensualmente el seguimiento de avance de los indicadores estratégicos y financieros frente a presupuesto y forecast para las sesiones de la Presidencia y la Junta Directiva."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Mantener actualizadas las plantillas corporativas de presupuesto, modelos financieros y diccionarios de centros de costo, orientando a las gerencias país y dueños de presupuesto en su correcta aplicación.",
+            "Articular con Tecnología y Gobierno de IA la automatización de extracciones desde Odoo y la integridad de los datos financieros maestros que alimentan los tableros ejecutivos.",
+            "Preparar la documentación financiera de soporte para el Comité de Finanzas y Riesgos y para las revisiones periódicas con asesores externos de finanzas y auditoría."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Finanzas, Economía, Contaduría Pública, Administración o Ingeniería Industrial (deseable especialización en Finanzas Corporativas o Control de Gestión).",
+        "experiencia": "De 5 a 7 años en planificación financiera (FP&A), formulación y control presupuestario (CAPEX y OPEX), análisis de rentabilidad y consolidación de información financiera en empresas comerciales, de retail o grupos multipaís.",
+        "habilidades": [
+          "Planificación financiera (FP&A), modelado de estados financieros proyectados y análisis de escenarios",
+          "Formulación y control presupuestario (OPEX/CAPEX), contabilidad de costos y rentabilidad por centro de costo y canal",
+          "Análisis de flujo de caja consolidado, efecto cambiario multimoneda e indicadores financieros y de gestión",
+          "Normas Internacionales de Información Financiera (NIIF) aplicadas a lectura y consolidación multipaís",
+          "Excel avanzado y modelado financiero automatizado",
+          "Tableros de gestión (Power BI): intermedio a avanzado",
+          "Odoo (ERP) y Lark: intermedio",
+          "Herramientas de IA aplicadas a análisis financiero y automatización de reportes: intermedio",
+          "Inglés: intermedio"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Administración presupuestaria",
+        "Equipos": "Simple (equipos asignados al cargo o de apoyo)",
+        "Gestión de procesos": "De supervisión y coordinación",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Esmero con el cliente",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Administración y Finanzas",
+          "Gerencias país de Administración y Finanzas y Gerencia de Tesorería",
+          "Comité de Finanzas y Riesgos (soporte técnico y reportería)",
+          "Direcciones Corporativas y líderes de área dueños de presupuesto (Comercial, Compras, Cadena de Suministro, Innovación, Diseño y Marca, Desarrollo Corporativo)",
+          "Gerencia Corporativa de Gobierno de IA, Gerencia de Tecnología y Sistemas y PMO"
+        ],
+        "externas": [
+          "Asesores externos de finanzas y auditoría (entrega y conciliación de soportes)",
+          "Entidades bancarias e instituciones financieras (preparación de paquetes de información y proyecciones bajo directriz de la Dirección)",
+          "Socios u operadores tercerizados de otros países (recepción y estandarización de reportes financieros)"
+        ]
+      },
+      "marco_normativo": [
+        "Normas Internacionales de Información Financiera (NIIF) y políticas contables corporativas de Grupo Kenex",
+        "Políticas internas de planificación presupuestaria, matriz de aprobación de gastos e inversiones, control cambiario y confidencialidad financiera",
+        "Normativa tributaria, mercantil y financiera básica aplicable a la consolidación de entidades en los países donde opera el grupo"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, cableado y equipos eléctricos en oficina, caídas al mismo nivel.",
+        "Psicosociales": "Alta carga mental y exigencia de precisión en cierres mensuales, ciclos de presupuesto semestrales y preparación de reportes para Junta Directiva y banca; trabajo continuo frente a pantalla.",
+        "Disergonómicos": "Posturas sedentarias prolongadas, uso intensivo de teclado, ratón y hojas de cálculo en pantalla, fatiga visual."
+      },
+      "notas": [
+        "Posición nueva sin ocupantes hoy (código 3530), incorporada al catálogo para cubrir la Coordinación Corporativa de Planificación y Control Financiero definida en estructura-tobe-datos.js bajo la Dirección de Finanzas.",
+        "En el manual de procesos To-Be concentra las responsabilidades asignadas a «Planificador Financiero» en los procesos 1.2, 12.9, 13.2, 13.8 y 13.9.",
+        "Inicia como contribución individual corporativa («supervisa_a: []»), conforme a estructura-tobe-datos.js, pudiendo incorporar analistas especializados a medida que crezca el volumen de entidades y países."
+      ]
+    },
+    "coordinador-formacion": {
+      "denominacion": "Coordinador(a) Corporativo(a) de Formación",
+      "nombre_v6": "Coordinador(a) Corporativo(a) de Formación",
+      "codigo": "3531",
+      "escalon": "Coordinador(a) I",
+      "apellido": "Corporativo",
+      "familias": [
+        "Talento Humano"
+      ],
+      "unidad": "Dirección de Desarrollo Corporativo · Formación · Universidad Corporativa",
+      "estado": "borrador",
+      "situacion": "Con ocupantes",
+      "reporta_a": "Director(a) Corporativo(a) de Desarrollo Corporativo",
+      "supervisa_a": [],
+      "objetivo": "Coordinar el diseño, despliegue y evaluación de la estrategia corporativa de formación, la Universidad Corporativa, la certificación en competencias digitales e inteligencia artificial y la habilitación de procesos en Grupo Kenex para todos los países, asegurando el cierre de brechas de competencias, la transmisión de la cultura organizacional y la adopción sostenida de los estándares de trabajo.",
+      "responsabilidades": [
+        {
+          "proceso": "Formación y desarrollo",
+          "items": [
+            "Ejecutar el diagnóstico anual de necesidades de formación por área, país y rol junto con las direcciones y gerencias de Recursos Humanos, construyendo el plan anual de la Universidad Corporativa y su propuesta de presupuesto.",
+            "Diseñar contenidos internos y mallas de aprendizaje —o seleccionar y coordinar proveedores externos cuando la especialidad lo requiera— garantizando calidad pedagógica y pertinencia operativa.",
+            "Administrar el calendario corporativo de actividades de formación, el registro consolidado de asistencia y la evaluación de aprovechamiento e impacto en el puesto de trabajo."
+          ]
+        },
+        {
+          "proceso": "Inducción e incorporación del colaborador",
+          "items": [
+            "Diseñar y mantener actualizados los módulos corporativos de inducción sobre historia, cultura, valores, marcas y estándares transversales de Grupo Kenex para su aplicación homogénea en todos los países.",
+            "Articular con las coordinaciones país de Recursos Humanos y con Servicio Técnico el despliegue de la inducción general y la formación de producto para roles de cara al cliente, verificando su cumplimiento oportuno."
+          ]
+        },
+        {
+          "proceso": "Gestión del desempeño",
+          "items": [
+            "Analizar los resultados consolidados de las evaluaciones de desempeño de los países para identificar brechas recurrentes de competencias técnicas, digitales y de liderazgo.",
+            "Traducir las brechas detectadas y los acuerdos de desarrollo individual en rutas de aprendizaje dentro de la Universidad Corporativa, dando seguimiento a su cumplimiento durante el ciclo."
+          ]
+        },
+        {
+          "proceso": "Formación y certificación en competencias digitales y de inteligencia artificial",
+          "items": [
+            "Coordinar el despliegue por cohortes del programa corporativo de formación y certificación en competencias digitales e inteligencia artificial, desde el grupo piloto de primera línea hasta la cobertura masiva escalonada.",
+            "Monitorear semanalmente la tasa de avance, la adopción real frente a la inscripción y los niveles de certificación, ejecutando acciones de acompañamiento a los participantes rezagados.",
+            "Articular con Gobierno de IA, Tecnología y la PMO la actualización de contenidos para asegurar que el aprendizaje se enfoque en herramientas autorizadas y casos de uso aprobados por el grupo."
+          ]
+        },
+        {
+          "proceso": "Gestión del cambio y habilitación del estándar en la operación",
+          "items": [
+            "Diseñar y ejecutar los planes de habilitación y capacitación asociados a la puesta en uso de los manuales de proceso y nuevos modelos operativos en coordinación con la PMO y cada dueño de proceso.",
+            "Incorporar los procesos formalizados al programa de inducción de nuevos ingresos, acompañar a los equipos durante los primeros ciclos de adopción y atender resistencias o necesidades de refuerzo formativo.",
+            "Confirmar junto con los gerentes de área la adopción efectiva de los estándares habilitados y reportar el avance a la Dirección de Desarrollo Corporativo."
+          ]
+        },
+        {
+          "proceso": null,
+          "titulo": "Otras responsabilidades del cargo",
+          "items": [
+            "Integrar como miembro principal el Comité de Cultura Organizacional, haciendo de la formación y la Universidad Corporativa el vehículo sistemático de la cultura y los valores del grupo.",
+            "Administrar la plataforma de aprendizaje, el catálogo de cursos y el repositorio de materiales formativos corporativos asegurando su vigencia y accesibilidad multipaís.",
+            "Presentar periódicamente a la Dirección de Desarrollo Corporativo los indicadores de cobertura, horas de formación, certificación, satisfacción y ejecución del presupuesto de aprendizaje."
+          ]
+        }
+      ],
+      "tecnicas": {
+        "formacion": "Título universitario en Psicología Organizacional, Educación, Relaciones Industriales, Administración o carrera afín (deseable especialización en Gestión del Talento, Diseño Instruccional o Aprendizaje Corporativo).",
+        "experiencia": "De 5 a 7 años en gestión de formación y desarrollo, diseño instruccional, universidades corporativas, gestión del cambio o capacitación comercial y operativa en empresas de retail, consumo o grupos multipaís.",
+        "habilidades": [
+          "Diseño instruccional, andragogía, arquitectura de escuelas de formación y gestión de universidades corporativas",
+          "Diagnóstico de brechas de competencias, evaluación de eficacia del aprendizaje e indicadores de formación",
+          "Gestión del cambio organizacional, facilitación de talleres presenciales y virtuales y comunicación pedagógica",
+          "Administración de plataformas de aprendizaje (LMS) y recursos educativos digitales",
+          "Excel, Lark y herramientas de presentación y diseño de contenidos formativos: intermedio a avanzado",
+          "Odoo (ERP): básico (consulta) y Tableros de gestión (Power BI): intermedio (lectura e interpretación)",
+          "Herramientas de IA aplicadas a creación de contenidos instruccionales, evaluaciones y aprendizaje corporativo: intermedio a avanzado",
+          "Inglés: intermedio (deseable)"
+        ]
+      },
+      "especificas": {
+        "Dinero y bienes": "Ninguna",
+        "Equipos": "Simple (equipos asignados al cargo o de apoyo)",
+        "Gestión de procesos": "De supervisión y coordinación",
+        "Personas": "Ninguna",
+        "Atención a clientes": "Esmero con el cliente",
+        "Información confidencial": "Sí",
+        "Resguardo de documentos": "Sí"
+      },
+      "relaciones": {
+        "internas": [
+          "Dirección Corporativa de Desarrollo Corporativo",
+          "Comité de Cultura Organizacional (miembro principal) y Comité de Calidad y Mejora Continua (apoyo en habilitación)",
+          "Gerencias y Coordinaciones país de Recursos Humanos",
+          "Gerencias Corporativas de Gobierno de IA, Tecnología y Sistemas y PMO",
+          "Direcciones de negocio, gerencias de canal y dueños de proceso (detección de necesidades, formación de producto y gestión del cambio)",
+          "Coordinación de Relaciones Corporativas (difusión interna de programas)"
+        ],
+        "externas": [
+          "Instituciones académicas, plataformas de aprendizaje en línea y proveedores especializados de formación",
+          "Facilitadores, consultores y expertos técnicos externos contratados para programas específicos"
+        ]
+      },
+      "marco_normativo": [
+        "Políticas corporativas de formación, desarrollo de talento, cultura organizacional y uso responsable de inteligencia artificial de Grupo Kenex",
+        "Legislación laboral y normativa de capacitación obligatoria o seguridad ocupacional vigente en los países donde opera el grupo",
+        "Normas de propiedad intelectual sobre contenidos formativos y protección de datos personales de colaboradores"
+      ],
+      "riesgos_laborales": {
+        "Físicos": "Iluminación y temperatura inadecuadas, uso de equipos audiovisuales y eléctricos en aulas u oficina, caídas al mismo nivel y desplazamientos ocasionales entre sedes o países.",
+        "Psicosociales": "Carga mental por coordinación simultánea de cohortes multipaís, atención a resistencias al cambio y exigencia vocal y comunicacional durante jornadas continuas de facilitación.",
+        "Disergonómicos": "Posturas sedentarias prolongadas frente a pantalla en diseño de contenidos, fatiga visual y posturas de pie prolongadas durante sesiones presenciales de capacitación."
+      },
+      "notas": [
+        "Posición incorporada al catálogo (código 3531) para cubrir la Coordinación Corporativa de Formación · Universidad Corporativa definida en estructura-tobe-datos.js bajo la Dirección de Desarrollo Corporativo.",
+        "En el manual de procesos To-Be concentra las responsabilidades asignadas a «Gerente de Recursos Humanos (Formación y Desarrollo)» en los procesos 5.3, 17.2, 17.8 y 20.6, además de articular los planes de cierre de brechas derivados de 17.7.",
+        "Opera como coordinación corporativa sin equipo directo propio («supervisa_a: []»), apoyándose en las gerencias y coordinaciones país de Recursos Humanos para la logística local de las actividades de la Universidad Corporativa."
       ]
     }
   }
