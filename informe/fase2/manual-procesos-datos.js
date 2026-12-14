@@ -10,7 +10,7 @@ window.MANUAL_FASE2 = {
   "niveles": "N0 (macroprocesos) y N1 (procesos). Sin N2: los procedimientos quedaron fuera del alcance de la Fase 2.",
   "totales": {
    "macroprocesos": 20,
-   "procesos": 186,
+   "procesos": 187,
    "categoria": {
     "estrategico": {
      "m": 5,
@@ -22,12 +22,12 @@ window.MANUAL_FASE2 = {
     },
     "soporte": {
      "m": 9,
-     "p": 74
+     "p": 75
     }
    },
    "madurez": {
     "híbrido": 90,
-    "to-be": 39,
+    "to-be": 40,
     "as-is": 57
    }
   }
@@ -398,22 +398,21 @@ window.MANUAL_FASE2 = {
     },
     {
      "codigo": "1.6",
-     "n": "Planificación de la sucesión y del relevo de la línea directiva",
+     "n": "Planificación de la sucesión familiar y del relevo de la línea directiva propietaria",
      "madurez": "to-be",
      "mapa": {
-      "alcance": "Identificación de las posiciones críticas del grupo y de sus sucesores potenciales, conversación estructurada de proyección de carrera con la tercera generación de la familia, evaluación del ajuste de los ocupantes actuales al perfil requerido, y decisión de nombramiento o relevo de la primera línea gerencial.",
-      "dueno": "Junta Directiva (responsabilidad colegiada, presidida por el Country Manager)",
+      "alcance": "Gobierno de la sucesión familiar y del relevo generacional de la Presidencia y la línea directiva propietaria: definición de criterios de relevo familiar, conversaciones de proyección de carrera con la tercera generación facilitadas por el Asesor Externo de Junta Directiva, planes individuales de preparación con apoyo técnico de la Dirección de Desarrollo Corporativo y decisiones formales de la Junta Directiva. Los cargos clave no familiares se gestionan en el proceso 17.11.",
+      "dueno": "Junta Directiva",
       "participantes": [
-       "Director(a) Externo(a) de Junta Directiva (facilita el ejercicio)",
-       "Country Manager",
-       "Gerente de Recursos Humanos (rol corporativo aún no constituido)",
-       "Directores de la familia",
-       "ocupantes y candidatos de las posiciones críticas"
+       "Presidente de Junta Directiva",
+       "Holding – grupo familiar propietario",
+       "Asesor Externo de Junta Directiva (facilitación y conversaciones con tercera generación)",
+       "Director de Desarrollo Corporativo (apoyo técnico de RRHH en perfiles y planes de desarrollo)"
       ],
-      "cadencia": "Anual (revisión del mapa de posiciones críticas); por evento (vacante o decisión de relevo)",
-      "disparador": "Revisión anual del mapa de posiciones críticas, o detección de una brecha entre el ocupante y el perfil requerido",
-      "output": "Mapa de posiciones críticas con sucesores identificados y plan de desarrollo acordado para cada uno",
-      "fuentes": "E-20 Máximo Dolman F1 (2026-07-07) — líneas 162-176; E-01 F1 (2026-06-16) — líneas 200-213; E-12 F1 (2026-07-09) — línea 27"
+      "cadencia": "Anual (sesión específica de sucesión familiar); revisión semestral de los planes de preparación",
+      "disparador": "Ciclo anual de gobierno familiar, incorporación de integrantes de la tercera generación o previsión de relevo en la línea directiva propietaria",
+      "output": "Plan de sucesión familiar de la Presidencia y línea directiva propietaria aprobado en acta, con acuerdos de relevo y planes de preparación vigentes",
+      "fuentes": "E-01 Bernardo Roizental F1; E-17 Ricardo Roizental F1; E-20 Máximo Dolman F1; SC-10"
      },
      "n1": {
       "proposito": {
@@ -7346,6 +7345,45 @@ window.MANUAL_FASE2 = {
       },
       "indicadores": {
        "estado": "pendiente"
+      }
+     }
+    },
+    {
+     "codigo": "17.11",
+     "n": "Planificación de la sucesión y relevo de cargos clave",
+     "madurez": "to-be",
+     "mapa": {
+      "alcance": "Identificación anual de los cargos clave no familiares del grupo (gerencias corporativas, gerencias país, GUN y puestos técnicos de alta dependencia), evaluación objetiva de desempeño y potencial de candidatos internos, documentación de reemplazos temporales ante ausencias o vacaciones y ejecución de planes individuales de desarrollo articulados con 17.7 (Desempeño) y 17.8 (Formación). La sucesión familiar y de la línea directiva propietaria se gobierna en 1.6.",
+      "dueno": "Director de Desarrollo Corporativo",
+      "participantes": [
+       "Gerentes de Recursos Humanos (país)",
+       "Coordinador Corporativo de Formación",
+       "Directores y Gerentes de primera línea (líderes de área)",
+       "Junta Directiva / Presidente · CEO (aprobación del mapa y relevos de primera línea)"
+      ],
+      "cadencia": "Anual (mapa de cargos clave y banco de sucesores); semestral (seguimiento de planes de desarrollo y reemplazos temporales)",
+      "disparador": "Inicio del ciclo anual de talento, cambio organizativo relevante o vacante / ausencia planificada o imprevista en un cargo clave",
+      "output": "Mapa corporativo de cargos clave no familiares con banco de sucesores por horizonte, reemplazos temporales documentados y planes individuales de desarrollo vigentes",
+      "fuentes": "E-01, E-08, E-13, E-15, E-20, E-37, E-45, E-54, E-66"
+     },
+     "n1": {
+      "proposito": {
+       "estado": "borrador"
+      },
+      "dueno": {
+       "estado": "borrador"
+      },
+      "disparador": {
+       "estado": "borrador"
+      },
+      "flujo": {
+       "estado": "borrador"
+      },
+      "riesgos": {
+       "estado": "borrador"
+      },
+      "indicadores": {
+       "estado": "borrador"
       }
      }
     }
