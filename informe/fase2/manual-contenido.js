@@ -9515,14 +9515,14 @@ window.MANUAL_CONTENIDO = {
    "1.1": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Cubre el ciclo anual con el que el grupo fija su rumbo a tres años: la preparación de la sesión estratégica con el cierre de cada área y de finanzas, la definición de objetivos y focos del año, la redacción y aprobación del plan en un documento único, su comunicación a la primera línea gerencial y las revisiones formales de avance durante el año.",
-     "nota_estado": "Proceso en transición: la sesión anual de enero, su moderación externa y la redacción del plan ya ocurren. Lo que este manual incorpora es la presencia de finanzas al fijar objetivos, la aprobación con acta, la comunicación a la primera línea y una revisión semestral con fecha fija."
+     "texto": "Cubre el ciclo anual con el que el grupo formula y revisa su planificación estratégica en tres horizontes con focos diferenciados —corto plazo (1 año: metas operativas, presupuesto y prioridades de ejecución), mediano plazo (3 años: consolidación por marca, país, canal y capacidades organizativas) y largo plazo (5 años: visión de crecimiento, nuevos mercados y evolución del portafolio)—: abarca la preparación de la sesión estratégica con el cierre de cada área y de finanzas, la definición de objetivos con respaldo financiero, la redacción y aprobación del plan en un documento único, su comunicación a la primera línea gerencial y las revisiones formales de avance durante el año.",
+     "nota_estado": "Proceso en transición: la sesión anual de enero, su moderación externa y la redacción del plan ya ocurren. Lo que este manual incorpora es la planificación diferenciada a 1, 3 y 5 años, la presencia de finanzas al fijar objetivos, la aprobación con acta, la comunicación a la primera línea y una revisión semestral con fecha fija."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Presidente(a) de Junta Directiva",
      "participantes": [
-      "Junta Directiva — define los objetivos a tres años y los focos del año, y aprueba el plan en sesión formal.",
+      "Junta Directiva — define los objetivos a 1, 3 y 5 años con sus focos diferenciados, y aprueba el plan en sesión formal.",
       "Asesor(a) Externo(a) de Junta Directiva — modera la sesión anual y redacta el plan a partir de lo acordado.",
       "Gerentes Regionales/Gerentes Corporativos — por la Dirección de Finanzas, presentan el cierre financiero y la capacidad de inversión, y validan que cada objetivo tenga respaldo financiero.",
       "Coordinador(a) de Relaciones Corporativas — convoca la sesión, custodia el documento vigente y agenda las revisiones de avance.",
@@ -9576,7 +9576,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a5",
        "rol": "Junta Directiva",
-       "texto": "Define los objetivos a tres años y los focos del año —por marca, país y canal— y nombra un responsable por objetivo; las iniciativas de inversión llegan con su análisis comercial y financiero juntos."
+       "texto": "Define la planificación en tres horizontes con focos diferenciados —corto plazo (1 año: metas operativas y focos de ejecución), mediano plazo (3 años: consolidación por marca, país y canal) y largo plazo (5 años: visión de crecimiento y portafolio)— y nombra un responsable por objetivo; las iniciativas de inversión llegan con su análisis comercial y financiero juntos."
       },
       {
        "id": "a6",
@@ -9664,7 +9664,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t5",
         "carril": "Junta Directiva",
         "tipo": "tarea",
-        "n": "Definir objetivos a tres años y focos del año"
+        "n": "Definir objetivos a 1, 3 y 5 años"
        },
        {
         "id": "d1",
@@ -9869,6 +9869,13 @@ window.MANUAL_CONTENIDO = {
        "Baja",
        "Medio",
        "Dejar escrita la metodología de la sesión y del documento para que otro miembro pueda conducirla."
+      ],
+      [
+       "Oportunidades de negocio no previstas que desvían el plan vigente",
+       "Surgen oportunidades comerciales o de inversión fuera del ciclo anual que el grupo intenta capturar de forma improvisada, absorbiendo recursos y atención gerencial hasta desvirtuar el plan aprobado o frenar su ejecución.",
+       "Media",
+       "Alto",
+       "Mantener un esquema de adaptación flexible del plan: ante una oportunidad relevante, convocar una sesión ad-hoc de la Junta Directiva con análisis de impacto comercial, operativo y financiero para decidir su incorporación sin comprometer las prioridades vigentes."
       ]
      ]
     },
@@ -9902,6 +9909,13 @@ window.MANUAL_CONTENIDO = {
        "Anual",
        "Gerentes Regionales/Gerentes Corporativos",
        "100 %"
+      ],
+      [
+       "Cumplimiento de los objetivos del plan estratégico",
+       "Objetivos cumplidos en plazo ÷ total de objetivos vigentes del plan (con seguimiento por estatus: cumplido, en curso, con demoras o no cumplido)",
+       "Semestral",
+       "Coordinador(a) de Relaciones Corporativas",
+       "≥ 85 % cumplidos en plazo y 100 % con estatus reportado"
       ]
      ]
     }
