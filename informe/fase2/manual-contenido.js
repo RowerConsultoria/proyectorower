@@ -807,9 +807,9 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "1.7 Diseño del modelo organizativo y de la línea rectora corporativa",
-      "Unidad de Recursos Humanos · Gerentes Regionales/Gerentes Corporativos",
+      "Director de Desarrollo Corporativo · Gerentes Regionales/Gerentes Corporativos",
       "Presidente(a) de Junta Directiva",
-      "Dirección de Finanzas · Gerentes de primera línea · Junta Directiva",
+      "Director de Finanzas · Gerentes de primera línea · Junta Directiva",
       "Equipos afectados y toda la organización"
      ],
      [
@@ -821,9 +821,9 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "1.9 Comunicación institucional (interna y externa) y gestión de la cultura",
-      "Coordinador(a) de Relaciones Corporativas · Unidad de Recursos Humanos",
+      "Coordinador(a) de Relaciones Corporativas · Director de Desarrollo Corporativo",
       "Presidente(a) de Junta Directiva",
-      "Comité de Cultura · Unidad de Diseño · Gerentes de primera línea · Coordinador(a) de Sistemas",
+      "Comité de Cultura · Gerente Corporativo de Diseño y Creatividad · Gerentes de primera línea · Coordinador(a) de Sistemas",
       "Toda la organización · gremios y audiencias de marca empleadora"
      ]
     ],
@@ -2903,11 +2903,11 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "dueno": "Presidente(a) de Junta Directiva",
      "participantes": [
-      "Unidad de Recursos Humanos (Director de Desarrollo Corporativo / Gerencia de RRHH) — primera instancia que recibe y gestiona el disparador de estructura organizativa, coordina la evaluación de implicaciones financieras, mantiene actualizado el organigrama de todas las entidades y las descripciones de cargo, y acompaña la gestión del cambio.",
-      "Dirección de Finanzas — evalúa las implicaciones financieras y presupuestarias de toda propuesta de creación o reorganización estructural.",
+      "Director de Desarrollo Corporativo — primera instancia que recibe y gestiona el disparador de estructura organizativa, coordina la evaluación de implicaciones financieras, mantiene actualizado el organigrama de todas las entidades y las descripciones de cargo junto con los Gerentes de Recursos Humanos, y acompaña la gestión del cambio.",
+      "Director de Finanzas — evalúa las implicaciones financieras y presupuestarias de toda propuesta de creación o reorganización estructural.",
       "Gerentes Regionales/Gerentes Corporativos — analizan los cambios propuestos contra la línea rectora de su función y coadyuvan en la definición de la matriz de decisiones.",
       "Junta Directiva — aprueba los cambios que afectan a la primera línea, a una entidad o a una capa corporativa.",
-      "Gerentes de primera línea — solicitan cambios de estructura a Recursos Humanos cuando surge una necesidad operativa y aplican la línea rectora en los países."
+      "Gerentes de primera línea — solicitan cambios de estructura al Director de Desarrollo Corporativo cuando surge una necesidad operativa y aplican la línea rectora en los países."
      ],
      "evidencia": [
       "E-01",
@@ -2939,18 +2939,18 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Unidad de Recursos Humanos",
-       "texto": "Recibe y gestiona el disparador del cambio estructural —por solicitud de un gerente, directriz de la Junta Directiva o asunto mandatorio de Recursos Humanos— documentando si se trata de una creación o reorganización, las posiciones afectadas y la evaluación de implicaciones financieras en coordinación con Finanzas."
+       "rol": "Director de Desarrollo Corporativo",
+       "texto": "Recibe y gestiona el disparador del cambio estructural —por solicitud de un gerente, directriz de la Junta Directiva o asunto mandatorio de Recursos Humanos— documentando si se trata de una creación o reorganización, las posiciones afectadas y la evaluación de implicaciones financieras en coordinación con el Director de Finanzas."
       },
       {
        "id": "a2",
        "rol": "Gerentes Regionales/Gerentes Corporativos",
-       "texto": "Analizan el cambio junto con Recursos Humanos contra la línea rectora de su función: qué decide el centro y qué el país, y cómo queda la doble dependencia entre el líder regional y la dirección del país."
+       "texto": "Analizan el cambio junto con el Director de Desarrollo Corporativo contra la línea rectora de su función: qué decide el centro y qué el país, y cómo queda la doble dependencia entre el líder regional y la dirección del país."
       },
       {
        "id": "a3",
-       "rol": "Unidad de Recursos Humanos",
-       "texto": "Consolida la propuesta estructural final junto con los líderes de función y Finanzas, incorporando el organigrama resultante, el impacto financiero y una matriz de decisiones que asigna quién propone, quién decide y a quién se informa."
+       "rol": "Director de Desarrollo Corporativo",
+       "texto": "Consolida la propuesta estructural final junto con los líderes de función y el Director de Finanzas, incorporando el organigrama resultante, el impacto financiero y una matriz de decisiones que asigna quién propone, quién decide y a quién se informa."
       },
       {
        "id": "a4",
@@ -2964,18 +2964,18 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Unidad de Recursos Humanos",
-       "texto": "Actualiza el organigrama oficial del grupo con todas sus entidades y las descripciones de cargo firmadas, asegurando el cumplimiento estricto de la cadena de aprobación antes de la entrada en vigor."
+       "rol": "Director de Desarrollo Corporativo",
+       "texto": "Actualiza, junto con los Gerentes de Recursos Humanos, el organigrama oficial del grupo con todas sus entidades y las descripciones de cargo firmadas, asegurando el cumplimiento estricto de la cadena de aprobación antes de la entrada en vigor."
       },
       {
        "id": "a7",
        "rol": "Presidente(a) de Junta Directiva",
-       "texto": "Comunica el cambio, con acompañamiento de Recursos Humanos en gestión del cambio, tanto a los equipos afectados como al resto de la organización antes de su entrada en vigor, explicando su alcance y propósito."
+       "texto": "Comunica el cambio, con acompañamiento del Director de Desarrollo Corporativo en gestión del cambio, tanto a los equipos afectados como al resto de la organización antes de su entrada en vigor, explicando su alcance y propósito."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Unidad de Recursos Humanos",
+       "Director de Desarrollo Corporativo",
        "Gerentes Regionales/Gerentes Corporativos",
        "Presidente(a) de Junta Directiva",
        "Junta Directiva"
@@ -2983,13 +2983,13 @@ window.MANUAL_CONTENIDO = {
       "nodos": [
        {
         "id": "i",
-        "carril": "Unidad de Recursos Humanos",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "inicio",
         "n": "Solicitud de gerente, directriz de Junta, asunto mandatorio o revisión anual"
        },
        {
         "id": "t1",
-        "carril": "Unidad de Recursos Humanos",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "tarea",
         "n": "Recibir disparador y evaluar implicaciones financieras"
        },
@@ -3001,7 +3001,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Unidad de Recursos Humanos",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "tarea",
         "n": "Consolidar propuesta, impacto financiero y matriz de decisiones"
        },
@@ -3025,7 +3025,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Unidad de Recursos Humanos",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "tarea",
         "n": "Actualizar organigrama oficial y descripciones",
         "sistemas": [
@@ -3142,28 +3142,28 @@ window.MANUAL_CONTENIDO = {
        "Actualización del organigrama",
        "Días entre la aprobación de un cambio y su reflejo en el organigrama",
        "Por evento",
-       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
+       "Director de Desarrollo Corporativo",
        "≤ 30 días"
       ],
       [
        "Funciones con línea rectora escrita",
        "Funciones regionales con matriz de decisiones publicada ÷ funciones regionales",
        "Trimestral",
-       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
+       "Director de Desarrollo Corporativo",
        "100 % al cierre del primer año"
       ],
       [
        "Cargos con descripción firmada",
        "Colaboradores con descripción de cargo firmada ÷ colaboradores",
        "Trimestral",
-       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
+       "Director de Desarrollo Corporativo",
        "≥ 95 %"
       ],
       [
        "Entidades en el organigrama",
        "Entidades del grupo representadas en el organigrama ÷ entidades del grupo",
        "Anual",
-       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
+       "Director de Desarrollo Corporativo",
        "100 %"
       ]
      ]
@@ -3450,16 +3450,16 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "texto": "Planifica y ejecuta la comunicación institucional —interna y externa— y la gestión de la cultura del grupo a partir del plan estratégico y de sus iniciativas anuales. En el frente interno define qué se comunica, cómo, por qué medios, con qué frecuencia y a qué audiencias mediante una grilla mensual construida con los gerentes de departamento, espacios de comunicación interna (incluidos encuentros presenciales cuando el tema lo amerita), la integración de valores y principios en la inducción y el gobierno de los canales oficiales. En el frente externo impulsa el posicionamiento como grupo empresarial (distinto de la comunicación comercial de las marcas, gestionada en Mercadeo), la relación con gremios y terceros, el refuerzo de la marca empleadora para proyectar al grupo como un excelente lugar para trabajar y la gestión de voceros y representantes ante foros y eventos.",
-     "nota_estado": "Proceso a implementar, ampliado en validación para integrar en un solo proceso la comunicación interna y la comunicación externa institucional (posicionamiento como grupo empresarial, gremios, foros, marca empleadora y vocería), incorporando a la Unidad de Recursos Humanos y a la Unidad de Diseño, y retirando el seguimiento administrativo de confirmaciones de cascadeo."
+     "nota_estado": "Proceso a implementar, ampliado en validación para integrar en un solo proceso la comunicación interna y la comunicación externa institucional (posicionamiento como grupo empresarial, gremios, foros, marca empleadora y vocería), incorporando al Director de Desarrollo Corporativo y al Gerente Corporativo de Diseño y Creatividad, y retirando el seguimiento administrativo de confirmaciones de cascadeo."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Presidente(a) de Junta Directiva",
      "participantes": [
-      "Unidad de Recursos Humanos (Director de Desarrollo Corporativo / Gerencia de RRHH) — colidera la comunicación interna y cultural, impulsa la estrategia de marca empleadora, coordina el Comité de Cultura e integra la identidad, valores y principios en la inducción y la universidad corporativa.",
+      "Director de Desarrollo Corporativo — colidera la comunicación interna y cultural, impulsa la estrategia de marca empleadora, coordina el Comité de Cultura e integra la identidad, valores y principios en la inducción y la universidad corporativa junto con los Gerentes de Recursos Humanos.",
       "Coordinador(a) de Relaciones Corporativas — recibe y consolida la grilla mensual de contenido con los gerentes, valida piezas operativas o escala las estratégicas a Presidencia, coordina publicaciones y espacios presenciales, y gestiona la agenda externa con gremios, foros, eventos y voceros.",
       "Comité de Cultura — integrado por Recursos Humanos, Relaciones Corporativas, Mercadeo/Diseño y dirección; actualiza la identidad, valores y principios del grupo y vela por la coherencia cultural.",
-      "Unidad de Diseño — desarrolla las piezas gráficas y audiovisuales de comunicación interna, cultura, marca empleadora y presencia institucional en foros y eventos.",
+      "Gerente Corporativo de Diseño y Creatividad — desarrolla la identidad visual y las piezas gráficas y audiovisuales de comunicación interna, cultura, marca empleadora y presencia institucional en foros y eventos.",
       "Gerentes de primera línea — aportan mensualmente a la grilla de contenido los temas e hitos que sus departamentos necesitan que la organización conozca y participan en espacios de comunicación con sus equipos.",
       "Junta Directiva — aprueba la identidad del grupo, los lineamientos de posicionamiento institucional y vocería, y el plan anual de comunicación estratégica.",
       "Coordinador(a) de Sistemas — administra y gobierna los canales oficiales (Lark, correo corporativo y grupos autorizados)."
@@ -3508,27 +3508,27 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a4",
        "rol": "Coordinador(a) de Relaciones Corporativas",
-       "texto": "Consolida la grilla mensual de comunicación interna junto con la Unidad de Recursos Humanos; valida directamente los contenidos operativos y escala a Presidencia aquellos que requieren aprobación superior o definen un espacio presencial."
+       "texto": "Consolida la grilla mensual de comunicación interna junto con el Director de Desarrollo Corporativo; valida directamente los contenidos operativos y escala a Presidencia aquellos que requieren aprobación superior o definen un espacio presencial."
       },
       {
        "id": "a5",
-       "rol": "Unidad de Diseño",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Diseña y produce las piezas gráficas y audiovisuales tanto para la grilla interna y los contenidos de cultura/inducción como para las acciones de marca empleadora, gremios y presentaciones de voceros en foros o eventos."
       },
       {
        "id": "a6",
        "rol": "Coordinador(a) de Relaciones Corporativas",
-       "texto": "Publica los contenidos de la grilla interna por los canales oficiales y, cuando el tema amerita una reunión o encuentro, coordina los espacios presenciales o virtuales de comunicación interna junto con Recursos Humanos y Presidencia."
+       "texto": "Publica los contenidos de la grilla interna por los canales oficiales y, cuando el tema amerita una reunión o encuentro, coordina los espacios presenciales o virtuales de comunicación interna junto con el Director de Desarrollo Corporativo y la Presidencia."
       },
       {
        "id": "a7",
-       "rol": "Unidad de Recursos Humanos",
+       "rol": "Director de Desarrollo Corporativo",
        "texto": "Incorpora la identidad, valores y principios del grupo a la inducción y a la universidad corporativa, y colidera la agenda externa de marca empleadora, alianzas con gremios y participación en instancias donde se proyecta al grupo como un excelente lugar para trabajar."
       },
       {
        "id": "a8",
        "rol": "Presidente(a) de Junta Directiva",
-       "texto": "Encabeza los encuentros institucionales con el personal y ejerce, junto a los voceros designados, la vocería externa del grupo ante gremios, foros, eventos y terceros, con mensajes clave preparados por Relaciones Corporativas y Recursos Humanos."
+       "texto": "Encabeza los encuentros institucionales con el personal y ejerce, junto a los voceros designados, la vocería externa del grupo ante gremios, foros, eventos y terceros, con mensajes clave preparados por el Coordinador(a) de Relaciones Corporativas y el Director de Desarrollo Corporativo."
       },
       {
        "id": "a9",
@@ -3542,8 +3542,8 @@ window.MANUAL_CONTENIDO = {
        "Junta Directiva",
        "Gerentes de primera línea",
        "Coordinador(a) de Relaciones Corporativas",
-       "Unidad de Diseño",
-       "Unidad de Recursos Humanos",
+       "Gerente Corporativo de Diseño y Creatividad",
+       "Director de Desarrollo Corporativo",
        "Presidente(a) de Junta Directiva",
        "Coordinador(a) de Sistemas"
       ],
@@ -3582,7 +3582,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t4",
         "carril": "Coordinador(a) de Relaciones Corporativas",
         "tipo": "tarea",
-        "n": "Consolidar grilla con RRHH y evaluar escalamiento",
+        "n": "Consolidar grilla con Desarrollo Corporativo y evaluar escalamiento",
         "sistemas": [
          "Lark"
         ]
@@ -3601,7 +3601,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Unidad de Diseño",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Diseñar piezas de comunicación interna y cultura"
        },
@@ -3617,19 +3617,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t8",
-        "carril": "Unidad de Recursos Humanos",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "tarea",
         "n": "Integrar identidad y valores en inducción y formación"
        },
        {
         "id": "t9",
-        "carril": "Unidad de Recursos Humanos",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "tarea",
         "n": "Planificar marca empleadora, gremios y foros"
        },
        {
         "id": "t10",
-        "carril": "Unidad de Diseño",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Elaborar piezas institucionales y de marca empleadora"
        },
@@ -3762,7 +3762,7 @@ window.MANUAL_CONTENIDO = {
        "Participación de representantes en gremios, foros o eventos sin preparación previa, generando mensajes inconsistentes o confundiendo el posicionamiento del grupo empresarial con la comunicación comercial de marcas.",
        "Media",
        "Alto",
-       "Lineamientos de vocería aprobados por la Junta, preparación de mensajes clave por Relaciones Corporativas y Recursos Humanos, y respaldo visual de la Unidad de Diseño."
+       "Lineamientos de vocería aprobados por la Junta, preparación de mensajes clave por el Coordinador(a) de Relaciones Corporativas y el Director de Desarrollo Corporativo, y respaldo visual del Gerente Corporativo de Diseño y Creatividad."
       ],
       [
        "Baja visibilidad o inconsistencia como marca empleadora",
@@ -3794,14 +3794,14 @@ window.MANUAL_CONTENIDO = {
        "Ingresos con inducción de identidad y cultura",
        "Ingresos que completan la inducción cultural en su primer mes ÷ ingresos del período",
        "Mensual",
-       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
+       "Director de Desarrollo Corporativo",
        "100 %"
       ],
       [
        "Ejecución del plan de marca empleadora y presencia externa",
        "Acciones ejecutadas (foros, gremios, eventos y campañas de marca empleadora) ÷ acciones planificadas en el plan anual",
        "Semestral",
-       "Unidad de Recursos Humanos / Relaciones Corporativas",
+       "Director de Desarrollo Corporativo / Coordinador(a) de Relaciones Corporativas",
        "≥ 85 %"
       ],
       [

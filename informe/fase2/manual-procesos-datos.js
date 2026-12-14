@@ -443,8 +443,8 @@ window.MANUAL_FASE2 = {
       "alcance": "Definición de qué decisiones se rigen desde la capa corporativa y cuáles quedan en el país, constitución de la línea rectora por función, gestión de creaciones o reorganizaciones estructurales con evaluación financiera y gestión del cambio, y aprobación y mantenimiento del organigrama del grupo incluidas todas las entidades legales.",
       "dueno": "Country Manager",
       "participantes": [
-       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo / Gerencia de RRHH — recibe el disparador, gestiona estructura organizativa y mantiene el organigrama)",
-       "Dirección de Finanzas (evalúa implicaciones financieras)",
+       "Director de Desarrollo Corporativo (recibe el disparador, gestiona estructura organizativa y mantiene el organigrama con los Gerentes de Recursos Humanos)",
+       "Director de Finanzas (evalúa implicaciones financieras)",
        "Junta Directiva (aprueba)",
        "Gerentes regionales por función",
        "Director(a) Externo(a) de Junta Directiva",
@@ -524,10 +524,10 @@ window.MANUAL_FASE2 = {
       "alcance": "Planificación anual de la comunicación estratégica derivada del plan estratégico; gestión de la comunicación interna (grilla mensual con gerentes de departamento, validación y escalamiento, publicación en canales oficiales, espacios presenciales, identidad, valores e inducción) y de la comunicación externa institucional (posicionamiento como grupo empresarial, relación con gremios y terceros, refuerzo de marca empleadora y vocería en foros y eventos), junto con el gobierno de canales oficiales.",
       "dueno": "Country Manager",
       "participantes": [
-       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo / Gerencia de RRHH)",
+       "Director de Desarrollo Corporativo",
        "Coordinador(a) de Relaciones Corporativas",
        "Comité de Cultura",
-       "Unidad de Diseño",
+       "Gerente Corporativo de Diseño y Creatividad",
        "Gerentes de departamento / primera línea",
        "Coordinador(a) de Sistemas (canales oficiales)"
       ],
