@@ -9963,7 +9963,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a1",
        "rol": "Gerentes Regionales/Gerentes Corporativos",
-       "texto": "Con el plan aprobado, proponen el cuadro de indicadores de la Junta: cada gerencia plantea un conjunto corto de indicadores de su área —comerciales, operativos, financieros o de soporte—, con al menos uno por función, alineados con los objetivos del plan."
+       "texto": "Con el plan aprobado, proponen el cuadro de indicadores a la Junta Directiva: cada gerencia plantea un conjunto corto de indicadores de su área —comerciales, operativos, financieros o de soporte—, con al menos uno por función, alineados con los objetivos del plan."
       },
       {
        "id": "a2",
@@ -10019,7 +10019,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t1",
         "carril": "Gerentes Regionales/Gerentes Corporativos",
         "tipo": "tarea",
-        "n": "Proponer el cuadro de indicadores de la Junta"
+        "n": "Proponer el cuadro de indicadores a la Junta"
        },
        {
         "id": "t2",
@@ -10199,7 +10199,7 @@ window.MANUAL_CONTENIDO = {
       [
        "Resistencia a medir",
        "En varias áreas la palabra indicador genera recelo y se vive como control; un despliegue impuesto sin adaptación por función puede quedar en el papel.",
-       "Media",
+       "Alta",
        "Medio",
        "Indicadores diseñados con cada gerente y presentados como herramienta de gestión propia, no como fiscalización."
       ]
@@ -10242,7 +10242,7 @@ window.MANUAL_CONTENIDO = {
    "1.3": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Cubre el ciclo de cada sesión de los órganos de gobierno —Junta Directiva, Holding – grupo familiar propietario, Comité de Finanzas y comités funcionales—: el calendario anual en las tres zonas horarias, la agenda de una página con soportes enviados antes, la conducción con tiempo por punto y el cierre de cada punto con una decisión registrada.",
+     "texto": "Cubre el ciclo de cada sesión de los órganos de gobierno —Junta Directiva, Holding – grupo familiar propietario, Comité Directivo, Comité de Finanzas y comités funcionales—: el calendario anual en las tres zonas horarias (con flexibilidad para convocar comités o sesiones extraordinarias cuando surjan temas prioritarios o urgentes), la agenda de una página con soportes enviados antes, la conducción con tiempo por punto y el cierre de cada punto con una decisión registrada.",
      "nota_estado": "Proceso en transición: el Comité de Finanzas ya sesiona cada dos semanas con regularidad y el/la Coordinador(a) de Relaciones Corporativas arma agendas de una página. Lo que se incorpora es un calendario fijo para la Junta, soportes previos obligatorios y el registro de la decisión de cada punto."
     },
     "dueno": {
@@ -10264,7 +10264,8 @@ window.MANUAL_CONTENIDO = {
      "notas": "Los entrevistados usan los nombres de los órganos de forma cruzada. Este manual sigue la nomenclatura que el grupo adoptó recientemente: el Holding – grupo familiar propietario lo integran los cinco directores de la familia; Junta Directiva son ellos más los asesores externos (opcional) y la dirección de finanzas."
     },
     "disparador": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "cadencia": "Junta Directiva mensual; Comité Directivo en dos líneas de trabajo —una operativa con mayor cadencia y una estratégica quincenal—; Comité de Finanzas quincenal; comités funcionales mensuales; y sesiones extraordinarias cuando la urgencia o prioridad del tema lo requiera."
     },
     "flujo": {
      "estado": "borrador",
@@ -10283,7 +10284,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a1",
        "rol": "Coordinador(a) de Relaciones Corporativas",
-       "texto": "Mantiene el calendario anual de sesiones —Junta, Holding, Comité de Finanzas y comités funcionales cada mes; seguimiento con cada país cada quince días; consejo de familia cada trimestre— en la franja común de Venezuela, Panamá y Miami, publicado a inicio de año."
+       "texto": "Mantiene el calendario anual de sesiones —Junta Directiva mensual; Comité Directivo en sus dos líneas de trabajo (operativa con mayor cadencia y estratégica quincenal); Holding, Comité de Finanzas y comités funcionales según su cadencia; seguimiento con cada país cada quince días; y consejo de familia cada trimestre— en la franja común de Venezuela, Panamá y Miami, publicado a inicio de año y abierto a comités extraordinarios cuando el negocio lo requiera."
       },
       {
        "id": "a2",
@@ -10312,8 +10313,8 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Junta Directiva",
-       "texto": "Delibera cada punto de decisión y adopta la decisión o, si falta información, asigna a un responsable el análisis que falta y fija la sesión en que volverá el punto."
+       "rol": "Junta Directiva / Comité Directivo",
+       "texto": "Delibera cada punto de decisión —según corresponda a la Junta Directiva o al Comité Directivo— y adopta la decisión o, si falta información, asigna a un responsable el análisis que falta y fija la sesión en que volverá el punto."
       },
       {
        "id": "a8",
@@ -10326,7 +10327,7 @@ window.MANUAL_CONTENIDO = {
        "Coordinador(a) de Relaciones Corporativas",
        "Presidente(a) de Junta Directiva",
        "Gerentes de primera línea",
-       "Junta Directiva"
+       "Junta Directiva / Comité Directivo"
       ],
       "nodos": [
        {
@@ -10385,19 +10386,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d2",
-        "carril": "Junta Directiva",
+        "carril": "Junta Directiva / Comité Directivo",
         "tipo": "decision",
         "n": "¿Se decide en la sesión?"
        },
        {
         "id": "t7",
-        "carril": "Junta Directiva",
+        "carril": "Junta Directiva / Comité Directivo",
         "tipo": "tarea",
         "n": "Adoptar la decisión"
        },
        {
         "id": "t8",
-        "carril": "Junta Directiva",
+        "carril": "Junta Directiva / Comité Directivo",
         "tipo": "tarea",
         "n": "Asignar el análisis que falta"
        },
@@ -10647,7 +10648,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a9",
        "rol": "Junta Directiva",
-       "texto": "Da por cumplido el acuerdo, que se cierra en el registro, o reasigna su plazo o su responsable dejando constancia del motivo."
+       "texto": "Da por cumplido el acuerdo, que se cierra en el registro, o reasigna su plazo o su responsable dejando constancia del motivo; cuando el acuerdo es reescalado o diferido, se documentan además las oportunidades de mejora, la detección de fallos y las lecciones aprendidas."
       }
      ],
      "diagrama": {
@@ -10744,7 +10745,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t9",
         "carril": "Junta Directiva",
         "tipo": "tarea",
-        "n": "Reasignar plazo o responsable"
+        "n": "Reasignar plazo/dueño y documentar lecciones"
        },
        {
         "id": "f1",
@@ -10851,8 +10852,8 @@ window.MANUAL_CONTENIDO = {
       [
        "Registro que la Junta no consulta",
        "El registro existe pero lo usan pocos directores; la mensajería sigue siendo el canal preferido y el avance no se ve en un solo lugar.",
-       "Media",
-       "Medio",
+       "Alta",
+       "Alto",
        "Revisión del registro dentro de cada sesión y resumen semanal generado desde él."
       ],
       [
@@ -10889,7 +10890,7 @@ window.MANUAL_CONTENIDO = {
        "≥ 80 %"
       ],
       [
-       "Acuerdos envejecidos",
+       "Acuerdos desactualizados",
        "Acuerdos abiertos con más de 30 días de vencidos",
        "Mensual",
        "Coordinador(a) de Relaciones Corporativas",
