@@ -9442,13 +9442,13 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Sponsor del Proyecto",
-       "texto": "Asume el patrocinio formal del proyecto al inicio —una vez aprobado en 4.1—, confirma objetivos, alcance y compromiso presupuestario con las áreas involucradas y establece su rol de control para mitigar desviaciones de facturación."
+       "rol": "Gerente de Proyectos (PMO)",
+       "texto": "Convoca el arranque con el Sponsor del Proyecto (designado al inicio una vez aprobado en 4.1) y todas las áreas involucradas, presentando objetivo, alcance y marco presupuestario, y formalizando el rol del Sponsor en el resguardo del presupuesto para mitigar desviaciones de facturación."
       },
       {
        "id": "a2",
        "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Convoca el arranque con el Sponsor y todas las áreas involucradas y elabora el plan del proyecto: cronograma con hitos, matriz de responsables, riesgos y presupuesto estimado por rubros, con al menos tres cotizaciones cuando hay compras."
+       "texto": "Elabora el plan del proyecto: cronograma con hitos, matriz de responsables, riesgos y presupuesto estimado por rubros, con al menos tres cotizaciones cuando hay compras."
       },
       {
        "id": "a3",
@@ -9473,12 +9473,12 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a7",
        "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Conduce la reunión semanal de seguimiento: avance por hito, bloqueos, riesgos y consumo del presupuesto, y reporta las desviaciones relevantes al Sponsor y a la dirección de proyectos."
+       "texto": "Conduce la reunión semanal de seguimiento: avance por hito, bloqueos, riesgos y consumo del presupuesto, reportando las desviaciones relevantes al Sponsor del Proyecto (quien vela por el cumplimiento presupuestario para mitigar desviaciones de la factura) y a la dirección de proyectos."
       },
       {
        "id": "a8",
-       "rol": "Sponsor del Proyecto",
-       "texto": "Vela activamente por el cumplimiento del presupuesto aprobado para mitigar riesgos de desviación de la facturación y, junto al Director(a) de Proyectos (PMO), autoriza o escala ante Presidencia los ajustes relevantes de alcance, fecha o costo."
+       "rol": "Director(a) de Proyectos (PMO)",
+       "texto": "Ante una desviación relevante de fecha, alcance o costo, decide el ajuste del plan junto con el Sponsor del Proyecto o lo escala a la Presidencia con una propuesta."
       },
       {
        "id": "a9",
@@ -9488,7 +9488,6 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Sponsor del Proyecto",
        "Gerente de Proyectos (PMO)",
        "Gerente de Contabilidad / Administración",
        "Director(a) de Proyectos (PMO)",
@@ -9497,21 +9496,21 @@ window.MANUAL_CONTENIDO = {
       "nodos": [
        {
         "id": "i",
-        "carril": "Sponsor del Proyecto",
+        "carril": "Gerente de Proyectos (PMO)",
         "tipo": "inicio",
         "n": "Proyecto aprobado con gestor y Sponsor designados"
        },
        {
         "id": "t1",
-        "carril": "Sponsor del Proyecto",
+        "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Formalizar patrocinio, alcance y marco presupuestario"
+        "n": "Convocar arranque con Sponsor y áreas"
        },
        {
         "id": "t2",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Convocar arranque y elaborar plan con presupuesto",
+        "n": "Elaborar plan con presupuesto",
         "sistemas": [
          "Lark"
         ]
@@ -9570,9 +9569,9 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t8",
-        "carril": "Sponsor del Proyecto",
+        "carril": "Director(a) de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Controlar desviación de factura y avalar ajuste o escalar"
+        "n": "Ajustar plan con Sponsor o escalar"
        },
        {
         "id": "t9",
