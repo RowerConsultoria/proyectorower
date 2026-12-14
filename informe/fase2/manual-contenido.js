@@ -6726,45 +6726,45 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "3.1 Generación y evaluación de oportunidades",
-      "Especialista de Producto / Proyecto",
-      "Comité de R&D (Cubitt)",
-      "Gerente Regional Comercial / Retail · Gerente Corporativo(a) de Mercadeo",
-      "Director(a) de Marca Propia (Cubitt)"
+      "Gerente Corporativo de Desarrollo y Calidad de Productos",
+      "Comité Comercial y de Producto",
+      "Director Comercial · Gerente de Ventas al Mayor · Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados · Director de Diseño y Estrategia de Marca · Director de Mercadeo",
+      "Director de Innovación y Desarrollo de Productos"
      ],
      [
       "3.2 Sourcing y homologación de fábricas",
       "Encargado(a) de Sourcing (China)",
-      "Director(a) de Marca Propia (Cubitt)",
-      "Especialista de Producto / Proyecto · Asesor(a) Jurídico(a) Externo(a) del Grupo",
-      "Compras"
+      "Director de Innovación y Desarrollo de Productos",
+      "Especialista de Calidad y Pruebas de Producto (QA) · Gerente Corporativo de Desarrollo y Calidad de Productos · Asesor(a) Jurídico(a) Externo(a) del Grupo",
+      "Director de Compras"
      ],
      [
       "3.3 Diseño y especificación",
-      "Gerente Corporativo(a) de Desarrollo y Calidad de Productos · Especialista de Producto / Proyecto",
-      "Director(a) de Marca Propia (Cubitt)",
-      "Gerente Corporativo(a) de Mercadeo",
-      "Compras · PMO"
+      "Gerente Corporativo de Desarrollo y Calidad de Productos · Gerente Corporativo de Innovación y Tecnología de Productos",
+      "Director de Innovación y Desarrollo de Productos",
+      "Director de Mercadeo · Director de Diseño y Estrategia de Marca · Especialista de Calidad y Pruebas de Producto (QA)",
+      "Director de Compras · Gerente de Proyectos (PMO)"
      ],
      [
       "3.4 Muestras y aprobación",
-      "Especialista de Producto / Proyecto",
-      "Director(a) de Marca Propia (Cubitt)",
-      "Gerente Regional Comercial / Retail",
-      "Compras · PMO"
+      "Gerente Corporativo de Desarrollo y Calidad de Productos · Especialista de Calidad y Pruebas de Producto (QA)",
+      "Comité Comercial y de Producto",
+      "Director de Innovación y Desarrollo de Productos · Gerente Corporativo de Innovación y Tecnología de Productos",
+      "Director de Compras · Gerente de Proyectos (PMO)"
      ],
      [
       "3.5 Software y aplicación de marca",
-      "Especialista de Producto / Proyecto",
-      "Director(a) de Marca Propia (Cubitt)",
-      "Gerente de Postventa (corporativo)",
+      "Gerente Corporativo de Innovación y Tecnología de Productos · Especialista de Calidad y Pruebas de Producto (QA)",
+      "Director de Innovación y Desarrollo de Productos",
+      "Gerente de Postventa · Fábrica (firmware)",
       "Junta Directiva"
      ],
      [
       "3.6 Licencias de terceros",
-      "Especialista de Producto / Proyecto",
-      "Director(a) de Marca Propia (Cubitt)",
-      "Gerente Regional Comercial / Retail · Asesor(a) Jurídico(a) Externo(a) del Grupo",
-      "Gerente Corporativo(a) de Desarrollo y Calidad de Productos"
+      "Gerente Corporativo de Desarrollo y Calidad de Productos",
+      "Comité Comercial y de Producto",
+      "Director de Innovación y Desarrollo de Productos · Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados · Gerente Corporativo de Diseño y Creatividad · Asesor(a) Jurídico(a) Externo(a) del Grupo",
+      "Director de Compras"
      ]
     ],
     "catalogo_sistemas": [
@@ -6846,18 +6846,20 @@ window.MANUAL_CONTENIDO = {
    "3.1": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Capta las ideas de producto de sus tres fuentes —lo que piden los clientes y detecta el área comercial, la lectura de mercado y las propuestas de las fábricas—, las registra, evalúa su encaje en el ecosistema de la marca y su viabilidad técnica y comercial, y decide en comité si se desarrollan, se aplazan o se descartan.",
-     "nota_estado": "Proceso en transición: las ideas ya llegan de los comerciales, de las fábricas y de tendencias, y se discuten entre la dirección de marca propia y los directores comerciales. Lo que se incorpora es un registro de oportunidades, una evaluación con datos de mercado y la decisión documentada del comité."
+     "texto": "Capta las ideas de producto desde el ciclo anual de desarrollo —alimentado por viajes a fábricas en origen (~2 veces al año)—, lo que piden los clientes y detecta el área comercial, la lectura de mercado y las propuestas de las fábricas; las registra, evalúa su encaje en el ecosistema de la marca y su viabilidad técnica y comercial, y decide en comité si se desarrollan, se aplazan o se descartan.",
+     "nota_estado": "Proceso en transición: las ideas ya llegan de los comerciales, de los viajes semestrales a fábricas en origen y de tendencias, y se discuten en comité. Lo que se incorpora es un ciclo anual estructurado post-viaje a fábricas, el registro de oportunidades, la evaluación con datos de mercado y la decisión documentada con seguimiento periódico."
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Marca Propia (Cubitt)",
+     "dueno": "Director de Innovación y Desarrollo de Productos",
      "participantes": [
-      "Comité de R&D (Cubitt) — dirección de marca propia, directores comerciales y planificación comercial; decide desarrollar, aplazar o descartar.",
-      "Gerente Regional Comercial / Retail — trae las oportunidades que piden los clientes y las que surgen del análisis de mercado, con volumen y precio objetivo.",
-      "Gerente Corporativo(a) de Mercadeo — aporta la lectura del consumidor y el brief de consumidor; no decide sobre producto.",
-      "Especialista de Producto / Proyecto — registra las oportunidades y las propuestas de las fábricas y prepara su ficha.",
-      "Director(a) de Diseño y Estrategia de Marca — entra desde la ideación con las tendencias de color, estética y experiencia de uso."
+      "Comité Comercial y de Producto — integrado por Director de Innovación y Desarrollo de Productos, Director Comercial, Gerente Corporativo de Desarrollo y Calidad de Productos, Gerente de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados, Director de Diseño y Estrategia de Marca y Director de Mercadeo; decide desarrollar, aplazar o descartar.",
+      "Gerente Corporativo de Desarrollo y Calidad de Productos — registra las oportunidades, consolida los insumos de los viajes a fábricas y prepara la ficha técnica y el seguimiento del portafolio.",
+      "Director Comercial — aporta visión estratégica comercial y valida en comité la pertinencia de negocio de cada oportunidad.",
+      "Gerente de Ventas al Mayor — trae las oportunidades detectadas en clientes y canales comerciales con volumen y precio objetivo.",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados — aporta pronósticos de demanda, brechas de portafolio y evaluación comercial de nuevos mercados.",
+      "Director de Diseño y Estrategia de Marca — entra desde la ideación con las tendencias de color, estética, identidad y experiencia de uso.",
+      "Director de Mercadeo — aporta la lectura del consumidor, customer insights y el brief de consumidor como insumo de evaluación y posicionamiento."
      ],
      "evidencia": [
       "SC-10",
@@ -6866,10 +6868,12 @@ window.MANUAL_CONTENIDO = {
       "E-63",
       "E-06"
      ],
-     "notas": "La Presidencia corrigió expresamente que marketing no detecta la necesidad de producto, no aprueba muestras ni confirma órdenes: esas decisiones son de la dirección de marca propia con el área comercial. Marketing acompaña con tendencias y con el empaque y la campaña."
+     "notas": "Las decisiones de qué producto desarrollar corresponden al Comité Comercial y de Producto encabezado por la Dirección de Innovación y Desarrollo de Productos y la Dirección Comercial; Mercadeo aporta lectura del consumidor y customer insights, y Diseño y Estrategia de Marca acompaña con identidad y tendencias."
     },
     "disparador": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "disparador": "Ciclo anual de desarrollo de producto con insumos post-viaje a fábricas en origen (aprox. dos veces al año en China), oportunidad detectada por el equipo comercial, hallazgo de inteligencia de mercado / customer insights o propuesta recibida de una fábrica.",
+     "cadencia": "Ciclo anual de desarrollo de producto con cortes post-viaje a fábricas (~2 veces al año); captación continua y sesiones trimestrales de seguimiento del comité."
     },
     "flujo": {
      "estado": "borrador",
@@ -6884,112 +6888,123 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial / Retail",
-       "texto": "Trae las oportunidades que surgen de los clientes y del análisis de mercado —un producto a cierto precio, una categoría con hueco— con el volumen y el precio objetivo que el mercado sostiene."
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Inicia el ciclo anual de desarrollo de producto incorporando como insumo principal los hallazgos y propuestas recogidos tras los viajes a fábricas en origen (aproximadamente dos veces al año en China)."
       },
       {
        "id": "a2",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
-       "texto": "Aporta la lectura del consumidor y el brief de consumidor —para quién es, qué necesita y a qué precio— que firma mercadeo, como insumo de la evaluación y no como decisión de qué producto desarrollar; Diseño y Estrategia de Marca entra desde esta ideación con las tendencias de color y estética."
+       "rol": "Gerente de Ventas al Mayor",
+       "texto": "Aporta, junto con el Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados y el Director Comercial, las oportunidades que surgen de clientes, canales y análisis de demanda con volumen y precio objetivo."
       },
       {
        "id": "a3",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Registra cada oportunidad y cada propuesta recibida de las fábricas en la base de oportunidades, con una ficha común: categoría, fuente, precio y volumen objetivo, y fecha de llegada."
+       "rol": "Director de Mercadeo",
+       "texto": "Aporta la lectura del consumidor, customer insights y brief de consumidor, mientras el Director de Diseño y Estrategia de Marca suma tendencias de color, estética y experiencia de uso desde la ideación."
       },
       {
        "id": "a4",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Evalúa cada oportunidad: encaje con el ecosistema de la marca, viabilidad técnica con las fábricas, costo estimado incluidos moldes y muestras, y margen esperado frente al precio objetivo."
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Registra cada oportunidad —de viajes a fábrica, comercial o mercado— en la base de oportunidades con una ficha común: categoría, fuente, precio y volumen objetivo, y fecha de llegada."
       },
       {
        "id": "a5",
-       "rol": "Comité de R&D (Cubitt)",
-       "texto": "Decide en su sesión si la oportunidad se desarrolla, se aplaza o se descarta, con la evaluación a la vista, y deja registrada la decisión con su motivo."
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Evalúa cada oportunidad: encaje con el ecosistema de la marca, viabilidad técnica con las fábricas, costo estimado incluidos moldes y muestras, y margen esperado frente al precio objetivo."
       },
       {
        "id": "a6",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Registra el aplazamiento o el descarte con su motivo en la base, para que la oportunidad no se vuelva a discutir desde cero ni se pierda si cambian las condiciones."
+       "rol": "Comité Comercial y de Producto",
+       "texto": "Decide en sesión periódica de seguimiento si cada oportunidad se desarrolla, se aplaza o se descarta, dejando registrada el acta con la decisión y su motivo."
       },
       {
        "id": "a7",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Para cada oportunidad aprobada emite el brief inicial y la ubica en la grilla anual de lanzamientos, para que no compita con otro lanzamiento ni sature a los equipos de marketing y retail."
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Registra el aplazamiento o descarte con su motivo en la base para conservar la memoria técnica y comercial, evitando reprocesos futuros."
+      },
+      {
+       "id": "a8",
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Para cada oportunidad aprobada emite el brief inicial junto con el Gerente Corporativo de Desarrollo y Calidad de Productos y la ubica en la grilla anual de lanzamientos para no saturar a los equipos comerciales y de mercadeo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Corporativo(a) de Mercadeo",
-       "Especialista de Producto / Proyecto",
-       "Director(a) de Marca Propia (Cubitt)",
-       "Comité de R&D (Cubitt)"
+       "Director de Innovación y Desarrollo de Productos",
+       "Gerente de Ventas al Mayor",
+       "Director de Mercadeo",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "Comité Comercial y de Producto"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "inicio",
-        "n": "Idea de producto o propuesta de fábrica"
+        "n": "Ciclo anual de desarrollo (post-viaje a fábricas, ~2 veces/año) o idea de mercado"
+       },
+       {
+        "id": "t0",
+        "carril": "Director de Innovación y Desarrollo de Productos",
+        "tipo": "tarea",
+        "n": "Consolidar insumos post-viaje a fábricas y abrir ciclo anual"
        },
        {
         "id": "t1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente de Ventas al Mayor",
         "tipo": "tarea",
-        "n": "Traer oportunidades de clientes y mercado"
+        "n": "Aportar oportunidades comerciales y de demanda (volumen y precio)"
        },
        {
         "id": "t2",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
-        "n": "Aportar tendencias de consumo"
+        "n": "Aportar customer insights, tendencias y criterios de marca"
        },
        {
         "id": "t3",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
-        "n": "Registrar la oportunidad con su ficha",
+        "n": "Registrar la oportunidad con ficha común",
         "sistemas": [
          "Lark"
         ]
        },
        {
         "id": "t4",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
-        "n": "Evaluar encaje, viabilidad y margen"
+        "n": "Evaluar encaje, viabilidad técnica y margen"
        },
        {
         "id": "d1",
-        "carril": "Comité de R&D (Cubitt)",
+        "carril": "Comité Comercial y de Producto",
         "tipo": "decision",
         "n": "¿Se desarrolla la oportunidad?"
        },
        {
         "id": "t5",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
-        "n": "Registrar aplazamiento o descarte",
+        "n": "Registrar aplazamiento o descarte con motivo",
         "sistemas": [
          "Lark"
         ]
        },
        {
         "id": "t6",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
-        "n": "Emitir el brief y ubicarlo en la grilla"
+        "n": "Emitir brief inicial y ubicar en la grilla anual"
        },
        {
         "id": "f1",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "fin",
         "n": "Oportunidad aprobada con brief"
        },
        {
         "id": "f2",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "fin",
         "n": "Oportunidad aplazada o descartada"
        }
@@ -6997,6 +7012,10 @@ window.MANUAL_CONTENIDO = {
       "aristas": [
        {
         "de": "i",
+        "a": "t0"
+       },
+       {
+        "de": "t0",
         "a": "t1"
        },
        {
@@ -7052,7 +7071,7 @@ window.MANUAL_CONTENIDO = {
        "La dirección de marca propia reconoce que casi todo el desarrollo se ha decidido por olfato y que no hay estudio de mercado por producto.",
        "Alta",
        "Alto",
-       "Evaluación con precio y volumen objetivo del área comercial antes de decidir."
+       "Evaluación con precio y volumen objetivo del área comercial y customer insights de Mercadeo antes de decidir."
       ],
       [
        "Decisiones sin registro",
@@ -7066,7 +7085,7 @@ window.MANUAL_CONTENIDO = {
        "Llegó a describirse a marketing como quien detecta la necesidad de producto; la Presidencia lo corrigió.",
        "Media",
        "Medio",
-       "Roles escritos: comercial detecta, marketing aporta tendencias, marca propia decide con el comité."
+       "Roles escritos: comercial y planificación aportan demanda, Mercadeo aporta customer insights, y el Comité Comercial y de Producto decide."
       ],
       [
        "Dependencia de las propuestas de las fábricas",
@@ -7081,6 +7100,13 @@ window.MANUAL_CONTENIDO = {
        "Media",
        "Medio",
        "Ubicar cada oportunidad aprobada en la grilla anual antes de desarrollarla."
+      ],
+      [
+       "Pérdida de oportunidades de mercado no detectadas o no desarrolladas a tiempo",
+       "Tendencias emergentes o necesidades del consumidor que no se captan a tiempo o se retrasan en evaluación, dejando ventanas comerciales sin aprovechar frente a la competencia.",
+       "Media",
+       "Alto",
+       "Ciclo anual post-viaje a fábricas (~2 veces al año), vigilancia continua de mercado por Mercadeo y Planificación de la Demanda, y sesiones periódicas de seguimiento del Comité."
       ]
      ]
     },
@@ -7091,28 +7117,35 @@ window.MANUAL_CONTENIDO = {
        "Oportunidades con decisión registrada",
        "Oportunidades con decisión y motivo ÷ oportunidades registradas",
        "Trimestral",
-       "Comité de R&D (Cubitt)",
+       "Comité Comercial y de Producto",
        "100 %"
       ],
       [
        "Tiempo de evaluación",
        "Días entre el registro de la oportunidad y la decisión del comité",
        "Trimestral",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "≤ 30 días"
       ],
       [
        "Productos planificados frente a desarrollados",
        "Productos lanzados ÷ productos aprobados para el año",
        "Anual",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "Referencia de seguimiento"
       ],
       [
        "Oportunidades con evaluación de mercado",
        "Oportunidades aprobadas con precio y volumen objetivo del área comercial ÷ oportunidades aprobadas",
        "Trimestral",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "100 %"
+      ],
+      [
+       "Cumplimiento de reuniones de seguimiento del proceso",
+       "Reuniones de seguimiento del Comité Comercial y de Producto realizadas con acta ÷ reuniones programadas en el ciclo",
+       "Trimestral",
+       "Director de Innovación y Desarrollo de Productos",
        "100 %"
       ]
      ]
@@ -7121,15 +7154,16 @@ window.MANUAL_CONTENIDO = {
    "3.2": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Busca, evalúa y homologa las fábricas que desarrollan y producen cada categoría de la marca propia, formaliza la relación con acuerdo de confidencialidad y contrato, las incorpora a la cartera con su control de producción, tránsito y pagos, y evalúa cada año su desempeño.",
-     "nota_estado": "Proceso en transición: ya hay un(a) Encargado(a) de Sourcing (China) que busca fábricas y lleva el control por proveedor, y el grupo empezó a firmar acuerdos de confidencialidad y contratos con fábricas. Lo que se incorpora es una evaluación técnica común antes de homologar y una evaluación anual del desempeño de cada fábrica."
+     "texto": "Busca, evalúa técnicamente (con pruebas de QA) y homologa las fábricas que desarrollan y producen cada categoría de la marca propia, formaliza la relación con acuerdo de confidencialidad y contrato, las incorpora a la cartera con su control de producción, tránsito y pagos, y evalúa cada año su desempeño.",
+     "nota_estado": "Proceso en transición: ya hay un(a) Encargado(a) de Sourcing (China) que busca fábricas y lleva el control por proveedor, más de una persona mantiene contacto con cada fábrica, y el grupo empezó a firmar acuerdos de confidencialidad y contratos. Lo que se incorpora es la evaluación técnica formal con rol de QA antes de homologar y una evaluación anual del desempeño."
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Marca Propia (Cubitt)",
+     "dueno": "Director de Innovación y Desarrollo de Productos",
      "participantes": [
       "Encargado(a) de Sourcing (China) — busca y preselecciona fábricas en origen, solicita cotizaciones y lleva el control de producción, tránsito y pagos por fábrica.",
-      "Especialista de Producto / Proyecto — evalúa técnicamente las muestras y la capacidad de la fábrica con su lista de verificación.",
+      "Especialista de Calidad y Pruebas de Producto (QA) — ejecuta las pruebas técnicas sobre las muestras de evaluación y verifica la capacidad técnica de la fábrica con la lista de verificación.",
+      "Gerente Corporativo de Desarrollo y Calidad de Productos — coordina el seguimiento técnico de las pruebas con QA y consolida la evaluación para la decisión de homologación.",
       "Asesor(a) Jurídico(a) Externo(a) del Grupo — formaliza el acuerdo de confidencialidad y el contrato con la fábrica."
      ],
      "evidencia": [
@@ -7139,10 +7173,12 @@ window.MANUAL_CONTENIDO = {
       "E-01",
       "E-12"
      ],
-     "notas": "La Presidencia corrigió expresamente que marketing no detecta la necesidad de producto, no aprueba muestras ni confirma órdenes: esas decisiones son de la dirección de marca propia con el área comercial. Marketing acompaña con tendencias y con el empaque y la campaña."
+     "notas": "La homologación técnica y la selección de fábricas corresponden a Innovación y Desarrollo de Productos con pruebas de QA; las órdenes de compra recurrentes se ejecutan en Compras."
     },
     "disparador": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "disparador": "Ampliación de catálogo (productos o líneas que los proveedores actuales no ofrecen), necesidad de una capacidad técnica no cubierta por la cartera actual, desempeño insuficiente de una fábrica homologada o ciclo anual de revisión de proveedores.",
+     "cadencia": "Por evento (ampliación de catálogo, nueva categoría o desempeño insuficiente); revisión anual de la cartera de fábricas."
     },
     "flujo": {
      "estado": "borrador",
@@ -7156,8 +7192,8 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Define la necesidad de una fábrica nueva: una categoría que ninguna fábrica actual cubre, una capacidad técnica que falta o una fábrica con desempeño insuficiente en calidad o en tiempos."
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Define la necesidad de una fábrica nueva: una ampliación de catálogo que los proveedores actuales no ofrecen, una categoría o capacidad técnica faltante, o una fábrica con desempeño insuficiente en calidad o tiempos."
       },
       {
        "id": "a2",
@@ -7166,13 +7202,13 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Evalúa técnicamente las muestras y la capacidad de cada fábrica con la lista de verificación del producto, y reporta los hallazgos a la dirección de marca propia."
+       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "texto": "Realiza las pruebas técnicas a las muestras y evalúa la capacidad técnica de cada fábrica con la lista de verificación del producto, reportando los hallazgos al Gerente Corporativo de Desarrollo y Calidad de Productos y al Director de Innovación y Desarrollo de Productos."
       },
       {
        "id": "a4",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Decide si la fábrica se homologa, con la evaluación técnica, las condiciones comerciales y el riesgo de depender de ella para una categoría completa."
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Decide si la fábrica se homologa, con el informe técnico de QA, las condiciones comerciales y el riesgo de depender de ella para una categoría completa."
       },
       {
        "id": "a5",
@@ -7191,27 +7227,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
+       "rol": "Director de Innovación y Desarrollo de Productos",
        "texto": "Evalúa cada año el desempeño de las fábricas de la cartera —calidad medida por garantías, cumplimiento de tiempos, respuesta a fallas— y decide mantener, desarrollar o sustituir cada una."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "Encargado(a) de Sourcing (China)",
-       "Especialista de Producto / Proyecto",
+       "Especialista de Calidad y Pruebas de Producto (QA)",
        "Asesor(a) Jurídico(a) Externo(a) del Grupo"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "inicio",
-        "n": "Categoría nueva o desempeño insuficiente"
+        "n": "Ampliación de catálogo, nueva categoría o desempeño insuficiente"
        },
        {
         "id": "t1",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Definir la necesidad de fábrica"
        },
@@ -7226,13 +7262,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
         "tipo": "tarea",
-        "n": "Evaluar muestras y capacidad técnica"
+        "n": "Ejecutar pruebas técnicas de QA a muestras y capacidad"
        },
        {
         "id": "d1",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "decision",
         "n": "¿Se homologa la fábrica?"
        },
@@ -7262,13 +7298,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Evaluar el desempeño anual de la cartera"
        },
        {
         "id": "f1",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "fin",
         "n": "Fábrica homologada y evaluada"
        },
@@ -7343,18 +7379,18 @@ window.MANUAL_CONTENIDO = {
        "Acuerdo de confidencialidad firmado antes de compartir información con cualquier fábrica."
       ],
       [
-       "Relación con fábricas en una sola persona",
-       "La comunicación y las decisiones con las fábricas las concentra la dirección de marca propia, sin equipo de apoyo que dé seguimiento.",
-       "Alta",
-       "Alto",
-       "Carpeta de control por fábrica y evaluación documentada que otros puedan seguir."
+       "Relación con fábricas poco documentada",
+       "Aunque hoy más de una persona mantiene contacto con cada proveedor y con varios interlocutores en fábrica, la trazabilidad de acuerdos puede dispersarse si no se centraliza.",
+       "Media",
+       "Medio",
+       "Carpeta de control compartida por fábrica, registro de interlocutores y evaluación documentada accesible al equipo."
       ],
       [
        "Homologación sin evaluación técnica",
-       "Sin una evaluación común, la calidad de una fábrica se descubre en el mercado, por las garantías.",
+       "Sin una evaluación común con QA, la calidad de una fábrica se descubre en el mercado, por las garantías.",
        "Media",
        "Alto",
-       "Evaluación técnica con lista de verificación antes de homologar."
+       "Evaluación técnica de QA con lista de verificación antes de homologar."
       ],
       [
        "Sourcing mezclado con logística",
@@ -7393,14 +7429,14 @@ window.MANUAL_CONTENIDO = {
        "Calidad por fábrica",
        "Unidades en garantía ÷ unidades vendidas, por fábrica",
        "Trimestral",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "≤ 1 % en relojería"
       ],
       [
        "Evaluación anual realizada",
        "Fábricas evaluadas en el año ÷ fábricas activas",
        "Anual",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "100 %"
       ]
      ]
@@ -7409,16 +7445,18 @@ window.MANUAL_CONTENIDO = {
    "3.3": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Convierte el brief aprobado en un producto especificado: diseño propio o adaptación de la propuesta de la fábrica, especificaciones técnicas y de materiales, colores y variantes con criterio de tendencia, empaque e información de producto, decisión sobre moldes, creación del código del producto y envío del paquete a la fábrica con el calendario de la muestra.",
-     "nota_estado": "Proceso en transición: la marca propia empezó a diseñar con una diseñadora industrial recién incorporada y define materiales y colores con las fábricas; hasta ahora dependía de los diseños de las fábricas. Lo que se incorpora es un paquete de diseño cerrado, una decisión explícita sobre moldes con presupuesto y un calendario de muestra con cuenta regresiva."
+     "texto": "Convierte el brief aprobado en un producto especificado: diseño propio o adaptación de la propuesta de la fábrica, definición de especificaciones técnicas y funcionales, selección de colores y variantes con criterio de tendencia, diseño de empaque y entrega del brief de producto a Mercadeo para posicionamiento en campañas y listings, decisión sobre moldes, creación de códigos de producto y envío del paquete a fábrica con calendario de muestra.",
+     "nota_estado": "Proceso en transición: la gestión de proyecto de producto, la creación de códigos y el brief a Mercadeo los lidera la Gerencia Corporativa de Desarrollo y Calidad de Productos; las especificaciones técnicas se revisan entre Innovación y Desarrollo de Productos, Innovación y Tecnología de Productos y la fábrica (sin existir especialistas por línea de producto, solo QA en relojes, con oportunidad futura en audio/accesorios). Mercadeo se integra con customer insights."
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Marca Propia (Cubitt)",
+     "dueno": "Director de Innovación y Desarrollo de Productos",
      "participantes": [
-      "Especialista de Producto / Proyecto — define las especificaciones técnicas y funcionales y crea los códigos del producto.",
-      "Gerente Corporativo(a) de Desarrollo y Calidad de Productos — diseña el producto o adapta la propuesta de la fábrica, con colores, materiales, acabados y variantes, y diseña el empaque y el manual.",
-      "Gerente Corporativo(a) de Mercadeo — define los argumentos de venta y valida el empaque con el brief de consumidor."
+      "Gerente Corporativo de Desarrollo y Calidad de Productos — actúa como líder integral de proyecto de cada producto (seguimiento punta a punta), dirige el diseño físico, empaque y manuales (junto al Coordinador de Diseño Industrial), crea los códigos de producto y la ficha maestra, y entrega el brief a Mercadeo (a partir del brief de fábrica) para posicionar el producto en campañas y listings.",
+      "Gerente Corporativo de Innovación y Tecnología de Productos — define y valida junto con el Director de Innovación y Desarrollo de Productos y la fábrica las especificaciones técnicas y funcionales (batería, sensores, conectividad y compatibilidad tecnológica).",
+      "Especialista de Calidad y Pruebas de Producto (QA) — aporta criterio técnico de pruebas, reportes y seguimiento de bugs en relojes (previendo a futuro incorporar especialidad técnica en audio y accesorios tecnológicos).",
+      "Director de Mercadeo — participa activamente en el desarrollo aportando customer insights y definiendo el posicionamiento del producto, los argumentos de venta, campañas, listings y validación de empaque a partir del brief recibido.",
+      "Director de Diseño y Estrategia de Marca — aporta el sistema de marca al que se ajustan el diseño de producto y el empaque."
      ],
      "evidencia": [
       "E-60",
@@ -7427,10 +7465,12 @@ window.MANUAL_CONTENIDO = {
       "E-64",
       "SC-10"
      ],
-     "notas": "La diseñadora industrial figura hoy bajo marketing; la propia dirección de marketing considera que el desarrollo de producto no debería pertenecerle. El manual la ubica en el proceso de marca propia sin decidir su dependencia jerárquica."
+     "notas": "No existe un especialista de producto por cada línea; el rol técnico vigente se enfoca en QA y seguimiento de bugs de relojes, y a futuro se evalúa incorporar un perfil técnico para audio y accesorios tecnológicos."
     },
     "disparador": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "disparador": "Oportunidad aprobada con brief inicial en el Comité Comercial y de Producto, o decisión de renovar una familia existente con nuevas variantes.",
+     "cadencia": "Por producto: ~3 meses para productos ya listos para producir; cuando se trata de un producto nuevo (fase de diseño, muestras 3D, confirmación, muestras finales y testing), requiere de 1 a 8 meses adicionales según la complejidad del producto."
     },
     "flujo": {
      "estado": "borrador",
@@ -7444,110 +7484,122 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Asigna el brief aprobado al equipo de diseño y de producto, con el precio objetivo, la fecha de la grilla de lanzamientos y el presupuesto de muestras y moldes disponible."
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Asigna el brief aprobado al Gerente Corporativo de Desarrollo y Calidad de Productos y al Gerente Corporativo de Innovación y Tecnología de Productos, con el precio objetivo, la ventana en la grilla de lanzamientos y el presupuesto de muestras y moldes."
       },
       {
        "id": "a2",
-       "rol": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
-       "texto": "Diseña el producto desde cero o adapta la propuesta de la fábrica: forma, ergonomía, colores, materiales y acabados, estampados y variantes, con base en las tendencias de temporada, en lo que ya se vende de la familia y en el manual de marca."
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Conduce el diseño del producto desde cero o adapta la propuesta de la fábrica (con el Coordinador de Diseño Industrial): forma, ergonomía, colores, materiales, acabados y variantes, alineado con el sistema de marca y las tendencias de temporada."
       },
       {
        "id": "a3",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Define las especificaciones técnicas y funcionales —materiales, batería, sensores, conectividad y compatibilidad con la aplicación— y las valida con la fábrica que producirá la muestra."
+       "rol": "Gerente Corporativo de Innovación y Tecnología de Productos",
+       "texto": "Revisa y valida junto con el Director de Innovación y Desarrollo de Productos y la fábrica las especificaciones técnicas y funcionales —materiales, batería, sensores, conectividad y compatibilidad con la aplicación—, apoyándose en los criterios de QA."
       },
       {
        "id": "a4",
-       "rol": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
-       "texto": "Recibe del equipo de producto la información detallada y diseña el empaque y el manual, con los argumentos de venta que define la gerencia corporativa de Mercadeo y con el plazo que exige la producción del empaque."
+       "rol": "Director de Mercadeo",
+       "texto": "Recibe el brief técnico y comercial (a partir del brief de fábrica) del Gerente Corporativo de Desarrollo y Calidad de Productos, aporta customer insights y define el posicionamiento del producto, argumentos de venta, campañas y listings."
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Decide si el producto requiere molde propio; cuando lo requiere, aprueba la inversión con su presupuesto y la cláusula de propiedad del molde, en lugar de decidirlo sin cuantificar."
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Diseña el empaque y el manual integrando los argumentos de venta y lineamientos de marca, con el plazo que exige la producción del empaque."
       },
       {
        "id": "a6",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Crea los códigos del producto y sus variantes —referencia interna y código de barras— y la ficha maestra que usarán compras, logística y los canales."
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Decide si el producto requiere molde propio; cuando lo requiere, aprueba la inversión con su presupuesto y la cláusula de propiedad del molde, en lugar de decidirlo sin cuantificar."
       },
       {
        "id": "a7",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Cierra el paquete de diseño y lo envía a la fábrica con el calendario de la muestra en cuenta regresiva, de modo que la orden pueda colocarse al menos tres meses antes del lanzamiento."
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Crea los códigos del producto y sus variantes —referencia interna y código de barras— y la ficha maestra que usarán compras, logística y los canales."
+      },
+      {
+       "id": "a8",
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Cierra el paquete de diseño y lo envía a la fábrica con el calendario en cuenta regresiva según el tipo de desarrollo: ~3 meses para productos listos para producir, o sumando de 1 a 8 meses adicionales en productos nuevos para diseño, muestras 3D, muestras finales y testing."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director(a) de Marca Propia (Cubitt)",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
-       "Especialista de Producto / Proyecto"
+       "Director de Innovación y Desarrollo de Productos",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "Gerente Corporativo de Innovación y Tecnología de Productos",
+       "Director de Mercadeo"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "inicio",
         "n": "Oportunidad aprobada con brief"
        },
        {
         "id": "t1",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
-        "n": "Asignar el brief al equipo"
+        "n": "Asignar el brief y horizonte (listo vs. producto nuevo)"
        },
        {
         "id": "t2",
-        "carril": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Diseñar o adaptar el producto y sus variantes"
        },
        {
         "id": "t3",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Innovación y Tecnología de Productos",
         "tipo": "tarea",
-        "n": "Definir especificaciones técnicas"
+        "n": "Validar especificaciones técnicas con Dirección y fábrica"
        },
        {
         "id": "t4",
-        "carril": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
-        "n": "Diseñar empaque y argumentos de venta"
+        "n": "Aportar customer insights y definir posicionamiento / listings"
+       },
+       {
+        "id": "t4b",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "tarea",
+        "n": "Diseñar empaque y manual con brief de producto"
        },
        {
         "id": "d1",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "decision",
         "n": "¿Requiere molde propio?"
        },
        {
         "id": "t5",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Aprobar la inversión del molde"
        },
        {
         "id": "t6",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
-        "n": "Crear códigos y ficha maestra",
+        "n": "Crear códigos de producto y ficha maestra",
         "sistemas": [
          "Odoo"
         ]
        },
        {
         "id": "t7",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
-        "n": "Enviar el paquete con calendario de muestra",
+        "n": "Enviar paquete a fábrica con calendario de muestras",
         "sistemas": [
          "Lark"
         ]
        },
        {
         "id": "f1",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "fin",
         "n": "Paquete de diseño enviado a fábrica"
        }
@@ -7571,6 +7623,10 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t4",
+        "a": "t4b"
+       },
+       {
+        "de": "t4b",
         "a": "d1"
        },
        {
@@ -7652,21 +7708,21 @@ window.MANUAL_CONTENIDO = {
        "Paquetes cerrados a tiempo",
        "Paquetes enviados a fábrica en la fecha de la cuenta regresiva ÷ paquetes del período",
        "Trimestral",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "≥ 90 %"
       ],
       [
        "Productos con diseño propio",
        "Productos lanzados con diseño propio ÷ productos lanzados",
        "Anual",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "Referencia de seguimiento"
       ],
       [
        "Moldes con decisión documentada",
        "Moldes con presupuesto y propiedad definidos ÷ moldes encargados",
        "Semestral",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "100 %"
       ]
      ]
@@ -7675,16 +7731,18 @@ window.MANUAL_CONTENIDO = {
    "3.4": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Cubre el ciclo de la muestra física: su solicitud y registro con fecha estimada, la prueba técnica con la lista de verificación y un equipo de pruebas, la opinión del área comercial, la aprobación o la corrección con la fábrica hasta dejar la especificación congelada, y la disposición de las muestras que no se usan.",
-     "nota_estado": "Proceso en transición: las muestras ya llegan a Panamá, las prueba el especialista de producto con su lista de verificación y la dirección de marca propia decide. Desde agosto de 2026 hay una base en Lark para registrarlas. Lo que se incorpora es el plazo de prueba, la retroalimentación comercial ordenada y una política para las muestras sobrantes."
+     "texto": "Cubre el ciclo de la muestra física: su solicitud y registro con fecha estimada, la prueba técnica con lista de verificación (QA), la revisión colegiada en Comité Comercial y de Producto para decidir si se aprueba o se solicita corrección a la fábrica hasta dejar la especificación congelada, y la disposición de las muestras que no se usan.",
+     "nota_estado": "Proceso en transición: las muestras llegan para evaluación técnica con QA y se deciden en sesión del Comité Comercial y de Producto (go/no-go), no mediante opinión comercial aislada. Persiste la brecha de equipamiento y perfiles técnicos especializados para pruebas de audio, baterías y potencia (watts)."
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Marca Propia (Cubitt)",
+     "dueno": "Director de Innovación y Desarrollo de Productos",
      "participantes": [
-      "Especialista de Producto / Proyecto — solicita y registra las muestras, coordina el equipo de pruebas y aplica la lista de verificación.",
-      "Gerente Regional Comercial / Retail — reúne la opinión del equipo comercial sobre la muestra.",
-      "Fábrica (actor externo) — produce las muestras y aplica las correcciones pedidas."
+      "Gerente Corporativo de Desarrollo y Calidad de Productos — solicita, registra y custodia las muestras en la base compartida, coordina las iteraciones con fábrica y ejecuta la disposición final de muestras sobrantes.",
+      "Especialista de Calidad y Pruebas de Producto (QA) — ejecuta las pruebas técnicas y funcionales con la lista de verificación del producto y emite el informe técnico de hallazgos.",
+      "Gerente Corporativo de Innovación y Tecnología de Productos — respalda la validación técnica de componentes electrónicos, audio, baterías, sensores y conectividad.",
+      "Comité Comercial y de Producto — integrado por Director de Innovación y Desarrollo de Productos, Director Comercial, Gerente de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados y Gerente Corporativo de Desarrollo y Calidad de Productos; revisa la muestra y decide si se aprueba (go/no-go).",
+      "Fábrica (actor externo) — produce las muestras y aplica las correcciones solicitadas."
      ],
      "evidencia": [
       "E-60",
@@ -7692,7 +7750,7 @@ window.MANUAL_CONTENIDO = {
       "SC-10",
       "E-25"
      ],
-     "notas": "La Presidencia corrigió que la aprobación de muestras y la confirmación de la orden no corresponden a marketing sino a la dirección de marca propia, que conserva las muestras y decide qué va y qué no."
+     "notas": "La aprobación o rechazo de cada muestra (go/no-go) se resuelve en sesión del Comité Comercial y de Producto con el informe técnico de QA a la vista."
     },
     "disparador": {
      "estado": "borrador"
@@ -7708,7 +7766,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Especialista de Producto / Proyecto",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "texto": "Solicita la muestra a la fábrica y la registra en la base de muestras con lo pedido, el ajuste solicitado, la fecha estimada de llegada y un recordatorio, para que ninguna muestra se pierda ni se olvide."
       },
       {
@@ -7718,47 +7776,48 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Prueba la muestra con un equipo de cinco a diez personas y la lista de verificación del producto —funciones, conectividad, sensores, batería, aplicación, resistencia— y entrega el informe con evidencia en un máximo de diez días."
+       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "texto": "Prueba la muestra con la lista de verificación técnica del producto —funciones, conectividad, sensores, batería, audio, aplicación y resistencia— con apoyo técnico del Gerente Corporativo de Innovación y Tecnología de Productos, y entrega el informe con evidencia en un máximo de diez días."
       },
       {
        "id": "a4",
-       "rol": "Gerente Regional Comercial / Retail",
-       "texto": "Reúne en un solo documento la opinión del equipo comercial sobre diseño, colores y precio percibido, en lugar de opiniones sueltas de cada persona que ve la muestra."
+       "rol": "Comité Comercial y de Producto",
+       "texto": "Sesiona con la muestra física y el informe técnico de QA para evaluar diseño, desempeño, posicionamiento y viabilidad comercial, definiendo en conjunto si se le da luz verde (go) o se solicitan ajustes."
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Decide con el informe técnico y la opinión comercial si la muestra es conforme; si lo es, la aprueba y congela la especificación para producción."
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Formaliza la decisión del comité: si la muestra es conforme, aprueba y congela la especificación para producción; si requiere ajustes, instruye la iteración con fábrica."
       },
       {
        "id": "a6",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Cuando la muestra no es conforme, solicita a la fábrica la corrección con los hallazgos documentados y la registra como nueva iteración en la base de muestras."
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Cuando la muestra no es conforme, solicita a la fábrica la corrección con los hallazgos documentados de QA y registra la nueva iteración en la base de muestras."
       },
       {
        "id": "a7",
-       "rol": "Especialista de Producto / Proyecto",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "texto": "Dispone las muestras que ya no se usan según la política de muestras —donación rotulada, reciclaje o uso interno— y retira de circulación las que llevan marcas licenciadas no aprobadas."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Especialista de Producto / Proyecto",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Fábrica (actor externo)",
-       "Gerente Regional Comercial / Retail",
-       "Director(a) de Marca Propia (Cubitt)"
+       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Comité Comercial y de Producto",
+       "Director de Innovación y Desarrollo de Productos"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "inicio",
         "n": "Paquete de diseño enviado o corrección pedida"
        },
        {
         "id": "t1",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Solicitar y registrar la muestra",
         "sistemas": [
@@ -7773,34 +7832,34 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
         "tipo": "tarea",
-        "n": "Probar con la lista de verificación",
+        "n": "Ejecutar pruebas técnicas con lista de verificación",
         "sistemas": [
          "Lark"
         ]
        },
        {
         "id": "t4",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Comité Comercial y de Producto",
         "tipo": "tarea",
-        "n": "Reunir la opinión comercial"
+        "n": "Revisar muestra en comité y decidir go/no-go"
        },
        {
         "id": "d1",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "decision",
         "n": "¿La muestra es conforme?"
        },
        {
         "id": "t5",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Aprobar y congelar la especificación"
        },
        {
         "id": "t6",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Solicitar la corrección a la fábrica",
         "sistemas": [
@@ -7809,19 +7868,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Disponer las muestras sobrantes"
        },
        {
         "id": "f1",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "fin",
         "n": "Especificación congelada para producción"
        },
        {
         "id": "f2",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "fin",
         "n": "Muestra en corrección"
        }
@@ -7897,10 +7956,10 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Opinión dispersa",
-       "Alrededor de diez personas opinan sobre cada muestra sin un formato común, y la decisión pesa opiniones sueltas.",
+       "Sin sesión estructurada de comité, las opiniones sobre cada muestra quedan sueltas y retrasan la decisión.",
        "Media",
        "Medio",
-       "Opinión comercial consolidada en un solo documento."
+       "Decisión go/no-go formalizada en sesión del Comité Comercial y de Producto con acta."
       ],
       [
        "Defectos detectados en el mercado",
@@ -7915,6 +7974,13 @@ window.MANUAL_CONTENIDO = {
        "Media",
        "Medio",
        "Política de disposición de muestras con destino definido."
+      ],
+      [
+       "Pruebas técnicas insuficientes por falta de equipamiento o perfiles técnicos especializados",
+       "No se cuenta aún con equipamiento profesional de laboratorio ni perfiles técnicos especializados para ensayos rigurosos de sonido, baterías, potencia (watts) u otros componentes críticos.",
+       "Alta",
+       "Alto",
+       "Definir protocolos técnicos de prueba por categoría bajo el Gerente Corporativo de Innovación y Tecnología de Productos, certificar ensayos críticos con laboratorios externos o en fábrica, e incorporar progresivamente capacidades de QA técnico."
       ]
      ]
     },
@@ -7925,28 +7991,28 @@ window.MANUAL_CONTENIDO = {
        "Muestras registradas",
        "Muestras con registro completo en la base ÷ muestras recibidas",
        "Mensual",
-       "Especialista de Producto / Proyecto",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "100 %"
       ],
       [
        "Plazo de prueba",
        "Días entre la llegada de la muestra y el informe de prueba",
        "Mensual",
-       "Especialista de Producto / Proyecto",
+       "Especialista de Calidad y Pruebas de Producto (QA)",
        "≤ 10 días"
       ],
       [
        "Iteraciones por producto",
        "Número promedio de muestras hasta la aprobación",
        "Trimestral",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "Referencia de seguimiento"
       ],
       [
        "Aprobación a tiempo",
        "Productos con especificación congelada antes de la fecha de orden ÷ productos del período",
        "Trimestral",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Director de Innovación y Desarrollo de Productos",
        "≥ 90 %"
       ]
      ]
@@ -7955,17 +8021,17 @@ window.MANUAL_CONTENIDO = {
    "3.5": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Gestiona la evolución del software de la marca —la aplicación y el firmware de los dispositivos—: el registro de fallas que llegan del campo, el backlog de funciones nuevas e integraciones, el desarrollo con los programadores de la fábrica, las pruebas antes de liberar cada versión y la evaluación periódica de la dependencia del código que hoy tiene el proveedor.",
-     "nota_estado": "Proceso en transición: ya existe una tabla compartida con la fábrica para reportar fallas de software, con corrección en unos siete días, y se desarrollan funciones nuevas con sus programadores. Lo que se incorpora es un backlog priorizado, pruebas formales antes de liberar y una decisión de la Junta sobre el desarrollo propio."
+     "texto": "Gestiona de forma diferenciada la evolución tecnológica de los productos conectados de la marca: (1) el desarrollo, evolución y unificación de la aplicación móvil propia —cuyo código fuente pasa a ser propiedad del grupo bajo liderazgo del Gerente Corporativo de Innovación y Tecnología de Productos— y (2) la coordinación de actualizaciones y correcciones del firmware de los dispositivos con la fábrica, asegurando el registro de fallas, pruebas intensivas antes de cada liberación y la verificación post-lanzamiento.",
+     "nota_estado": "Proceso en transformación activa: el grupo ya incorporó el perfil de liderazgo técnico (Gerente Corporativo de Innovación y Tecnología de Productos) para lanzar y unificar la aplicación propia en un horizonte de 2 a 3 meses, eliminando la dependencia del código fuente de la app respecto al proveedor, mientras el firmware de dispositivos continúa gestionándose con la fábrica bajo pruebas obligatorias antes de liberar."
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Marca Propia (Cubitt)",
+     "dueno": "Director de Innovación y Desarrollo de Productos",
      "participantes": [
-      "Gerente de Postventa (corporativo) — registra las fallas de software reportadas por los clientes y verifica la corrección con los afectados.",
-      "Especialista de Producto / Proyecto — prueba cada versión antes de liberarla y coordina con los desarrolladores de la fábrica.",
-      "Fábrica (actor externo) — desarrolla las versiones de la aplicación y del firmware.",
-      "Junta Directiva — decide la estrategia de desarrollo propio frente a la dependencia del proveedor."
+      "Gerente Corporativo de Innovación y Tecnología de Productos — lidera la arquitectura, desarrollo, unificación y evolución de la aplicación propia (código fuente interno) y coordina técnicamente con las fábricas los requerimientos de firmware e integración.",
+      "Especialista de Calidad y Pruebas de Producto (QA) — centraliza el registro de fallas de software, ejecuta las pruebas funcionales y de regresión en dispositivos reales antes de cada liberación (tanto de la aplicación propia como de actualizaciones de firmware) y verifica que cada corrección quede cerrada.",
+      "Gerente de Postventa — canaliza los reportes de fallas recibidos desde clientes y servicio técnico y difunde las notas de cada liberación al equipo de soporte.",
+      "Fábrica (actor externo) — desarrolla y corrige el firmware de los dispositivos y soporta la integración técnica del hardware con la aplicación propia."
      ],
      "evidencia": [
       "E-06",
@@ -7974,10 +8040,12 @@ window.MANUAL_CONTENIDO = {
       "E-01",
       "E-05"
      ],
-     "notas": "La aplicación y el firmware dependen hoy del proveedor: el grupo compra y vende hardware, y la data de los usuarios de la aplicación solo se ve en la vista genérica que ofrece la fábrica."
+     "notas": "El registro de fallas de software, las pruebas pre-liberación y la verificación de correcciones se concentran en el Especialista de Calidad y Pruebas de Producto (QA) en coordinación con Postventa; la evolución se bifurca operativamente entre la aplicación propia (desarrollo interno) y el firmware (fábrica)."
     },
     "disparador": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "disparador": "Necesidad de nueva funcionalidad, mejora UX/UI o unificación de dispositivos en la aplicación propia (flujo interno con el Gerente Corporativo de Innovación y Tecnología de Productos), o falla / actualización de firmware de dispositivos reportada desde el campo o desde fábrica (flujo con fábrica).",
+     "cadencia": "Continua (sprints de desarrollo interno de la aplicación propia y seguimiento técnico con fábricas para firmware); por versión para liberación y pruebas de QA."
     },
     "flujo": {
      "estado": "borrador",
@@ -7992,143 +8060,149 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Postventa (corporativo)",
-       "texto": "Registra las fallas de software que reportan los clientes en la tabla compartida con la fábrica —dispositivo, versión, síntoma y archivos del equipo— y distingue las de software de las de hardware, que van a reemplazo."
+       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "texto": "Registra las fallas de software reportadas desde Postventa y el campo —dispositivo, versión, síntoma y evidencia técnica— distinguiendo fallas de aplicación propia, fallas de firmware y fallas de hardware (que van a garantía)."
       },
       {
        "id": "a2",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Consolida y prioriza el backlog de la versión siguiente: fallas abiertas, funciones pedidas por el mercado e integraciones con aplicaciones deportivas, según su efecto en garantías y en la experiencia del usuario."
+       "rol": "Director de Innovación y Desarrollo de Productos",
+       "texto": "Prioriza el backlog junto con el Gerente Corporativo de Innovación y Tecnología de Productos: fallas abiertas, nuevas funcionalidades de la aplicación propia, unificación del ecosistema de dispositivos e integraciones deportivas."
       },
       {
        "id": "a3",
-       "rol": "Fábrica (actor externo)",
-       "texto": "Desarrolla la versión de la aplicación o del firmware con las fallas y funciones priorizadas, y la entrega para prueba con la lista de cambios."
+       "rol": "Gerente Corporativo de Innovación y Tecnología de Productos",
+       "texto": "Para requerimientos de la aplicación móvil (código fuente propio), diseña y desarrolla internamente la nueva versión, funciones o integraciones, manteniendo el control directo sobre la arquitectura y la unificación del ecosistema."
       },
       {
        "id": "a4",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Prueba la versión con la lista de verificación y en dispositivos reales antes de liberarla, incluida la compatibilidad con los sistemas operativos y las aplicaciones de terceros que se integran."
+       "rol": "Fábrica (actor externo)",
+       "texto": "Para requerimientos de firmware de los dispositivos, desarrolla la actualización o corrección solicitada y la entrega con la lista de cambios y compatibilidad de hardware."
       },
       {
        "id": "a5",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Cuando la versión no pasa las pruebas, devuelve los hallazgos documentados a los desarrolladores de la fábrica y la versión no se libera hasta corregirlos."
+       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "texto": "Ejecuta un plan intensivo de pruebas en dispositivos reales y sistemas operativos antes de liberar cualquier versión (de aplicación propia o de firmware), validando estabilidad, rendimiento e integraciones."
       },
       {
        "id": "a6",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Libera la versión aprobada y comunica a servicio técnico y a atención al cliente qué corrige y qué funciones incorpora, para que puedan responder a los usuarios."
+       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "texto": "Cuando la versión presenta fallas en prueba, devuelve los hallazgos documentados al Gerente Corporativo de Innovación y Tecnología de Productos (si es app) o a la fábrica (si es firmware); ninguna versión se libera sin aprobar testing."
       },
       {
        "id": "a7",
-       "rol": "Gerente de Postventa (corporativo)",
-       "texto": "Verifica con los clientes afectados que la falla quedó corregida y cierra el registro en la tabla compartida con la fábrica."
+       "rol": "Gerente Corporativo de Innovación y Tecnología de Productos",
+       "texto": "Libera la versión aprobada de la aplicación propia (o autoriza el despliegue del firmware probado) y entrega las notas de cambio al equipo de soporte."
       },
       {
        "id": "a8",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Evalúa cada semestre la dependencia del proveedor —código, acceso a los datos de usuarios, costo y tiempos— y presenta a la Junta las alternativas de desarrollo propio con su costo."
+       "rol": "Gerente de Postventa",
+       "texto": "Comunica la liberación a servicio técnico y atención al cliente y acompaña la validación con los clientes afectados."
       },
       {
        "id": "a9",
-       "rol": "Junta Directiva",
-       "texto": "Decide la estrategia de desarrollo del software de la marca —continuar con el proveedor, desarrollo interno gradual o mixto— y su presupuesto."
+       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "texto": "Verifica la estabilidad en producción y confirma que las fallas reportadas quedaron resueltas antes de cerrar el registro."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Postventa (corporativo)",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Director de Innovación y Desarrollo de Productos",
+       "Gerente Corporativo de Innovación y Tecnología de Productos",
        "Fábrica (actor externo)",
-       "Especialista de Producto / Proyecto",
-       "Junta Directiva"
+       "Gerente de Postventa"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
         "tipo": "inicio",
-        "n": "Falla reportada o función pedida"
+        "n": "Falla reportada o nueva necesidad de app / firmware"
        },
        {
         "id": "t1",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
         "tipo": "tarea",
-        "n": "Registrar la falla en la tabla compartida",
+        "n": "Registrar falla o requerimiento y clasificar (app vs. firmware)",
         "sistemas": [
          "Lark"
         ]
        },
        {
         "id": "t2",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
-        "n": "Priorizar el backlog de la versión"
-       },
-       {
-        "id": "t3",
-        "carril": "Fábrica (actor externo)",
-        "tipo": "tarea",
-        "n": "Desarrollar la versión"
-       },
-       {
-        "id": "t4",
-        "carril": "Especialista de Producto / Proyecto",
-        "tipo": "tarea",
-        "n": "Probar la versión en dispositivos reales"
+        "n": "Priorizar el backlog de versión con Innovación y Tecnología"
        },
        {
         "id": "d1",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Innovación y Tecnología de Productos",
         "tipo": "decision",
-        "n": "¿La versión pasa las pruebas?"
+        "n": "¿Desarrollo en aplicación propia o en firmware?"
+       },
+       {
+        "id": "t3a",
+        "carril": "Gerente Corporativo de Innovación y Tecnología de Productos",
+        "tipo": "tarea",
+        "n": "Desarrollar versión en la aplicación propia (código interno)"
+       },
+       {
+        "id": "t3b",
+        "carril": "Fábrica (actor externo)",
+        "tipo": "tarea",
+        "n": "Desarrollar actualización de firmware del dispositivo"
+       },
+       {
+        "id": "t4",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "tipo": "tarea",
+        "n": "Ejecutar pruebas intensivas en dispositivos reales"
+       },
+       {
+        "id": "d2",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "tipo": "decision",
+        "n": "¿La versión aprueba todas las pruebas?"
        },
        {
         "id": "t5",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
         "tipo": "tarea",
-        "n": "Devolver los hallazgos a la fábrica",
+        "n": "Devolver hallazgos para corrección (app o firmware)",
         "sistemas": [
          "Lark"
         ]
        },
        {
         "id": "t6",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Innovación y Tecnología de Productos",
         "tipo": "tarea",
-        "n": "Liberar y comunicar la versión"
+        "n": "Liberar versión aprobada y notificar cambios"
        },
        {
         "id": "t7",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Postventa",
         "tipo": "tarea",
-        "n": "Verificar la corrección con los clientes",
+        "n": "Comunicar a soporte y acompañar validación con clientes"
+       },
+       {
+        "id": "t8",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "tipo": "tarea",
+        "n": "Verificar estabilidad y cerrar registros",
         "sistemas": [
          "Lark"
         ]
        },
        {
-        "id": "t8",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
-        "tipo": "tarea",
-        "n": "Evaluar la dependencia del proveedor"
-       },
-       {
-        "id": "t9",
-        "carril": "Junta Directiva",
-        "tipo": "tarea",
-        "n": "Decidir la estrategia de software"
-       },
-       {
         "id": "f1",
-        "carril": "Junta Directiva",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
         "tipo": "fin",
-        "n": "Versión liberada y estrategia vigente"
+        "n": "Versión liberada y verificada"
        },
        {
         "id": "f2",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
         "tipo": "fin",
         "n": "Versión devuelta para corrección"
        }
@@ -8140,6 +8214,347 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t1",
+        "a": "t2"
+       },
+       {
+        "de": "t2",
+        "a": "d1"
+       },
+       {
+        "de": "d1",
+        "a": "t3a",
+        "etq": "App propia"
+       },
+       {
+        "de": "d1",
+        "a": "t3b",
+        "etq": "Firmware"
+       },
+       {
+        "de": "t3a",
+        "a": "t4"
+       },
+       {
+        "de": "t3b",
+        "a": "t4"
+       },
+       {
+        "de": "t4",
+        "a": "d2"
+       },
+       {
+        "de": "d2",
+        "a": "t6",
+        "etq": "Sí"
+       },
+       {
+        "de": "d2",
+        "a": "t5",
+        "etq": "No"
+       },
+       {
+        "de": "t5",
+        "a": "f2"
+       },
+       {
+        "de": "t6",
+        "a": "t7"
+       },
+       {
+        "de": "t7",
+        "a": "t8"
+       },
+       {
+        "de": "t8",
+        "a": "f1"
+       }
+      ]
+     }
+    },
+    "riesgos": {
+     "estado": "borrador",
+     "evidencia": [
+      "E-01",
+      "E-05",
+      "E-06",
+      "E-20",
+      "E-51",
+      "E-64"
+     ],
+     "filas": [
+      [
+       "Fallas de funcionamiento o estabilidad en la aplicación propia",
+       "Al lanzar y operar la aplicación propia desarrollada internamente existen riesgos de fallas de rendimiento, sincronización con dispositivos o errores en producción que impacten la experiencia del usuario.",
+       "Alta",
+       "Alto",
+       "Plan intensivo de testing (QA funcional, pruebas en dispositivos reales y liberación progresiva) ejecutado antes de cada despliegue por el Gerente Corporativo de Innovación y Tecnología de Productos y el Especialista de Calidad y Pruebas de Producto (QA)."
+      ],
+      [
+       "Dependencia residual del proveedor en firmware durante la transición",
+       "Aunque la aplicación pasa a código fuente propio, el firmware de los dispositivos continúa bajo la fábrica y la migración hacia la app propia requiere coordinación estrecha.",
+       "Media",
+       "Medio",
+       "Contratos de soporte técnico de firmware con fábricas y plan de transición ordenada hacia la aplicación propia."
+      ],
+      [
+       "Versiones de firmware o app liberadas con defectos",
+       "Aunque las actualizaciones de firmware se prueban antes de lanzarse, omitir pruebas de regresión o compatibilidad puede reabrir fallas en campo.",
+       "Baja",
+       "Alto",
+       "Mantener pruebas obligatorias con lista de verificación antes de liberar cualquier actualización de firmware o app."
+      ],
+      [
+       "Límite de la herramienta de registro",
+       "La tabla compartida tiene un tope de registros por tabla que obliga a partirla.",
+       "Media",
+       "Bajo",
+       "Archivar por período y mantener el tablero de fallas sobre el total."
+      ],
+      [
+       "Aplicaciones separadas por proveedor durante la unificación",
+       "Mientras se completa la migración a la aplicación propia unificada, coexisten aplicaciones de distintos proveedores para diferentes líneas de dispositivos.",
+       "Baja",
+       "Medio",
+       "Ejecutar la hoja de ruta de unificación de dispositivos bajo la aplicación propia liderada por el Gerente Corporativo de Innovación y Tecnología de Productos."
+      ]
+     ]
+    },
+    "indicadores": {
+     "estado": "borrador",
+     "filas": [
+      [
+       "Tiempo de corrección",
+       "Días entre el registro de una falla de software y la liberación de su corrección",
+       "Mensual",
+       "Gerente Corporativo de Innovación y Tecnología de Productos",
+       "≤ 7 días para fallas críticas"
+      ],
+      [
+       "Versiones liberadas con prueba",
+       "Versiones de app y firmware liberadas con informe de prueba QA ÷ versiones liberadas",
+       "Por versión",
+       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "100 %"
+      ],
+      [
+       "Fallas reabiertas",
+       "Fallas reabiertas tras la liberación ÷ fallas cerradas",
+       "Trimestral",
+       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "≤ 5 %"
+      ],
+      [
+       "Calificación de la aplicación",
+       "Promedio de calificación en las tiendas de aplicaciones",
+       "Mensual",
+       "Gerente Corporativo de Innovación y Tecnología de Productos",
+       "≥ 4 estrellas"
+      ]
+     ]
+    }
+   },
+   "3.6": {
+    "proposito": {
+     "estado": "borrador",
+     "texto": "Gestiona las colecciones bajo licencia de propiedad intelectual de terceros —incluyendo tanto personajes como colaboraciones de marca compartida (co-branding / branding mixto con marcas de terceros)—: evaluación del desempeño de colecciones anteriores (en renovaciones) o aprobación de la oportunidad en Comité Comercial y de Producto (en licencias nuevas), diseño de piezas y muestras conforme a la guía del licenciante, aprobación escrita del licenciante, definición posterior de cantidades para producción y control contractual.",
+     "nota_estado": "Proceso en transición: la gestión de licencias está bajo la Gerencia Corporativa de Desarrollo y Calidad de Productos, abarca tanto personajes como co-branding con otras marcas, y distingue claramente la secuencia operativa real (primero diseño y muestras aprobadas, y recién después definición de cantidades)."
+    },
+    "dueno": {
+     "estado": "borrador",
+     "dueno": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+     "participantes": [
+      "Director de Innovación y Desarrollo de Productos — colidera la evaluación estratégica de licencias y aprueba las colecciones junto al comité.",
+      "Comité Comercial y de Producto — evalúa desde cero las licencias nuevas (incluyendo co-branding con marcas de terceros) y aprueba las cantidades definitivas una vez recibidas y aprobadas las muestras.",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados — analiza el desempeño histórico de las colecciones licenciadas anteriores (renovaciones) y apoya la estimación de cantidades post-muestra.",
+      "Gerente Corporativo de Diseño y Creatividad — prepara el arte y las propuestas de branding mixto o personajes conforme a la guía del licenciante.",
+      "Licenciante (actor externo) — revisa y aprueba el arte y las muestras físicas conforme a sus lineamientos de marca.",
+      "Asesor(a) Jurídico(a) Externo(a) del Grupo — negocia y controla la vigencia, condiciones y renovación del contrato de licencia."
+     ],
+     "evidencia": [
+      "E-60",
+      "E-22"
+     ],
+     "notas": "Las colecciones de renovación parten del desempeño de colecciones previas; las licencias nuevas pasan desde cero por el mismo Comité Comercial y de Producto que decide el portafolio, y las cantidades solo se definen después de diseñar y recibir muestras."
+    },
+    "disparador": {
+     "estado": "borrador",
+     "disparador": "Análisis del desempeño de colecciones licenciadas pasadas (en renovaciones o nuevas olas) o propuesta de licencia nueva / colaboración de marca compartida (co-branding) presentada al Comité Comercial y de Producto.",
+     "cadencia": "Por colección; ciclos anuales de renovación y evaluación continua de nuevas oportunidades de licencia o co-branding."
+    },
+    "flujo": {
+     "estado": "borrador",
+     "evidencia": [
+      "E-22",
+      "E-60"
+     ],
+     "actividades": [
+      {
+       "id": "a1",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Inicia el proceso según el tipo de licencia: si es renovación o nueva ola de una licencia vigente, analiza junto con el Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados el desempeño de las colecciones pasadas; si es una licencia nueva (de personajes o branding mixto con otra marca), prepara el caso para evaluación desde cero."
+      },
+      {
+       "id": "a2",
+       "rol": "Comité Comercial y de Producto",
+       "texto": "Evalúa el proyecto y las oportunidades a desarrollar (obligatorio desde cero para licencias nuevas o co-branding) y aprueba avanzar al diseño de la colección."
+      },
+      {
+       "id": "a3",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Define la propuesta de colección —marcas/personajes, modelos y variantes, sin fijar cantidades aún— junto con el calendario que exige la aprobación del licenciante y el desarrollo de muestras."
+      },
+      {
+       "id": "a4",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
+       "texto": "Prepara el arte y las aplicaciones de marca (personajes o branding mixto de ambas marcas) conforme a la guía del licenciante, cuidando el uso correcto de logotipos e identidad."
+      },
+      {
+       "id": "a5",
+       "rol": "Licenciante (actor externo)",
+       "texto": "Revisa el arte y las muestras físicas conforme a su guía de uso de marca y emite su aprobación escrita o solicita correcciones dentro de los plazos acordados."
+      },
+      {
+       "id": "a6",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Cuando el licenciante no aprueba, coordina la corrección del arte o muestra y la vuelve a someter; ninguna pieza con marca licenciada se produce ni circula sin aprobación escrita."
+      },
+      {
+       "id": "a7",
+       "rol": "Comité Comercial y de Producto",
+       "texto": "Una vez recibidas y aprobadas las muestras, define y aprueba las cantidades definitivas a producir por modelo y variante con base en la estimación comercial y de demanda."
+      },
+      {
+       "id": "a8",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Libera a producción la colección aprobada con sus cantidades definidas, controla que la fábrica respete las condiciones de uso y registra las aprobaciones en el expediente de la licencia."
+      },
+      {
+       "id": "a9",
+       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "texto": "Controla la vigencia del contrato de licencia, sus condiciones de uso y su renovación, avisando con anticipación antes del vencimiento."
+      }
+     ],
+     "diagrama": {
+      "carriles": [
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "Comité Comercial y de Producto",
+       "Gerente Corporativo de Diseño y Creatividad",
+       "Licenciante (actor externo)",
+       "Asesor(a) Jurídico(a) Externo(a) del Grupo"
+      ],
+      "nodos": [
+       {
+        "id": "i",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "inicio",
+        "n": "Renovación de colección o propuesta de nueva licencia / co-branding"
+       },
+       {
+        "id": "d0",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "decision",
+        "n": "¿Es licencia nueva desde cero?"
+       },
+       {
+        "id": "t1a",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "tarea",
+        "n": "Analizar desempeño de colecciones pasadas",
+        "sistemas": [
+         "Power BI"
+        ]
+       },
+       {
+        "id": "t1b",
+        "carril": "Comité Comercial y de Producto",
+        "tipo": "tarea",
+        "n": "Evaluar oportunidad de nueva licencia en comité"
+       },
+       {
+        "id": "t2",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "tarea",
+        "n": "Definir modelos y variantes (sin cantidades aún)"
+       },
+       {
+        "id": "t3",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
+        "tipo": "tarea",
+        "n": "Diseñar arte y branding mixto según guía"
+       },
+       {
+        "id": "t4",
+        "carril": "Licenciante (actor externo)",
+        "tipo": "tarea",
+        "n": "Revisar arte y muestras físicas"
+       },
+       {
+        "id": "d1",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "decision",
+        "n": "¿Arte y muestras aprobados por el licenciante?"
+       },
+       {
+        "id": "t5",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "tarea",
+        "n": "Corregir arte/muestra y volver a someter"
+       },
+       {
+        "id": "t6",
+        "carril": "Comité Comercial y de Producto",
+        "tipo": "tarea",
+        "n": "Decidir cantidades definitivas post-muestra"
+       },
+       {
+        "id": "t7",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "tarea",
+        "n": "Liberar a producción y registrar aprobaciones",
+        "sistemas": [
+         "Lark"
+        ]
+       },
+       {
+        "id": "t8",
+        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "tipo": "tarea",
+        "n": "Controlar vigencia y renovación del contrato"
+       },
+       {
+        "id": "f1",
+        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "tipo": "fin",
+        "n": "Colección producida con licencia vigente"
+       },
+       {
+        "id": "f2",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "fin",
+        "n": "Arte o muestra en corrección"
+       }
+      ],
+      "aristas": [
+       {
+        "de": "i",
+        "a": "d0"
+       },
+       {
+        "de": "d0",
+        "a": "t1b",
+        "etq": "Sí"
+       },
+       {
+        "de": "d0",
+        "a": "t1a",
+        "etq": "No (renovación)"
+       },
+       {
+        "de": "t1a",
+        "a": "t2"
+       },
+       {
+        "de": "t1b",
         "a": "t2"
        },
        {
@@ -8178,304 +8593,6 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t8",
-        "a": "t9"
-       },
-       {
-        "de": "t9",
-        "a": "f1"
-       }
-      ]
-     }
-    },
-    "riesgos": {
-     "estado": "borrador",
-     "evidencia": [
-      "E-01",
-      "E-05",
-      "E-06",
-      "E-20",
-      "E-51",
-      "E-64"
-     ],
-     "filas": [
-      [
-       "Dependencia total del proveedor de software",
-       "La aplicación y el firmware los controla la fábrica; el grupo no tiene el código ni acceso directo a los datos de sus usuarios.",
-       "Alta",
-       "Alto",
-       "Evaluación semestral de la dependencia y decisión de la Junta sobre el desarrollo propio."
-      ],
-      [
-       "Versiones liberadas sin prueba",
-       "Sin pruebas formales, una versión puede corregir una falla y abrir otra en el campo.",
-       "Media",
-       "Alto",
-       "Ninguna versión se libera sin pasar la lista de verificación."
-      ],
-      [
-       "Límite de la herramienta de registro",
-       "La tabla compartida tiene un tope de registros por tabla que obliga a partirla.",
-       "Media",
-       "Bajo",
-       "Archivar por período y mantener el tablero de fallas sobre el total."
-      ],
-      [
-       "Aplicaciones separadas por proveedor",
-       "Cada proveedor tiene su propia aplicación —básculas, relojes de adulto, relojes de niño— y el usuario no ve un solo ecosistema.",
-       "Media",
-       "Medio",
-       "Considerar la integración en la evaluación de la estrategia de software."
-      ],
-      [
-       "Decisiones de alto impacto sin equipo",
-       "Decisiones muy importantes sobre el futuro del software se toman sin equipo de apoyo ni seguimiento.",
-       "Media",
-       "Alto",
-       "Incorporar el perfil técnico de producto previsto y documentar las decisiones."
-      ]
-     ]
-    },
-    "indicadores": {
-     "estado": "borrador",
-     "filas": [
-      [
-       "Tiempo de corrección",
-       "Días entre el registro de una falla de software y la liberación de su corrección",
-       "Mensual",
-       "Director(a) de Marca Propia (Cubitt)",
-       "≤ 7 días para fallas críticas"
-      ],
-      [
-       "Versiones liberadas con prueba",
-       "Versiones liberadas con informe de prueba ÷ versiones liberadas",
-       "Por versión",
-       "Especialista de Producto / Proyecto",
-       "100 %"
-      ],
-      [
-       "Fallas reabiertas",
-       "Fallas reabiertas tras la liberación ÷ fallas cerradas",
-       "Trimestral",
-       "Gerente de Postventa (corporativo)",
-       "≤ 5 %"
-      ],
-      [
-       "Calificación de la aplicación",
-       "Promedio de calificación en las tiendas de aplicaciones",
-       "Mensual",
-       "Director(a) de Marca Propia (Cubitt)",
-       "≥ 4 estrellas"
-      ]
-     ]
-    }
-   },
-   "3.6": {
-    "proposito": {
-     "estado": "borrador",
-     "texto": "Gestiona las colecciones bajo licencia de marcas de terceros: la selección de personajes y modelos según el desempeño de las colecciones anteriores, la aprobación interna, el arte conforme a la guía del licenciante, la aprobación del licenciante, el control de las condiciones de uso durante la producción y la vigencia del contrato.",
-     "nota_estado": "Proceso en transición: el grupo lleva dos años de colecciones bajo licencia y desde agosto de 2026 la gestiona la coordinación de producto, con retroalimentación comercial de qué funcionó. Lo que se incorpora es la aprobación interna del volumen, el control de vigencia del contrato y el tratamiento de lo que el licenciante no aprueba."
-    },
-    "dueno": {
-     "estado": "borrador",
-     "dueno": "Especialista de Producto / Proyecto",
-     "participantes": [
-      "Gerente Regional Comercial / Retail — analiza el desempeño de las colecciones anteriores por modelo y personaje.",
-      "Director(a) de Marca Propia (Cubitt) — aprueba la colección y su volumen.",
-      "Diseñador(a) (Diseño y Estrategia de Marca) — prepara el arte según la guía del licenciante.",
-      "Licenciante (actor externo) — aprueba el arte y las muestras.",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo — controla la vigencia y las condiciones del contrato de licencia."
-     ],
-     "evidencia": [
-      "E-60",
-      "E-22"
-     ],
-     "notas": "La gestión de licencias la llevó antes el área de cuentas clave de marketing y pasó a producto; la dirección de marketing considera que no le corresponde."
-    },
-    "disparador": {
-     "estado": "borrador"
-    },
-    "flujo": {
-     "estado": "borrador",
-     "evidencia": [
-      "E-22",
-      "E-60"
-     ],
-     "actividades": [
-      {
-       "id": "a1",
-       "rol": "Gerente Regional Comercial / Retail",
-       "texto": "Analiza el desempeño de las colecciones licenciadas anteriores —qué modelo y qué personaje vendió, cuáles merecen reedición— y lo entrega como insumo de la colección siguiente."
-      },
-      {
-       "id": "a2",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Propone la colección: personajes, modelos, variantes y cantidades, con el calendario que exige la aprobación del licenciante y la producción."
-      },
-      {
-       "id": "a3",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
-       "texto": "Aprueba la colección y su volumen, verificando que encaje en la grilla anual de lanzamientos y en el presupuesto del período."
-      },
-      {
-       "id": "a4",
-       "rol": "Diseñador(a) (Diseño y Estrategia de Marca)",
-       "texto": "Prepara el arte de cada pieza conforme a la guía del licenciante, cuidando el uso correcto de los logos y personajes."
-      },
-      {
-       "id": "a5",
-       "rol": "Licenciante (actor externo)",
-       "texto": "Revisa el arte y las muestras conforme a su guía de uso de marca, y aprueba por escrito o pide cambios dentro de sus plazos de revisión."
-      },
-      {
-       "id": "a6",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Cuando el licenciante no aprueba, corrige el arte y lo vuelve a someter; ninguna pieza con marca licenciada se produce ni circula sin aprobación escrita."
-      },
-      {
-       "id": "a7",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Libera a producción la colección aprobada, controla que la fábrica respete las condiciones de uso y registra las aprobaciones en el expediente de la licencia."
-      },
-      {
-       "id": "a8",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "texto": "Controla la vigencia del contrato de licencia, sus condiciones y su renovación, y avisa con anticipación a la coordinación de producto antes de su vencimiento."
-      }
-     ],
-     "diagrama": {
-      "carriles": [
-       "Gerente Regional Comercial / Retail",
-       "Especialista de Producto / Proyecto",
-       "Director(a) de Marca Propia (Cubitt)",
-       "Diseñador(a) (Diseño y Estrategia de Marca)",
-       "Licenciante (actor externo)",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo"
-      ],
-      "nodos": [
-       {
-        "id": "i",
-        "carril": "Gerente Regional Comercial / Retail",
-        "tipo": "inicio",
-        "n": "Nueva colección o renovación de la licencia"
-       },
-       {
-        "id": "t1",
-        "carril": "Gerente Regional Comercial / Retail",
-        "tipo": "tarea",
-        "n": "Analizar el desempeño de colecciones previas",
-        "sistemas": [
-         "Power BI"
-        ]
-       },
-       {
-        "id": "t2",
-        "carril": "Especialista de Producto / Proyecto",
-        "tipo": "tarea",
-        "n": "Proponer la colección"
-       },
-       {
-        "id": "t3",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
-        "tipo": "tarea",
-        "n": "Aprobar la colección y su volumen"
-       },
-       {
-        "id": "t4",
-        "carril": "Diseñador(a) (Diseño y Estrategia de Marca)",
-        "tipo": "tarea",
-        "n": "Preparar el arte según la guía"
-       },
-       {
-        "id": "t5",
-        "carril": "Licenciante (actor externo)",
-        "tipo": "tarea",
-        "n": "Revisar el arte y las muestras"
-       },
-       {
-        "id": "d1",
-        "carril": "Especialista de Producto / Proyecto",
-        "tipo": "decision",
-        "n": "¿Aprobado por el licenciante?"
-       },
-       {
-        "id": "t6",
-        "carril": "Especialista de Producto / Proyecto",
-        "tipo": "tarea",
-        "n": "Corregir y volver a someter"
-       },
-       {
-        "id": "t7",
-        "carril": "Especialista de Producto / Proyecto",
-        "tipo": "tarea",
-        "n": "Liberar a producción y registrar",
-        "sistemas": [
-         "Lark"
-        ]
-       },
-       {
-        "id": "t8",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-        "tipo": "tarea",
-        "n": "Controlar vigencia y renovación"
-       },
-       {
-        "id": "f1",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-        "tipo": "fin",
-        "n": "Colección producida con licencia vigente"
-       },
-       {
-        "id": "f2",
-        "carril": "Especialista de Producto / Proyecto",
-        "tipo": "fin",
-        "n": "Arte en corrección"
-       }
-      ],
-      "aristas": [
-       {
-        "de": "i",
-        "a": "t1"
-       },
-       {
-        "de": "t1",
-        "a": "t2"
-       },
-       {
-        "de": "t2",
-        "a": "t3"
-       },
-       {
-        "de": "t3",
-        "a": "t4"
-       },
-       {
-        "de": "t4",
-        "a": "t5"
-       },
-       {
-        "de": "t5",
-        "a": "d1"
-       },
-       {
-        "de": "d1",
-        "a": "t7",
-        "etq": "Sí"
-       },
-       {
-        "de": "d1",
-        "a": "t6",
-        "etq": "No"
-       },
-       {
-        "de": "t6",
-        "a": "f2"
-       },
-       {
-        "de": "t7",
-        "a": "t8"
-       },
-       {
-        "de": "t8",
         "a": "f1"
        }
       ]
@@ -8490,24 +8607,24 @@ window.MANUAL_CONTENIDO = {
      "filas": [
       [
        "Producto licenciado sin aprobación",
-       "Piezas con marcas licenciadas que no obtuvieron aprobación pueden circular si no hay control, con riesgo contractual.",
+       "Piezas con marcas licenciadas o co-branding que no obtuvieron aprobación pueden circular si no hay control, con riesgo contractual.",
        "Media",
        "Alto",
-       "Ninguna pieza se produce sin aprobación escrita; las no aprobadas se retiran."
+       "Ninguna pieza se produce sin aprobación escrita de arte y muestras; las no aprobadas se retiran."
       ],
       [
        "Traspaso reciente de la función",
-       "La gestión cambió de manos en agosto de 2026 y parte del conocimiento de las colecciones anteriores quedó con quien la llevaba.",
+       "La gestión cambió de manos y parte del conocimiento de las colecciones anteriores debe resguardarse formalmente.",
        "Media",
        "Medio",
-       "Expediente de la licencia con aprobaciones y contratos."
+       "Expediente centralizado de cada licencia con aprobaciones, muestras y contratos."
       ],
       [
        "Colecciones decididas sin datos",
-       "Sin el análisis de las colecciones previas, se repiten personajes o modelos que no vendieron.",
+       "Sin el análisis de las colecciones previas o evaluación del comité para licencias nuevas, se repiten modelos o alianzas de baja rotación.",
        "Media",
        "Medio",
-       "Análisis comercial como insumo obligatorio de cada colección."
+       "Análisis comercial obligatorio en renovaciones y evaluación en Comité Comercial y de Producto para licencias nuevas."
       ],
       [
        "Vencimiento de la licencia sin aviso",
@@ -8525,21 +8642,21 @@ window.MANUAL_CONTENIDO = {
        "Piezas con aprobación del licenciante",
        "Piezas producidas con aprobación escrita ÷ piezas producidas",
        "Por colección",
-       "Especialista de Producto / Proyecto",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "100 %"
       ],
       [
        "Venta de la colección frente al plan",
        "Unidades vendidas ÷ unidades planificadas, por colección",
        "Trimestral",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "≥ 90 %"
       ],
       [
        "Tiempo de aprobación",
-       "Días entre el envío del arte y la aprobación del licenciante",
+       "Días entre el envío del arte/muestras y la aprobación del licenciante",
        "Por colección",
-       "Especialista de Producto / Proyecto",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Referencia de seguimiento"
       ]
      ]

@@ -906,19 +906,20 @@ window.MANUAL_FASE2 = {
      "n": "Generación y evaluación de oportunidades de producto",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Captación de la idea de producto desde sus tres fuentes —retroalimentación del equipo comercial en la calle, inteligencia de mercado y propuestas espontáneas de las fábricas—, evaluación preliminar de su encaje en el ecosistema de la marca y de su viabilidad técnica y comercial, y decisión colegiada de perseguirla, aplazarla o descartarla.",
-      "dueno": "Gerente Corporativo(a) de Mercadeo",
+      "alcance": "Captación de ideas de producto desde el ciclo anual de desarrollo (alimentado por viajes a fábricas en origen, aprox. dos veces al año), retroalimentación comercial, inteligencia de mercado y propuestas de fábricas; evaluación de encaje en el ecosistema de la marca y viabilidad técnica y comercial; y decisión colegiada en comité de desarrollar, aplazar o descartar.",
+      "dueno": "Director de Innovación y Desarrollo de Productos",
       "participantes": [
-       "Especialista de Producto / Proyecto",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional Comercial / Retail",
-       "Especialista de Marketing / Brand (rol en constitución)",
-       "Especialista de Producto / Proyecto",
-       "fábricas proponentes (actores externos)"
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "Director Comercial",
+       "Gerente de Ventas al Mayor",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Director de Diseño y Estrategia de Marca",
+       "Director de Mercadeo",
+       "Fábricas proponentes (actores externos)"
       ],
-      "cadencia": "Continua (captación); revisión concentrada en el ciclo anual de definición del portafolio",
-      "disparador": "Idea propuesta por el equipo comercial, hallazgo de la inteligencia de mercado, o propuesta de producto recibida de una fábrica",
-      "output": "Oportunidad evaluada con decisión documentada de desarrollar, aplazar o descartar, y brief inicial cuando procede",
+      "cadencia": "Ciclo anual de desarrollo de producto (con cortes post-viaje a fábricas en origen, aprox. 2 veces al año); captación continua",
+      "disparador": "Ciclo anual de desarrollo de producto e insumos post-viaje a fábricas en origen (~2 veces al año), idea propuesta por el equipo comercial, hallazgo de inteligencia de mercado o propuesta de fábrica",
+      "output": "Oportunidad evaluada con decisión documentada del comité (desarrollar, aplazar o descartar) y brief inicial ubicado en la grilla anual cuando procede",
       "fuentes": "E-60 Alejandro y Estefanía Roizental F2 (2026-08-20) — líneas 21, 24, 31-34, 39-40; E-63 John Mordoch F2 (2026-08-24) — línea 39; E-64 PA F2 (2026-08-24) — línea 19"
      },
      "n1": {
@@ -947,18 +948,18 @@ window.MANUAL_FASE2 = {
      "n": "Sourcing y homologación de fábricas de desarrollo",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Búsqueda, calificación y homologación de las fábricas que desarrollan y producen cada categoría de la marca propia —relojería de adulto y de niño, audio, básculas, termos y accesorios—, negociación de condiciones técnicas y comerciales, y sostenimiento de la relación operativa con el hub de sourcing en origen.",
-      "dueno": "Gerente Regional de Marketing",
+      "alcance": "Búsqueda, calificación técnica (con pruebas de QA) y homologación de las fábricas que desarrollan y producen cada categoría de la marca propia, negociación de condiciones técnicas y comerciales, formalización contractual y sostenimiento de la relación operativa con el hub de sourcing en origen.",
+      "dueno": "Director de Innovación y Desarrollo de Productos",
       "participantes": [
-       "Gerente de Operaciones y Logística y Logística",
-       "Especialista de Producto / Proyecto",
-       "Gerente Regional Comercial / Retail",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (contratos con fábrica)",
-       "fábricas (actores externos)"
+       "Encargado(a) de Sourcing (China)",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Asesor(a) Jurídico(a) Externo(a) del Grupo (contratos y confidencialidad)",
+       "Fábricas (actores externos)"
       ],
-      "cadencia": "Por evento (nueva categoría o necesidad técnica no cubierta); revisión anual de la cartera de fábricas",
-      "disparador": "Necesidad de una capacidad técnica que ninguna fábrica actual cubre, o desempeño insuficiente de una fábrica homologada",
-      "output": "Fábrica homologada y contratada con condiciones acordadas, incorporada a la cartera de desarrollo de la marca",
+      "cadencia": "Por evento (ampliación de catálogo, nueva categoría o desempeño insuficiente); revisión anual de la cartera de fábricas",
+      "disparador": "Ampliación de catálogo que los proveedores actuales no ofrecen, necesidad de una capacidad técnica no cubierta o desempeño insuficiente de una fábrica homologada",
+      "output": "Fábrica homologada y contratada con acuerdo de confidencialidad y condiciones acordadas, incorporada a la cartera de desarrollo",
       "fuentes": "E-60 F2 (2026-08-20) — líneas 13-15, 21, 55; E-64 PA F2 (2026-08-24) — líneas 19, 123-125; E-01 Bernardo Roizental F1 (2026-06-16) — línea 302"
      },
      "n1": {
@@ -987,18 +988,19 @@ window.MANUAL_FASE2 = {
      "n": "Diseño y especificación del producto",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Traducción del brief en un producto especificado: diseño industrial propio o adaptación de la propuesta de la fábrica, definición de las especificaciones técnicas y de materiales, selección de colores y variantes con criterio de tendencia de temporada, y cierre del paquete de diseño que se envía a fábrica para muestra.",
-      "dueno": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+      "alcance": "Traducción del brief en un producto especificado: diseño industrial propio o adaptación de fábrica, especificaciones técnicas y funcionales, colores y variantes, empaque y brief de posicionamiento para Mercadeo (campañas y listings), decisión sobre moldes, creación de códigos y cierre del paquete para muestra.",
+      "dueno": "Director de Innovación y Desarrollo de Productos",
       "participantes": [
-       "Especialista de Producto / Proyecto",
-       "Especialista de Producto / Proyecto",
-       "Gerente de Operaciones y Logística y Logística",
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual (identidad de marca)",
-       "fábrica (actor externo)"
+       "Gerente Corporativo de Desarrollo y Calidad de Productos (gestión integral del producto, diseño, códigos y brief a Mercadeo)",
+       "Gerente Corporativo de Innovación y Tecnología de Productos (especificaciones técnicas)",
+       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Director de Mercadeo (customer insights, posicionamiento, campañas y listings)",
+       "Director de Diseño y Estrategia de Marca (sistema de marca)",
+       "Fábrica (actor externo)"
       ],
-      "cadencia": "Por producto; ciclo de tres meses o más entre el diseño cerrado y la salida al mercado",
+      "cadencia": "Por producto; ~3 meses para productos listos para producir; más 1 a 8 meses adicionales para productos nuevos (diseño, muestras 3D, confirmación, muestras finales y testing)",
       "disparador": "Oportunidad aprobada con brief inicial, o decisión de renovar una familia existente con nuevas variantes",
-      "output": "Paquete de diseño y especificación cerrado y enviado a fábrica para producción de muestra",
+      "output": "Paquete de diseño y especificación cerrado, códigos creados, brief entregado a Mercadeo y solicitud enviada a fábrica con calendario de muestra",
       "fuentes": "E-60 F2 (2026-08-20) — líneas 21-24, 44; E-64 PA F2 (2026-08-24) — líneas 128-130"
      },
      "n1": {
@@ -1027,19 +1029,18 @@ window.MANUAL_FASE2 = {
      "n": "Gestión de muestras y aprobación del producto",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Ciclo de la muestra física: solicitud a fábrica, registro de la muestra esperada con fecha estimada, recepción y prueba técnica contra la lista de verificación del producto, circulación para retroalimentación del equipo, iteración con la fábrica hasta la corrección, aprobación final y disposición de la muestra descartada.",
-      "dueno": "Especialista de Producto / Proyecto (aprobación final del Gerente Regional de Marketing)",
+      "alcance": "Ciclo de la muestra física: solicitud a fábrica, registro con fecha estimada, recepción y prueba técnica con lista de verificación (QA), revisión y decisión go/no-go en Comité Comercial y de Producto, iteración con fábrica hasta corrección, congelamiento de especificación y disposición de muestras descartadas.",
+      "dueno": "Director de Innovación y Desarrollo de Productos",
       "participantes": [
-       "Gerente Regional de Marketing (decisión final)",
-       "Especialista de Producto / Proyecto (registro y custodia)",
-       "Diseñador(a) / Analista de Contenido",
-       "Gerente de Operaciones y Logística y Logística",
-       "equipo comercial de la casa matriz (retroalimentación)",
-       "fábrica (actor externo)"
+       "Gerente Corporativo de Desarrollo y Calidad de Productos (gestión, registro y custodia de muestras)",
+       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Gerente Corporativo de Innovación y Tecnología de Productos (validación técnica)",
+       "Comité Comercial y de Producto (Director de Innovación y Desarrollo de Productos, Director Comercial, Gerente de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados, Gerente Corporativo de Desarrollo y Calidad de Productos)",
+       "Fábrica (actor externo)"
       ],
       "cadencia": "Por muestra; ciclos de iteración de semanas a meses según la categoría",
       "disparador": "Envío de una muestra por parte de la fábrica, o solicitud de una nueva muestra tras una corrección pedida",
-      "output": "Muestra aprobada con especificación congelada para producción, o muestra rechazada con la corrección solicitada a la fábrica",
+      "output": "Muestra aprobada en comité con especificación congelada para producción, o muestra rechazada con la corrección solicitada a la fábrica",
       "fuentes": "E-60 F2 (2026-08-20) — líneas 51-53, 56-59; E-64 PA F2 (2026-08-24) — línea 19"
      },
      "n1": {
@@ -1068,18 +1069,17 @@ window.MANUAL_FASE2 = {
      "n": "Desarrollo y evolución del software y de la aplicación de marca",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Definición y priorización de las funciones nuevas de la aplicación y del firmware de los dispositivos, coordinación del desarrollo con los programadores de la fábrica, pruebas de las versiones antes de su liberación, integración con aplicaciones de terceros del ecosistema deportivo, y gestión de la dependencia sobre el código fuente que hoy reside en el proveedor.",
-      "dueno": "Gerente Regional de Marketing",
+      "alcance": "Gestión dual de la evolución tecnológica de los productos conectados: (1) desarrollo, unificación y evolución interna de la aplicación propia (código fuente propio) liderada por Innovación y Tecnología de Productos, y (2) coordinación de actualizaciones y correcciones de firmware con las fábricas, con registro de fallas, testing intensivo de QA antes de cada liberación y verificación post-despliegue.",
+      "dueno": "Director de Innovación y Desarrollo de Productos",
       "participantes": [
-       "Especialista de Producto / Proyecto (pruebas y liberación)",
-       "Subgerente de Servicio Técnico (reporte de fallas desde el campo)",
-       "Gerente de Tecnología / Sistemas",
-       "Junta Directiva (decisión de internalizar el desarrollo)",
-       "fábrica de relojería de adulto y sus desarrolladores (actores externos)"
+       "Gerente Corporativo de Innovación y Tecnología de Productos (desarrollo y evolución de la app propia y coordinación técnica de firmware)",
+       "Especialista de Calidad y Pruebas de Producto (QA — registro de fallas, testing pre-lanzamiento y verificación de correcciones)",
+       "Gerente de Postventa (escalamiento de reportes de clientes)",
+       "Fábrica (actor externo — desarrollo y actualización de firmware)"
       ],
-      "cadencia": "Continua (comunicación diaria con la fábrica de relojería de adulto); por versión para la liberación de funciones",
-      "disparador": "Necesidad de una función nueva identificada por el mercado o por la marca, o falla de software reportada desde el campo",
-      "output": "Versión de aplicación o firmware liberada y probada, con la función disponible para el usuario final",
+      "cadencia": "Continua (sprints internos de aplicación propia y seguimiento diario de firmware con fábrica); por versión para liberación",
+      "disparador": "Necesidad de nueva funcionalidad o unificación en la aplicación propia (flujo interno) o falla/actualización de firmware de dispositivo (flujo con fábrica)",
+      "output": "Versión de aplicación propia o firmware probada en dispositivos reales, liberada y verificada",
       "fuentes": "E-64 PA F2 (2026-08-24) — líneas 128-130; E-20 Máximo Dolman F1 (2026-07-07) — líneas 8, 12-14; E-01 F1 (2026-06-16) — línea 361"
      },
      "n1": {
@@ -1108,19 +1108,19 @@ window.MANUAL_FASE2 = {
      "n": "Gestión de licencias de marca de terceros",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Ciclo de las colecciones bajo licencia de propiedad intelectual de terceros: selección de la licencia y de los personajes con base en el desempeño de las colecciones anteriores, propuesta de modelos y arte al licenciante, obtención de la aprobación, control de las condiciones de uso durante la producción, y tratamiento del producto que no obtiene aprobación.",
-      "dueno": "Especialista de Producto / Proyecto",
+      "alcance": "Ciclo de colecciones bajo licencia de propiedad intelectual de terceros —tanto personajes como colaboraciones de marca compartida (co-branding)—: análisis de desempeño de colecciones previas (renovaciones) o evaluación en Comité Comercial y de Producto (licencias nuevas), diseño y aprobación de arte y muestras con el licenciante, definición posterior de cantidades y liberación a producción, y control contractual.",
+      "dueno": "Gerente Corporativo de Desarrollo y Calidad de Productos",
       "participantes": [
-       "Gerente Corporativo(a) de Mercadeo",
-       "Coordinador(a) Comercial (desempeño de colecciones previas)",
-       "Diseñador(a) (Diseño y Estrategia de Marca)",
-       "Gerente Corporativo(a) de Mercadeo",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "licenciante (actor externo)"
+       "Director de Innovación y Desarrollo de Productos",
+       "Comité Comercial y de Producto (evaluación de licencias nuevas y definición de cantidades post-muestra)",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados (desempeño de colecciones previas)",
+       "Gerente Corporativo de Diseño y Creatividad (arte y branding mixto)",
+       "Asesor(a) Jurídico(a) Externo(a) del Grupo (vigencia y contrato)",
+       "Licenciante (actor externo)"
       ],
-      "cadencia": "Por colección; ciclos anuales de renovación de la licencia",
-      "disparador": "Decisión de desarrollar una colección bajo licencia, o renovación del acuerdo con el licenciante",
-      "output": "Colección aprobada por el licenciante y liberada para producción, con las condiciones de uso registradas",
+      "cadencia": "Por colección; ciclos anuales de renovación o evaluación de nuevas licencias",
+      "disparador": "Revisión del desempeño de colecciones licenciadas previas (renovación) o propuesta de licencia nueva / co-branding presentada al Comité Comercial y de Producto",
+      "output": "Colección con arte y muestras aprobados por el licenciante, cantidades decididas tras aprobación de muestras y orden liberada con contrato vigente",
       "fuentes": "E-60 Alejandro y Estefanía Roizental F2 (2026-08-20) — líneas 43, 58-59"
      },
      "n1": {
