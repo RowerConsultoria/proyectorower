@@ -8,7 +8,7 @@
    habilitación. `familias` es el índice de las familias del catálogo V6 con sus cargos (sin ocupantes). */
 window.DESCRIPCIONES_CARGO = {
   "meta": {
-    "version": "Catálogo V6 + 24 To-Be (91 cargos) · 12-dic-2026",
+    "version": "Catálogo V6 + 24 To-Be (91 cargos · forma tradicional) · 14-dic-2026",
     "lista": "Catálogo optimizado V6 (67 cargos) + 24 cargos incorporados de la Estructura Organizativa To-Be (91 cargos en total), sobre la escalera de la estructura patrón de cargos",
     "niveles_cargo": [
       {
@@ -249,15 +249,15 @@ window.DESCRIPCIONES_CARGO = {
       "cargos": [
         {
           "codigo": "6017",
-          "nombre": "CEO"
+          "nombre": "Presidente · CEO"
         },
         {
           "codigo": "5010",
-          "nombre": "Consultor(a) Jurídico(a)"
+          "nombre": "Consultor Jurídico"
         },
         {
           "codigo": "3524",
-          "nombre": "Coordinador(a) de Relaciones Corporativas"
+          "nombre": "Coordinador de Relaciones Corporativas"
         }
       ]
     },
@@ -268,11 +268,11 @@ window.DESCRIPCIONES_CARGO = {
       "cargos": [
         {
           "codigo": "6016",
-          "nombre": "Director Comercial"
+          "nombre": "Director Corporativo Comercial"
         },
         {
           "codigo": "6012",
-          "nombre": "Director de Innovación y Desarrollo de Productos"
+          "nombre": "Director Corporativo de Innovación y Desarrollo de Productos"
         },
         {
           "codigo": "5021",
@@ -280,15 +280,15 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "5020",
-          "nombre": "Gerente Corporativo(a) de Marca Casio"
+          "nombre": "Gerente Corporativo de Marca Casio"
         },
         {
           "codigo": "5019",
-          "nombre": "Gerente Corporativo(a) de Planificación de la Demanda y Nuevos Mercados"
+          "nombre": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados"
         },
         {
           "codigo": "5011",
-          "nombre": "Gerente Comercial"
+          "nombre": "Gerente Corporativo Comercial"
         },
         {
           "codigo": "4810",
@@ -316,7 +316,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "1020",
-          "nombre": "Promotor de ventas"
+          "nombre": "Promotor de Ventas"
         },
         {
           "codigo": "1011",
@@ -331,15 +331,15 @@ window.DESCRIPCIONES_CARGO = {
       "cargos": [
         {
           "codigo": "5015",
-          "nombre": "Gerente Corporativo(a) de Innovación y Tecnología de Productos"
+          "nombre": "Gerente Corporativo de Innovación y Tecnología de Productos"
         },
         {
           "codigo": "5013",
-          "nombre": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos"
+          "nombre": "Gerente Corporativo de Desarrollo y Calidad de Productos"
         },
         {
           "codigo": "3525",
-          "nombre": "Coordinador(a) Corporativo(a) de Diseño Industrial"
+          "nombre": "Coordinador Corporativo de Diseño Industrial"
         }
       ]
     },
@@ -358,11 +358,11 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "4013",
-          "nombre": "Gerente de tienda"
+          "nombre": "Gerente de Tienda"
         },
         {
           "codigo": "3523",
-          "nombre": "Sub Gerente de Tienda"
+          "nombre": "Subgerente de Tienda"
         },
         {
           "codigo": "1017",
@@ -370,7 +370,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "1010",
-          "nombre": "Asesor de ventas"
+          "nombre": "Asesor de Ventas"
         }
       ]
     },
@@ -401,7 +401,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "1010",
-          "nombre": "Asesor de ventas"
+          "nombre": "Asesor de Ventas"
         }
       ]
     },
@@ -416,15 +416,15 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "6013",
-          "nombre": "Director de Diseño y Estrategia de Marca"
+          "nombre": "Director Corporativo de Diseño y Estrategia de Marca"
         },
         {
           "codigo": "5016",
-          "nombre": "Gerente Corporativo(a) de Diseño y Creatividad"
+          "nombre": "Gerente Corporativo de Diseño y Creatividad"
         },
         {
           "codigo": "5014",
-          "nombre": "Gerente de visual merchandising"
+          "nombre": "Gerente Corporativo de Visual Merchandising"
         },
         {
           "codigo": "4815",
@@ -471,15 +471,15 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "4517",
-          "nombre": "Gerente de servicio técnico"
+          "nombre": "Gerente de Servicio Técnico"
         },
         {
           "codigo": "4516",
-          "nombre": "Gerente de servicio al cliente"
+          "nombre": "Gerente de Servicio al Cliente"
         },
         {
           "codigo": "4015",
-          "nombre": "Subgerente de servicio técnico"
+          "nombre": "Subgerente de Servicio Técnico"
         },
         {
           "codigo": "4012",
@@ -487,11 +487,11 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "3522",
-          "nombre": "Especialista Soporte Técnico"
+          "nombre": "Especialista de Soporte Técnico"
         },
         {
           "codigo": "3520",
-          "nombre": "Especialista de servicio al cliente"
+          "nombre": "Especialista de Servicio al Cliente"
         },
         {
           "codigo": "3516",
@@ -499,7 +499,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "2016",
-          "nombre": "Analista de servicio técnico"
+          "nombre": "Analista de Servicio Técnico"
         },
         {
           "codigo": "2014",
@@ -518,11 +518,11 @@ window.DESCRIPCIONES_CARGO = {
       "cargos": [
         {
           "codigo": "3527",
-          "nombre": "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento"
+          "nombre": "Coordinador Corporativo de Planificación de Compras y Reabastecimiento"
         },
         {
           "codigo": "3526",
-          "nombre": "Coordinador(a) de Compras"
+          "nombre": "Coordinador de Compras"
         }
       ]
     },
@@ -533,11 +533,11 @@ window.DESCRIPCIONES_CARGO = {
       "cargos": [
         {
           "codigo": "5018",
-          "nombre": "Gerente Corporativo(a) de Inventario"
+          "nombre": "Gerente Corporativo de Inventario"
         },
         {
           "codigo": "5017",
-          "nombre": "Gerente Corporativo(a) de Operaciones y Logística"
+          "nombre": "Gerente Corporativo de Operaciones y Logística"
         },
         {
           "codigo": "4513",
@@ -545,7 +545,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "4014",
-          "nombre": "Jefe de bodega"
+          "nombre": "Supervisor de Bodega"
         },
         {
           "codigo": "4011",
@@ -553,11 +553,11 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "3529",
-          "nombre": "Coordinador(a) País de Servicios Generales"
+          "nombre": "Coordinador País de Servicios Generales"
         },
         {
           "codigo": "3528",
-          "nombre": "Coordinador(a) Corporativo(a) de Despacho"
+          "nombre": "Coordinador Corporativo de Despacho"
         },
         {
           "codigo": "3514",
@@ -569,11 +569,11 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "2012",
-          "nombre": "Analista de logística"
+          "nombre": "Analista de Logística"
         },
         {
           "codigo": "1019",
-          "nombre": "Operario de montacarga"
+          "nombre": "Operario de Montacargas"
         },
         {
           "codigo": "1018",
@@ -592,11 +592,11 @@ window.DESCRIPCIONES_CARGO = {
       "cargos": [
         {
           "codigo": "6011",
-          "nombre": "Director de Administración y Finanzas"
+          "nombre": "Director Corporativo de Administración y Finanzas"
         },
         {
           "codigo": "4519",
-          "nombre": "Gerente de tesorería"
+          "nombre": "Gerente de Tesorería"
         },
         {
           "codigo": "4511",
@@ -604,7 +604,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "3530",
-          "nombre": "Coordinador(a) Corporativo(a) de Planificación y Control Financiero"
+          "nombre": "Coordinador Corporativo de Planificación y Control Financiero"
         },
         {
           "codigo": "3512",
@@ -624,7 +624,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "1012",
-          "nombre": "Asistente de Administración y finanzas"
+          "nombre": "Asistente de Administración y Finanzas"
         }
       ]
     },
@@ -639,11 +639,11 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "4515",
-          "nombre": "Gerente de recursos humanos"
+          "nombre": "Gerente de Recursos Humanos"
         },
         {
           "codigo": "3531",
-          "nombre": "Coordinador(a) Corporativo(a) de Formación"
+          "nombre": "Coordinador Corporativo de Formación"
         },
         {
           "codigo": "3515",
@@ -666,15 +666,15 @@ window.DESCRIPCIONES_CARGO = {
       "cargos": [
         {
           "codigo": "5012",
-          "nombre": "Gerente Corporativo(a) de Gobierno de IA"
+          "nombre": "Gerente Corporativo de Gobierno de IA"
         },
         {
           "codigo": "4518",
-          "nombre": "Gerente de tecnología y sistemas"
+          "nombre": "Gerente de Tecnología y Sistemas"
         },
         {
           "codigo": "3521",
-          "nombre": "Especialista de tecnología"
+          "nombre": "Especialista de Tecnología"
         },
         {
           "codigo": "3517",
@@ -682,7 +682,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "3516",
-          "nombre": "Coordinador de sistemas"
+          "nombre": "Coordinador de Sistemas"
         },
         {
           "codigo": "2015",
@@ -701,7 +701,7 @@ window.DESCRIPCIONES_CARGO = {
         },
         {
           "codigo": "3519",
-          "nombre": "Especialista de producto y proyectos"
+          "nombre": "Especialista de Producto y Proyectos"
         }
       ]
     },
@@ -713,19 +713,19 @@ window.DESCRIPCIONES_CARGO = {
       "cargos": [
         {
           "codigo": "6015",
-          "nombre": "Director de Cadena de Suministros"
+          "nombre": "Director Corporativo de Cadena de Suministros"
         },
         {
           "codigo": "6014",
-          "nombre": "Director de Compras"
+          "nombre": "Director Corporativo de Compras"
         }
       ]
     }
   ],
   "descripciones": {
     "ceo": {
-      "denominacion": "Presidente(a) · CEO",
-      "nombre_v6": "CEO",
+      "denominacion": "Presidente · CEO",
+      "nombre_v6": "Presidente · CEO",
       "codigo": "6017",
       "escalon": "Director(a)",
       "apellido": null,
@@ -737,18 +737,18 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Sin ocupantes hoy",
       "reporta_a": "Junta Directiva",
       "supervisa_a": [
-        "Director(a) Corporativo(a) de Innovación y Desarrollo de Productos",
-        "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
-        "Director(a) Corporativo(a) de Compras",
-        "Director(a) Corporativo(a) de Cadena de Suministros",
-        "Director(a) Corporativo(a) Comercial",
-        "Director(a) Corporativo(a) de Administración y Finanzas",
-        "Director(a) Corporativo(a) de Desarrollo Corporativo",
+        "Director Corporativo de Innovación y Desarrollo de Productos",
+        "Director Corporativo de Diseño y Estrategia de Marca",
+        "Director Corporativo de Compras",
+        "Director Corporativo de Cadena de Suministros",
+        "Director Corporativo Comercial",
+        "Director Corporativo de Administración y Finanzas",
+        "Director de Desarrollo Corporativo",
         "Gerente de Tecnología y Sistemas",
         "Gerente de Proyectos",
-        "Consultor(a) Jurídico(a)",
-        "Coordinador(a) de Relaciones Corporativas",
-        "Gerente Corporativo(a) de Gobierno de IA"
+        "Consultor Jurídico",
+        "Coordinador de Relaciones Corporativas",
+        "Gerente Corporativo de Gobierno de IA"
       ],
       "objetivo": "Dirigir la estrategia integral, el gobierno ejecutivo y el desempeño sostenible de Grupo Kenex en todos los países, marcas y canales donde opera, alineando las direcciones de negocio y áreas corporativas con el plan estratégico aprobado por la Junta Directiva para asegurar el crecimiento rentable, la disciplina organizativa y la continuidad del grupo.",
       "responsabilidades": [
@@ -877,8 +877,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-comercial": {
-      "denominacion": "Director(a) Corporativo(a) Comercial",
-      "nombre_v6": "Director Comercial",
+      "denominacion": "Director Corporativo Comercial",
+      "nombre_v6": "Director Corporativo Comercial",
       "codigo": "6016",
       "escalon": "Director(a)",
       "apellido": "Corporativo",
@@ -888,11 +888,11 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
-        "Gerente Corporativo(a) de Planificación de la Demanda y Nuevos Mercados",
-        "Gerente Corporativo(a) Comercial",
-        "Gerente Corporativo(a) de Marca Casio",
+        "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+        "Gerente Corporativo Comercial",
+        "Gerente Corporativo de Marca Casio",
         "Gerente País"
       ],
       "objetivo": "Dirigir la estrategia comercial multicanal de Grupo Kenex para sus marcas propias y representadas en todos los países donde opera, asegurando el cumplimiento de metas de ventas, la rentabilidad por canal, el gobierno de precios y márgenes, la asignación equitativa de inventario y la expansión comercial sostenible ante la Presidencia y la Junta Directiva.",
@@ -1005,8 +1005,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-innovacion-y-desarrollo-de-productos": {
-      "denominacion": "Director(a) Corporativo(a) de Innovación y Desarrollo de Productos",
-      "nombre_v6": "Director de Innovación y Desarrollo de Productos",
+      "denominacion": "Director Corporativo de Innovación y Desarrollo de Productos",
+      "nombre_v6": "Director Corporativo de Innovación y Desarrollo de Productos",
       "codigo": "6012",
       "escalon": "Director(a)",
       "apellido": "Corporativo",
@@ -1016,10 +1016,10 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Innovación y Desarrollo de Productos",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
-        "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
-        "Gerente Corporativo(a) de Innovación y Tecnología de Productos"
+        "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "Gerente Corporativo de Innovación y Tecnología de Productos"
       ],
       "objetivo": "Dirigir la estrategia de innovación, diseño, desarrollo, tecnología y calidad de los productos de marca propia de Grupo Kenex, asegurando la homologación de fábricas, la aprobación técnica de muestras, la evolución del ecosistema digital y la entrega oportuna de especificaciones listas para compra y lanzamiento que sostengan la competitividad y el margen del portafolio.",
       "responsabilidades": [
@@ -1136,8 +1136,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-corporativo-comercial": {
-      "denominacion": "Gerente Corporativo(a) Comercial",
-      "nombre_v6": "Gerente Comercial",
+      "denominacion": "Gerente Corporativo Comercial",
+      "nombre_v6": "Gerente Corporativo Comercial",
       "codigo": "5011",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -1147,7 +1147,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Ventas · Gerencia Corporativa de Ventas al Mayor",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "reporta_a": "Director Corporativo Comercial",
       "supervisa_a": [
         "Gerente de Unidad de Negocio de Ventas al Mayor",
         "Gerente de Unidad de Negocio de Retail",
@@ -1286,8 +1286,8 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Con ocupantes",
       "reporta_a": "Gerente de Unidad de Negocio de Ventas al Mayor",
       "supervisa_a": [
-        "Supervisor(a) Comercial",
-        "Coordinador(a) Comercial"
+        "Supervisor Comercial",
+        "Coordinador Comercial"
       ],
       "objetivo": "Dirigir la operación comercial del canal mayorista y de cuentas clave en su país de responsabilidad, asegurando el cumplimiento de cuotas y márgenes, la aplicación disciplinada de las políticas de precios y crédito, la aprobación oportuna de pedidos y acuerdos comerciales, la salud de la cartera y el desarrollo del equipo comercial local.",
       "responsabilidades": [
@@ -1408,7 +1408,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "supervisor-comercial": {
-      "denominacion": "Supervisor(a) Comercial",
+      "denominacion": "Supervisor Comercial",
       "nombre_v6": "Supervisor Comercial",
       "codigo": "4010",
       "escalon": "Supervisor(a)",
@@ -1421,9 +1421,9 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Con ocupantes",
       "reporta_a": "Gerente Comercial",
       "supervisa_a": [
-        "Ejecutivo(a) Comercial II",
-        "Ejecutivo(a) Comercial",
-        "Promotor(a) de Ventas"
+        "Ejecutivo Comercial II",
+        "Ejecutivo Comercial",
+        "Promotor de Ventas"
       ],
       "objetivo": "Supervisar la ejecución operativa en campo y en cartera de los ejecutivos comerciales y promotores de ventas del canal mayorista en el país, asegurando el cumplimiento de rutas, la disciplina en la carga de pedidos y preventas en el ERP, la activación efectiva en puntos de venta, el seguimiento de cobranza y el logro de metas individuales del equipo.",
       "responsabilidades": [
@@ -1535,7 +1535,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-comercial": {
-      "denominacion": "Coordinador(a) Comercial",
+      "denominacion": "Coordinador Comercial",
       "nombre_v6": "Coordinador Comercial",
       "codigo": "3510",
       "escalon": "Coordinador(a) I",
@@ -1708,7 +1708,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "ejecutivo-comercial-ii": {
-      "denominacion": "Ejecutivo(a) Comercial II",
+      "denominacion": "Ejecutivo Comercial II",
       "nombre_v6": "Ejecutivo Comercial II",
       "codigo": "2511",
       "escalon": "Analista II",
@@ -1719,7 +1719,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Ventas al Mayor · cuentas clave (KAM) y cartera estratégica",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Supervisor(a) Comercial",
+      "reporta_a": "Supervisor Comercial",
       "supervisa_a": [],
       "objetivo": "Gestionar con autonomía la cartera de cuentas clave, grandes superficies, cadenas y clientes corporativos asignados, estructurando acuerdos comerciales anuales, planes de exhibición y propuestas de expansión basados en el análisis de sell-out, cobertura y rentabilidad para maximizar el crecimiento sostenido de las marcas de Grupo Kenex.",
       "responsabilidades": [
@@ -1823,7 +1823,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "ejecutivo-comercial": {
-      "denominacion": "Ejecutivo(a) Comercial",
+      "denominacion": "Ejecutivo Comercial",
       "nombre_v6": "Ejecutivo Comercial",
       "codigo": "2018",
       "escalon": "Analista I",
@@ -1834,7 +1834,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Ventas al Mayor · fuerza de ventas país",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Supervisor(a) Comercial",
+      "reporta_a": "Supervisor Comercial",
       "supervisa_a": [],
       "objetivo": "Ejecutar el ciclo operativo de venta mayorista de su cartera asignada bajo lineamientos establecidos, asegurando el envío puntual de disponibilidad, la carga oportuna de pedidos y preventas en el ERP, la prospección de nuevos clientes, el seguimiento de cobranza y la atención diligente de devoluciones para cumplir su cuota mensual de ventas.",
       "responsabilidades": [
@@ -1936,8 +1936,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "promotor-de-ventas": {
-      "denominacion": "Promotor(a) de Ventas",
-      "nombre_v6": "Promotor de ventas",
+      "denominacion": "Promotor de Ventas",
+      "nombre_v6": "Promotor de Ventas",
       "codigo": "1020",
       "escalon": "Apoyo / Asistencial",
       "apellido": null,
@@ -1947,7 +1947,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Ventas al Mayor · promotoría en punto de venta",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Supervisor(a) Comercial",
+      "reporta_a": "Supervisor Comercial",
       "supervisa_a": [],
       "objetivo": "Ejecutar la promotoría, asesoría al comprador y cuidado de la exhibición de las marcas de Grupo Kenex en los puntos de venta de clientes mayoristas y cadenas asignados, impulsando la rotación del producto, manteniendo los estándares de imagen y levantando información oportuna de existencias y competencia en campo.",
       "responsabilidades": [
@@ -2072,7 +2072,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "Comercial (Mayoreo / KAM / Cubitt)",
           "codigo": "1011",
-          "reporta_a": "Coordinador(a) Comercial",
+          "reporta_a": "Coordinador Comercial",
           "responsabilidades": [
             {
               "proceso": "Envío de disponibilidad y oferta comercial recurrente",
@@ -2104,7 +2104,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "E-commerce y Ventas Web",
           "codigo": "1011",
-          "reporta_a": "Coordinador(a) Comercial",
+          "reporta_a": "Coordinador Comercial",
           "responsabilidades": [
             {
               "proceso": "Gestión operativa de marketplaces USA",
@@ -2327,7 +2327,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "gerente-de-tienda": {
       "denominacion": "Gerente de Tienda",
-      "nombre_v6": "Gerente de tienda",
+      "nombre_v6": "Gerente de Tienda",
       "codigo": "4013",
       "escalon": "Supervisor(a)",
       "apellido": null,
@@ -2340,8 +2340,8 @@ window.DESCRIPCIONES_CARGO = {
       "reporta_a": "Gerente de Ventas",
       "supervisa_a": [
         "Subgerente de Tienda",
-        "Cajero(a)",
-        "Asesor(a) de Ventas"
+        "Cajero",
+        "Asesor de Ventas"
       ],
       "objetivo": "Supervisar la operación comercial, administrativa, de inventario, de caja y de personal del punto de venta asignado, asegurando el cumplimiento de la meta de ventas y conversión, la aplicación impecable de los estándares de marca y servicio, la custodia del efectivo y la mercancía, y la ejecución disciplinada de los controles diarios de tienda.",
       "responsabilidades": [
@@ -2466,7 +2466,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "sub-gerente-de-tienda": {
       "denominacion": "Subgerente de Tienda",
-      "nombre_v6": "Sub Gerente de Tienda",
+      "nombre_v6": "Subgerente de Tienda",
       "codigo": "3523",
       "escalon": "Coordinador(a) I",
       "apellido": null,
@@ -2478,8 +2478,8 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Con ocupantes",
       "reporta_a": "Gerente de Tienda",
       "supervisa_a": [
-        "Asesor(a) de Ventas",
-        "Cajero(a)"
+        "Asesor de Ventas",
+        "Cajero"
       ],
       "objetivo": "Coordinar la operación diaria del piso de ventas durante su turno asignado, asegurando la apertura y cierre disciplinado de la tienda, la impecable presentación de vitrinas, la calidad de la atención al cliente, el control de arqueos parciales e inventarios y el respaldo operativo integral al Gerente de Tienda.",
       "responsabilidades": [
@@ -2582,7 +2582,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "cajero": {
-      "denominacion": "Cajero(a)",
+      "denominacion": "Cajero",
       "nombre_v6": "Cajero",
       "codigo": "1017",
       "escalon": "Apoyo / Asistencial",
@@ -2681,8 +2681,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "asesor-de-ventas": {
-      "denominacion": "Asesor(a) de Ventas",
-      "nombre_v6": "Asesor de ventas",
+      "denominacion": "Asesor de Ventas",
+      "nombre_v6": "Asesor de Ventas",
       "codigo": "1010",
       "escalon": "Apoyo / Asistencial",
       "apellido": null,
@@ -2743,7 +2743,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "E-commerce y Ventas Web",
           "codigo": "1010",
-          "reporta_a": "Coordinador(a) Comercial",
+          "reporta_a": "Coordinador Comercial",
           "responsabilidades": [
             {
               "proceso": "Venta asistida por chat multiplataforma",
@@ -2848,8 +2848,8 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Con ocupantes",
       "reporta_a": "Gerente de Unidad de Negocio de E-commerce y Growth",
       "supervisa_a": [
-        "Supervisor(a) de Operaciones",
-        "Coordinador(a) Comercial"
+        "Supervisor de Operaciones",
+        "Coordinador Comercial"
       ],
       "objetivo": "Dirigir la operación integral del canal de comercio electrónico, sitios propios, marketplaces y ventas asistidas por chat en su país de responsabilidad, asegurando el cumplimiento de metas digitales, la fluidez desde el pago hasta la última milla, la disponibilidad del almacén web y la rentabilidad de campañas y temporadas altas.",
       "responsabilidades": [
@@ -2983,7 +2983,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "supervisor-operaciones": {
-      "denominacion": "Supervisor(a) de Operaciones",
+      "denominacion": "Supervisor de Operaciones",
       "nombre_v6": "Supervisor de Operaciones",
       "codigo": "4011",
       "escalon": "Supervisor(a)",
@@ -3159,7 +3159,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-mercadeo": {
-      "denominacion": "Director(a) de Mercadeo",
+      "denominacion": "Director de Mercadeo",
       "nombre_v6": "Director de Mercadeo",
       "codigo": "6017",
       "escalon": "Director(a)",
@@ -3170,9 +3170,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Mercadeo (Mercadeo Corporativo en la estructura To-Be)",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
-        "Gerente Corporativo(a) de Visual Merchandising",
+        "Gerente Corporativo de Visual Merchandising",
         "Gerente de Unidad de Negocio de Activación y Contenido",
         "Gerente de Unidad de Negocio de Insights y ROI",
         "Gerente de Mercadeo"
@@ -3278,8 +3278,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-diseno-y-estrategia-de-marca": {
-      "denominacion": "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
-      "nombre_v6": "Director de Diseño y Estrategia de Marca",
+      "denominacion": "Director Corporativo de Diseño y Estrategia de Marca",
+      "nombre_v6": "Director Corporativo de Diseño y Estrategia de Marca",
       "codigo": "6013",
       "escalon": "Director(a)",
       "apellido": "Corporativo",
@@ -3289,9 +3289,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Diseño y Estrategia de Marca",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
-        "Gerente Corporativo(a) de Diseño y Creatividad"
+        "Gerente Corporativo de Diseño y Creatividad"
       ],
       "objetivo": "Dirigir la estrategia creativa, la identidad visual y el sistema de marca de Grupo Kenex en todos los canales físicos, digitales y presenciales, custodiando la calidad estética, el manual de marca y el modelo de producción creativa interna y externa para asegurar una expresión coherente, distintiva y consistente de cada marca en todos los mercados.",
       "responsabilidades": [
@@ -3409,8 +3409,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-visual-merchandising": {
-      "denominacion": "Gerente Corporativo(a) de Visual Merchandising",
-      "nombre_v6": "Gerente de visual merchandising",
+      "denominacion": "Gerente Corporativo de Visual Merchandising",
+      "nombre_v6": "Gerente Corporativo de Visual Merchandising",
       "codigo": "5014",
       "escalon": "Gerente de unidad de negocio",
       "apellido": "Corporativo",
@@ -3420,9 +3420,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Mercadeo · Gerencia de Visual Merchandising",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) de Mercadeo",
+      "reporta_a": "Director de Mercadeo",
       "supervisa_a": [
-        "Ejecutivo(a) de Visual Merchandising"
+        "Ejecutivo de Visual Merchandising"
       ],
       "objetivo": "Dirigir la estrategia, los estándares de exhibición, el diseño de espacios comerciales y la producción central de fotografía, animación y piezas tridimensionales de Grupo Kenex en todos los países, asegurando una ejecución homogénea y rentable de la imagen de marca en tiendas propias, clientes mayoristas, eventos y activos visuales de campaña.",
       "responsabilidades": [
@@ -3536,9 +3536,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Mercadeo · gerencia país",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) de Mercadeo",
+      "reporta_a": "Director de Mercadeo",
       "supervisa_a": [
-        "Coordinador(a) de Mercadeo",
+        "Coordinador de Mercadeo",
         "Especialista de Mercadeo"
       ],
       "objetivo": "Dirigir la planificación, adaptación y ejecución del plan de mercadeo de las marcas de Grupo Kenex en su país, asegurando la disciplina presupuestaria local, el despliegue oportuno de campañas, contenido, influencers, trade y activaciones, y la entrega de resultados medibles en ventas y posicionamiento alineados a los lineamientos corporativos.",
@@ -3758,7 +3758,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-mercadeo": {
-      "denominacion": "Coordinador(a) de Mercadeo",
+      "denominacion": "Coordinador de Mercadeo",
       "nombre_v6": "Coordinador de Mercadeo",
       "codigo": "3513",
       "escalon": "Coordinador(a) I",
@@ -3872,7 +3872,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "ejecutivo-visual-merchandising": {
-      "denominacion": "Ejecutivo(a) de Visual Merchandising",
+      "denominacion": "Ejecutivo de Visual Merchandising",
       "nombre_v6": "Ejecutivo de Visual Merchandising",
       "codigo": "2019",
       "escalon": "Analista I",
@@ -3883,7 +3883,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Mercadeo · Visual Merchandising (operación en punto de venta)",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Gerente Corporativo(a) de Visual Merchandising",
+      "reporta_a": "Gerente Corporativo de Visual Merchandising",
       "supervisa_a": [],
       "objetivo": "Ejecutar el montaje, mantenimiento y auditoría del material de exhibición, mobiliario y comunicación visual en tiendas propias, clientes mayoristas y eventos según los estándares y planogramas vigentes, asegurando una presentación impecable de las marcas de Grupo Kenex, la vigencia de precios y promociones, y el registro oportuno de evidencias en campo.",
       "responsabilidades": [
@@ -3987,7 +3987,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Mercadeo · Contenido, Redes y Diseño Local",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Mercadeo",
+      "reporta_a": "Coordinador de Mercadeo",
       "supervisa_a": [],
       "objetivo": "Ejecutar la producción de contenido ágil para redes sociales, la adaptación gráfica local de piezas de campaña y la atención diaria de la comunidad digital bajo los lineamientos del manual de marca y el calendario editorial, asegurando calidad visual, oportunidad en las publicaciones y una respuesta precisa a las interacciones de los usuarios.",
       "responsabilidades": [
@@ -4089,7 +4089,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Mercadeo · apoyo operativo país",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Mercadeo",
+      "reporta_a": "Coordinador de Mercadeo",
       "supervisa_a": [],
       "objetivo": "Ejecutar las tareas de apoyo administrativo, logístico y documental del equipo de mercadeo del país conforme a los procedimientos establecidos, asegurando el registro ordenado de bases de proveedores, creadores y gastos, el seguimiento oportuno de envíos de material promocional y la recopilación completa de evidencias de campañas y activaciones.",
       "responsabilidades": [
@@ -4176,7 +4176,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "gerente-servicio-tecnico": {
       "denominacion": "Gerente de Servicio Técnico",
-      "nombre_v6": "Gerente de servicio técnico",
+      "nombre_v6": "Gerente de Servicio Técnico",
       "codigo": "4517",
       "escalon": "Gerente",
       "apellido": "País",
@@ -4300,7 +4300,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "gerente-servicio-al-cliente": {
       "denominacion": "Gerente de Servicio al Cliente",
-      "nombre_v6": "Gerente de servicio al cliente",
+      "nombre_v6": "Gerente de Servicio al Cliente",
       "codigo": "4516",
       "escalon": "Gerente",
       "apellido": "País",
@@ -4312,8 +4312,8 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Con ocupantes",
       "reporta_a": "Gerente de Unidad de Negocio de Postventa",
       "supervisa_a": [
-        "Supervisor(a) de Servicio al Cliente",
-        "Coordinador(a) de Servicio al Cliente",
+        "Supervisor de Servicio al Cliente",
+        "Coordinador de Servicio al Cliente",
         "Especialista de Servicio al Cliente"
       ],
       "objetivo": "Dirigir la operación omnicanal de atención al cliente, la gestión de garantías de marca propia, los reembolsos y el escalamiento de reclamos críticos en el país, asegurando la adopción de los estándares regionales de servicio, el cumplimiento de los tiempos de respuesta, la recuperación de clientes insatisfechos y la mejora continua de la experiencia de postventa.",
@@ -4423,7 +4423,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "subgerente-servicio-tecnico": {
       "denominacion": "Subgerente de Servicio Técnico",
-      "nombre_v6": "Subgerente de servicio técnico",
+      "nombre_v6": "Subgerente de Servicio Técnico",
       "codigo": "4015",
       "escalon": "Coordinador(a) II",
       "apellido": "País",
@@ -4537,7 +4537,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "supervisor-servicio-al-cliente": {
-      "denominacion": "Supervisor(a) de Servicio al Cliente",
+      "denominacion": "Supervisor de Servicio al Cliente",
       "nombre_v6": "Supervisor de Servicio al Cliente",
       "codigo": "4012",
       "escalon": "Supervisor(a)",
@@ -4652,7 +4652,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "especialista-soporte-tecnico": {
       "denominacion": "Especialista de Soporte Técnico",
-      "nombre_v6": "Especialista Soporte Técnico",
+      "nombre_v6": "Especialista de Soporte Técnico",
       "codigo": "3522",
       "escalon": "Especialista",
       "apellido": null,
@@ -4765,7 +4765,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "especialista-servicio-al-cliente": {
       "denominacion": "Especialista de Servicio al Cliente",
-      "nombre_v6": "Especialista de servicio al cliente",
+      "nombre_v6": "Especialista de Servicio al Cliente",
       "codigo": "3520",
       "escalon": "Especialista",
       "apellido": null,
@@ -4875,7 +4875,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-servicio-al-cliente": {
-      "denominacion": "Coordinador(a) de Servicio al Cliente",
+      "denominacion": "Coordinador de Servicio al Cliente",
       "nombre_v6": "Coordinador de Servicio al Cliente",
       "codigo": "3516",
       "escalon": "Coordinador(a) I",
@@ -4997,7 +4997,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "analista-servicio-tecnico": {
       "denominacion": "Analista de Servicio Técnico",
-      "nombre_v6": "Analista de servicio técnico",
+      "nombre_v6": "Analista de Servicio Técnico",
       "codigo": "2016",
       "escalon": "Analista I",
       "apellido": null,
@@ -5115,7 +5115,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Postventa · Servicio al Cliente (operación país)",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Servicio al Cliente",
+      "reporta_a": "Coordinador de Servicio al Cliente",
       "supervisa_a": [],
       "objetivo": "Atender y resolver de extremo a extremo los contactos omnicanal de clientes, solicitudes de garantía de marca propia, trámites de presupuestos de reparación y solicitudes de reembolso conforme a los protocolos vigentes, asegurando una comunicación empática, el registro completo de cada caso y el escalamiento oportuno de situaciones críticas.",
       "responsabilidades": [
@@ -5232,7 +5232,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Postventa · Servicio al Cliente (apoyo operativo país)",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Coordinador(a) de Servicio al Cliente",
+      "reporta_a": "Coordinador de Servicio al Cliente",
       "supervisa_a": [],
       "objetivo": "Ejecutar tareas operativas de recepción inicial de contactos y productos, verificación básica de documentos de respaldo, respuestas informativas mediante plantillas aprobadas y seguimiento administrativo de entregas de postventa conforme a los procedimientos definidos, asegurando registros completos y escalando sin demora toda solicitud que requiera análisis o decisión.",
       "responsabilidades": [
@@ -5327,12 +5327,12 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Operaciones y Logística · gerencia país dentro de la Dirección de Cadena de Suministro",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Gerente Corporativo(a) de Operaciones y Logística",
+      "reporta_a": "Gerente Corporativo de Operaciones y Logística",
       "supervisa_a": [
-        "Supervisor(a) de Bodega",
-        "Supervisor(a) de Operaciones",
-        "Coordinador(a) de Operaciones",
-        "Coordinador(a) País de Servicios Generales"
+        "Supervisor de Bodega",
+        "Supervisor de Operaciones",
+        "Coordinador de Operaciones",
+        "Coordinador País de Servicios Generales"
       ],
       "objetivo": "Dirigir la operación integral de bodega, recepción de importaciones, control físico de inventarios, preparación, despacho y logística inversa en su país o hub, asegurando el cumplimiento de la promesa de entrega, la exactitud del inventario, el costeo oportuno en destino y la eficiencia operativa conforme a las normas de Cadena de Suministro de Grupo Kenex.",
       "responsabilidades": [
@@ -5457,8 +5457,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "supervisor-bodega": {
-      "denominacion": "Supervisor(a) de Bodega",
-      "nombre_v6": "Jefe de bodega",
+      "denominacion": "Supervisor de Bodega",
+      "nombre_v6": "Supervisor de Bodega",
       "codigo": "4014",
       "escalon": "Supervisor(a)",
       "apellido": null,
@@ -5470,7 +5470,7 @@ window.DESCRIPCIONES_CARGO = {
       "situacion": "Con ocupantes",
       "reporta_a": "Gerente de Operaciones y Logística",
       "supervisa_a": [
-        "Operario(a) de Montacarga",
+        "Operario de Montacargas",
         "Chofer",
         "Ayudante de Almacén"
       ],
@@ -5587,7 +5587,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-operaciones": {
-      "denominacion": "Coordinador(a) de Operaciones",
+      "denominacion": "Coordinador de Operaciones",
       "nombre_v6": "Coordinador de Operaciones",
       "codigo": "3514",
       "escalon": "Coordinador(a) I",
@@ -5734,7 +5734,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Operaciones y Logística · tráfico y despacho",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Operaciones",
+      "reporta_a": "Coordinador de Operaciones",
       "supervisa_a": [],
       "objetivo": "Analizar y documentar el tráfico de embarques, la programación de despachos, la emisión de guías, la permisología de rutas y la trazabilidad de entregas por flota propia y agencias de envío, asegurando que los expedientes de transporte estén completos, las salidas fluyan sin bloqueos documentales y cada entrega quede confirmada en el sistema de Grupo Kenex.",
       "responsabilidades": [
@@ -5838,7 +5838,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "analista-logistica": {
       "denominacion": "Analista de Logística",
-      "nombre_v6": "Analista de logística",
+      "nombre_v6": "Analista de Logística",
       "codigo": "2012",
       "escalon": "Analista I",
       "apellido": null,
@@ -5848,7 +5848,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Operaciones y Logística · análisis e inventarios",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Operaciones",
+      "reporta_a": "Coordinador de Operaciones",
       "supervisa_a": [],
       "objetivo": "Analizar y consolidar la información de inventarios, traslados de reposición a tiendas y al almacén e-commerce, exactitud de stock e indicadores de desempeño logístico bajo los lineamientos establecidos, asegurando registros depurados en el sistema y reportes confiables para respaldar la toma de decisiones operativas de Grupo Kenex.",
       "responsabilidades": [
@@ -5954,8 +5954,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "operario-montacarga": {
-      "denominacion": "Operario(a) de Montacarga",
-      "nombre_v6": "Operario de montacarga",
+      "denominacion": "Operario de Montacargas",
+      "nombre_v6": "Operario de Montacargas",
       "codigo": "1019",
       "escalon": "Apoyo / Asistencial",
       "apellido": null,
@@ -5965,7 +5965,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Operaciones y Logística · bodega y manejo de carga",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Supervisor(a) de Bodega",
+      "reporta_a": "Supervisor de Bodega",
       "supervisa_a": [],
       "objetivo": "Operar de manera segura y eficiente montacargas y equipos mecánicos de elevación para la descarga, estiba en altura, abastecimiento de posiciones de recolección, movilización interna y carga de mercancía paletizada en bodega, asegurando la integridad de los productos, el orden de las ubicaciones y el cumplimiento estricto de las normas de seguridad industrial de Grupo Kenex.",
       "responsabilidades": [
@@ -6069,7 +6069,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Operaciones y Logística · transporte y reparto",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Supervisor(a) de Bodega",
+      "reporta_a": "Supervisor de Bodega",
       "supervisa_a": [],
       "objetivo": "Conducir los vehículos de flota propia asignados para el traslado y entrega oportuna de mercancía, reposiciones a tiendas y valijas administrativas conforme a las rutas establecidas, asegurando la verificación previa de la carga, la custodia física y documental durante el tránsito, el cumplimiento de las normas de tránsito y el retorno íntegro de los comprobantes firmados de Grupo Kenex.",
       "responsabilidades": [
@@ -6165,7 +6165,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Operaciones y Logística · bodega y almacén",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Supervisor(a) de Bodega",
+      "reporta_a": "Supervisor de Bodega",
       "supervisa_a": [],
       "objetivo": "Ejecutar las labores operativas de descarga, ubicación de mercancía, conteos físicos ciegos, recolección, verificación por escaneo, embalaje, etiquetado y traslados internos dentro de la bodega conforme a los procedimientos vigentes, asegurando la integridad de los productos, la exactitud en los registros del terminal y el cumplimiento oportuno de la preparación de pedidos de Grupo Kenex.",
       "responsabilidades": [
@@ -6265,8 +6265,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-administracion-y-finanzas": {
-      "denominacion": "Director(a) Corporativo(a) de Administración y Finanzas",
-      "nombre_v6": "Director de Administración y Finanzas",
+      "denominacion": "Director Corporativo de Administración y Finanzas",
+      "nombre_v6": "Director Corporativo de Administración y Finanzas",
       "codigo": "6011",
       "escalon": "Director(a)",
       "apellido": "Corporativo",
@@ -6276,11 +6276,11 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Finanzas",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
         "Gerente de Administración y Finanzas",
         "Gerente de Tesorería",
-        "Coordinador(a) Corporativo(a) de Planificación y Control Financiero"
+        "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "objetivo": "Dirigir la estrategia financiera, contable, de tesorería y de control presupuestario de Grupo Kenex en todos los países donde opera, asegurando la sostenibilidad de la liquidez, la integridad de la información consolidada, el acceso al financiamiento y el gobierno de los riesgos financieros para respaldar las decisiones de la Presidencia y la Junta Directiva.",
       "responsabilidades": [
@@ -6395,7 +6395,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "gerente-tesoreria": {
       "denominacion": "Gerente de Tesorería",
-      "nombre_v6": "Gerente de tesorería",
+      "nombre_v6": "Gerente de Tesorería",
       "codigo": "4519",
       "escalon": "Gerente",
       "apellido": "País",
@@ -6405,9 +6405,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Administración y Finanzas · Tesorería",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Administración y Finanzas",
+      "reporta_a": "Director Corporativo de Administración y Finanzas",
       "supervisa_a": [
-        "Coordinador(a) de Administración y Finanzas"
+        "Coordinador de Administración y Finanzas"
       ],
       "objetivo": "Dirigir la gestión del flujo de caja, la programación y ejecución de pagos, el financiamiento bancario, la administración cambiaria y la política de crédito a clientes en su ámbito de responsabilidad, asegurando la disponibilidad oportuna de fondos, la relación eficiente con la banca y el resguardo de la liquidez de Grupo Kenex.",
       "responsabilidades": [
@@ -6534,10 +6534,10 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Administración y Finanzas · gerencia país dentro de la Dirección de Finanzas",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Administración y Finanzas",
+      "reporta_a": "Director Corporativo de Administración y Finanzas",
       "supervisa_a": [
-        "Coordinador(a) de Administración y Finanzas",
-        "Coordinador(a) de Importaciones"
+        "Coordinador de Administración y Finanzas",
+        "Coordinador de Importaciones"
       ],
       "objetivo": "Dirigir la operación contable, tributaria, administrativa y de control interno del país, asegurando el cierre oportuno y confiable de los estados financieros, el cumplimiento del marco fiscal local, el control de compras locales y presupuestos, y la entrega de información veraz para la gestión financiera de Grupo Kenex.",
       "responsabilidades": [
@@ -6653,7 +6653,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-importaciones": {
-      "denominacion": "Coordinador(a) de Importaciones",
+      "denominacion": "Coordinador de Importaciones",
       "nombre_v6": "Coordinador de Importaciones",
       "codigo": "3512",
       "escalon": "Coordinador(a) I",
@@ -6758,7 +6758,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-administracion-y-finanzas": {
-      "denominacion": "Coordinador(a) de Administración y Finanzas",
+      "denominacion": "Coordinador de Administración y Finanzas",
       "nombre_v6": "Coordinador de Administración y Finanzas",
       "codigo": "3511",
       "escalon": "Coordinador(a) I",
@@ -6899,7 +6899,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Administración y Finanzas · operación país",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Administración y Finanzas",
+      "reporta_a": "Coordinador de Administración y Finanzas",
       "supervisa_a": [],
       "objetivo": "Ejecutar con autonomía los análisis contables, conciliaciones complejas, declaraciones tributarias, controles de activos fijos y preparación de cierres y auditorías del país, asegurando la exactitud técnica de los saldos y el cumplimiento oportuno de las obligaciones fiscales y contables de Grupo Kenex.",
       "responsabilidades": [
@@ -7025,7 +7025,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Administración y Finanzas · operación país",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Administración y Finanzas",
+      "reporta_a": "Coordinador de Administración y Finanzas",
       "supervisa_a": [],
       "objetivo": "Ejecutar los procesos operativos de facturación fiscal, registro y aplicación de cobranzas, conciliaciones rutinarias y análisis administrativos de cuentas bajo lineamientos establecidos, asegurando la exactitud de los comprobantes y saldos diarios que alimentan la contabilidad y la tesorería del país.",
       "responsabilidades": [
@@ -7116,7 +7116,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "asistente-administracion-y-finanzas": {
       "denominacion": "Asistente de Administración y Finanzas",
-      "nombre_v6": "Asistente de Administración y finanzas",
+      "nombre_v6": "Asistente de Administración y Finanzas",
       "codigo": "1012",
       "escalon": "Apoyo / Asistencial",
       "apellido": null,
@@ -7126,7 +7126,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Administración y Finanzas · apoyo operativo país",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Administración y Finanzas",
+      "reporta_a": "Coordinador de Administración y Finanzas",
       "supervisa_a": [],
       "objetivo": "Ejecutar las tareas de recepción, registro, cotejo documental, archivo y seguimiento administrativo de facturas de proveedores, cierres de caja de tiendas y compras locales conforme a los procedimientos definidos, asegurando que los expedientes y registros base queden completos y oportunos para el área financiera.",
       "responsabilidades": [
@@ -7209,7 +7209,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-desarrollo-corporativo": {
-      "denominacion": "Director(a) Corporativo(a) de Desarrollo Corporativo",
+      "denominacion": "Director de Desarrollo Corporativo",
       "nombre_v6": "Director de Desarrollo Corporativo",
       "codigo": "6010",
       "escalon": "Director(a)",
@@ -7220,10 +7220,10 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Desarrollo Corporativo",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
         "Gerente de Recursos Humanos",
-        "Coordinador(a) Corporativo(a) de Formación"
+        "Coordinador Corporativo de Formación"
       ],
       "objetivo": "Dirigir la estrategia integral de talento humano, estructura organizativa, formación corporativa, cultura y gestión del cambio de Grupo Kenex en todos los países donde opera, asegurando que la organización cuente con el talento, las capacidades y la adopción de procesos necesarios para sostener su crecimiento y transformación.",
       "responsabilidades": [
@@ -7328,7 +7328,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "gerente-recursos-humanos": {
       "denominacion": "Gerente de Recursos Humanos",
-      "nombre_v6": "Gerente de recursos humanos",
+      "nombre_v6": "Gerente de Recursos Humanos",
       "codigo": "4515",
       "escalon": "Gerente",
       "apellido": "País",
@@ -7338,9 +7338,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Recursos Humanos · gerencia país dentro de la Dirección de Desarrollo Corporativo",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Desarrollo Corporativo",
+      "reporta_a": "Director de Desarrollo Corporativo",
       "supervisa_a": [
-        "Coordinador(a) de Recursos Humanos"
+        "Coordinador de Recursos Humanos"
       ],
       "objetivo": "Dirigir los procesos de gestión del talento humano y relaciones laborales en el país —atracción, incorporación, compensación, desempeño, clima, bienestar, cumplimiento laboral y desvinculaciones—, asegurando la disponibilidad del personal idóneo, el cumplimiento estricto de la normativa laboral local y el fortalecimiento de la cultura organizacional.",
       "responsabilidades": [
@@ -7454,7 +7454,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-recursos-humanos": {
-      "denominacion": "Coordinador(a) de Recursos Humanos",
+      "denominacion": "Coordinador de Recursos Humanos",
       "nombre_v6": "Coordinador de Recursos Humanos",
       "codigo": "3515",
       "escalon": "Coordinador(a) I",
@@ -7599,7 +7599,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Recursos Humanos · operación país",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Recursos Humanos",
+      "reporta_a": "Coordinador de Recursos Humanos",
       "supervisa_a": [],
       "objetivo": "Ejecutar los procesos técnicos de cálculo de nómina, obligaciones de seguridad social, liquidaciones laborales, reclutamiento inicial y administración operativa de beneficios y trámites de personal, garantizando la precisión de los cálculos, el cumplimiento de fechas legales y la actualización confiable de registros.",
       "responsabilidades": [
@@ -7707,7 +7707,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Recursos Humanos · apoyo operativo país",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Recursos Humanos",
+      "reporta_a": "Coordinador de Recursos Humanos",
       "supervisa_a": [],
       "objetivo": "Brindar soporte administrativo, logístico y documental a las operaciones diarias de Recursos Humanos —archivo de expedientes, atención inicial de solicitudes de colaboradores, logística de ingresos y actividades de bienestar y formación—, asegurando orden, oportunidad y confidencialidad en los registros del área.",
       "responsabilidades": [
@@ -7793,7 +7793,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "gerente-tecnologia-y-sistemas": {
       "denominacion": "Gerente de Tecnología y Sistemas",
-      "nombre_v6": "Gerente de tecnología y sistemas",
+      "nombre_v6": "Gerente de Tecnología y Sistemas",
       "codigo": "4518",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -7803,10 +7803,10 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Tecnología, Gobernanza del Dato y Cumplimiento · gerencia corporativa de staff",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
-        "Coordinador(a) de Sistemas",
-        "Coordinador(a) de Soporte Técnico",
+        "Coordinador de Sistemas",
+        "Coordinador de Soporte Técnico",
         "Especialista de Tecnología"
       ],
       "objetivo": "Dirigir la estrategia corporativa de tecnología de información, arquitectura de sistemas, ciberseguridad, gobernanza del dato y continuidad operativa de Grupo Kenex en todos los países, asegurando plataformas integradas, controles de riesgo tecnológico efectivos y soporte confiable que habiliten el crecimiento comercial y la adopción segura de inteligencia artificial.",
@@ -7937,7 +7937,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "especialista-tecnologia": {
       "denominacion": "Especialista de Tecnología",
-      "nombre_v6": "Especialista de tecnología",
+      "nombre_v6": "Especialista de Tecnología",
       "codigo": "3521",
       "escalon": "Especialista",
       "apellido": null,
@@ -8051,7 +8051,7 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-soporte-tecnico": {
-      "denominacion": "Coordinador(a) de Soporte Técnico",
+      "denominacion": "Coordinador de Soporte Técnico",
       "nombre_v6": "Coordinador de Soporte Técnico",
       "codigo": "3517",
       "escalon": "Coordinador(a) I",
@@ -8153,8 +8153,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-sistemas": {
-      "denominacion": "Coordinador(a) de Sistemas",
-      "nombre_v6": "Coordinador de sistemas",
+      "denominacion": "Coordinador de Sistemas",
+      "nombre_v6": "Coordinador de Sistemas",
       "codigo": "3516",
       "escalon": "Coordinador(a) I",
       "apellido": "País",
@@ -8302,7 +8302,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Tecnología de Información · operación de sistemas, soporte en sitio y datos",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Coordinador(a) de Sistemas",
+      "reporta_a": "Coordinador de Sistemas",
       "supervisa_a": [],
       "objetivo": "Ejecutar bajo lineamientos definidos el soporte técnico en sitio, la instalación de infraestructura en sedes y tiendas, el monitoreo diario de integraciones y las rutinas operativas de captación, validación de calidad y actualización de tableros de datos, asegurando la continuidad operativa de los equipos y la confiabilidad de la información de Grupo Kenex.",
       "responsabilidades": [
@@ -8421,7 +8421,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "PMO · Gerencia Corporativa (y Gerencia País donde aplica)",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
         "Especialista de Producto y Proyectos"
       ],
@@ -8537,7 +8537,7 @@ window.DESCRIPCIONES_CARGO = {
     },
     "especialista-producto-y-proyectos": {
       "denominacion": "Especialista de Producto y Proyectos",
-      "nombre_v6": "Especialista de producto y proyectos",
+      "nombre_v6": "Especialista de Producto y Proyectos",
       "codigo": "3519",
       "escalon": "Especialista",
       "apellido": null,
@@ -8646,8 +8646,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-cadena-de-suministros": {
-      "denominacion": "Director(a) Corporativo(a) de Cadena de Suministros",
-      "nombre_v6": "Director de Cadena de Suministros",
+      "denominacion": "Director Corporativo de Cadena de Suministros",
+      "nombre_v6": "Director Corporativo de Cadena de Suministros",
       "codigo": "6015",
       "escalon": "Director(a)",
       "apellido": "Corporativo",
@@ -8657,10 +8657,10 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Cadena de Suministro",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
-        "Gerente Corporativo(a) de Operaciones y Logística",
-        "Gerente Corporativo(a) de Inventario"
+        "Gerente Corporativo de Operaciones y Logística",
+        "Gerente Corporativo de Inventario"
       ],
       "objetivo": "Dirigir la estrategia corporativa de logística internacional, operaciones de almacén, distribución regional y control de inventarios de Grupo Kenex desde el embarque en origen hasta la entrega a países, tiendas y clientes, asegurando la exactitud del inventario, el cumplimiento de la promesa de entrega y la eficiencia del costo logístico.",
       "responsabilidades": [
@@ -8782,8 +8782,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "director-compras": {
-      "denominacion": "Director(a) Corporativo(a) de Compras",
-      "nombre_v6": "Director de Compras",
+      "denominacion": "Director Corporativo de Compras",
+      "nombre_v6": "Director Corporativo de Compras",
       "codigo": "6014",
       "escalon": "Director(a)",
       "apellido": "Corporativo",
@@ -8793,10 +8793,10 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Compras",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [
-        "Coordinador(a) de Compras",
-        "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento"
+        "Coordinador de Compras",
+        "Coordinador Corporativo de Planificación de Compras y Reabastecimiento"
       ],
       "objetivo": "Dirigir la estrategia corporativa de compras internacionales, abastecimiento de marcas propias y representadas, planificación de reabastecimiento país-hub y procura interna de Grupo Kenex en todos los países, asegurando la disponibilidad oportuna de producto, condiciones comerciales competitivas y el cumplimiento de una política única de compras en toda la región.",
       "responsabilidades": [
@@ -8925,8 +8925,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "consultor-juridico": {
-      "denominacion": "Consultor(a) Jurídico(a)",
-      "nombre_v6": "Consultor(a) Jurídico(a)",
+      "denominacion": "Consultor Jurídico",
+      "nombre_v6": "Consultor Jurídico",
       "codigo": "5010",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -8936,7 +8936,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Presidencia · Consultoría Jurídica",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [],
       "objetivo": "Dirigir la asesoría jurídica corporativa, el marco contractual, la estructura societaria, la protección de propiedad intelectual y el cumplimiento regulatorio de Grupo Kenex en todos los países donde opera, asegurando la prevención de riesgos legales, la coherencia normativa entre sociedades y la defensa efectiva de los intereses patrimoniales y reputacionales del grupo ante la Presidencia y la Junta Directiva.",
       "responsabilidades": [
@@ -9057,8 +9057,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-relaciones-corporativas": {
-      "denominacion": "Coordinador(a) de Relaciones Corporativas",
-      "nombre_v6": "Coordinador(a) de Relaciones Corporativas",
+      "denominacion": "Coordinador de Relaciones Corporativas",
+      "nombre_v6": "Coordinador de Relaciones Corporativas",
       "codigo": "3524",
       "escalon": "Coordinador(a) I",
       "apellido": "Corporativo",
@@ -9068,7 +9068,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Presidencia · Coordinación de Relaciones Corporativas",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [],
       "objetivo": "Coordinar la agenda y el despacho ejecutivo de la Presidencia, el registro y seguimiento de los acuerdos de los órganos de gobierno, la comunicación institucional interna y externa con una sola voz y las relaciones públicas y gremiales de Grupo Kenex, asegurando alineación ejecutiva, trazabilidad de decisiones y coherencia reputacional en todos los países.",
       "responsabilidades": [
@@ -9175,8 +9175,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-gobierno-ia": {
-      "denominacion": "Gerente Corporativo(a) de Gobierno de IA",
-      "nombre_v6": "Gerente Corporativo(a) de Gobierno de IA",
+      "denominacion": "Gerente Corporativo de Gobierno de IA",
+      "nombre_v6": "Gerente Corporativo de Gobierno de IA",
       "codigo": "5012",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -9186,7 +9186,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Presidencia · Gobierno de IA",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Presidente(a) · CEO",
+      "reporta_a": "Presidente · CEO",
       "supervisa_a": [],
       "objetivo": "Dirigir el gobierno de la inteligencia artificial y la inteligencia de negocio (BI) de Grupo Kenex en todos los países, fijando la política y los estándares éticos y de calidad del dato, liderando el Comité de Gobierno del Dato e IA y convirtiendo los datos certificados en tableros, modelos analíticos y soluciones de automatización que generen valor medible sin comprometer la seguridad ni la integridad de la información.",
       "responsabilidades": [
@@ -9315,8 +9315,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-desarrollo-calidad-productos": {
-      "denominacion": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
-      "nombre_v6": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+      "denominacion": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+      "nombre_v6": "Gerente Corporativo de Desarrollo y Calidad de Productos",
       "codigo": "5013",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -9326,9 +9326,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Innovación y Desarrollo de Productos · Desarrollo y Calidad de Productos",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Innovación y Desarrollo de Productos",
+      "reporta_a": "Director Corporativo de Innovación y Desarrollo de Productos",
       "supervisa_a": [
-        "Coordinador(a) Corporativo(a) de Diseño Industrial"
+        "Coordinador Corporativo de Diseño Industrial"
       ],
       "objetivo": "Dirigir el desarrollo integral, el diseño físico, digital y de empaque, la validación de muestras, las licencias de marca de terceros y el aseguramiento de calidad en mercado de los productos de marca propia de Grupo Kenex, actuando como dueño único de la especificación para entregar productos listos para compra y lanzamiento que cumplan el sistema de marca, los costos objetivo y los estándares de calidad.",
       "responsabilidades": [
@@ -9445,8 +9445,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-innovacion-tecnologia-productos": {
-      "denominacion": "Gerente Corporativo(a) de Innovación y Tecnología de Productos",
-      "nombre_v6": "Gerente Corporativo(a) de Innovación y Tecnología de Productos",
+      "denominacion": "Gerente Corporativo de Innovación y Tecnología de Productos",
+      "nombre_v6": "Gerente Corporativo de Innovación y Tecnología de Productos",
       "codigo": "5015",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -9456,7 +9456,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Innovación y Desarrollo de Productos · Innovación y Tecnología de Productos",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Innovación y Desarrollo de Productos",
+      "reporta_a": "Director Corporativo de Innovación y Desarrollo de Productos",
       "supervisa_a": [],
       "objetivo": "Dirigir la estrategia tecnológica, la arquitectura de hardware, firmware y aplicaciones móviles, y la cartera de innovación de los productos conectados de Grupo Kenex, fijando las especificaciones técnicas de cada desarrollo, homologando capacidades tecnológicas de fabricantes y patrocinando los proyectos de innovación hasta el piloto para asegurar productos confiables, competitivos y escalables.",
       "responsabilidades": [
@@ -9564,8 +9564,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-diseno-industrial": {
-      "denominacion": "Coordinador(a) Corporativo(a) de Diseño Industrial",
-      "nombre_v6": "Coordinador(a) Corporativo(a) de Diseño Industrial",
+      "denominacion": "Coordinador Corporativo de Diseño Industrial",
+      "nombre_v6": "Coordinador Corporativo de Diseño Industrial",
       "codigo": "3525",
       "escalon": "Coordinador(a) I",
       "apellido": "Corporativo",
@@ -9575,7 +9575,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Innovación y Desarrollo de Productos · Diseño Industrial",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+      "reporta_a": "Gerente Corporativo de Desarrollo y Calidad de Productos",
       "supervisa_a": [],
       "objetivo": "Coordinar y ejecutar el diseño industrial de los productos físicos de marca propia de Grupo Kenex —relojes, dispositivos de audio, correas, termos y accesorios—, desarrollando propuestas de forma, materiales, colores y acabados, elaborando las especificaciones técnicas de diseño para fábrica y verificando muestras físicas bajo el sistema de marca vigente y el calendario de lanzamientos.",
       "responsabilidades": [
@@ -9663,8 +9663,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-compras": {
-      "denominacion": "Coordinador(a) de Compras",
-      "nombre_v6": "Coordinador(a) de Compras",
+      "denominacion": "Coordinador de Compras",
+      "nombre_v6": "Coordinador de Compras",
       "codigo": "3526",
       "escalon": "Coordinador(a) I",
       "apellido": "Corporativo",
@@ -9674,7 +9674,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Compras · Compras Casio / Compras Cubitt / Compras Internas · Procura",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Compras",
+      "reporta_a": "Director Corporativo de Compras",
       "supervisa_a": [],
       "objetivo": "Coordinar y ejecutar el proceso integral de compras de su frente asignado —marca representada (Casio), marca propia (Cubitt) o procura local por país— dentro de la Dirección de Compras de Grupo Kenex, asegurando la disponibilidad oportuna de productos, repuestos, bienes y servicios, condiciones comerciales competitivas, gestión estructurada de proveedores y estricto apego a la política única de compras del grupo.",
       "responsabilidades": [
@@ -9713,7 +9713,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "Compras Casio (Corporativo)",
           "codigo": "3526",
-          "reporta_a": "Director(a) Corporativo(a) de Compras",
+          "reporta_a": "Director Corporativo de Compras",
           "responsabilidades": [
             {
               "proceso": "Compra internacional a marca representada (Casio)",
@@ -9740,7 +9740,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "Compras Cubitt (Corporativo)",
           "codigo": "3526",
-          "reporta_a": "Director(a) Corporativo(a) de Compras",
+          "reporta_a": "Director Corporativo de Compras",
           "responsabilidades": [
             {
               "proceso": "Compra internacional a marca propia (Cubitt)",
@@ -9774,7 +9774,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "Compras Internas · Procura (País)",
           "codigo": "3526",
-          "reporta_a": "Director(a) Corporativo(a) de Compras",
+          "reporta_a": "Director Corporativo de Compras",
           "responsabilidades": [
             {
               "proceso": "Compra local de bienes y servicios por país",
@@ -9854,8 +9854,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-planificacion-compras": {
-      "denominacion": "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento",
-      "nombre_v6": "Coordinador(a) Corporativo(a) de Planificación de Compras y Reabastecimiento",
+      "denominacion": "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+      "nombre_v6": "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
       "codigo": "3527",
       "escalon": "Coordinador(a) I",
       "apellido": "Corporativo",
@@ -9865,7 +9865,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Compras · Planificación de Compras y Reabastecimiento",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Compras",
+      "reporta_a": "Director Corporativo de Compras",
       "supervisa_a": [],
       "objetivo": "Planificar las compras que cada país realiza al hub de Kenex Panamá y programar el reabastecimiento y la distribución hacia países, canales y puntos de venta con base en el inventario cuadrado, las metas comerciales y el comportamiento de ventas, asegurando cobertura óptima de surtido, equilibrio de stock entre mercados y emisión oportuna de las órdenes de reparto para su ejecución por Cadena de Suministro.",
       "responsabilidades": [
@@ -9976,8 +9976,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-corporativo-operaciones-logistica": {
-      "denominacion": "Gerente Corporativo(a) de Operaciones y Logística",
-      "nombre_v6": "Gerente Corporativo(a) de Operaciones y Logística",
+      "denominacion": "Gerente Corporativo de Operaciones y Logística",
+      "nombre_v6": "Gerente Corporativo de Operaciones y Logística",
       "codigo": "5017",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -9987,9 +9987,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Cadena de Suministro · Operaciones y Logística Corporativa",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Cadena de Suministros",
+      "reporta_a": "Director Corporativo de Cadena de Suministros",
       "supervisa_a": [
-        "Coordinador(a) Corporativo(a) de Despacho",
+        "Coordinador Corporativo de Despacho",
         "Gerente de Operaciones y Logística"
       ],
       "objetivo": "Dirigir la operación corporativa de logística internacional, el almacén principal (hub) y la red de operaciones logísticas de país de Grupo Kenex, asegurando el cumplimiento integral de la promesa de entrega desde el embarque en origen hasta la recepción en países, tiendas y clientes, la estandarización operativa entre bodegas y la eficiencia del costo logístico conforme a la estrategia de la Dirección de Cadena de Suministros.",
@@ -10116,8 +10116,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-corporativo-inventario": {
-      "denominacion": "Gerente Corporativo(a) de Inventario",
-      "nombre_v6": "Gerente Corporativo(a) de Inventario",
+      "denominacion": "Gerente Corporativo de Inventario",
+      "nombre_v6": "Gerente Corporativo de Inventario",
       "codigo": "5018",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -10127,7 +10127,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Cadena de Suministro · Inventario",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Director(a) Corporativo(a) de Cadena de Suministros",
+      "reporta_a": "Director Corporativo de Cadena de Suministros",
       "supervisa_a": [],
       "objetivo": "Dirigir la estrategia corporativa y el sistema independiente de control de inventarios de Grupo Kenex en el hub principal, las bodegas país, las tiendas y los almacenes de comercio electrónico, definiendo políticas de cobertura, mínimos, conteos y conciliación para asegurar la exactitud del stock físico frente al sistema y entregar inventario cuadrado como base única de decisión a Compras, Comercial y Finanzas.",
       "responsabilidades": [
@@ -10231,8 +10231,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-despacho": {
-      "denominacion": "Coordinador(a) Corporativo(a) de Despacho",
-      "nombre_v6": "Coordinador(a) Corporativo(a) de Despacho",
+      "denominacion": "Coordinador Corporativo de Despacho",
+      "nombre_v6": "Coordinador Corporativo de Despacho",
       "codigo": "3528",
       "escalon": "Coordinador(a) I",
       "apellido": "Corporativo",
@@ -10242,7 +10242,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Cadena de Suministro · Despacho",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Gerente Corporativo(a) de Operaciones y Logística",
+      "reporta_a": "Gerente Corporativo de Operaciones y Logística",
       "supervisa_a": [
         "Analista de Tráfico y Despacho"
       ],
@@ -10347,8 +10347,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-servicios-generales": {
-      "denominacion": "Coordinador(a) País de Servicios Generales",
-      "nombre_v6": "Coordinador(a) País de Servicios Generales",
+      "denominacion": "Coordinador País de Servicios Generales",
+      "nombre_v6": "Coordinador País de Servicios Generales",
       "codigo": "3529",
       "escalon": "Coordinador(a) I",
       "apellido": "País",
@@ -10475,8 +10475,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-planificacion-demanda": {
-      "denominacion": "Gerente Corporativo(a) de Planificación de la Demanda y Nuevos Mercados",
-      "nombre_v6": "Gerente Corporativo(a) de Planificación de la Demanda y Nuevos Mercados",
+      "denominacion": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+      "nombre_v6": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "codigo": "5019",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -10486,7 +10486,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Planificación de la Demanda y Nuevos Mercados",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "reporta_a": "Director Corporativo Comercial",
       "supervisa_a": [],
       "objetivo": "Dirigir la planificación de la demanda de la marca propia Cubitt, consolidar el plan regional de demanda de todas las marcas del grupo, asignar las metas comerciales por país, canal y tienda, y estructurar el estudio y la entrada a nuevos mercados y canales de Grupo Kenex, asegurando una línea base única y confiable para la toma de decisiones comerciales, financieras y de abastecimiento.",
       "responsabilidades": [
@@ -10610,8 +10610,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-marca-casio": {
-      "denominacion": "Gerente Corporativo(a) de Marca Casio",
-      "nombre_v6": "Gerente Corporativo(a) de Marca Casio",
+      "denominacion": "Gerente Corporativo de Marca Casio",
+      "nombre_v6": "Gerente Corporativo de Marca Casio",
       "codigo": "5020",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -10621,7 +10621,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Marca Casio",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "reporta_a": "Director Corporativo Comercial",
       "supervisa_a": [],
       "objetivo": "Dirigir la estrategia regional de la marca representada Casio en Grupo Kenex, traduciendo los lineamientos de la casa matriz en el plan anual de marca, el presupuesto de coinversión, las normas de gestión para los países y la planificación de la demanda por modelo, país y canal, para maximizar el posicionamiento, el cumplimiento de acuerdos con la casa matriz y el desempeño comercial de la marca.",
       "responsabilidades": [
@@ -10754,7 +10754,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Gerencia País (CO / US / GT)",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) Comercial",
+      "reporta_a": "Director Corporativo Comercial",
       "supervisa_a": [],
       "objetivo": "Coordinar la ejecución comercial integral y la articulación operativa de Grupo Kenex en el mercado asignado (filiales propias o mercados con operación tercerizada), enlazando a los equipos locales y operadores con la Dirección Corporativa Comercial y las áreas regionales para asegurar el cumplimiento de resultados, la coherencia operativa y, cuando corresponda, el respaldo de la representación legal local.",
       "responsabilidades": [
@@ -10873,7 +10873,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Ventas · Ventas al Mayor",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "reporta_a": "Gerente Corporativo Comercial",
       "supervisa_a": [
         "Gerente Comercial"
       ],
@@ -11009,7 +11009,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Ventas · Retail",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "reporta_a": "Gerente Corporativo Comercial",
       "supervisa_a": [
         "Gerente de Ventas"
       ],
@@ -11146,7 +11146,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Ventas · E-commerce y Growth",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "reporta_a": "Gerente Corporativo Comercial",
       "supervisa_a": [
         "Gerente de E-Commerce"
       ],
@@ -11289,7 +11289,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Ventas · Postventa",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Gerente Corporativo(a) Comercial",
+      "reporta_a": "Gerente Corporativo Comercial",
       "supervisa_a": [
         "Gerente de Servicio al Cliente",
         "Gerente de Servicio Técnico"
@@ -11423,8 +11423,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "gerente-diseno-creatividad": {
-      "denominacion": "Gerente Corporativo(a) de Diseño y Creatividad",
-      "nombre_v6": "Gerente Corporativo(a) de Diseño y Creatividad",
+      "denominacion": "Gerente Corporativo de Diseño y Creatividad",
+      "nombre_v6": "Gerente Corporativo de Diseño y Creatividad",
       "codigo": "5016",
       "escalon": "Gerente",
       "apellido": "Corporativo",
@@ -11434,7 +11434,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Diseño y Estrategia de Marca · Creatividad y Contenido Audiovisual / Diseño de Identidad de Marca",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
+      "reporta_a": "Director Corporativo de Diseño y Estrategia de Marca",
       "supervisa_a": [
         "Analista de Contenido y Diseño"
       ],
@@ -11470,7 +11470,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "Creatividad y Contenido Audiovisual",
           "codigo": "5016",
-          "reporta_a": "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
+          "reporta_a": "Director Corporativo de Diseño y Estrategia de Marca",
           "responsabilidades": [
             {
               "proceso": "Desarrollo y ejecución de campañas",
@@ -11498,7 +11498,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "Diseño de Identidad de Marca",
           "codigo": "5016",
-          "reporta_a": "Director(a) Corporativo(a) de Diseño y Estrategia de Marca",
+          "reporta_a": "Director Corporativo de Diseño y Estrategia de Marca",
           "responsabilidades": [
             {
               "proceso": "Gestión de la identidad y del sistema de marca",
@@ -11591,9 +11591,9 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Mercadeo · Social y Contenido / Cuentas Clave y Trade",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) de Mercadeo",
+      "reporta_a": "Director de Mercadeo",
       "supervisa_a": [
-        "Coordinador(a) de Mercadeo",
+        "Coordinador de Mercadeo",
         "Especialista de Mercadeo"
       ],
       "objetivo": "Dirigir la estrategia regional, la planificación y el desempeño de la activación de marca en canales digitales y sociales o en cuentas clave y trade marketing de Grupo Kenex, asegurando la ejecución coherente del plan anual de mercadeo en todos los países, el cumplimiento presupuestario y la generación medible de demanda, visibilidad y preferencia hacia las marcas del grupo.",
@@ -11628,7 +11628,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "Social y Contenido",
           "codigo": "4814",
-          "reporta_a": "Director(a) de Mercadeo",
+          "reporta_a": "Director de Mercadeo",
           "responsabilidades": [
             {
               "proceso": "Gestión de contenido, redes sociales y comunidad",
@@ -11656,7 +11656,7 @@ window.DESCRIPCIONES_CARGO = {
         {
           "unidad": "Cuentas Clave y Trade",
           "codigo": "4814",
-          "reporta_a": "Director(a) de Mercadeo",
+          "reporta_a": "Director de Mercadeo",
           "responsabilidades": [
             {
               "proceso": "Gestión de mobiliario, POP y activaciones en punto de venta",
@@ -11749,7 +11749,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección Comercial · Mercadeo · Insights y ROI",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Director(a) de Mercadeo",
+      "reporta_a": "Director de Mercadeo",
       "supervisa_a": [],
       "objetivo": "Dirigir la inteligencia de mercado, la investigación del consumidor y la medición del retorno e incrementalidad de la inversión de mercadeo de Grupo Kenex en todos los países, generando evidencia cuantitativa y modelos analíticos confiables para orientar las decisiones de portafolio, precios, lanzamientos y asignación presupuestaria de Mercadeo, Innovación y Desarrollo de Productos y el Comité Comercial.",
       "responsabilidades": [
@@ -11855,8 +11855,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-planificacion-financiera": {
-      "denominacion": "Coordinador(a) Corporativo(a) de Planificación y Control Financiero",
-      "nombre_v6": "Coordinador(a) Corporativo(a) de Planificación y Control Financiero",
+      "denominacion": "Coordinador Corporativo de Planificación y Control Financiero",
+      "nombre_v6": "Coordinador Corporativo de Planificación y Control Financiero",
       "codigo": "3530",
       "escalon": "Coordinador(a) I",
       "apellido": "Corporativo",
@@ -11866,7 +11866,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Finanzas · Planificación y Control Financiero",
       "estado": "borrador",
       "situacion": "Sin ocupantes hoy",
-      "reporta_a": "Director(a) Corporativo(a) de Administración y Finanzas",
+      "reporta_a": "Director Corporativo de Administración y Finanzas",
       "supervisa_a": [],
       "objetivo": "Coordinar y ejecutar la planificación financiera consolidada, la formulación y el control presupuestario (CAPEX y OPEX), el análisis de márgenes y rentabilidad, y la consolidación de los indicadores de gestión de Grupo Kenex en todos los países, aplicando un método homogéneo para suministrar información oportuna y confiable a la Dirección de Finanzas, al Comité de Finanzas y Riesgos y a la Junta Directiva.",
       "responsabilidades": [
@@ -11972,8 +11972,8 @@ window.DESCRIPCIONES_CARGO = {
       ]
     },
     "coordinador-formacion": {
-      "denominacion": "Coordinador(a) Corporativo(a) de Formación",
-      "nombre_v6": "Coordinador(a) Corporativo(a) de Formación",
+      "denominacion": "Coordinador Corporativo de Formación",
+      "nombre_v6": "Coordinador Corporativo de Formación",
       "codigo": "3531",
       "escalon": "Coordinador(a) I",
       "apellido": "Corporativo",
@@ -11983,7 +11983,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Desarrollo Corporativo · Formación · Universidad Corporativa",
       "estado": "borrador",
       "situacion": "Con ocupantes",
-      "reporta_a": "Director(a) Corporativo(a) de Desarrollo Corporativo",
+      "reporta_a": "Director de Desarrollo Corporativo",
       "supervisa_a": [],
       "objetivo": "Coordinar el diseño, despliegue y evaluación de la estrategia corporativa de formación, la Universidad Corporativa, la certificación en competencias digitales e inteligencia artificial y la habilitación de procesos en Grupo Kenex para todos los países, asegurando el cierre de brechas de competencias, la transmisión de la cultura organizacional y la adopción sostenida de los estándares de trabajo.",
       "responsabilidades": [
