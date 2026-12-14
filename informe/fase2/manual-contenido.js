@@ -8952,14 +8952,14 @@ window.MANUAL_CONTENIDO = {
       "4.1 Recepción, categorización y evaluación",
       "Director(a) de Proyectos (PMO)",
       "Director(a) de Proyectos (PMO)",
-      "Gerentes de primera línea",
+      "Gerentes de primera línea · Coordinador(a) de Relaciones Corporativas",
       "Junta Directiva"
      ],
      [
       "4.2 Planificación, ejecución y cierre",
       "Gerente de Proyectos (PMO)",
       "Director(a) de Proyectos (PMO)",
-      "Gerente de Contabilidad / Administración · Gerentes de las áreas involucradas",
+      "Sponsor del Proyecto · Gerente de Contabilidad / Administración · Gerentes de las áreas involucradas",
       "Junta Directiva"
      ],
      [
@@ -8973,7 +8973,7 @@ window.MANUAL_CONTENIDO = {
       "4.4 Lanzamientos de producto",
       "Gerente de Proyectos (PMO)",
       "Director(a) de Proyectos (PMO)",
-      "Especialista de Producto / Proyecto · marketing · comercial · servicio técnico",
+      "Gerente Corporativo de Desarrollo y Calidad de Productos · Especialista de Calidad y Pruebas de Producto (QA) · Gerente Corporativo(a) de Mercadeo · Gerente Regional Comercial / Retail · Gerente Corporativo de E-commerce y Growth · Gerente de Operaciones y Logística · Gerentes País · Gerente de Postventa",
       "Junta Directiva"
      ],
      [
@@ -9132,7 +9132,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a2",
        "rol": "Director(a) de Proyectos (PMO)",
-       "texto": "Evalúa la solicitud: viabilidad, alineación con el plan del grupo y duplicidad con proyectos o iniciativas ya en curso en otras áreas o países, que hoy es frecuente en promociones y colaboraciones."
+       "texto": "Evalúa la solicitud (viabilidad, alineación estratégica y duplicidad con proyectos o iniciativas ya en curso en otras áreas o países) aplicando las definiciones oficiales: Tarea (un solo departamento, sin entregables transversales complejos ni gestor asignado), Iniciativa (dos departamentos que requieren mediación y plan inicial sin acompañamiento continuo) y Proyecto (más de dos departamentos, entregables definidos, cronograma, recursos y gestor asignado)."
       },
       {
        "id": "a3",
@@ -9142,22 +9142,22 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a4",
        "rol": "Director(a) de Proyectos (PMO)",
-       "texto": "Categoriza la solicitud viable —proyecto si involucra más de dos departamentos con entregables y fechas, iniciativa si involucra dos, tarea si es de un departamento— y le asigna prioridad alta, media o baja según su impacto."
+       "texto": "Categoriza la solicitud viable (proyecto, iniciativa o tarea), le asigna prioridad (alta, media o baja) y diferencia los proyectos de alta envergadura y criticidad (requieren aprobación de Junta Directiva) de los proyectos de alto impacto pero menor criticidad/envergadura (resueltos ágilmente dentro del plazo de respuesta)."
       },
       {
        "id": "a5",
        "rol": "Gerentes de primera línea",
-       "texto": "Ejecutan en su propia área las tareas, con el visto bueno de la oficina de proyectos y sin un gerente de proyecto asignado."
+       "texto": "Sostienen una sesión breve de orientación y metodología con el Gerente de Proyectos (PMO) para recibir herramientas de ejecución y desarrollan la tarea en su propia área sin gestor asignado."
       },
       {
        "id": "a6",
        "rol": "Junta Directiva",
-       "texto": "Aprueba en su sesión mensual con la oficina de proyectos los proyectos que comprometen recursos, confirma su prioridad y resultado esperado, y registra por el mismo formulario sus propios requerimientos."
+       "texto": "Aprueba los proyectos de alta envergadura y criticidad que comprometen recursos relevantes —alineado a la práctica actual de ofrecer respuesta en un máximo de 2 semanas (10 días hábiles / 14 días calendario)—, confirma prioridad y resultado esperado, y canaliza sus propios requerimientos filtrados e ingresados en Lark por el Coordinador(a) de Relaciones Corporativas."
       },
       {
        "id": "a7",
        "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Recibe el proyecto aprobado o la iniciativa asignada, lo registra en la base del portafolio y convoca el arranque con las áreas involucradas."
+       "texto": "Recibe el proyecto aprobado (alta envergadura o alto impacto) o la iniciativa asignada, lo registra en la base del portafolio y convoca el arranque con las áreas involucradas."
       }
      ],
      "diagrama": {
@@ -9214,13 +9214,13 @@ window.MANUAL_CONTENIDO = {
         "id": "t5",
         "carril": "Gerentes de primera línea",
         "tipo": "tarea",
-        "n": "Ejecutar la tarea en el área"
+        "n": "Recibir orientación PMO y ejecutar la tarea en el área"
        },
        {
         "id": "t6",
         "carril": "Junta Directiva",
         "tipo": "tarea",
-        "n": "Aprobar prioridad y recursos"
+        "n": "Aprobar proyectos críticos (máx. 2 semanas)"
        },
        {
         "id": "t7",
@@ -9340,7 +9340,7 @@ window.MANUAL_CONTENIDO = {
        "Los pedidos de la Junta llegan por un grupo de mensajería o se conocen por pasillo, sin prioridad, presupuesto ni resultado esperado.",
        "Alta",
        "Alto",
-       "Los requerimientos de la Junta entran por el formulario y se confirman en su sesión mensual."
+       "El Coordinador(a) de Relaciones Corporativas (Asistencia de la Presidencia) valida que todas las iniciativas y requerimientos directivos sean filtrados e ingresados en el formulario oficial en Lark, con respuesta en un máximo de 2 semanas."
       ],
       [
        "Proyectos duplicados",
@@ -9384,10 +9384,10 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Tiempo de evaluación",
-       "Días hábiles entre el formulario y la categorización",
+       "Días hábiles entre el formulario y la categorización / respuesta",
        "Mensual",
        "Director(a) de Proyectos (PMO)",
-       "≤ 5 días hábiles"
+       "≤ 10 días hábiles (2 semanas / 14 días calendario)"
       ],
       [
        "Proyectos con aprobación de la Junta",
@@ -9409,15 +9409,17 @@ window.MANUAL_CONTENIDO = {
    "4.2": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Conduce un proyecto de principio a fin: el arranque con las áreas, el plan con cronograma, responsables, riesgos y presupuesto, su validación con finanzas y la aprobación de la dirección de proyectos, la ejecución con seguimiento semanal, la puesta en marcha y la sesión de lecciones aprendidas que alimenta al proyecto siguiente.",
-     "nota_estado": "El proceso ya opera con metodología de proyectos: arranque, cronograma con hitos, reunión semanal de seguimiento y lecciones aprendidas al cierre. Lo que se incorpora es el presupuesto validado por finanzas antes de ejecutar y la regla de escalar las desviaciones relevantes."
+     "texto": "Conduce un proyecto de principio a fin: la designación del Sponsor del Proyecto una vez aprobado, el arranque con las áreas, el plan con cronograma, responsables, riesgos y presupuesto, su validación financiera, la asignación del código de proyecto por PMO y aprobación de línea base, la ejecución con seguimiento semanal y control de desviaciones de costo junto al Sponsor, la puesta en marcha y la sesión de lecciones aprendidas que alimenta al proyecto siguiente.",
+     "nota_estado": "El proceso ya opera con metodología de proyectos: arranque, cronograma con hitos, código de proyecto asignado por PMO, reunión semanal de seguimiento y lecciones aprendidas al cierre. Lo que se incorpora es la figura formal del Sponsor desde el inicio para velar por alcance y cumplimiento presupuestario, el presupuesto validado antes de ejecutar y la verificación presupuestaria departamental con Finanzas."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Gerente de Proyectos (PMO)",
      "participantes": [
+      "Sponsor del Proyecto (Director o Gerente patrocinador) — designado al inicio una vez aprobado el proyecto; patrocina el alcance, vela por el cumplimiento del presupuesto para mitigar desviaciones de facturación y respalda el desbloqueo de decisiones.",
       "Director(a) de Proyectos (PMO) — aprueba el plan y su línea base y decide ante las desviaciones relevantes.",
-      "Gerente de Contabilidad / Administración — valida el presupuesto y asigna el código de proyecto.",
+      "Gerente de Contabilidad / Administración — valida la disponibilidad de fondos contra presupuesto (el código de proyecto lo asigna PMO).",
+      "Director de Finanzas — verifica en coordinación con PMO la asignación y aprobación de presupuestos de los departamentos más relevantes.",
       "Gerentes de las áreas involucradas — ejecutan los entregables de su área y actualizan su avance.",
       "Junta Directiva — invitada a la sesión de lecciones aprendidas."
      ],
@@ -9425,7 +9427,7 @@ window.MANUAL_CONTENIDO = {
       "E-09",
       "E-04"
      ],
-     "notas": "La oficina de proyectos distingue dos roles, como lo dibujan sus propios flujos de trabajo: la dirección de proyectos, que evalúa, prioriza y aprueba, y los gerentes de proyecto, que planifican y ejecutan. Hoy el/la Director(a) de Proyectos (PMO) cumple además funciones de gerente de proyecto y de producto."
+     "notas": "La oficina de proyectos distingue dos roles: la dirección de proyectos, que evalúa, prioriza y aprueba, y los gerentes de proyecto, que asignan el código de proyecto, planifican y ejecutan, acompañados desde el inicio por el Sponsor del Proyecto."
     },
     "disparador": {
      "estado": "borrador"
@@ -9440,52 +9442,53 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Convoca el arranque con todas las áreas involucradas, presenta el objetivo y el alcance aprobados y acuerda los entregables de cada área y el canal de seguimiento."
+       "rol": "Sponsor del Proyecto",
+       "texto": "Asume el patrocinio formal del proyecto al inicio —una vez aprobado en 4.1—, confirma objetivos, alcance y compromiso presupuestario con las áreas involucradas y establece su rol de control para mitigar desviaciones de facturación."
       },
       {
        "id": "a2",
        "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Elabora el plan del proyecto: cronograma con hitos, matriz de responsables, riesgos y presupuesto estimado por rubros, con al menos tres cotizaciones cuando hay compras."
+       "texto": "Convoca el arranque con el Sponsor y todas las áreas involucradas y elabora el plan del proyecto: cronograma con hitos, matriz de responsables, riesgos y presupuesto estimado por rubros, con al menos tres cotizaciones cuando hay compras."
       },
       {
        "id": "a3",
        "rol": "Gerente de Contabilidad / Administración",
-       "texto": "Valida el presupuesto contra la disponibilidad de caja y asigna el código de proyecto con el que se registrará cada gasto; si no hay fondos, devuelve el plan para ajustar alcance o fuente."
+       "texto": "Valida el presupuesto contra la disponibilidad de caja y las partidas aprobadas; si no hay fondos, devuelve el plan para ajustar alcance o fuente."
       },
       {
        "id": "a4",
+       "rol": "Gerente de Proyectos (PMO)",
+       "texto": "Una vez validado el presupuesto, asigna el código oficial de proyecto en la base del portafolio y lo comunica a Contabilidad y a las áreas para imputar correctamente cada gasto y factura."
+      },
+      {
+       "id": "a5",
        "rol": "Director(a) de Proyectos (PMO)",
        "texto": "Aprueba el plan del proyecto y su línea base de fechas y costo, contra la que se medirán las desviaciones."
       },
       {
-       "id": "a5",
+       "id": "a6",
        "rol": "Gerentes de las áreas involucradas",
        "texto": "Ejecutan los entregables de su área y actualizan su avance en la base del portafolio antes de cada reunión semanal de seguimiento."
       },
       {
-       "id": "a6",
-       "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Conduce la reunión semanal de seguimiento: avance por hito, bloqueos, riesgos y consumo del presupuesto, y reporta a la dirección de proyectos las desviaciones relevantes."
-      },
-      {
        "id": "a7",
-       "rol": "Director(a) de Proyectos (PMO)",
-       "texto": "Ante una desviación relevante de fecha, alcance o costo, decide el ajuste del plan o lo escala a la Presidencia con una propuesta."
+       "rol": "Gerente de Proyectos (PMO)",
+       "texto": "Conduce la reunión semanal de seguimiento: avance por hito, bloqueos, riesgos y consumo del presupuesto, y reporta las desviaciones relevantes al Sponsor y a la dirección de proyectos."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Coordina la puesta en marcha con las áreas y obtiene del solicitante la aceptación formal de los entregables, registrada en la base del portafolio antes de dar el proyecto por terminado."
+       "rol": "Sponsor del Proyecto",
+       "texto": "Vela activamente por el cumplimiento del presupuesto aprobado para mitigar riesgos de desviación de la facturación y, junto al Director(a) de Proyectos (PMO), autoriza o escala ante Presidencia los ajustes relevantes de alcance, fecha o costo."
       },
       {
        "id": "a9",
        "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Conduce la sesión de lecciones aprendidas con los participantes, invita a la Junta y registra las conclusiones en la base para aplicarlas al siguiente proyecto del mismo tipo."
+       "texto": "Coordina la puesta en marcha con las áreas, obtiene del Sponsor y del solicitante la aceptación formal de los entregables y conduce la sesión de lecciones aprendidas (invitando a la Junta) registrando las conclusiones en la base."
       }
      ],
      "diagrama": {
       "carriles": [
+       "Sponsor del Proyecto",
        "Gerente de Proyectos (PMO)",
        "Gerente de Contabilidad / Administración",
        "Director(a) de Proyectos (PMO)",
@@ -9494,21 +9497,21 @@ window.MANUAL_CONTENIDO = {
       "nodos": [
        {
         "id": "i",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Sponsor del Proyecto",
         "tipo": "inicio",
-        "n": "Proyecto aprobado con gestor asignado"
+        "n": "Proyecto aprobado con gestor y Sponsor designados"
        },
        {
         "id": "t1",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Sponsor del Proyecto",
         "tipo": "tarea",
-        "n": "Convocar el arranque con las áreas"
+        "n": "Formalizar patrocinio, alcance y marco presupuestario"
        },
        {
         "id": "t2",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Elaborar el plan con presupuesto",
+        "n": "Convocar arranque y elaborar plan con presupuesto",
         "sistemas": [
          "Lark"
         ]
@@ -9517,22 +9520,22 @@ window.MANUAL_CONTENIDO = {
         "id": "d1",
         "carril": "Gerente de Contabilidad / Administración",
         "tipo": "decision",
-        "n": "¿Presupuesto con fondos?"
+        "n": "¿Presupuesto con fondos validados?"
        },
        {
         "id": "t3",
         "carril": "Gerente de Contabilidad / Administración",
         "tipo": "tarea",
-        "n": "Devolver el plan para ajuste"
+        "n": "Devolver el plan para ajuste financiero"
        },
        {
         "id": "t4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Asignar el código de proyecto",
+        "n": "Asignar el código oficial de proyecto",
         "sistemas": [
-         "Odoo",
-         "Lark"
+         "Lark",
+         "Odoo"
         ]
        },
        {
@@ -9545,7 +9548,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t6",
         "carril": "Gerentes de las áreas involucradas",
         "tipo": "tarea",
-        "n": "Ejecutar y actualizar el avance",
+        "n": "Ejecutar entregables y actualizar avance",
         "sistemas": [
          "Lark"
         ]
@@ -9554,7 +9557,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t7",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Conducir el seguimiento semanal",
+        "n": "Conducir seguimiento semanal de hitos y costos",
         "sistemas": [
          "Lark"
         ]
@@ -9563,25 +9566,19 @@ window.MANUAL_CONTENIDO = {
         "id": "d2",
         "carril": "Director(a) de Proyectos (PMO)",
         "tipo": "decision",
-        "n": "¿Desviación relevante?"
+        "n": "¿Desviación relevante de alcance, fecha o costo?"
        },
        {
         "id": "t8",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Sponsor del Proyecto",
         "tipo": "tarea",
-        "n": "Ajustar el plan o escalar"
+        "n": "Controlar desviación de factura y avalar ajuste o escalar"
        },
        {
         "id": "t9",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Poner en marcha y obtener aceptación"
-       },
-       {
-        "id": "t10",
-        "carril": "Gerente de Proyectos (PMO)",
-        "tipo": "tarea",
-        "n": "Registrar lecciones aprendidas",
+        "n": "Poner en marcha, aceptar y registrar lecciones aprendidas",
         "sistemas": [
          "Lark"
         ]
@@ -9590,7 +9587,7 @@ window.MANUAL_CONTENIDO = {
         "id": "f1",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "fin",
-        "n": "Proyecto cerrado"
+        "n": "Proyecto cerrado con lecciones registradas"
        },
        {
         "id": "f2",
@@ -9658,10 +9655,6 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t9",
-        "a": "t10"
-       },
-       {
-        "de": "t10",
         "a": "f1"
        }
       ]
@@ -9678,16 +9671,16 @@ window.MANUAL_CONTENIDO = {
       [
        "Actuar antes de planificar",
        "Hay casos en que se ejecuta antes de planificar y se descubre tarde un error de diseño costoso.",
-       "Media",
+       "Alta",
        "Alto",
-       "Plan aprobado con línea base antes de ejecutar."
+       "Plan aprobado con línea base y Sponsor formalizado antes de ejecutar."
       ],
       [
        "Proyectos sin presupuesto",
        "Se aprende apenas que un proyecto necesita presupuesto; se toma la primera cotización y el costo final se conoce al terminar.",
        "Alta",
        "Alto",
-       "Presupuesto por rubros, tres cotizaciones y validación de finanzas."
+       "Presupuesto por rubros, tres cotizaciones, validación financiera, control del Sponsor y verificación en Q1 2027 junto al Director de Finanzas de que los departamentos más relevantes (mayores reportes de gastos en los últimos 3 años) cuenten con presupuesto asignado y aprobado."
       ],
       [
        "Base desactualizada",
@@ -9724,9 +9717,9 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Desviación de costo",
-       "(Costo real − presupuesto) ÷ presupuesto, por proyecto",
+       "(Costo real − presupuesto) ÷ presupuesto, por proyecto (con control del Sponsor sobre la facturación)",
        "Por proyecto",
-       "Gerente de Proyectos (PMO)",
+       "Sponsor del Proyecto / Gerente de Proyectos (PMO)",
        "≤ 10 %"
       ],
       [
@@ -9749,8 +9742,8 @@ window.MANUAL_CONTENIDO = {
    "4.3": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Acompaña como consultoría interna las iniciativas en las que dos departamentos necesitan ponerse de acuerdo: la oficina los reúne, levanta lo que cada uno necesita del otro y lo que lo ha impedido, entrega un plan inicial acordado, devuelve la ejecución a los gerentes y verifica a los treinta y a los sesenta días que avanza.",
-     "nota_estado": "El proceso ya opera como consultoría interna y termina con la entrega del plan. Lo que se incorpora es un punto de verificación posterior, para que una iniciativa que no avanza se detecte y se reconvierta en proyecto o se cierre."
+     "texto": "Acompaña bajo un esquema de mediación las iniciativas en las que dos departamentos necesitan ponerse de acuerdo: la oficina los reúne, levanta lo que cada uno necesita del otro y lo que lo ha impedido, entrega un plan inicial acordado, devuelve la ejecución a los gerentes y verifica a los treinta y a los sesenta días que avanza.",
+     "nota_estado": "El proceso ya opera como mediación y termina con la entrega del plan. Lo que se incorpora es un punto de verificación posterior, para que una iniciativa que no avanza se detecte y se reconvierta en proyecto o se cierre."
     },
     "dueno": {
      "estado": "borrador"
@@ -9994,18 +9987,22 @@ window.MANUAL_CONTENIDO = {
    "4.4": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Conduce cada lanzamiento de producto como un proyecto transversal: su clasificación según sea producto nuevo, mejora o variante de color, el cronograma por país con marketing, comercial, visual, logística y soporte, la verificación de que todas las áreas estén listas, la salida al mercado y el cierre al tercer mes con su venta y su costo.",
-     "nota_estado": "Proceso en transición: la oficina de proyectos ya clasifica los lanzamientos en tres categorías, los sigue por trimestre y la coordinación de producto avisa cuándo llega cada producto. Lo que se incorpora es la verificación de preparación de todas las áreas antes de salir y el cierre al tercer mes como práctica de todos los lanzamientos."
+     "texto": "Conduce cada lanzamiento de producto como un proyecto transversal organizado por Q (Q1, Q2, Q3 y Q4) para evitar que los productos compitan entre sí dentro del mismo Q: inicia con la categorización oficial del lanzamiento —Categoría A (producto nuevo, salida simultánea regional), Categoría B (producto existente mejorado), Categoría C (producto existente con cambio de color) y Categoría X (colaboración)—, arma el cronograma con todas las áreas habilitadoras (desarrollo de producto, QA, mercadeo, comercial, e-commerce/Shopify, operaciones y logística, Gerentes País y postventa), verifica la preparación antes de salir, ejecuta el lanzamiento y cierra al tercer mes.",
+     "nota_estado": "Proceso en transición: la oficina de proyectos ya clasifica los lanzamientos en cuatro categorías (A, B, C y X) y planifica la grilla por Q. Se incorporan la clasificación previa al despliegue, la participación explícita de E-commerce (Shopify), Operaciones y Logística y todos los Gerentes País en Categoría A, y el cierre al tercer mes sin dependencia de Power BI."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Gerente de Proyectos (PMO)",
      "participantes": [
-      "Especialista de Producto / Proyecto — coordinación de producto: avisa la llegada del producto y conduce el cierre del lanzamiento con su venta y su costo.",
+      "Gerente Corporativo de Desarrollo y Calidad de Productos — ejerce la gestión integral del producto (PMO de producto): avisa la llegada estimada del producto en producción, entrega la ficha técnica/comercial y conduce el cierre al tercer mes.",
+      "Especialista de Calidad y Pruebas de Producto (QA) — rol distinto al anterior: asegura la validación técnica pre-lanzamiento y el soporte técnico de calidad del producto antes de su salida.",
       "Gerente Corporativo(a) de Mercadeo — brief y campaña del lanzamiento; Diseño y Estrategia de Marca produce las piezas, el empaque y la guía de exhibición.",
       "Gerente Regional Comercial / Retail — plan comercial: preventa, reservas para cadenas y reparto a tiendas.",
-      "Gerente de Postventa (corporativo) — manuales, formación del personal y soporte listos antes de la salida.",
-      "Director(a) de Proyectos (PMO) — aprueba la reprogramación de una fecha de lanzamiento."
+      "Gerente Corporativo de E-commerce y Growth — prepara el canal digital, carga de catálogo y habilitación web (especialmente en Shopify) para el lanzamiento.",
+      "Gerente de Operaciones y Logística — garantiza la provisión, recepción, distribución y disponibilidad física de los productos antes de la fecha de lanzamiento.",
+      "Gerentes País — participan obligatoriamente todos en los lanzamientos de Categoría A (salida simultánea regional) y coordinan la ejecución local en Categorías B y C.",
+      "Gerente de Postventa — manuales, formación del personal y soporte listos antes de la salida.",
+      "Director(a) de Proyectos (PMO) — aprueba la reprogramación de una fecha o alcance de lanzamiento."
      ],
      "evidencia": [
       "E-09",
@@ -10014,10 +10011,12 @@ window.MANUAL_CONTENIDO = {
       "E-63",
       "E-22"
      ],
-     "notas": "La oficina de proyectos distingue dos roles, como lo dibujan sus propios flujos de trabajo: la dirección de proyectos, que evalúa, prioriza y aprueba, y los gerentes de proyecto, que planifican y ejecutan."
+     "notas": "Se distinguen explícitamente el rol de Gerente Corporativo de Desarrollo y Calidad de Productos (gestión integral de producto y cierre) y el de Especialista de Calidad y Pruebas de Producto (QA); ambos participan con responsabilidades diferenciadas."
     },
     "disparador": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "disparador": "Producto aprobado para producción clasificado en Categoría A, B, C o X dentro de la planificación de lanzamientos por Q (donde se definen los productos de cada Q para que no compitan entre sí).",
+     "cadencia": "Por lanzamiento; planificación y seguimiento de la grilla por Q (Q1, Q2, Q3 y Q4)."
     },
     "flujo": {
      "estado": "borrador",
@@ -10033,91 +10032,103 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Avisa a la oficina de proyectos y a las áreas que un producto aprobado está en producción, con su fecha estimada de llegada, para que el lanzamiento se planifique con anticipación y no cuando ya llegó."
+       "rol": "Gerente de Proyectos (PMO)",
+       "texto": "Clasifica el lanzamiento antes de iniciar el despliegue operativo, junto al Gerente Corporativo de Desarrollo y Calidad de Productos, en una de las cuatro categorías: Categoría A (producto nuevo, salida simultánea en todos los países), Categoría B (producto existente mejorado), Categoría C (producto existente con cambio de color) o Categoría X (colaboración)."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Clasifica el lanzamiento: producto nuevo, con salida simultánea en todos los países; mejora de un producto existente; o variante de color, que es sobre todo trabajo de marketing y no exige simultaneidad."
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Avisa a la oficina de proyectos y a las áreas que el producto clasificado está en producción, con fecha estimada de llegada y validación técnica pre-lanzamiento del Especialista de Calidad y Pruebas de Producto (QA), para planificar con anticipación."
       },
       {
        "id": "a3",
        "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Arma el cronograma por país con los hitos de cada área —campaña, empaque, exhibición, preventa, llegada a tiendas, soporte— dentro de la grilla anual de lanzamientos."
+       "texto": "Arma el cronograma dentro de la grilla por Q (evitando que los lanzamientos compitan entre sí dentro del mismo Q): para Categoría A define un cronograma simultáneo regional con participación obligatoria de todos los Gerentes País; para Categorías B y C define el cronograma por país en fechas cercanas (y según acuerdo en Categoría X)."
       },
       {
        "id": "a4",
        "rol": "Gerente Corporativo(a) de Mercadeo",
-       "texto": "Hace el brief del lanzamiento y coordina su campaña con los plazos del cronograma: Diseño y Estrategia de Marca produce el concepto, el key visual, las piezas, el empaque y la guía de exhibición, y visual merchandising monta el material de punto de venta, con los argumentos de venta de la ficha del producto."
+       "texto": "Prepara el brief del lanzamiento y coordina la campaña con los plazos del cronograma: piezas, empaque, guía de exhibición y material de punto de venta con los argumentos de la ficha del producto."
       },
       {
        "id": "a5",
        "rol": "Gerente Regional Comercial / Retail",
-       "texto": "Prepara el plan comercial: preventa con clientes, reserva de mercancía para cadenas, reparto a tiendas y comunicación a la fuerza de venta."
+       "texto": "Prepara el plan comercial en coordinación con los Gerentes País: preventa con clientes, reserva de mercancía para cadenas, reparto a tiendas y comunicación a la fuerza de venta."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Postventa (corporativo)",
-       "texto": "Deja listos los manuales, la formación del personal de venta y de soporte, y las respuestas a las consultas frecuentes antes de la salida."
+       "rol": "Gerente Corporativo de E-commerce y Growth",
+       "texto": "Ejecuta la preparación web del lanzamiento —especialmente en Shopify— habilitando fichas de producto, imágenes, precios, inventario digital y flujo de preventa o salida en línea."
       },
       {
        "id": "a7",
-       "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Verifica antes de la fecha que todas las áreas estén listas; cuando alguna no lo está, la dirección de proyectos decide si se reprograma la fecha o se sale con un alcance reducido."
+       "rol": "Gerente de Operaciones y Logística",
+       "texto": "Garantiza la provisión, recepción, nacionalización y distribución oportuna de los productos a bodegas y puntos de venta para asegurar disponibilidad en la fecha comprometida."
       },
       {
        "id": "a8",
-       "rol": "Director(a) de Proyectos (PMO)",
-       "texto": "Aprueba la reprogramación de la fecha o del alcance cuando un área no llega, y la comunica a todas las áreas y países involucrados."
+       "rol": "Gerente de Postventa",
+       "texto": "Deja listos los manuales, la formación del personal de venta y soporte y las respuestas a consultas frecuentes antes de la salida, apoyado en la validación técnica del Especialista de Calidad y Pruebas de Producto (QA)."
       },
       {
        "id": "a9",
        "rol": "Gerente de Proyectos (PMO)",
-       "texto": "Ejecuta la salida al mercado según el cronograma y registra la desviación de fecha frente al plan en cada país."
+       "texto": "Verifica antes de la fecha comprometida que todas las áreas (mercadeo, comercial, e-commerce/Shopify, operaciones y logística, países y postventa) estén listas."
       },
       {
        "id": "a10",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Conduce al tercer mes el cierre del lanzamiento con planificación comercial: venta al cliente y al consumidor, costo total —campaña, fletes aéreos, moldes, licencias— y tiempos, y lo presenta a la Junta."
+       "rol": "Director(a) de Proyectos (PMO)",
+       "texto": "Aprueba la reprogramación de la fecha o del alcance cuando un área no llega, y la comunica a todas las áreas y países involucrados."
+      },
+      {
+       "id": "a11",
+       "rol": "Gerente de Proyectos (PMO)",
+       "texto": "Ejecuta la salida al mercado según el cronograma del Q y registra la desviación de fecha frente al plan en cada país."
+      },
+      {
+       "id": "a12",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "texto": "Conduce al tercer mes el cierre del lanzamiento con planificación comercial —resultado comercial, costo total (campaña, fletes aéreos, moldes, licencias) y cumplimiento de tiempos, consolidado en Lark/Odoo sin uso de BI— y lo presenta a la Junta."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Especialista de Producto / Proyecto",
        "Gerente de Proyectos (PMO)",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Gerente Corporativo(a) de Mercadeo",
        "Gerente Regional Comercial / Retail",
-       "Gerente de Postventa (corporativo)",
+       "Gerente Corporativo de E-commerce y Growth",
+       "Gerente de Operaciones y Logística",
+       "Gerente de Postventa",
        "Director(a) de Proyectos (PMO)"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente de Proyectos (PMO)",
         "tipo": "inicio",
-        "n": "Producto aprobado en producción"
+        "n": "Producto aprobado para lanzamiento en la grilla por Q"
        },
        {
         "id": "t1",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Avisar la llegada estimada del producto",
+        "n": "Clasificar lanzamiento en Categoría A, B, C o X"
+       },
+       {
+        "id": "t2",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
+        "tipo": "tarea",
+        "n": "Avisar llegada estimada y confirmar validación QA",
         "sistemas": [
          "Lark"
         ]
        },
        {
-        "id": "t2",
-        "carril": "Gerente de Proyectos (PMO)",
-        "tipo": "tarea",
-        "n": "Clasificar el lanzamiento"
-       },
-       {
         "id": "t3",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Armar el cronograma por país",
+        "n": "Armar cronograma por Q (simultáneo Cat A; por país Cat B/C)",
         "sistemas": [
          "Lark"
         ]
@@ -10126,17 +10137,35 @@ window.MANUAL_CONTENIDO = {
         "id": "t4",
         "carril": "Gerente Corporativo(a) de Mercadeo",
         "tipo": "tarea",
-        "n": "Preparar campaña y contenido"
+        "n": "Preparar campaña, empaque y exhibición"
        },
        {
         "id": "t5",
         "carril": "Gerente Regional Comercial / Retail",
         "tipo": "tarea",
-        "n": "Preparar preventa, reservas y reparto"
+        "n": "Preparar preventa, reservas y reparto con Gerentes País"
+       },
+       {
+        "id": "t5b",
+        "carril": "Gerente Corporativo de E-commerce y Growth",
+        "tipo": "tarea",
+        "n": "Preparar tienda web y fichas de producto",
+        "sistemas": [
+         "Shopify"
+        ]
+       },
+       {
+        "id": "t5c",
+        "carril": "Gerente de Operaciones y Logística",
+        "tipo": "tarea",
+        "n": "Garantizar provisión y distribución física",
+        "sistemas": [
+         "Odoo"
+        ]
        },
        {
         "id": "t6",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Postventa",
         "tipo": "tarea",
         "n": "Preparar manuales, formación y soporte"
        },
@@ -10144,7 +10173,7 @@ window.MANUAL_CONTENIDO = {
         "id": "d1",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "decision",
-        "n": "¿Todas las áreas listas?"
+        "n": "¿Todas las áreas listas para la salida?"
        },
        {
         "id": "t7",
@@ -10156,23 +10185,24 @@ window.MANUAL_CONTENIDO = {
         "id": "t8",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Ejecutar la salida y medir la fecha",
+        "n": "Ejecutar salida del Q y medir desviación de fecha",
         "sistemas": [
          "Lark"
         ]
        },
        {
         "id": "t9",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
-        "n": "Cerrar el lanzamiento al tercer mes",
+        "n": "Cerrar el lanzamiento al tercer mes y presentar",
         "sistemas": [
-         "Power BI"
+         "Lark",
+         "Odoo"
         ]
        },
        {
         "id": "f1",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "fin",
         "n": "Lanzamiento cerrado y presentado"
        }
@@ -10200,6 +10230,14 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t3",
+        "a": "t5b"
+       },
+       {
+        "de": "t3",
+        "a": "t5c"
+       },
+       {
+        "de": "t3",
         "a": "t6"
        },
        {
@@ -10208,6 +10246,14 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t5",
+        "a": "d1"
+       },
+       {
+        "de": "t5b",
+        "a": "d1"
+       },
+       {
+        "de": "t5c",
         "a": "d1"
        },
        {
@@ -10256,14 +10302,14 @@ window.MANUAL_CONTENIDO = {
        "Antes de la oficina de proyectos los lanzamientos nunca salían en fecha y un país se enteraba cuando otro ya había lanzado.",
        "Media",
        "Alto",
-       "Cronograma por país y verificación de preparación antes de salir."
+       "Cronograma por Q (simultáneo en Categoría A y por país en B/C) y verificación de preparación de todas las áreas antes de salir."
       ],
       [
        "Conflicto de fechas entre comercial y marketing",
-       "Marketing propone lanzar en un trimestre y comercial en la temporada fuerte; un cambio de color se trata como lanzamiento completo.",
+       "Marketing propone lanzar en un Q y comercial en la temporada fuerte, o dos productos compiten dentro del mismo Q.",
        "Alta",
        "Medio",
-       "Clasificación del lanzamiento y grilla anual acordada."
+       "Clasificación previa (A, B, C o X) y grilla de lanzamientos definida por Q."
       ],
       [
        "El mayor fuera del lanzamiento",
@@ -10273,18 +10319,18 @@ window.MANUAL_CONTENIDO = {
        "Plan comercial con reservas para cadenas dentro del cronograma."
       ],
       [
-       "Aviso tardío a marketing y tiendas",
-       "Mercadeo local reacciona sin tiempo porque se entera tarde de la llegada del producto.",
+       "Aviso tardío a marketing, e-commerce, logística y tiendas",
+       "Mercadeo, e-commerce (Shopify) y operaciones reaccionan sin tiempo porque se enteran tarde de la llegada del producto.",
        "Media",
        "Medio",
-       "Aviso de llegada estimada en cuanto el producto entra a producción."
+       "Aviso de llegada estimada en cuanto el producto entra a producción tras clasificar el lanzamiento."
       ],
       [
        "Costo del lanzamiento desconocido",
-       "Hasta 2026 no se había medido cuánto costó un lanzamiento ni cuánto vendió.",
+       "Hasta 2026 no se había medido cuánto costó un lanzamiento ni su balance integral.",
        "Media",
        "Medio",
-       "Cierre al tercer mes con venta y costo total."
+       "Cierre al tercer mes con costos totales y tiempos consolidados."
       ]
      ]
     },
@@ -10293,31 +10339,24 @@ window.MANUAL_CONTENIDO = {
      "filas": [
       [
        "Lanzamientos en fecha",
-       "Lanzamientos que salen en la fecha del cronograma ÷ lanzamientos del trimestre",
-       "Trimestral",
+       "Lanzamientos que salen en la fecha del cronograma ÷ lanzamientos del Q",
+       "Por Q",
        "Gerente de Proyectos (PMO)",
        "≥ 85 %"
       ],
       [
-       "Simultaneidad de productos nuevos",
-       "Países que lanzan un producto nuevo en la semana prevista ÷ países del lanzamiento",
+       "Simultaneidad de productos nuevos (Categoría A)",
+       "Países que lanzan un producto Categoría A en la semana prevista ÷ países del lanzamiento",
        "Por lanzamiento",
        "Gerente de Proyectos (PMO)",
        "100 %"
       ],
       [
        "Cierres realizados",
-       "Lanzamientos con cierre al tercer mes ÷ lanzamientos de más de tres meses",
-       "Trimestral",
-       "Especialista de Producto / Proyecto",
+       "Lanzamientos con cierre al tercer mes ÷ lanzamientos de más de tres meses del Q",
+       "Por Q",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "100 %"
-      ],
-      [
-       "Venta frente a plan",
-       "Venta de los tres primeros meses ÷ venta planificada del lanzamiento",
-       "Por lanzamiento",
-       "Gerente Regional Comercial / Retail",
-       "≥ 90 %"
       ]
      ]
     }

@@ -1176,17 +1176,17 @@ window.MANUAL_FASE2 = {
      "n": "Recepción, categorización y evaluación de solicitudes",
      "madurez": "as-is",
      "mapa": {
-      "alcance": "Entrada de la solicitud mediante el formulario de requerimiento de proyecto, que solo puede levantar un gerente de primera línea tras validar necesidad, presupuesto y tiempo con su equipo; evaluación de viabilidad en el comité interno de la oficina; categorización como proyecto, iniciativa o tarea según el número de departamentos involucrados y la existencia de entregables y fechas; y asignación del gestor o devolución al área.",
-      "dueno": "Gerente de Proyectos (PMO)",
+      "alcance": "Entrada de la solicitud mediante el formulario de requerimiento de proyecto en Lark (solo gerentes de primera línea o requerimientos directivos filtrados por Relaciones Corporativas); evaluación de viabilidad y duplicidad; categorización como proyecto (más de dos departamentos, entregables, cronograma y gestor —diferenciando alta envergadura/criticidad vs. alto impacto de menor criticidad), iniciativa (dos departamentos, mediación) o tarea (un solo departamento, con sesión breve de orientación metodológica); y respuesta en un máximo de 2 semanas (10 días hábiles).",
+      "dueno": "Director(a) de Proyectos (PMO)",
       "participantes": [
-       "Gerente de Proyectos",
-       "Gerente de Proyectos",
-       "gerentes de primera línea solicitantes",
-       "Country Manager (solicitudes de origen directivo)"
+       "Gerente de Proyectos (PMO)",
+       "Gerentes de primera línea solicitantes",
+       "Coordinador(a) de Relaciones Corporativas (filtra e ingresa requerimientos directivos en Lark)",
+       "Junta Directiva (proyectos de alta envergadura y criticidad)"
       ],
-      "cadencia": "Continua (recepción); evaluación en el comité interno semanal",
-      "disparador": "Formulario de requerimiento de proyecto levantado por un gerente de primera línea, o encargo directo de la Junta Directiva",
-      "output": "Solicitud categorizada como proyecto, iniciativa o tarea, con gestor asignado o devuelta al área con criterio explicado",
+      "cadencia": "Continua (recepción); evaluación y respuesta en un máximo de 2 semanas (10 días hábiles / 14 días calendario)",
+      "disparador": "Formulario de requerimiento de proyecto levantado por un gerente de primera línea en Lark, o requerimiento directivo filtrado e ingresado por Relaciones Corporativas",
+      "output": "Solicitud categorizada como proyecto (alta envergadura o alto impacto), iniciativa o tarea, con gestor asignado, sesión de orientación metodológica o devolución motivada",
       "fuentes": "E-09 Ricardo Candanedo F1 (2026-06-23) — líneas 22, 26-34; E-04 Arani González F1 (2026-06-18) — línea 40"
      },
      "n1": {
@@ -1215,18 +1215,19 @@ window.MANUAL_FASE2 = {
      "n": "Planificación, ejecución y cierre de proyectos",
      "madurez": "as-is",
      "mapa": {
-      "alcance": "Ciclo completo del proyecto de categoría uno: elaboración del cronograma con entregables, responsables e hitos; asignación del código de proyecto y del presupuesto; ejecución con seguimiento de hitos, riesgos y desviaciones; puesta en marcha; y reunión de lecciones aprendidas al cierre, cuyas conclusiones se aplican al proyecto siguiente.",
-      "dueno": "Gerente de Proyectos (con supervisión del Gerente Regional de Proyectos)",
+      "alcance": "Ciclo completo del proyecto: designación del Sponsor del Proyecto al inicio, arranque con las áreas, elaboración del cronograma con entregables, responsables, riesgos y presupuesto, validación presupuestaria con Contabilidad/Finanzas, asignación del código de proyecto por PMO, ejecución con seguimiento semanal y control de desviaciones de costo con el Sponsor, puesta en marcha y lecciones aprendidas al cierre.",
+      "dueno": "Gerente de Proyectos (PMO)",
       "participantes": [
-       "Gerente de Proyectos (PMO)",
-       "gerentes de las áreas involucradas",
-       "Planificador Financiero (código y control de presupuesto)",
-       "proveedores externos del proyecto",
+       "Director(a) de Proyectos (PMO)",
+       "Sponsor del Proyecto (Director o Gerente patrocinador — vela por alcance y cumplimiento presupuestario)",
+       "Gerentes de las áreas involucradas",
+       "Gerente de Contabilidad / Administración (valida disponibilidad de fondos; PMO asigna el código)",
+       "Director de Finanzas (verificación presupuestaria departamental)",
        "Junta Directiva (invitada a las lecciones aprendidas)"
       ],
       "cadencia": "Por proyecto; seguimiento en el comité interno semanal y actualización del avance por el gestor",
-      "disparador": "Solicitud categorizada como proyecto y con gestor asignado",
-      "output": "Proyecto entregado y cerrado, con el acta de lecciones aprendidas registrada y disponible para el siguiente ciclo",
+      "disparador": "Solicitud categorizada como proyecto, con gestor y Sponsor asignados",
+      "output": "Proyecto entregado y cerrado con control de desviación de costo y acta de lecciones aprendidas registrada",
       "fuentes": "E-09 F1 (2026-06-23) — líneas 26, 36-44, 62; E-04 F1 (2026-06-18) — línea 40"
      },
      "n1": {
@@ -1255,15 +1256,15 @@ window.MANUAL_FASE2 = {
      "n": "Acompañamiento a iniciativas departamentales",
      "madurez": "as-is",
      "mapa": {
-      "alcance": "Modelo de consultoría interna para las solicitudes de categoría dos: la oficina reúne a los dos departamentos involucrados, levanta lo que cada uno necesita del otro, identifica los bloqueos que han impedido avanzar, entrega un plan inicial acordado y devuelve la ejecución y el reporte de resultados a los gerentes, sin acompañamiento continuo.",
-      "dueno": "Gerente de Proyectos",
+      "alcance": "Modelo de mediación para las solicitudes de categoría dos: la oficina reúne a los dos departamentos involucrados, levanta lo que cada uno necesita del otro, identifica los bloqueos que han impedido avanzar, entrega un plan inicial acordado y devuelve la ejecución y el reporte de resultados a los gerentes, con verificación a los 30 y 60 días.",
+      "dueno": "Gerente de Proyectos (PMO)",
       "participantes": [
-       "Gerente de Proyectos (PMO)",
-       "gerentes de los dos departamentos involucrados (responsables de la ejecución y del resultado)"
+       "Director(a) de Proyectos (PMO)",
+       "Gerentes de los dos departamentos involucrados (responsables de la ejecución y del resultado)"
       ],
-      "cadencia": "Por iniciativa; el acompañamiento se concentra en la fase inicial y termina con la entrega del plan",
-      "disparador": "Solicitud categorizada como iniciativa, con dos departamentos involucrados y sin entregables que justifiquen un proyecto",
-      "output": "Plan inicial acordado y entregado a los gerentes, con responsabilidades y secuencia definidas y la ejecución devuelta al área",
+      "cadencia": "Por iniciativa; el acompañamiento se concentra en la mediación inicial y verificación a los 30 y 60 días",
+      "disparador": "Solicitud categorizada como iniciativa, con dos departamentos involucrados que requieren mediación y plan inicial",
+      "output": "Plan inicial acordado y entregado a los gerentes, con responsabilidades y secuencia definidas y verificación de avance",
       "fuentes": "E-04 Arani González F1 (2026-06-18) — línea 40; E-09 F1 (2026-06-23) — línea 26"
      },
      "n1": {
@@ -1292,21 +1293,22 @@ window.MANUAL_FASE2 = {
      "n": "Gestión de lanzamientos de producto",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Conducción del lanzamiento como proyecto transversal: categorización del lanzamiento según sea producto nuevo, mejora de un producto existente o variante, definición del alcance por país y de la simultaneidad requerida, cronograma con marketing, visual, comercial, logística y soporte técnico, ejecución de la puesta en mercado y seguimiento del calendario trimestral de lanzamientos.",
-      "dueno": "Gerente de Proyectos",
+      "alcance": "Conducción del lanzamiento como proyecto transversal planificado por Q (Q1–Q4, evitando competencia interna dentro de cada Q): clasificación previa en Categoría A (producto nuevo, simultáneo regional con todos los Gerentes País), Categoría B (producto existente mejorado, por país en fechas cercanas), Categoría C (cambio de color, por país) o Categoría X (colaboración); cronograma transversal con desarrollo de producto, QA, mercadeo, comercial, e-commerce (Shopify), operaciones y logística, y postventa; verificación de preparación y cierre al tercer mes.",
+      "dueno": "Gerente de Proyectos (PMO)",
       "participantes": [
-       "Gerente de Proyectos (PMO)",
+       "Director(a) de Proyectos (PMO)",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos (PMO de producto, llegada y cierre)",
+       "Especialista de Calidad y Pruebas de Producto (QA — validación técnica)",
        "Gerente Corporativo(a) de Mercadeo",
-       "Especialista de Producto / Proyecto",
-       "Gerente Corporativo(a) de Mercadeo",
-       "Gerente de Visual Merchandising",
        "Gerente Regional Comercial / Retail",
-       "Gerente Regional Comercial / Retail",
-       "Subgerente de Servicio Técnico"
+       "Gerente Corporativo de E-commerce y Growth (preparación web / Shopify)",
+       "Gerente de Operaciones y Logística (provisión y disponibilidad física)",
+       "Gerentes País (participación obligatoria en Categoría A)",
+       "Gerente de Postventa"
       ],
-      "cadencia": "Por lanzamiento; seguimiento del calendario por trimestre",
-      "disparador": "Producto aprobado para producción con fecha objetivo de salida al mercado",
-      "output": "Producto lanzado en los mercados definidos con todos los departamentos habilitados, y desviación de fecha medida contra el plan",
+      "cadencia": "Por lanzamiento; planificación y seguimiento de la grilla por Q (Q1, Q2, Q3, Q4) para evitar superposición entre productos",
+      "disparador": "Producto aprobado para producción clasificado en Categoría A, B, C o X dentro del calendario de lanzamientos por Q",
+      "output": "Producto lanzado en los mercados definidos con todas las áreas habilitadas (incluyendo e-commerce/Shopify y logística), desviación de fecha medida por Q y cierre al tercer mes",
       "fuentes": "E-09 F1 (2026-06-23) — líneas 12, 18, 56, 62; E-04 F1 (2026-06-18) — líneas 16, 18; E-60 F2 (2026-08-20) — línea 24"
      },
      "n1": {
