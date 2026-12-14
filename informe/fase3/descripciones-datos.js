@@ -8,7 +8,7 @@
    habilitación. `familias` es el índice de las familias del catálogo V6 con sus cargos (sin ocupantes). */
 window.DESCRIPCIONES_CARGO = {
   "meta": {
-    "version": "Catálogo V6 + 24 To-Be (91 cargos · forma tradicional) · 14-dic-2026",
+    "version": "Catálogo V6 depurado + 24 To-Be (91 cargos · 13 familias · 0 colisiones) · 14-dic-2026",
     "lista": "Catálogo optimizado V6 (67 cargos) + 24 cargos incorporados de la Estructura Organizativa To-Be (91 cargos en total), sobre la escalera de la estructura patrón de cargos",
     "niveles_cargo": [
       {
@@ -248,7 +248,7 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Presidencia y Dirección Corporativa",
       "cargos": [
         {
-          "codigo": "6017",
+          "codigo": "7000",
           "nombre": "Presidente · CEO"
         },
         {
@@ -269,10 +269,6 @@ window.DESCRIPCIONES_CARGO = {
         {
           "codigo": "6016",
           "nombre": "Director Corporativo Comercial"
-        },
-        {
-          "codigo": "6012",
-          "nombre": "Director Corporativo de Innovación y Desarrollo de Productos"
         },
         {
           "codigo": "5021",
@@ -329,6 +325,10 @@ window.DESCRIPCIONES_CARGO = {
       "nombre": "Innovación y Producto",
       "unidad": "Dirección de Innovación y Desarrollo de Productos",
       "cargos": [
+        {
+          "codigo": "6012",
+          "nombre": "Director Corporativo de Innovación y Desarrollo de Productos"
+        },
         {
           "codigo": "5015",
           "nombre": "Gerente Corporativo de Innovación y Tecnología de Productos"
@@ -517,6 +517,10 @@ window.DESCRIPCIONES_CARGO = {
       "unidad": "Dirección de Compras",
       "cargos": [
         {
+          "codigo": "6014",
+          "nombre": "Director Corporativo de Compras"
+        },
+        {
           "codigo": "3527",
           "nombre": "Coordinador Corporativo de Planificación de Compras y Reabastecimiento"
         },
@@ -531,6 +535,10 @@ window.DESCRIPCIONES_CARGO = {
       "nombre": "Logística, Bodega y Abastecimiento",
       "unidad": "Cadena de Suministro y Compras",
       "cargos": [
+        {
+          "codigo": "6015",
+          "nombre": "Director Corporativo de Cadena de Suministros"
+        },
         {
           "codigo": "5018",
           "nombre": "Gerente Corporativo de Inventario"
@@ -673,16 +681,16 @@ window.DESCRIPCIONES_CARGO = {
           "nombre": "Gerente de Tecnología y Sistemas"
         },
         {
+          "codigo": "3532",
+          "nombre": "Coordinador de Sistemas"
+        },
+        {
           "codigo": "3521",
           "nombre": "Especialista de Tecnología"
         },
         {
           "codigo": "3517",
           "nombre": "Coordinador de Soporte Técnico"
-        },
-        {
-          "codigo": "3516",
-          "nombre": "Coordinador de Sistemas"
         },
         {
           "codigo": "2015",
@@ -704,29 +712,13 @@ window.DESCRIPCIONES_CARGO = {
           "nombre": "Especialista de Producto y Proyectos"
         }
       ]
-    },
-    {
-      "id": "SFR",
-      "nombre": "Sin familia registrada",
-      "unidad": "Compras y Cadena de Suministro · pendiente de asignar familia",
-      "sin_familia": true,
-      "cargos": [
-        {
-          "codigo": "6015",
-          "nombre": "Director Corporativo de Cadena de Suministros"
-        },
-        {
-          "codigo": "6014",
-          "nombre": "Director Corporativo de Compras"
-        }
-      ]
     }
   ],
   "descripciones": {
     "ceo": {
       "denominacion": "Presidente · CEO",
       "nombre_v6": "Presidente · CEO",
-      "codigo": "6017",
+      "codigo": "7000",
       "escalon": "Director(a)",
       "apellido": null,
       "familias": [
@@ -873,7 +865,8 @@ window.DESCRIPCIONES_CARGO = {
         "Excepción de estructura patrón: según la escalera de cargos vigente, la Presidencia / CEO se ubica por encima de la estructura patrón; se asigna el escalón «Director(a)» como clave técnica válida más alta del aplicativo para el mapeo de competencias.",
         "Colisión de código V6: el código 6017 figura repetido en reclasificacion-datos.js entre «CEO» y «Director de Mercadeo»; requiere depuración del catálogo para asignar códigos únicos.",
         "Situación: registra 0 ocupantes hoy («Sin ocupantes hoy») en el catálogo V6. Validar el modelo de transición hacia la Presidencia ejecutiva.",
-        "En estructura-tobe-datos.js figuran también bajo Presidencia las unidades de Gobierno de IA, Relaciones Corporativas y Consultoría Jurídica sin código propio en el catálogo V6; validar su incorporación o cobertura."
+        "En estructura-tobe-datos.js figuran también bajo Presidencia las unidades de Gobierno de IA, Relaciones Corporativas y Consultoría Jurídica sin código propio en el catálogo V6; validar su incorporación o cobertura.",
+        "Código original en catálogo V6: 6017; reasignado a 7000 el 14-dic-2026 para ubicar Presidencia fuera de la serie 60xx y resolver la colisión de código con Director de Mercadeo."
       ]
     },
     "director-comercial": {
@@ -1011,7 +1004,7 @@ window.DESCRIPCIONES_CARGO = {
       "escalon": "Director(a)",
       "apellido": "Corporativo",
       "familias": [
-        "Comercial (Mayoreo / KAM / Cubitt)"
+        "Innovación y Producto"
       ],
       "unidad": "Dirección de Innovación y Desarrollo de Productos",
       "estado": "borrador",
@@ -8155,7 +8148,7 @@ window.DESCRIPCIONES_CARGO = {
     "coordinador-sistemas": {
       "denominacion": "Coordinador de Sistemas",
       "nombre_v6": "Coordinador de Sistemas",
-      "codigo": "3516",
+      "codigo": "3532",
       "escalon": "Coordinador(a) I",
       "apellido": "País",
       "familias": [
@@ -8287,7 +8280,8 @@ window.DESCRIPCIONES_CARGO = {
         "Nombre literal en catálogo V6: «Coordinador de sistemas» (código 3516). Se normaliza capitalización y forma inclusiva a «Coordinador(a) de Sistemas».",
         "Colisión de código V6: el código 3516 figura repetido en reclasificacion-datos.js entre «Coordinador de sistemas» y «Coordinador de Servicio al Cliente»; requiere depuración del catálogo para asignar códigos únicos.",
         "En estructura-tobe-datos.js corresponde a la coordinación país de «Tecnología de Información» que reporta a la gerencia corporativa de Tecnología, Gobernanza del Dato y Cumplimiento (4518).",
-        "En países sin Coordinación de Soporte Técnico (3517) activa, asume también la coordinación directa del soporte de primer nivel y el parque tecnológico."
+        "En países sin Coordinación de Soporte Técnico (3517) activa, asume también la coordinación directa del soporte de primer nivel y el parque tecnológico.",
+        "Código original en catálogo V6: 3516; reasignado a 3532 el 14-dic-2026 para eliminar la colisión de código con Coordinador de Servicio al Cliente."
       ]
     },
     "analista-tecnologia-y-sistemas": {
@@ -8652,7 +8646,7 @@ window.DESCRIPCIONES_CARGO = {
       "escalon": "Director(a)",
       "apellido": "Corporativo",
       "familias": [
-        "Sin familia registrada"
+        "Logística, Bodega y Abastecimiento"
       ],
       "unidad": "Dirección de Cadena de Suministro",
       "estado": "borrador",
@@ -8788,7 +8782,7 @@ window.DESCRIPCIONES_CARGO = {
       "escalon": "Director(a)",
       "apellido": "Corporativo",
       "familias": [
-        "Sin familia registrada"
+        "Compras y Abastecimiento"
       ],
       "unidad": "Dirección de Compras",
       "estado": "borrador",
