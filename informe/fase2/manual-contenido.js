@@ -52675,10 +52675,10 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "dueno": "Gerente de Recursos Humanos",
      "participantes": [
-      "Analista de Recursos Humanos / Nómina — publica la vacante, filtra las hojas de vida y hace el primer sondeo telefónico.",
-      "Coordinador(a) de Recursos Humanos — consolida la terna, entrevista junto con la gerencia y formaliza el ingreso.",
-      "Gerente del área solicitante — levanta la requisición, entrevista en lo técnico y decide junto con Recursos Humanos; en tiendas, la Gerencia de Ventas al Detal.",
-      "Presidencia — decide el ingreso en las posiciones gerenciales o clave, a propuesta del Director(a) de Desarrollo Corporativo, que aprueba las posiciones nuevas; en los perfiles de finanzas participa también el Director(a) de Finanzas.",
+      "Analista de Recursos Humanos / Nómina — publica la vacante, filtra hojas de vida, realiza el primer sondeo telefónico, puede consolidar ternas y presentar ofertas aprobadas, y está facultado junto al Coordinador para aplicar entrevistas técnicas, pruebas psicotécnicas, assessment center y evaluaciones inherentes al cargo.",
+      "Coordinador(a) de Recursos Humanos — consolida la terna (junto o alternando con el Analista), aplica entrevistas técnicas, pruebas psicotécnicas y assessment center, ejecuta la presentación de ofertas aprobadas y formaliza el ingreso.",
+      "Gerente del área solicitante — genera la requisición de personal, entrevista en lo técnico y decide junto con Recursos Humanos; en tiendas, la Gerencia de Ventas al Detal.",
+      "Junta Directiva (Director de Junta) — aprueba o rechaza obligatoriamente la requisición antes de iniciar la búsqueda y entrevista/decide el ingreso en posiciones gerenciales o clave (en coordinación con el Director de Desarrollo Corporativo).",
       "Gerente de Recursos Humanos (Colombia) — posición vacante en la estructura To-Be que llevará la contratación del equipo local; mientras se cubre, la lleva la cabeza del país y la relación laboral la administra GOLD RH.",
       "Empresa de reclutamiento externa — apoya en Panamá las búsquedas urgentes, estratégicas o difíciles."
      ],
@@ -52702,12 +52702,17 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a1",
        "rol": "Gerente del área solicitante",
-       "texto": "Identifica la necesidad de cubrir una vacante —por crecimiento del negocio, apertura de un punto de venta o salida de un colaborador— y levanta la solicitud de requisición de personal con el perfil, la urgencia y el presupuesto salarial de referencia."
+       "texto": "Identifica la necesidad de cubrir una vacante —por crecimiento del negocio, apertura de un punto de venta o salida de un colaborador— y genera la requisición de personal con perfil, urgencia y presupuesto salarial de referencia, elevándola al Director de la Junta Directiva."
+      },
+      {
+       "id": "a1b",
+       "rol": "Junta Directiva",
+       "texto": "Aprueba o rechaza obligatoriamente la requisición de personal antes de iniciar el proceso de búsqueda; sin esta aprobación previa no se abre la vacante."
       },
       {
        "id": "a2",
        "rol": "Coordinador(a) / Gerente de Recursos Humanos",
-       "texto": "Confirma con el gerente solicitante el perfil del puesto —o lo levanta si el cargo no lo tiene—, revisa la descripción de cargo vigente y obtiene la aprobación de la vacante, que en una posición nueva o no prevista da la dirección."
+       "texto": "Con la requisición aprobada por la Junta, confirma con el gerente solicitante el perfil del puesto —o lo levanta si el cargo no lo tiene— y revisa la descripción de cargo vigente."
       },
       {
        "id": "a3",
@@ -52727,7 +52732,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a6",
        "rol": "Coordinador(a) de Recursos Humanos",
-       "texto": "Consolida la preselección en una terna de candidatos y la envía por correo al gerente solicitante, con el resumen de cada entrevista telefónica y la hoja de vida de cada candidato adjunta. El Coordinador hace sugerencias al gerente de área sobre cuál es el perfil ideal."
+       "texto": "Consolida la preselección en una terna de candidatos —actividad que puede ejecutar el Coordinador y/o el Analista de Recursos Humanos— y la envía por correo al gerente solicitante con el resumen de entrevistas y hojas de vida, haciendo sugerencias sobre el perfil ideal."
       },
       {
        "id": "a7",
@@ -52747,12 +52752,12 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a10",
        "rol": "Gerente de Recursos Humanos",
-       "texto": "Determina si el cargo es gerencial o una posición clave de la organización; de ser así, traslada la entrevista final y la decisión a la Presidencia, por intermedio del Director(a) de Desarrollo Corporativo, antes de continuar, y si no, sigue con el proceso estándar."
+       "texto": "Determina si el cargo es gerencial o una posición clave de la organización; de ser así, traslada la entrevista final y la decisión a la Junta Directiva, por intermedio del Director(a) de Desarrollo Corporativo, antes de continuar, y si no, sigue con el proceso estándar."
       },
       {
        "id": "a11",
-       "rol": "Presidencia",
-       "texto": "Entrevista al candidato de las posiciones gerenciales o clave y decide quién ingresa; en muchos de estos casos es el propio Comité quien identifica al candidato y pide a Recursos Humanos que lo contacte y verifique sus referencias."
+       "rol": "Junta Directiva",
+       "texto": "Entrevista al candidato de las posiciones gerenciales o clave y decide quién ingresa; en muchos de estos casos es la propia Junta quien identifica al candidato y pide a Recursos Humanos que lo contacte y verifique sus referencias."
       },
       {
        "id": "a12",
@@ -52762,12 +52767,12 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a13",
        "rol": "Coordinador(a) de Recursos Humanos",
-       "texto": "Gestiona las pruebas técnicas o psicométricas y los exámenes de laboratorio de preingreso que el perfil del cargo requiera, como respaldo adicional a la decisión de selección."
+       "texto": "Aplica o gestiona —con facultad compartida entre el Coordinador y el Analista de Recursos Humanos— entrevistas técnicas, pruebas psicotécnicas, assessment center y exámenes médicos de preingreso requeridos por el cargo."
       },
       {
        "id": "a14",
        "rol": "Gerente de Recursos Humanos",
-       "texto": "Presenta al candidato la propuesta laboral por escrito, con el salario, el horario y el cargo; si la acepta, se inicia la formalización del contrato, y si la rechaza, Recursos Humanos reabre la búsqueda con la terna preseleccionada."
+       "texto": "Prepara y aprueba la propuesta laboral y económica por escrito (salario, horario y cargo), la cual es presentada y ejecutada ante el candidato por el Analista y/o Coordinador de Recursos Humanos; si acepta, se formaliza el contrato, y si rechaza, se reabre la búsqueda con la terna."
       },
       {
        "id": "a15",
@@ -52778,11 +52783,11 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente del área solicitante",
+       "Junta Directiva",
        "Coordinador(a) / Gerente de Recursos Humanos",
        "Gerente de Recursos Humanos",
        "Analista de Recursos Humanos / Nómina",
-       "Coordinador(a) de Recursos Humanos",
-       "Presidencia"
+       "Coordinador(a) de Recursos Humanos"
       ],
       "nodos": [
        {
@@ -52795,13 +52800,25 @@ window.MANUAL_CONTENIDO = {
         "id": "n1",
         "carril": "Gerente del área solicitante",
         "tipo": "tarea",
-        "n": "Levantar la requisición de personal"
+        "n": "Generar la requisición de personal"
+       },
+       {
+        "id": "n1b",
+        "carril": "Junta Directiva",
+        "tipo": "decision",
+        "n": "¿Director de Junta aprueba la requisición?"
+       },
+       {
+        "id": "n1rej",
+        "carril": "Junta Directiva",
+        "tipo": "fin",
+        "n": "Requisición rechazada"
        },
        {
         "id": "n2",
         "carril": "Coordinador(a) / Gerente de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Confirmar perfil, revisar descripción de cargo y aprobar la apertura de la vacante"
+        "n": "Confirmar perfil y descripción de cargo"
        },
        {
         "id": "n3",
@@ -52828,7 +52845,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n6",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Enviar terna al gerente solicitante"
+        "n": "Consolidar y enviar terna (Coordinador y/o Analista)"
        },
        {
         "id": "n7",
@@ -52856,7 +52873,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10alt",
-        "carril": "Presidencia",
+        "carril": "Junta Directiva",
         "tipo": "tarea",
         "n": "Entrevistar y decidir el ingreso"
        },
@@ -52870,17 +52887,23 @@ window.MANUAL_CONTENIDO = {
         "id": "n12",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Aplicar pruebas y exámenes de preingreso"
+        "n": "Aplicar pruebas técnicas, psicotécnicas / assessment (Coord. y/o Analista)"
        },
        {
         "id": "n13",
         "carril": "Gerente de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Presentar oferta laboral por escrito"
+        "n": "Preparar y aprobar propuesta económica"
+       },
+       {
+        "id": "n13b",
+        "carril": "Coordinador(a) de Recursos Humanos",
+        "tipo": "tarea",
+        "n": "Presentar propuesta al candidato (Analista y/o Coord.)"
        },
        {
         "id": "n14",
-        "carril": "Gerente de Recursos Humanos",
+        "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "decision",
         "n": "¿Candidato acepta la oferta?"
        },
@@ -52910,7 +52933,17 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "n1",
-        "a": "n2"
+        "a": "n1b"
+       },
+       {
+        "de": "n1b",
+        "a": "n2",
+        "etq": "Sí"
+       },
+       {
+        "de": "n1b",
+        "a": "n1rej",
+        "etq": "No"
        },
        {
         "de": "n2",
@@ -52968,6 +53001,10 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "n13",
+        "a": "n13b"
+       },
+       {
+        "de": "n13b",
         "a": "n14"
        },
        {
@@ -53071,10 +53108,11 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "participantes": [
       "Gerente de Recursos Humanos",
-      "gerente del área receptora",
-      "Coordinador(a) de Formación (Universidad Corporativa)",
-      "Coordinador(a) de Sistemas (alta de accesos y dotación)",
-      "Subgerente de Servicio Técnico (formación de producto para roles de cara al cliente)",
+      "Coordinador(a) de Recursos Humanos",
+      "Gerente del área receptora",
+      "Coordinador(a) de Formación (Universidad Corporativa — diseña y actualiza la inducción general y las inducciones específicas por rol/tienda para entrega a cada país)",
+      "Coordinador(a) de Sistemas (alta de accesos y dotación a partir de la información enviada por el Coordinador de RRHH)",
+      "Líderes de áreas clave según el perfil del ingreso (entendimiento de marca, Servicio Técnico y áreas funcionales relacionadas)",
       "Comité de Cultura Organizacional (prácticas de incorporación)"
      ]
     },
@@ -53085,24 +53123,29 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "actividades": [
       {
+       "id": "a0",
+       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "texto": "Diseña y mantiene actualizada la inducción general corporativa (bienvenida e información de la compañía) y las inducciones específicas para roles estratégicos y de tienda (incluidos procesos de tienda y método de atención), entregando el paquete a cada país para su ejecución local."
+      },
+      {
        "id": "a1",
        "rol": "Coordinador(a) de Recursos Humanos",
-       "texto": "Recibe la confirmación de la fecha de ingreso acordada al cierre de la contratación y prepara la agenda del primer día del colaborador, coordinando con el gerente del área receptora la hora de llegada."
+       "texto": "Recibe la confirmación de la fecha de ingreso, prepara la agenda de inducción (que oscila entre 2 y 5 días, y es más extensa en personal de tienda) en coordinación con el gerente del área receptora y envía la información del ingreso al Coordinador(a) de Sistemas."
       },
       {
        "id": "a2",
        "rol": "Coordinador(a) de Sistemas",
-       "texto": "Prepara antes del ingreso los accesos y el equipo del colaborador —correo, usuario en Lark y en Odoo si aplica, computador— a partir de la solicitud que le traslada Recursos Humanos."
+       "texto": "Recibe la información del ingreso enviada por el Coordinador(a) de Recursos Humanos y prepara antes del ingreso los accesos y el equipo del colaborador —correo, usuario en Lark y en Odoo si aplica, y computador."
       },
       {
        "id": "a3",
        "rol": "Coordinador(a) de Recursos Humanos",
-       "texto": "Recibe al colaborador el primer día, le asigna estacionamiento cuando aplica y le da la bienvenida institucional."
+       "texto": "Recibe al colaborador e inicia la agenda de inducción de 2 a 5 días (bienvenida institucional, información de la compañía y estacionamiento cuando aplica)."
       },
       {
        "id": "a4",
-       "rol": "Gerente / Coordinador(a) de Recursos Humanos",
-       "texto": "Explica la cultura organizacional y las normas de convivencia, y hace entrega por correo del código de cultura, el reglamento interno y la descripción del cargo. Lo hace la Gerencia o la Coordinación de Recursos Humanos según el nivel del cargo que ingresa."
+       "rol": "Coordinador(a) de Recursos Humanos",
+       "texto": "Explica la cultura organizacional y las normas de convivencia, y hace entrega por correo del código de cultura, el reglamento interno y la descripción del cargo."
       },
       {
        "id": "a5",
@@ -53127,7 +53170,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a9",
        "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
-       "texto": "En el caso de un cargo de cara al cliente en tienda, lo inscribe en la ruta de formación de producto —la Universidad Cubitt, dentro de la universidad corporativa Momentum— y coordina con el supervisor de marca y con Servicio Técnico las sesiones que debe completar antes de atender al público."
+       "texto": "Para cargos de tienda o roles estratégicos, coordina la ejecución local de la inducción específica diseñada por la Universidad Corporativa (Momentum / Universidad Cubitt), involucrando a los líderes de áreas clave relacionados con el perfil del ingreso (entendimiento de marca, Servicio Técnico y áreas funcionales)."
       },
       {
        "id": "a10",
@@ -53137,7 +53180,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a11",
        "rol": "Coordinador(a) de Recursos Humanos",
-       "texto": "Aplica, antes de que venza el periodo de prueba, la evaluación con la que el gerente del área valora si el colaborador cumplió las expectativas del cargo."
+       "texto": "Aplica la encuesta de satisfacción del colaborador sobre el proceso de inducción y, antes de vencer el periodo de prueba, la evaluación con la que el gerente del área valora si cumplió las expectativas del cargo."
       },
       {
        "id": "a12",
@@ -53152,31 +53195,36 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
+       "Coordinador(a) de Formación (Universidad Corporativa)",
        "Coordinador(a) de Recursos Humanos",
        "Coordinador(a) de Sistemas",
-       "Gerente / Coordinador(a) de Recursos Humanos",
-       "Gerente de Recursos Humanos",
        "gerente del área receptora",
-       "Coordinador(a) de Formación (Universidad Corporativa)"
+       "Gerente de Recursos Humanos"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
         "tipo": "inicio",
-        "n": "Fecha de ingreso confirmada"
+        "n": "Programa de inducción diseñado y fecha de ingreso confirmada"
+       },
+       {
+        "id": "n0b",
+        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "tipo": "tarea",
+        "n": "Diseñar inducción general y específica por rol y entregar al país"
        },
        {
         "id": "n1",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Preparar la agenda del primer día"
+        "n": "Preparar agenda (2 a 5 días) y enviar datos a Sistemas"
        },
        {
         "id": "n2",
         "carril": "Coordinador(a) de Sistemas",
         "tipo": "tarea",
-        "n": "Preparar accesos y equipo",
+        "n": "Preparar accesos y equipo con datos de RRHH",
         "sistemas": [
          "Lark",
          "Odoo"
@@ -53186,19 +53234,19 @@ window.MANUAL_CONTENIDO = {
         "id": "n3",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Recibir al colaborador y dar la bienvenida"
+        "n": "Recibir al colaborador e iniciar inducción (2 a 5 días)"
        },
        {
         "id": "n4",
-        "carril": "Gerente / Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Explicar la cultura y entregar los documentos"
+        "n": "Explicar cultura, normas y entregar documentos"
        },
        {
         "id": "n5",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Firmar documentos de ingreso, tomar foto para el carné y entregar el uniforme"
+        "n": "Firmar documentos, tomar foto y entregar uniforme"
        },
        {
         "id": "n6",
@@ -53222,13 +53270,13 @@ window.MANUAL_CONTENIDO = {
         "id": "n9",
         "carril": "gerente del área receptora",
         "tipo": "decision",
-        "n": "¿Cargo de cara al cliente en tienda?"
+        "n": "¿Rol de tienda o estratégico con inducción específica?"
        },
        {
         "id": "n9alt",
         "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
         "tipo": "tarea",
-        "n": "Inscribir en la formación de producto"
+        "n": "Ejecutar inducción específica con líderes clave"
        },
        {
         "id": "n10",
@@ -53240,7 +53288,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n11",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Aplicar la evaluación de fin de periodo de prueba"
+        "n": "Medir satisfacción y aplicar evaluación de periodo de prueba"
        },
        {
         "id": "n12",
@@ -53270,6 +53318,10 @@ window.MANUAL_CONTENIDO = {
       "aristas": [
        {
         "de": "n0",
+        "a": "n0b"
+       },
+       {
+        "de": "n0b",
         "a": "n1"
        },
        {
@@ -53413,6 +53465,13 @@ window.MANUAL_CONTENIDO = {
        "Trimestral",
        "Gerente de Recursos Humanos",
        "Por definir — no hay línea base hoy"
+      ],
+      [
+       "Satisfacción del colaborador con la inducción",
+       "Colaboradores que valoran satisfactoriamente su inducción en la encuesta de cierre ÷ total de ingresos encuestados",
+       "Mensual",
+       "Coordinador(a) de Recursos Humanos",
+       "≥ 85 %"
       ]
      ]
     }
@@ -53450,17 +53509,17 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a4",
        "rol": "Analista de Recursos Humanos / Nómina",
-       "texto": "Descarga del módulo de comisiones del sistema comercial las comisiones del período por cargo —asesores y personal de tienda, ventas web y reparaciones de servicio técnico— y envía cada reporte a la gerencia correspondiente para su validación."
+       "texto": "Recibe los cálculos de comisiones del período elaborados por el área comercial (asesores y personal de tienda, ventas web y reparaciones de servicio técnico) y los valida en conjunto con el Gerente de Recursos Humanos (el Analista no calcula las comisiones)."
       },
       {
        "id": "a5",
-       "rol": "Gerentes de área y Gerentes de Tienda",
-       "texto": "Las gerencias de ventas al detal, servicio técnico y ventas web revisan y validan el reporte de comisiones de su equipo, señalando cualquier novedad —cambio de tienda, ajuste— antes de que se incorpore al cálculo."
+       "rol": "Analista de Recursos Humanos / Nómina",
+       "texto": "Carga las novedades conciliadas y las comisiones validadas en el sistema de nómina y remite el detalle cargado a las gerencias comerciales correspondientes para su confirmación final."
       },
       {
        "id": "a6",
-       "rol": "Analista de Recursos Humanos / Nómina",
-       "texto": "Carga las novedades conciliadas y las comisiones validadas en el sistema de nómina para generar el cálculo del período."
+       "rol": "Gerentes de área y Gerentes de Tienda",
+       "texto": "El gerente del área comercial revisa y confirma las comisiones cargadas en nómina antes de avanzar a la generación de la prenómina, señalando cualquier ajuste necesario."
       },
       {
        "id": "a7",
@@ -53533,22 +53592,22 @@ window.MANUAL_CONTENIDO = {
         "id": "n4",
         "carril": "Analista de Recursos Humanos / Nómina",
         "tipo": "tarea",
-        "n": "Calcular las comisiones del período"
+        "n": "Recibir cálculos de comisiones comerciales y validar con Gerente RRHH"
        },
        {
         "id": "n5",
-        "carril": "Gerentes de área y Gerentes de Tienda",
-        "tipo": "tarea",
-        "n": "Validar las comisiones del equipo"
-       },
-       {
-        "id": "n6",
         "carril": "Analista de Recursos Humanos / Nómina",
         "tipo": "tarea",
         "n": "Cargar novedades y comisiones al sistema de nómina",
         "sistemas": [
          "Odoo"
         ]
+       },
+       {
+        "id": "n6",
+        "carril": "Gerentes de área y Gerentes de Tienda",
+        "tipo": "tarea",
+        "n": "Revisar y confirmar comisiones antes de avanzar"
        },
        {
         "id": "n7",
@@ -53824,25 +53883,25 @@ window.MANUAL_CONTENIDO = {
         "id": "n1",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "decision",
-        "n": "¿Qué origina el trámite?"
+        "n": "¿Es solicitud administrativa?"
        },
        {
         "id": "n2",
         "carril": "Analista de Recursos Humanos / Nómina",
         "tipo": "tarea",
-        "n": "Tramitar constancia, permiso o vacaciones"
-       },
-       {
-        "id": "n3",
-        "carril": "Analista de Recursos Humanos / Nómina",
-        "tipo": "tarea",
-        "n": "Actualizar el expediente del colaborador"
+        "n": "Tramitar constancia, permiso o vacaciones y actualizar expediente"
        },
        {
         "id": "n4",
         "carril": "Analista de Recursos Humanos / Nómina",
         "tipo": "fin",
         "n": "Solicitud resuelta y documentada"
+       },
+       {
+        "id": "n1b",
+        "carril": "Coordinador(a) de Recursos Humanos",
+        "tipo": "decision",
+        "n": "¿Incidencia/conflicto o inspección?"
        },
        {
         "id": "n5",
@@ -53852,15 +53911,27 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "gerentes de área y Gerentes de Tienda",
         "tipo": "decision",
         "n": "¿Se resuelve internamente?"
+       },
+       {
+        "id": "n9a",
+        "carril": "gerentes de área y Gerentes de Tienda",
+        "tipo": "fin",
+        "n": "Conflicto resuelto en el área"
        },
        {
         "id": "n7",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Mediar entre las partes y registrar amonestación si corresponde"
+        "n": "Mediar de forma imparcial entre las partes"
+       },
+       {
+        "id": "n7b",
+        "carril": "Coordinador(a) de Recursos Humanos",
+        "tipo": "tarea",
+        "n": "Registrar amonestación en libro y expediente si aplica"
        },
        {
         "id": "n8",
@@ -53872,7 +53943,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n9",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Dar seguimiento al caso"
+        "n": "Dar seguimiento al caso y archivar"
        },
        {
         "id": "n9b",
@@ -53884,7 +53955,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n10",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Notificar a los gerentes involucrados"
+        "n": "Notificar inspección a los gerentes involucrados"
        },
        {
         "id": "n11",
@@ -53900,7 +53971,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n13",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Analista de Recursos Humanos / Nómina",
         "tipo": "fin",
         "n": "Resultado de la inspección archivado en el expediente"
        }
@@ -53913,25 +53984,26 @@ window.MANUAL_CONTENIDO = {
        {
         "de": "n1",
         "a": "n2",
-        "etq": "Solicitud administrativa"
+        "etq": "Sí"
        },
        {
         "de": "n1",
-        "a": "n5",
-        "etq": "Incidencia o conflicto"
-       },
-       {
-        "de": "n1",
-        "a": "n10",
-        "etq": "Inspección de un ente"
+        "a": "n1b",
+        "etq": "No"
        },
        {
         "de": "n2",
-        "a": "n3"
+        "a": "n4"
        },
        {
-        "de": "n3",
-        "a": "n4"
+        "de": "n1b",
+        "a": "n5",
+        "etq": "Conflicto"
+       },
+       {
+        "de": "n1b",
+        "a": "n10",
+        "etq": "Inspección"
        },
        {
         "de": "n5",
@@ -53939,7 +54011,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "n6",
-        "a": "n9",
+        "a": "n9a",
         "etq": "Sí"
        },
        {
@@ -53949,6 +54021,10 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "n7",
+        "a": "n7b"
+       },
+       {
+        "de": "n7b",
         "a": "n8"
        },
        {
@@ -54044,14 +54120,15 @@ window.MANUAL_CONTENIDO = {
    "17.5": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Cubre la aplicación y el mantenimiento de la escala salarial aprobada por Finanzas: ubicación del colaborador en la escala al ingreso y ante un movimiento, revisión periódica de la equidad interna, administración de la póliza de salud corporativa y del resto de beneficios, y comunicación de los cambios a los colaboradores.",
-     "nota_estado": "Es un proceso híbrido. La escala salarial la ordenaron en abril de 2026 Recursos Humanos y el Director de Finanzas del Grupo, a partir de un estudio interno y sin referencia de mercado; la compensación combina un componente garantizado con bonos de productividad y de meta, y la bonificación de fin de año la decide la Presidencia según el resultado del año. Los beneficios formales son la póliza de salud corporativa —con una parte del costo a cargo del colaborador y la opción de afiliar a familiares—, el beneficio de alimentación, el descuento de colaborador en tiendas y, en Venezuela, una plataforma de préstamos en línea incorporada en 2026. En Panamá los ajustes salariales se documentan en un formulario de acción de personal, y la gerente acuerda con cada gerente compensaciones no monetarias —un día libre, una llegada tardía, una actividad del equipo— varias veces al año. La compensación no está ligada al desempeño, y la región de retail prepara un esquema de comisiones homologado para todos los países."
+     "texto": "Cubre la aplicación y el mantenimiento de la escala salarial validada y administrada por Recursos Humanos (con validación presupuestaria del Director de Finanzas): ubicación del colaborador en la escala al ingreso y ante un movimiento, revisión periódica de la equidad interna, administración de la póliza de salud corporativa (incluyendo el seguimiento a su siniestralidad) y del resto de beneficios, y comunicación de los cambios a los colaboradores.",
+     "nota_estado": "Es un proceso híbrido. La escala salarial la valida y gobierna Recursos Humanos (Dirección de Desarrollo Corporativo y Gerencia de RRHH), mientras Finanzas valida exclusivamente el presupuesto asociado. Los beneficios formales son la póliza de salud corporativa —con seguimiento de cobertura y siniestralidad—, el beneficio de alimentación, el descuento de colaborador en tiendas y, en Venezuela, una plataforma de préstamos en línea. La compensación aún no está ligada al desempeño y la región de retail prepara un esquema homologado de comisiones."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Gerente de Recursos Humanos",
      "participantes": [
-      "Director(a) de Finanzas",
+      "Director(a) de Desarrollo Corporativo (valida y aprueba la escala salarial y los movimientos individuales junto con Finanzas en presupuesto)",
+      "Director(a) de Finanzas (valida exclusivamente el presupuesto asociado a la escala y movimientos salariales)",
       "Presidencia",
       "Coordinador(a) de Recursos Humanos",
       "Analista de Recursos Humanos / Nómina",
@@ -54087,17 +54164,22 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a3",
        "rol": "Gerente de Recursos Humanos",
-       "texto": "Eleva al Director(a) de Finanzas la propuesta de ajuste de la escala o de un movimiento salarial individual, con el sustento del caso."
+       "texto": "Eleva al Director(a) de Desarrollo Corporativo la propuesta de ajuste de la escala salarial o de un movimiento salarial individual con el sustento técnico, y remite el impacto presupuestario al Director(a) de Finanzas."
       },
       {
        "id": "a4",
        "rol": "Presidencia",
-       "texto": "Decide, junto con el Director(a) de Finanzas, la compensación de las posiciones gerenciales o clave y los ajustes que se le elevan, así como la bonificación de fin de año."
+       "texto": "Decide, junto con el Director(a) de Desarrollo Corporativo y el respaldo presupuestario del Director(a) de Finanzas, la compensación de las posiciones gerenciales o clave y los ajustes que se le elevan, así como la bonificación de fin de año."
       },
       {
        "id": "a5",
+       "rol": "Director(a) de Desarrollo Corporativo",
+       "texto": "Revisa y aprueba la escala salarial y los movimientos individuales propuestos, en rol compartido con el Director(a) de Finanzas, quien valida exclusivamente la disponibilidad presupuestaria asociada."
+      },
+      {
+       "id": "a5b",
        "rol": "Director(a) de Finanzas",
-       "texto": "Revisa y aprueba la escala salarial y los movimientos individuales que se proponen, de acuerdo con el presupuesto y la estructura financiera del grupo."
+       "texto": "Valida la viabilidad y el respaldo presupuestario asociado a la escala salarial y a los movimientos individuales aprobados por Desarrollo Corporativo (sin validar el diseño técnico de la escala)."
       },
       {
        "id": "a6",
@@ -54107,7 +54189,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a7",
        "rol": "Analista de Recursos Humanos / Nómina",
-       "texto": "Administra la relación con las aseguradoras y los corredores de la póliza de salud corporativa —altas, bajas y reclamos de los colaboradores."
+       "texto": "Administra la relación con las aseguradoras y los corredores de la póliza de salud corporativa —altas, bajas, reclamos y seguimiento periódico de la siniestralidad de la póliza."
       },
       {
        "id": "a8",
@@ -54129,6 +54211,7 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Coordinador(a) de Recursos Humanos",
        "Gerente de Recursos Humanos",
+       "Director(a) de Desarrollo Corporativo",
        "Director(a) de Finanzas",
        "Presidencia",
        "Analista de Recursos Humanos / Nómina"
@@ -54156,11 +54239,11 @@ window.MANUAL_CONTENIDO = {
         "id": "n3",
         "carril": "Gerente de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Elevar la propuesta de ajuste a la Dirección de Finanzas"
+        "n": "Elevar propuesta de ajuste a Desarrollo Corporativo y presupuesto a Finanzas"
        },
        {
         "id": "n4",
-        "carril": "Director(a) de Finanzas",
+        "carril": "Director(a) de Desarrollo Corporativo",
         "tipo": "decision",
         "n": "¿Es una posición gerencial o clave?"
        },
@@ -54172,9 +54255,15 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
+        "carril": "Director(a) de Desarrollo Corporativo",
+        "tipo": "tarea",
+        "n": "Validar y aprobar la escala salarial o movimiento"
+       },
+       {
+        "id": "n5b",
         "carril": "Director(a) de Finanzas",
         "tipo": "tarea",
-        "n": "Aprobar la escala o el movimiento"
+        "n": "Validar el presupuesto asociado"
        },
        {
         "id": "n6",
@@ -54186,7 +54275,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n7",
         "carril": "Analista de Recursos Humanos / Nómina",
         "tipo": "tarea",
-        "n": "Administrar la póliza de salud con aseguradoras y corredores"
+        "n": "Administrar la póliza de salud y monitorear siniestralidad"
        },
        {
         "id": "n8",
@@ -54246,6 +54335,10 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "n5",
+        "a": "n5b"
+       },
+       {
+        "de": "n5b",
         "a": "n6"
        },
        {
@@ -54329,6 +54422,13 @@ window.MANUAL_CONTENIDO = {
        "100%"
       ],
       [
+       "Siniestralidad de la póliza de salud",
+       "Monto de siniestros/reclamos pagados ÷ prima total pagada de la póliza corporativa",
+       "Trimestral",
+       "Analista de Recursos Humanos / Nómina",
+       "Referencia de seguimiento (≤ 75 %)"
+      ],
+      [
        "Ajustes salariales aprobados en el período",
        "Movimientos salariales aprobados ÷ movimientos propuestos por Recursos Humanos",
        "Trimestral",
@@ -54339,7 +54439,7 @@ window.MANUAL_CONTENIDO = {
        "Vigencia de la revisión de la escala",
        "Tiempo transcurrido desde la última revisión formal de la escala, en meses",
        "Anual",
-       "Director(a) de Finanzas",
+       "Director(a) de Desarrollo Corporativo",
        "≤ 12 meses"
       ]
      ]
@@ -54422,12 +54522,12 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a10",
        "rol": "Director(a) Externo(a) de Junta Directiva",
-       "texto": "Revisa, en el marco de la gobernanza del grupo, los cambios relevantes en la estructura organizativa que se presentan a la Junta."
+       "texto": "Revisa exclusivamente los cambios estructurales de mayor envergadura que se presentan a la Junta; los cambios habituales de estructura no requieren su validación y cierran directamente en Desarrollo Corporativo y Recursos Humanos."
       },
       {
        "id": "a11",
        "rol": "Gerente de Recursos Humanos",
-       "texto": "Revisa una vez al año el organigrama completo del país y actualiza las descripciones de cargo pendientes."
+       "texto": "Revisa una vez al año el organigrama completo del país, actualiza las descripciones de cargo pendientes y gestiona la revisión salarial asociada o transferencia correspondiente al cambio estructural."
       }
      ],
      "diagrama": {
@@ -54500,16 +54600,22 @@ window.MANUAL_CONTENIDO = {
         "n": "Conciliar la descripción con las funciones reales"
        },
        {
+        "id": "d2",
+        "carril": "Director(a) de Desarrollo Corporativo",
+        "tipo": "decision",
+        "n": "¿Cambio estructural de mayor envergadura?"
+       },
+       {
         "id": "n10",
         "carril": "Director(a) Externo(a) de Junta Directiva",
         "tipo": "tarea",
-        "n": "Revisar los cambios relevantes de estructura"
+        "n": "Revisar el cambio de mayor envergadura"
        },
        {
         "id": "n11",
-        "carril": "Director(a) Externo(a) de Junta Directiva",
+        "carril": "Gerente de Recursos Humanos",
         "tipo": "fin",
-        "n": "Organigrama y descripciones de cargo actualizados"
+        "n": "Organigrama y descripciones actualizados con revisión salarial o transferencia"
        }
       ],
       "aristas": [
@@ -54557,7 +54663,17 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "n9",
-        "a": "n10"
+        "a": "d2"
+       },
+       {
+        "de": "d2",
+        "a": "n10",
+        "etq": "Sí"
+       },
+       {
+        "de": "d2",
+        "a": "n11",
+        "etq": "No (habitual)"
        },
        {
         "de": "n10",
@@ -54650,10 +54766,12 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "dueno": "Gerente de Recursos Humanos",
      "participantes": [
-      "Gerentes y supervisores de área",
+      "Gerentes y supervisores de área (fijan objetivos individuales y evalúan el desempeño)",
+      "Director(a) de Desarrollo Corporativo (abre el ciclo, revisa y aprueba planes de desarrollo gerenciales y trabaja planes formativos junto a Universidad Corporativa y Gerentes País)",
+      "Coordinador(a) de Formación (Universidad Corporativa — construye acciones de formación y planes de desarrollo junto al Gerente País y Director de Desarrollo Corporativo)",
+      "Gerentes País (participan en el diseño y seguimiento de planes de desarrollo)",
       "Coordinador(a) de Recursos Humanos",
-      "Director(a) de Desarrollo Corporativo",
-      "Director(a) de Finanzas"
+      "Director(a) de Finanzas (valida exclusivamente el presupuesto para recomendaciones de ajuste de compensación)"
      ],
      "evidencia": [
       "E-54",
@@ -54672,8 +54790,8 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Recursos Humanos",
-       "texto": "Fija con el colaborador y su supervisor los objetivos individuales del período, alineados con los indicadores del área, dentro de los primeros meses de cada ciclo o del ingreso del colaborador."
+       "rol": "gerentes y supervisores de área",
+       "texto": "Fijan con cada colaborador los objetivos individuales del período, alineados con los indicadores del área y los lineamientos emitidos por el Director(a) de Desarrollo Corporativo al inicio del ciclo o al ingreso del colaborador."
       },
       {
        "id": "a2",
@@ -54708,44 +54826,45 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a8",
        "rol": "Director(a) de Desarrollo Corporativo",
-       "texto": "Revisa los resultados de las posiciones gerenciales y clave y decide, junto con Recursos Humanos, promociones, acciones de desarrollo o movimientos."
+       "texto": "Revisa los resultados de las posiciones gerenciales y clave y aprueba los planes de desarrollo gerenciales, definiendo junto con los Gerentes País y Recursos Humanos promociones o movimientos."
       },
       {
        "id": "a9",
        "rol": "Director(a) de Finanzas",
-       "texto": "Evalúa, con base en los resultados de desempeño, los casos que ameritan una recomendación de ajuste de compensación."
+       "texto": "Valida exclusivamente la disponibilidad presupuestaria para los casos de ajuste de compensación recomendados por Desarrollo Corporativo y Recursos Humanos a partir de los resultados de desempeño."
       },
       {
        "id": "a10",
-       "rol": "Gerente de Recursos Humanos",
-       "texto": "Traslada al proceso de formación y desarrollo las brechas de habilidades que la evaluación identificó por colaborador o por área."
+       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "texto": "Estructura y despliega las acciones de formación y planes de desarrollo a partir de las brechas identificadas, trabajando en conjunto con el Gerente País, el Director(a) de Desarrollo Corporativo y el Gerente de Recursos Humanos."
       },
       {
        "id": "a11",
        "rol": "Director(a) de Desarrollo Corporativo",
-       "texto": "Revisa una vez al año con la Presidencia, con los resultados del ciclo, la sucesión de las posiciones clave."
+       "texto": "Revisa una vez al año con la Presidencia, con los resultados del ciclo, la sucesión de las posiciones clave (articulado con 17.11)."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Recursos Humanos",
+       "Director(a) de Desarrollo Corporativo",
        "gerentes y supervisores de área",
        "Gerente de Recursos Humanos",
-       "Director(a) de Desarrollo Corporativo",
-       "Director(a) de Finanzas"
+       "Coordinador(a) de Recursos Humanos",
+       "Director(a) de Finanzas",
+       "Coordinador(a) de Formación (Universidad Corporativa)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Director(a) de Desarrollo Corporativo",
         "tipo": "inicio",
-        "n": "Cierre del ciclo anual, o ingreso de un colaborador que requiere fijar objetivos"
+        "n": "Apertura o cierre del ciclo anual de desempeño, o ingreso de colaborador"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "gerentes y supervisores de área",
         "tipo": "tarea",
-        "n": "Fijar los objetivos individuales del período"
+        "n": "Fijar los objetivos individuales del período con el colaborador"
        },
        {
         "id": "n2",
@@ -54787,25 +54906,25 @@ window.MANUAL_CONTENIDO = {
         "id": "n8",
         "carril": "Director(a) de Desarrollo Corporativo",
         "tipo": "tarea",
-        "n": "Definir acciones de desarrollo o movimiento"
+        "n": "Revisar resultados y aprobar planes de desarrollo gerenciales"
        },
        {
         "id": "n9",
         "carril": "Director(a) de Finanzas",
         "tipo": "tarea",
-        "n": "Evaluar casos de ajuste de compensación"
+        "n": "Validar solo el presupuesto para ajustes de compensación"
        },
        {
         "id": "n10",
-        "carril": "Gerente de Recursos Humanos",
+        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
         "tipo": "tarea",
-        "n": "Trasladar brechas de habilidades a formación y desarrollo"
+        "n": "Diseñar planes formativos con Gerente País y Desarrollo Corporativo"
        },
        {
         "id": "n11",
-        "carril": "Gerente de Recursos Humanos",
+        "carril": "Director(a) de Desarrollo Corporativo",
         "tipo": "fin",
-        "n": "Evaluación registrada, con plan de acción y recomendación de desarrollo acordados"
+        "n": "Evaluación registrada, planes de desarrollo aprobados y sucesión actualizada"
        }
       ],
       "aristas": [
