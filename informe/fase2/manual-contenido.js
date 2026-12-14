@@ -644,9 +644,9 @@ window.MANUAL_CONTENIDO = {
       "Tratar la sucesión de la Presidencia y la preparación de la siguiente generación en sesiones específicas de la Junta con apoyo del Asesor Externo y soporte técnico de la Dirección de Desarrollo Corporativo."
      ],
      [
-      "1.9 Comunicación institucional interna y gestión de la cultura",
-      "El personal de todos los países nunca se ha reunido, el mensaje se queda en la primera línea, la identidad está desactualizada y hay unos 300 grupos de mensajería sin orden.",
-      "Constituir el comité de cultura, definir un encuentro anual con el personal, un cascadeo con confirmación de alcance y los canales oficiales de comunicación."
+      "1.9 Comunicación institucional (interna y externa) y gestión de la cultura",
+      "El personal de todos los países carece de un plan anual de comunicación estratégica y grilla mensual estructurada, la identidad está desactualizada, hay unos 300 grupos de mensajería sin orden y falta un esquema formal de comunicación externa institucional, vocería y marca empleadora.",
+      "Aprobar el plan anual de comunicación estratégica (interna y externa) con el Comité de Cultura, RRHH, Relaciones Corporativas y Diseño, activar la grilla mensual interna con espacios presenciales, estructurar la agenda de marca empleadora y vocería externa, y gobernar los canales oficiales."
      ]
     ],
     "por_formalizar": [
@@ -662,8 +662,8 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "1.7 Diseño del modelo organizativo y de la línea rectora corporativa",
-      "Existe capa corporativa en Finanzas, Marketing, Ventas, Tecnología y Servicio al Cliente; Recursos Humanos y la función jurídica no la tienen, no hay una revisión periódica de qué se rige desde el centro y, en los países, la autoridad sobre los equipos locales se reparte sin reglas escritas entre el Gerente/Director(a) General País y los líderes regionales (caso documentado en Colombia).",
-      "Documentar por función qué decisiones rige el centro y cuáles el país, publicar una matriz de responsabilidades para las decisiones críticas, resolver las funciones sin capa corporativa e incluir todas las entidades en el organigrama."
+      "No existe un circuito único que asegure que todo cambio de estructura pase por Recursos Humanos, evaluación financiera y la cadena de aprobación formal, ni reglas escritas uniformes sobre la doble dependencia entre la dirección país y los líderes regionales.",
+      "Canalizar todo disparador de creación o reorganización a través de Recursos Humanos con evaluación financiera, documentar la línea rectora por función, mantener el organigrama único actualizado y acompañar cada ajuste con gestión del cambio."
      ],
      [
       "1.8 Gobierno de socios, distribuidores y operaciones tercerizadas",
@@ -807,10 +807,10 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "1.7 Diseño del modelo organizativo y de la línea rectora corporativa",
-      "Gerentes Regionales/Gerentes Corporativos",
+      "Unidad de Recursos Humanos · Gerentes Regionales/Gerentes Corporativos",
       "Presidente(a) de Junta Directiva",
-      "Gerentes de primera línea · Junta Directiva",
-      "Colaboradores afectados"
+      "Dirección de Finanzas · Gerentes de primera línea · Junta Directiva",
+      "Equipos afectados y toda la organización"
      ],
      [
       "1.8 Gobierno de socios, distribuidores y operaciones tercerizadas",
@@ -820,11 +820,11 @@ window.MANUAL_CONTENIDO = {
       "Socios, operadores y distribuidores"
      ],
      [
-      "1.9 Comunicación institucional interna y gestión de la cultura",
-      "Gerentes Regionales/Gerentes Corporativos",
+      "1.9 Comunicación institucional (interna y externa) y gestión de la cultura",
+      "Coordinador(a) de Relaciones Corporativas · Unidad de Recursos Humanos",
       "Presidente(a) de Junta Directiva",
-      "Comité de Cultura · Coordinador(a) de Relaciones Corporativas · Coordinador(a) de Sistemas",
-      "Gerentes de primera línea"
+      "Comité de Cultura · Unidad de Diseño · Gerentes de primera línea · Coordinador(a) de Sistemas",
+      "Toda la organización · gremios y audiencias de marca empleadora"
      ]
     ],
     "catalogo_sistemas": [
@@ -2897,15 +2897,17 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "texto": "Define cómo se organiza el grupo: qué decisiones se rigen desde la capa corporativa y cuáles quedan en cada país, qué funciones tienen línea rectora regional, cómo se resuelve la doble dependencia entre un líder regional y la dirección de un país, y cómo se aprueba y se mantiene el organigrama de todas las entidades.",
-     "nota_estado": "Proceso en transición: ya hay capa corporativa en finanzas, marketing, ventas, tecnología y servicio al cliente, la de Recursos Humanos se incorpora en octubre de 2026 y el grupo cambió buena parte de sus mandos en seis meses. Falta dejar escrita la línea rectora por función y un circuito único para aprobar cambios."
+     "nota_estado": "Proceso en transición: ya hay capa corporativa en funciones clave y se incorpora la gestión corporativa de Recursos Humanos para canalizar todo cambio de estructura (creación o reorganización) con evaluación financiera, cadena de aprobación formal y gestión del cambio."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Presidente(a) de Junta Directiva",
      "participantes": [
-      "Gerentes Regionales/Gerentes Corporativos — analizan los cambios propuestos a su función y redactan la propuesta; la gerencia corporativa de recursos humanos mantiene el organigrama de todas las entidades y las descripciones de cargo.",
+      "Unidad de Recursos Humanos (Director de Desarrollo Corporativo / Gerencia de RRHH) — primera instancia que recibe y gestiona el disparador de estructura organizativa, coordina la evaluación de implicaciones financieras, mantiene actualizado el organigrama de todas las entidades y las descripciones de cargo, y acompaña la gestión del cambio.",
+      "Dirección de Finanzas — evalúa las implicaciones financieras y presupuestarias de toda propuesta de creación o reorganización estructural.",
+      "Gerentes Regionales/Gerentes Corporativos — analizan los cambios propuestos contra la línea rectora de su función y coadyuvan en la definición de la matriz de decisiones.",
       "Junta Directiva — aprueba los cambios que afectan a la primera línea, a una entidad o a una capa corporativa.",
-      "Gerentes de primera línea — proponen cambios de estructura en su función y aplican la línea rectora en los países."
+      "Gerentes de primera línea — solicitan cambios de estructura a Recursos Humanos cuando surge una necesidad operativa y aplican la línea rectora en los países."
      ],
      "evidencia": [
       "E-01",
@@ -2917,7 +2919,9 @@ window.MANUAL_CONTENIDO = {
      "notas": "El grupo llama gerencias regionales a su capa corporativa: una dirección general regional y, debajo, el organigrama de cada país."
     },
     "disparador": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "disparador": "Solicitud de un gerente dirigida a Recursos Humanos, directriz de la Junta Directiva, iniciativa de Recursos Humanos por un asunto mandatorio (normativo, estructural o de gobierno) o revisión anual del modelo organizativo.",
+     "cadencia": "Revisión anual; por evento ante creación o reorganización de unidades, cargos o líneas de reporte."
     },
     "flujo": {
      "estado": "borrador",
@@ -2935,18 +2939,18 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerentes de primera línea",
-       "texto": "Proponen un cambio de estructura —crear o fusionar una gerencia regional, cambiar una línea de reporte, incorporar una entidad— con el motivo, las posiciones afectadas y el costo estimado."
+       "rol": "Unidad de Recursos Humanos",
+       "texto": "Recibe y gestiona el disparador del cambio estructural —por solicitud de un gerente, directriz de la Junta Directiva o asunto mandatorio de Recursos Humanos— documentando si se trata de una creación o reorganización, las posiciones afectadas y la evaluación de implicaciones financieras en coordinación con Finanzas."
       },
       {
        "id": "a2",
        "rol": "Gerentes Regionales/Gerentes Corporativos",
-       "texto": "Analizan el cambio contra la línea rectora de su función: qué decide el centro y qué el país, cómo queda la doble dependencia entre el líder regional y la dirección del país, y qué capas corporativas faltan."
+       "texto": "Analizan el cambio junto con Recursos Humanos contra la línea rectora de su función: qué decide el centro y qué el país, y cómo queda la doble dependencia entre el líder regional y la dirección del país."
       },
       {
        "id": "a3",
-       "rol": "Gerentes Regionales/Gerentes Corporativos",
-       "texto": "Redactan la propuesta con el organigrama resultante y una matriz de decisiones que asigna, para cada decisión crítica de la función, quién la propone, quién decide y a quién se informa."
+       "rol": "Unidad de Recursos Humanos",
+       "texto": "Consolida la propuesta estructural final junto con los líderes de función y Finanzas, incorporando el organigrama resultante, el impacto financiero y una matriz de decisiones que asigna quién propone, quién decide y a quién se informa."
       },
       {
        "id": "a4",
@@ -2956,22 +2960,22 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a5",
        "rol": "Junta Directiva",
-       "texto": "Aprueba la propuesta o pide ajustes, y deja la decisión en acta con la fecha de entrada en vigor y los responsables de comunicarla."
+       "texto": "Aprueba la propuesta o pide ajustes, y deja la decisión en acta con la fecha de entrada en vigor y los lineamientos de gestión del cambio y comunicación."
       },
       {
        "id": "a6",
-       "rol": "Gerentes Regionales/Gerentes Corporativos",
-       "texto": "Actualizan, a través de la gerencia corporativa de recursos humanos, el organigrama del grupo con todas sus entidades —incluidas la filial de Estados Unidos, el socio de Costa Rica y Guatemala— y las descripciones de cargo firmadas."
+       "rol": "Unidad de Recursos Humanos",
+       "texto": "Actualiza el organigrama oficial del grupo con todas sus entidades y las descripciones de cargo firmadas, asegurando el cumplimiento estricto de la cadena de aprobación antes de la entrada en vigor."
       },
       {
        "id": "a7",
        "rol": "Presidente(a) de Junta Directiva",
-       "texto": "Comunica el cambio a la primera línea y a los equipos afectados antes de su entrada en vigor, explicando el motivo, para reducir la incertidumbre que generan los cambios de mando."
+       "texto": "Comunica el cambio, con acompañamiento de Recursos Humanos en gestión del cambio, tanto a los equipos afectados como al resto de la organización antes de su entrada en vigor, explicando su alcance y propósito."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerentes de primera línea",
+       "Unidad de Recursos Humanos",
        "Gerentes Regionales/Gerentes Corporativos",
        "Presidente(a) de Junta Directiva",
        "Junta Directiva"
@@ -2979,15 +2983,15 @@ window.MANUAL_CONTENIDO = {
       "nodos": [
        {
         "id": "i",
-        "carril": "Gerentes de primera línea",
+        "carril": "Unidad de Recursos Humanos",
         "tipo": "inicio",
-        "n": "Cambio de estructura propuesto o revisión anual"
+        "n": "Solicitud de gerente, directriz de Junta, asunto mandatorio o revisión anual"
        },
        {
         "id": "t1",
-        "carril": "Gerentes de primera línea",
+        "carril": "Unidad de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Proponer el cambio con su motivo y costo"
+        "n": "Recibir disparador y evaluar implicaciones financieras"
        },
        {
         "id": "t2",
@@ -2997,9 +3001,9 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Gerentes Regionales/Gerentes Corporativos",
+        "carril": "Unidad de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Redactar propuesta y matriz de decisiones"
+        "n": "Consolidar propuesta, impacto financiero y matriz de decisiones"
        },
        {
         "id": "d1",
@@ -3021,9 +3025,9 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Gerentes Regionales/Gerentes Corporativos",
+        "carril": "Unidad de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Actualizar organigrama y descripciones",
+        "n": "Actualizar organigrama oficial y descripciones",
         "sistemas": [
          "Lark"
         ]
@@ -3032,7 +3036,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t7",
         "carril": "Presidente(a) de Junta Directiva",
         "tipo": "tarea",
-        "n": "Comunicar el cambio a los afectados"
+        "n": "Comunicar el cambio a afectados y a toda la organización"
        },
        {
         "id": "f1",
@@ -3103,31 +3107,24 @@ window.MANUAL_CONTENIDO = {
      "filas": [
       [
        "Doble dependencia sin reglas",
-       "En los países los equipos reportan a la vez a la dirección del país y al líder regional de su función sin un criterio escrito; en Colombia y en formación ya se viven fricciones por esa causa.",
+       "En los países los equipos reportan a la vez a la dirección del país y al líder regional de su función sin un criterio escrito, generando fricciones y decisiones contradictorias.",
        "Alta",
        "Alto",
        "Matriz de decisiones por función que diga quién propone, quién decide y a quién se informa."
       ],
       [
-       "Organigrama incompleto o desactualizado",
-       "El organigrama no incluye a todas las entidades y la estructura real no está escrita en ningún lado; la filial de Estados Unidos queda fuera de los ejercicios.",
+       "Decisiones de cambio sin pasar por la cadena de aprobación",
+       "Se ejecutan creaciones, reorganizaciones o cambios de reporte saltándose el debido proceso y sin validación previa de Recursos Humanos, Finanzas ni la instancia aprobadora, dejando el organigrama incompleto o desactualizado.",
        "Alta",
-       "Medio",
-       "Un organigrama único de todas las entidades, actualizado a los 30 días de cada cambio aprobado."
+       "Alto",
+       "Exigir que todo cambio estructural ingrese por Recursos Humanos con evaluación financiera y aprobación formal antes de entrar en vigor, actualizando el organigrama único en máximo 30 días."
       ],
       [
-       "Funciones sin capa corporativa",
-       "Recursos Humanos no tiene capa corporativa hasta octubre de 2026 y la función jurídica descansa en un asesor externo.",
+       "Deficiente gestión del cambio ante ajustes de estructura o mando",
+       "Los cambios de estructura o de mando ejecutados sin un manejo estructurado de gestión del cambio generan desalineación, incertidumbre operativa y resistencia en los equipos.",
        "Media",
        "Alto",
-       "Resolver en la revisión anual qué funciones necesitan capa corporativa y con qué alcance."
-      ],
-      [
-       "Cambios de mando que generan tensión",
-       "El grupo cambió muchos mandos en poco tiempo; comunicar tarde o sin explicación eleva la tensión en los equipos.",
-       "Media",
-       "Medio",
-       "Comunicación previa a la entrada en vigor, con el motivo del cambio."
+       "Plan de gestión del cambio liderado por Recursos Humanos y comunicación previa a la entrada en vigor dirigida tanto a los afectados como al resto de la organización."
       ],
       [
        "Una persona en varias posiciones",
@@ -3145,28 +3142,28 @@ window.MANUAL_CONTENIDO = {
        "Actualización del organigrama",
        "Días entre la aprobación de un cambio y su reflejo en el organigrama",
        "Por evento",
-       "Gerentes Regionales/Gerentes Corporativos",
+       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
        "≤ 30 días"
       ],
       [
        "Funciones con línea rectora escrita",
        "Funciones regionales con matriz de decisiones publicada ÷ funciones regionales",
        "Trimestral",
-       "Gerentes Regionales/Gerentes Corporativos",
+       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
        "100 % al cierre del primer año"
       ],
       [
        "Cargos con descripción firmada",
        "Colaboradores con descripción de cargo firmada ÷ colaboradores",
        "Trimestral",
-       "Gerentes Regionales/Gerentes Corporativos",
+       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
        "≥ 95 %"
       ],
       [
        "Entidades en el organigrama",
        "Entidades del grupo representadas en el organigrama ÷ entidades del grupo",
        "Anual",
-       "Gerentes Regionales/Gerentes Corporativos",
+       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
        "100 %"
       ]
      ]
@@ -3452,18 +3449,20 @@ window.MANUAL_CONTENIDO = {
    "1.9": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Define la identidad del grupo y la hace llegar a todos: la actualización de misión, visión y valores como grupo y no por marca, la emisión de los mensajes institucionales de la Presidencia, su cascadeo por la primera línea con confirmación, su incorporación a la inducción y el gobierno de los canales oficiales de comunicación interna.",
-     "nota_estado": "Proceso a implementar. Existen piezas en uso: un código de cultura de la marca propia que se usa en la inducción, los comunicados de la Presidencia a unos veinticinco gerentes y la universidad corporativa en marcha. Falta una identidad única de grupo, confirmar que el mensaje llega y ordenar los canales."
+     "texto": "Planifica y ejecuta la comunicación institucional —interna y externa— y la gestión de la cultura del grupo a partir del plan estratégico y de sus iniciativas anuales. En el frente interno define qué se comunica, cómo, por qué medios, con qué frecuencia y a qué audiencias mediante una grilla mensual construida con los gerentes de departamento, espacios de comunicación interna (incluidos encuentros presenciales cuando el tema lo amerita), la integración de valores y principios en la inducción y el gobierno de los canales oficiales. En el frente externo impulsa el posicionamiento como grupo empresarial (distinto de la comunicación comercial de las marcas, gestionada en Mercadeo), la relación con gremios y terceros, el refuerzo de la marca empleadora para proyectar al grupo como un excelente lugar para trabajar y la gestión de voceros y representantes ante foros y eventos.",
+     "nota_estado": "Proceso a implementar, ampliado en validación para integrar en un solo proceso la comunicación interna y la comunicación externa institucional (posicionamiento como grupo empresarial, gremios, foros, marca empleadora y vocería), incorporando a la Unidad de Recursos Humanos y a la Unidad de Diseño, y retirando el seguimiento administrativo de confirmaciones de cascadeo."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Presidente(a) de Junta Directiva",
      "participantes": [
-      "Comité de Cultura — Recursos Humanos, marketing y directores de la familia; actualiza la identidad del grupo.",
-      "Gerentes Regionales/Gerentes Corporativos — por la gerencia corporativa de recursos humanos, incorporan la identidad a la inducción y a la formación, y coordinan el comité de cultura.",
-      "Gerentes de primera línea — cascadean los mensajes a sus equipos y confirman su alcance.",
-      "Coordinador(a) de Relaciones Corporativas — canaliza los comunicados de la Presidencia y consolida las confirmaciones.",
-      "Coordinador(a) de Sistemas — administra los canales oficiales y sus grupos."
+      "Unidad de Recursos Humanos (Director de Desarrollo Corporativo / Gerencia de RRHH) — colidera la comunicación interna y cultural, impulsa la estrategia de marca empleadora, coordina el Comité de Cultura e integra la identidad, valores y principios en la inducción y la universidad corporativa.",
+      "Coordinador(a) de Relaciones Corporativas — recibe y consolida la grilla mensual de contenido con los gerentes, valida piezas operativas o escala las estratégicas a Presidencia, coordina publicaciones y espacios presenciales, y gestiona la agenda externa con gremios, foros, eventos y voceros.",
+      "Comité de Cultura — integrado por Recursos Humanos, Relaciones Corporativas, Mercadeo/Diseño y dirección; actualiza la identidad, valores y principios del grupo y vela por la coherencia cultural.",
+      "Unidad de Diseño — desarrolla las piezas gráficas y audiovisuales de comunicación interna, cultura, marca empleadora y presencia institucional en foros y eventos.",
+      "Gerentes de primera línea — aportan mensualmente a la grilla de contenido los temas e hitos que sus departamentos necesitan que la organización conozca y participan en espacios de comunicación con sus equipos.",
+      "Junta Directiva — aprueba la identidad del grupo, los lineamientos de posicionamiento institucional y vocería, y el plan anual de comunicación estratégica.",
+      "Coordinador(a) de Sistemas — administra y gobierna los canales oficiales (Lark, correo corporativo y grupos autorizados)."
      ],
      "evidencia": [
       "E-01",
@@ -3472,10 +3471,12 @@ window.MANUAL_CONTENIDO = {
       "E-66",
       "SC-10"
      ],
-     "sin_evidencia": "No hay evidencia de un encuentro de todo el personal ni de una encuesta de clima; se incluyen como deber ser, no como práctica existente."
+     "sin_evidencia": "No hay evidencia de un plan anual de comunicación estratégica, una grilla mensual interna ni un programa formal de marca empleadora y vocería externa; se incorporan como diseño To-Be validado."
     },
     "disparador": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "disparador": "Plan estratégico anual y sus iniciativas (que define qué se comunica a lo largo del año, cómo, por qué medios, con qué frecuencia y a qué audiencias); ciclo mensual de levantamiento de la grilla de contenido con los gerentes de departamento; o evento/hito institucional interno o externo (asociación con gremios, terceros, participación en foros o acciones de marca empleadora).",
+     "cadencia": "Anual (plan de comunicación estratégica e identidad del grupo); mensual (grilla de comunicación interna con gerentes); continua y por evento (espacios presenciales, gremios, foros, marca empleadora y vocería)."
     },
     "flujo": {
      "estado": "borrador",
@@ -3492,52 +3493,58 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a1",
        "rol": "Comité de Cultura",
-       "texto": "Actualiza la identidad del grupo —misión, visión y valores— partiendo del código de cultura vigente de la marca propia y de la presentación de cultura de Panamá, para que exista una sola versión para todas las marcas y países."
+       "texto": "Actualiza la identidad, valores y principios del grupo y traduce las iniciativas del plan estratégico en una propuesta de plan anual de comunicación estratégica (interna y externa), definiendo qué se comunica, audiencias, medios, frecuencia, espacios presenciales y pilares de marca empleadora."
       },
       {
        "id": "a2",
        "rol": "Junta Directiva",
-       "texto": "Aprueba la identidad del grupo y el calendario institucional del año: el encuentro con el personal, las visitas de la Presidencia a los países y los hitos que se comunicarán."
+       "texto": "Aprueba la identidad del grupo, el plan anual de comunicación estratégica y los lineamientos de posicionamiento como grupo empresarial (diferenciado de las marcas comerciales) y de vocería externa."
       },
       {
        "id": "a3",
-       "rol": "Presidente(a) de Junta Directiva",
-       "texto": "Emite el mensaje institucional cuando hay una decisión o un hito que la organización debe conocer, dirigido a los gerentes de primera línea y canalizado por su asistencia."
+       "rol": "Gerentes de primera línea",
+       "texto": "Envían mensualmente a Relaciones Corporativas los temas, hitos y mensajes de sus departamentos que necesitan que la organización conozca internamente, incorporando elementos culturales y de valor."
       },
       {
        "id": "a4",
-       "rol": "Gerentes de primera línea",
-       "texto": "Cascadean el mensaje a sus equipos en un plazo de cinco días hábiles, por reunión o por el canal oficial, y confirman al/a la Coordinador(a) de Relaciones Corporativas que lo hicieron."
+       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "texto": "Consolida la grilla mensual de comunicación interna junto con la Unidad de Recursos Humanos; valida directamente los contenidos operativos y escala a Presidencia aquellos que requieren aprobación superior o definen un espacio presencial."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
-       "texto": "Consolida las confirmaciones del cascadeo, recuerda a quienes no confirmaron y reporta a la Presidencia qué áreas recibieron el mensaje y cuáles no."
+       "rol": "Unidad de Diseño",
+       "texto": "Diseña y produce las piezas gráficas y audiovisuales tanto para la grilla interna y los contenidos de cultura/inducción como para las acciones de marca empleadora, gremios y presentaciones de voceros en foros o eventos."
       },
       {
        "id": "a6",
-       "rol": "Gerentes Regionales/Gerentes Corporativos",
-       "texto": "Incorporan, a través de la gerencia corporativa de recursos humanos, la identidad del grupo a la inducción de todo ingreso y a los contenidos de la universidad corporativa, para que cada persona la reciba desde su primer día."
+       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "texto": "Publica los contenidos de la grilla interna por los canales oficiales y, cuando el tema amerita una reunión o encuentro, coordina los espacios presenciales o virtuales de comunicación interna junto con Recursos Humanos y Presidencia."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Sistemas",
-       "texto": "Administra los canales oficiales: lo institucional y lo confidencial circula por Lark y el correo corporativo, no por grupos de mensajería personales, y los grupos oficiales tienen administrador y propósito."
+       "rol": "Unidad de Recursos Humanos",
+       "texto": "Incorpora la identidad, valores y principios del grupo a la inducción y a la universidad corporativa, y colidera la agenda externa de marca empleadora, alianzas con gremios y participación en instancias donde se proyecta al grupo como un excelente lugar para trabajar."
       },
       {
        "id": "a8",
        "rol": "Presidente(a) de Junta Directiva",
-       "texto": "Encabeza el encuentro anual con el personal y las visitas a los países, donde presenta el rumbo del grupo y recoge preguntas que vuelven al comité de cultura."
+       "texto": "Encabeza los encuentros institucionales con el personal y ejerce, junto a los voceros designados, la vocería externa del grupo ante gremios, foros, eventos y terceros, con mensajes clave preparados por Relaciones Corporativas y Recursos Humanos."
+      },
+      {
+       "id": "a9",
+       "rol": "Coordinador(a) de Sistemas",
+       "texto": "Administra y gobierna los canales oficiales: lo institucional y lo confidencial circula por Lark y el correo corporativo, no por grupos de mensajería personales, y los grupos oficiales tienen administrador y propósito definido."
       }
      ],
      "diagrama": {
       "carriles": [
        "Comité de Cultura",
        "Junta Directiva",
-       "Presidente(a) de Junta Directiva",
        "Gerentes de primera línea",
        "Coordinador(a) de Relaciones Corporativas",
-       "Gerentes Regionales/Gerentes Corporativos",
+       "Unidad de Diseño",
+       "Unidad de Recursos Humanos",
+       "Presidente(a) de Junta Directiva",
        "Coordinador(a) de Sistemas"
       ],
       "nodos": [
@@ -3545,83 +3552,107 @@ window.MANUAL_CONTENIDO = {
         "id": "i",
         "carril": "Comité de Cultura",
         "tipo": "inicio",
-        "n": "Ciclo anual o hito institucional"
+        "n": "Plan estratégico anual, ciclo mensual o hito institucional"
        },
        {
         "id": "t1",
         "carril": "Comité de Cultura",
         "tipo": "tarea",
-        "n": "Actualizar la identidad del grupo"
+        "n": "Definir identidad, valores y plan anual de comunicación"
        },
        {
         "id": "t2",
         "carril": "Junta Directiva",
         "tipo": "tarea",
-        "n": "Aprobar identidad y calendario institucional"
+        "n": "Aprobar plan anual, posicionamiento y vocería"
+       },
+       {
+        "id": "d1",
+        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "tipo": "decision",
+        "n": "¿Frente interno o externo institucional?"
        },
        {
         "id": "t3",
+        "carril": "Gerentes de primera línea",
+        "tipo": "tarea",
+        "n": "Aportar temas del área para la grilla mensual"
+       },
+       {
+        "id": "t4",
+        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "tipo": "tarea",
+        "n": "Consolidar grilla con RRHH y evaluar escalamiento",
+        "sistemas": [
+         "Lark"
+        ]
+       },
+       {
+        "id": "d2",
+        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "tipo": "decision",
+        "n": "¿Requiere validación de Presidencia?"
+       },
+       {
+        "id": "t5",
         "carril": "Presidente(a) de Junta Directiva",
         "tipo": "tarea",
-        "n": "Emitir el mensaje institucional",
+        "n": "Validar mensaje estratégico o espacio presencial"
+       },
+       {
+        "id": "t6",
+        "carril": "Unidad de Diseño",
+        "tipo": "tarea",
+        "n": "Diseñar piezas de comunicación interna y cultura"
+       },
+       {
+        "id": "t7",
+        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "tipo": "tarea",
+        "n": "Publicar grilla y activar espacios presenciales",
         "sistemas": [
          "Correo",
          "Lark"
         ]
        },
        {
-        "id": "t4",
-        "carril": "Gerentes de primera línea",
-        "tipo": "tarea",
-        "n": "Cascadear el mensaje a los equipos"
-       },
-       {
-        "id": "t5",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
-        "tipo": "tarea",
-        "n": "Consolidar las confirmaciones",
-        "sistemas": [
-         "Lark"
-        ]
-       },
-       {
-        "id": "d1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
-        "tipo": "decision",
-        "n": "¿Cascadeo confirmado por todos?"
-       },
-       {
-        "id": "t6",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
-        "tipo": "tarea",
-        "n": "Recordar a quienes no confirmaron"
-       },
-       {
-        "id": "t7",
-        "carril": "Gerentes Regionales/Gerentes Corporativos",
-        "tipo": "tarea",
-        "n": "Incorporar la identidad a la inducción"
-       },
-       {
         "id": "t8",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Unidad de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Gobernar los canales oficiales",
-        "sistemas": [
-         "Lark"
-        ]
+        "n": "Integrar identidad y valores en inducción y formación"
        },
        {
         "id": "t9",
+        "carril": "Unidad de Recursos Humanos",
+        "tipo": "tarea",
+        "n": "Planificar marca empleadora, gremios y foros"
+       },
+       {
+        "id": "t10",
+        "carril": "Unidad de Diseño",
+        "tipo": "tarea",
+        "n": "Elaborar piezas institucionales y de marca empleadora"
+       },
+       {
+        "id": "t11",
         "carril": "Presidente(a) de Junta Directiva",
         "tipo": "tarea",
-        "n": "Encabezar el encuentro anual con el personal"
+        "n": "Ejercer vocería en foros, gremios y eventos"
+       },
+       {
+        "id": "t12",
+        "carril": "Coordinador(a) de Sistemas",
+        "tipo": "tarea",
+        "n": "Gobernar los canales y grupos oficiales",
+        "sistemas": [
+         "Lark"
+        ]
        },
        {
         "id": "f1",
         "carril": "Presidente(a) de Junta Directiva",
         "tipo": "fin",
-        "n": "Mensaje e identidad presentes en toda la organización"
+        "n": "Comunicación interna, cultura y marca empleadora alineadas"
        }
       ],
       "aristas": [
@@ -3635,7 +3666,17 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t2",
-        "a": "t3"
+        "a": "d1"
+       },
+       {
+        "de": "d1",
+        "a": "t3",
+        "etq": "Interno"
+       },
+       {
+        "de": "d1",
+        "a": "t9",
+        "etq": "Externo"
        },
        {
         "de": "t3",
@@ -3643,21 +3684,21 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t4",
-        "a": "t5"
+        "a": "d2"
        },
        {
-        "de": "t5",
-        "a": "d1"
-       },
-       {
-        "de": "d1",
-        "a": "t7",
+        "de": "d2",
+        "a": "t5",
         "etq": "Sí"
        },
        {
-        "de": "d1",
+        "de": "d2",
         "a": "t6",
         "etq": "No"
+       },
+       {
+        "de": "t5",
+        "a": "t6"
        },
        {
         "de": "t6",
@@ -3669,10 +3710,22 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t8",
-        "a": "t9"
+        "a": "t12"
        },
        {
         "de": "t9",
+        "a": "t10"
+       },
+       {
+        "de": "t10",
+        "a": "t11"
+       },
+       {
+        "de": "t11",
+        "a": "t12"
+       },
+       {
+        "de": "t12",
         "a": "f1"
        }
       ]
@@ -3691,39 +3744,39 @@ window.MANUAL_CONTENIDO = {
      ],
      "filas": [
       [
-       "El mensaje se queda en la primera línea",
-       "Los comunicados llegan a unos veinticinco gerentes y la bajada a los equipos depende de cada uno; nadie verifica si llegó.",
-       "Alta",
-       "Alto",
-       "Cascadeo con plazo y confirmación consolidada por el/la Coordinador(a) de Relaciones Corporativas."
-      ],
-      [
-       "Identidad fragmentada",
-       "Conviven dos presentaciones de cultura con información distinta y las marcas y entidades se viven como culturas separadas.",
+       "Identidad y valores fragmentados",
+       "Conviven mensajes o presentaciones de cultura distintas entre países y marcas, diluyendo una identidad única de grupo tanto interna como externamente.",
        "Alta",
        "Medio",
-       "Una identidad única de grupo aprobada por la Junta y usada en toda la inducción."
+       "Identidad única de grupo aprobada por la Junta, custodiada por el Comité de Cultura y aplicada en la inducción, la grilla interna y las piezas externas."
       ],
       [
-       "Canales desordenados",
-       "Unos trescientos grupos de mensajería sin orden común; información confidencial circula por canales personales.",
+       "Grilla mensual interna sin insumos oportunos o sin espacios presenciales",
+       "Si los gerentes de departamento no aportan a tiempo sus temas clave o los asuntos sensibles no se acompañan de espacios presenciales, la comunicación interna pierde oportunidad y alcance.",
        "Alta",
-       "Alto",
-       "Canales oficiales definidos por tipo de información, con administrador y regla de no usar mensajería personal para lo confidencial."
+       "Medio",
+       "Calendario mensual fijo de levantamiento de grilla con gerentes, criterio de escalamiento en Relaciones Corporativas y definición formal de espacios presenciales cuando el tema lo amerite."
       ],
       [
-       "Sin inducción",
-       "No hay un proceso de inducción que transmita la identidad a quien ingresa.",
+       "Vocería externa o mensajes institucionales desalineados",
+       "Participación de representantes en gremios, foros o eventos sin preparación previa, generando mensajes inconsistentes o confundiendo el posicionamiento del grupo empresarial con la comunicación comercial de marcas.",
+       "Media",
+       "Alto",
+       "Lineamientos de vocería aprobados por la Junta, preparación de mensajes clave por Relaciones Corporativas y Recursos Humanos, y respaldo visual de la Unidad de Diseño."
+      ],
+      [
+       "Baja visibilidad o inconsistencia como marca empleadora",
+       "Escasa presencia institucional en gremios y espacios externos o brecha entre el discurso externo y la cultura vivida internamente, dificultando la atracción y fidelización de talento.",
        "Media",
        "Medio",
-       "Inducción obligatoria con los contenidos de identidad en la universidad corporativa."
+       "Agenda anual de marca empleadora coliderada por Recursos Humanos y Relaciones Corporativas, alineada con las prácticas reales de cultura e inducción."
       ],
       [
-       "Tensión por cambios de mando",
-       "La renovación de mandos en poco tiempo generó un ambiente tenso que la comunicación institucional debe atender.",
-       "Media",
-       "Medio",
-       "Mensajes de la Presidencia que expliquen los cambios y encuentros presenciales con los equipos."
+       "Canales internos desordenados y uso de mensajería personal",
+       "Proliferación de grupos de mensajería sin gobierno común y circulación de información institucional o confidencial por canales personales.",
+       "Alta",
+       "Alto",
+       "Canales oficiales definidos por tipo de información (Lark y correo corporativo), con administrador asignado y regla de no usar mensajería personal para lo confidencial."
       ]
      ]
     },
@@ -3731,28 +3784,35 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "filas": [
       [
-       "Cascadeo confirmado",
-       "Gerentes que confirman el cascadeo en cinco días hábiles ÷ gerentes de primera línea",
-       "Por evento",
+       "Cumplimiento de la grilla mensual interna",
+       "Publicaciones y espacios de comunicación ejecutados ÷ programados en la grilla mensual",
+       "Mensual",
        "Coordinador(a) de Relaciones Corporativas",
        "≥ 90 %"
       ],
       [
-       "Ingresos con inducción",
-       "Ingresos que completan la inducción en su primer mes ÷ ingresos del período",
+       "Ingresos con inducción de identidad y cultura",
+       "Ingresos que completan la inducción cultural en su primer mes ÷ ingresos del período",
        "Mensual",
-       "Gerentes Regionales/Gerentes Corporativos",
+       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo)",
        "100 %"
       ],
       [
-       "Encuentro anual realizado",
-       "Encuentro con el personal y visitas a países realizados según calendario (sí / no)",
-       "Anual",
-       "Presidente(a) de Junta Directiva",
-       "Sí"
+       "Ejecución del plan de marca empleadora y presencia externa",
+       "Acciones ejecutadas (foros, gremios, eventos y campañas de marca empleadora) ÷ acciones planificadas en el plan anual",
+       "Semestral",
+       "Unidad de Recursos Humanos / Relaciones Corporativas",
+       "≥ 85 %"
       ],
       [
-       "Grupos oficiales con administrador",
+       "Vocerías externas preparadas con lineamientos",
+       "Participaciones de voceros en foros o eventos con ficha de mensajes clave aprobada ÷ total de participaciones",
+       "Semestral",
+       "Coordinador(a) de Relaciones Corporativas",
+       "100 %"
+      ],
+      [
+       "Grupos y canales oficiales con administrador",
        "Grupos oficiales con administrador y propósito definidos ÷ grupos oficiales",
        "Semestral",
        "Coordinador(a) de Sistemas",

@@ -440,18 +440,19 @@ window.MANUAL_FASE2 = {
      "n": "Diseño del modelo organizativo y de la línea rectora corporativa",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Definición de qué decisiones se rigen desde la capa corporativa y cuáles quedan en el país, constitución de la línea rectora por función, resolución de las funciones que hoy carecen de capa corporativa, y aprobación y mantenimiento del organigrama del grupo incluidas todas las entidades legales.",
+      "alcance": "Definición de qué decisiones se rigen desde la capa corporativa y cuáles quedan en el país, constitución de la línea rectora por función, gestión de creaciones o reorganizaciones estructurales con evaluación financiera y gestión del cambio, y aprobación y mantenimiento del organigrama del grupo incluidas todas las entidades legales.",
       "dueno": "Country Manager",
       "participantes": [
+       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo / Gerencia de RRHH — recibe el disparador, gestiona estructura organizativa y mantiene el organigrama)",
+       "Dirección de Finanzas (evalúa implicaciones financieras)",
        "Junta Directiva (aprueba)",
        "Gerentes regionales por función",
-       "Gerente de Recursos Humanos y Coordinador(a) de Recursos Humanos (mantienen el organigrama)",
        "Director(a) Externo(a) de Junta Directiva",
        "Gerente de Proyectos (PMO)"
       ],
-      "cadencia": "Revisión anual; por evento (creación de una gerencia regional, incorporación de una entidad, cambio de reporte)",
-      "disparador": "Decisión de crear o modificar una gerencia regional, incorporar una entidad al modelo de gestión, o brecha de reporte detectada",
-      "output": "Modelo organizativo vigente con la línea rectora definida por función y el organigrama del grupo actualizado y aprobado",
+      "cadencia": "Revisión anual; por evento (creación o reorganización de unidades, cargos o líneas de reporte)",
+      "disparador": "Solicitud de un gerente a Recursos Humanos, directriz de la Junta Directiva, iniciativa de Recursos Humanos por un asunto mandatorio, o revisión anual del modelo organizativo",
+      "output": "Modelo organizativo vigente con la línea rectora definida por función y el organigrama del grupo actualizado, aprobado y comunicado a toda la organización",
       "fuentes": "E-01 F1 (2026-06-16) — líneas 182-196, 322-354; E-20 F1 (2026-07-07) — líneas 126-134; E-12 F1 (2026-07-09) — línea 129"
      },
      "n1": {
@@ -517,21 +518,22 @@ window.MANUAL_FASE2 = {
     },
     {
      "codigo": "1.9",
-     "n": "Comunicación institucional interna y gestión de la cultura",
+     "n": "Comunicación institucional (interna y externa) y gestión de la cultura",
      "madurez": "to-be",
      "mapa": {
-      "alcance": "Definición y emisión del mensaje institucional del grupo hacia la organización, cascadeo a través de la primera línea gerencial, encuentros presenciales con el personal de todos los países, actualización y difusión de la identidad, misión, visión y valores del grupo, y gobierno de los canales internos de comunicación.",
+      "alcance": "Planificación anual de la comunicación estratégica derivada del plan estratégico; gestión de la comunicación interna (grilla mensual con gerentes de departamento, validación y escalamiento, publicación en canales oficiales, espacios presenciales, identidad, valores e inducción) y de la comunicación externa institucional (posicionamiento como grupo empresarial, relación con gremios y terceros, refuerzo de marca empleadora y vocería en foros y eventos), junto con el gobierno de canales oficiales.",
       "dueno": "Country Manager",
       "participantes": [
-       "Asistente Administrativo(a) / Servicios Generales (canaliza y da seguimiento)",
-       "Gerente de Recursos Humanos y Coordinador(a) de Recursos Humanos",
-       "Gerente Regional de Marketing",
-       "gerentes de primera línea (responsables del cascadeo)",
-       "Coordinador(a) de Sistemas (canales)"
+       "Unidad de Recursos Humanos (Director de Desarrollo Corporativo / Gerencia de RRHH)",
+       "Coordinador(a) de Relaciones Corporativas",
+       "Comité de Cultura",
+       "Unidad de Diseño",
+       "Gerentes de departamento / primera línea",
+       "Coordinador(a) de Sistemas (canales oficiales)"
       ],
-      "cadencia": "Continua (canales); anual (encuentro con el personal y actualización de la identidad); por evento (comunicado institucional)",
-      "disparador": "Decisión o hito institucional que debe conocer la organización; ciclo anual de encuentro con el personal",
-      "output": "Mensaje institucional emitido y cascadeado con confirmación de alcance, e identidad del grupo vigente y publicada",
+      "cadencia": "Anual (plan de comunicación estratégica e identidad); mensual (grilla de comunicación interna); continua y por evento (espacios presenciales, gremios, foros, marca empleadora, vocería y canales)",
+      "disparador": "Plan estratégico anual e iniciativas del grupo; ciclo mensual de grilla interna con gerentes; hito institucional, participación en gremios/foros o acción de marca empleadora",
+      "output": "Plan anual de comunicación estratégica vigente, grilla interna ejecutada con espacios presenciales cuando amerite, posicionamiento externo y marca empleadora alineados y canales oficiales gobernados",
       "fuentes": "E-01 F1 (2026-06-16) — líneas 43, 52, 379-386; E-12 F1 (2026-07-09) — líneas 43, 111, 123-127, 131"
      },
      "n1": {
