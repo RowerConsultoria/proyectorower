@@ -53838,7 +53838,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n1b",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "decision",
-        "n": "¿Incidencia/conflicto o inspección?"
+        "n": "¿Conflicto o inspección?"
        },
        {
         "id": "n5",
@@ -53920,13 +53920,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "n1",
-        "a": "n2",
-        "etq": "Sí"
+        "a": "n1b",
+        "etq": "No"
        },
        {
         "de": "n1",
-        "a": "n1b",
-        "etq": "No"
+        "a": "n2",
+        "etq": "Sí"
        },
        {
         "de": "n2",
@@ -53934,13 +53934,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "n1b",
-        "a": "n5",
-        "etq": "Conflicto"
+        "a": "n10",
+        "etq": "Inspección"
        },
        {
         "de": "n1b",
-        "a": "n10",
-        "etq": "Inspección"
+        "a": "n5",
+        "etq": "Conflicto"
        },
        {
         "de": "n5",
