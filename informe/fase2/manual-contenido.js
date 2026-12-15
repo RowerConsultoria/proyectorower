@@ -13008,7 +13008,8 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "nota_estado": "Proceso PROPUESTO. Hoy no existe una planificación de demanda consolidada: cada marca planifica en su propia rutina de compra (6.3 y 6.4), el país de mayor peso lleva su archivo de reposición aparte y los socios proyectan una vez al año. Lo que sigue describe cómo debería operar, no cómo opera.",
-     "texto": "Cubre la consolidación periódica de la demanda estimada, el inventario disponible, la mercancía en tránsito y el techo presupuestario del ciclo, y la decisión colegiada del plan de suministro por marca y país —incluyendo las marcas del grupo: Casio, Cubitt y Q&Q (Citizen) en Panamá—. El plan que produce es el punto de partida de las compras internacionales (6.3 para marcas representadas —Casio y Q&Q (Citizen) en Panamá— y 6.4 para la marca propia Cubitt), y por eso se cierran aquí: el Comité Comercial / Director de Compras aprueba un solo plan y lo entrega separado por marca a quien ejecuta cada compra. No incluye la ejecución de esas compras ni la reposición física a cada país o punto de venta (6.6 y 6.7)."
+     "texto": "Cubre la consolidación periódica de la demanda estimada, el inventario disponible, la mercancía en tránsito y el techo presupuestario del ciclo, y la decisión colegiada del plan de suministro por marca y país. El plan que produce es el punto de partida de las dos compras internacionales (6.3 y 6.4), y por eso ambas se cierran aquí: el Comité Comercial / Director de Compras aprueba un solo plan y lo entrega separado por marca a quien ejecuta cada compra. No incluye la ejecución de esas compras ni la reposición física a cada país o punto de venta (6.6 y 6.7).",
+     "nota_margen": "**Nota al margen — Alcance de marcas:** Aunque el alcance formal de este proyecto abarca únicamente Casio (marca representada) y Cubitt (marca propia), se deja constancia de que el grupo también gestiona **Q&Q (Citizen)** en Panamá. En operación, este proceso puede incorporar naturalmente a Q&Q (Citizen) dentro de la consolidación periódica por marca y país."
     },
     "dueno": {
      "estado": "borrador",
@@ -13089,7 +13090,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a8",
        "rol": "Comité Comercial / Director de Compras",
-       "texto": "Aprueba el plan del ciclo y lo entrega separado por marca: la parte de las marcas representadas (Casio y Q&Q (Citizen) en Panamá) es la base de la compra de 6.3 y la de la marca propia (Cubitt), la de 6.4."
+       "texto": "Aprueba el plan del ciclo y lo entrega separado por marca: la parte de la marca representada es la base de la compra de 6.3 y la de la marca propia, la de 6.4."
       }
      ],
      "diagrama": {

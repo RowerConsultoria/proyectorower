@@ -1530,9 +1530,9 @@
 </div>
 
 <script src="../../estilo/perfil.js"></script>
-<script src="manual-procesos-datos.js?v=20261215a"></script>
-<script src="manual-contenido.js?v=20261215a"></script>
-<script src="manual-versiones.js?v=20261215a"></script>
+<script src="manual-procesos-datos.js?v=20261215b"></script>
+<script src="manual-contenido.js?v=20261215b"></script>
+<script src="manual-versiones.js?v=20261215b"></script>
 <script src="manual-asis.js?v=20261214c"></script>
 <script src="mapa-procesos-flujos.js"></script>
 <script src="madurez-datos.js"></script>
@@ -2413,6 +2413,7 @@
     if(esAsis && c.nota_estado) h += '<div class="f2-nota"><p>'+String(c.nota_estado).split(/\n\s*\n/).map(esc).join('</p><p>')+'</p></div>';
     if(id==='proposito'){
       h += prosa(c.texto);
+      if(c.nota_margen) h += '<div class="f2-nota"><p>'+String(c.nota_margen).split(/\n\s*\n/).map(function(p){ return negrita(esc(p)); }).join('</p><p>')+'</p></div>';
     } else if(id==='dueno'){
       if(esAsis && c.notas) h += '<div class="f2-nota">'+negrita(esc(c.notas))+'</div>';
     } else if(id==='disparador'){

@@ -1630,7 +1630,7 @@ window.MANUAL_FASE2 = {
      "n": "Planificación de demanda y S&OP",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Consolidación de inventario, sell-in y sell-out, proyección de forecast de demanda por SKU/país/canal y validación colegiada en la sesión mensual de S&OP para producir el plan único de suministro aprobado por marca (Casio, Cubitt y Q&Q Citizen en Panamá) y país.",
+      "alcance": "Consolidación de inventario, sell-in y sell-out, proyección de forecast de demanda por SKU/país/canal y validación colegiada en la sesión mensual de S&OP para producir el plan único de suministro aprobado por marca y país.",
       "dueno": "Comité Comercial / Director de Compras",
       "participantes": [
        "Gerente Regional Comercial / Retail",
