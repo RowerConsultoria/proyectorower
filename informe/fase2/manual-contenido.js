@@ -53435,8 +53435,8 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerentes de área y Gerentes de Tienda",
-       "texto": "Consolidan y envían el reporte de novedades de su equipo en el formato acordado, incluyendo domingos trabajados, horas nocturnas, permisos y reposos del período."
+       "rol": "Gerente Comercial",
+       "texto": "Consolida y envía el reporte de novedades de su equipo en el formato acordado, incluyendo domingos trabajados, horas nocturnas, permisos y reposos del período."
       },
       {
        "id": "a3",
@@ -53451,12 +53451,12 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a5",
        "rol": "Analista de Recursos Humanos / Nómina",
-       "texto": "Carga las novedades conciliadas y las comisiones validadas en el sistema de nómina y remite el detalle cargado a las gerencias comerciales correspondientes para su confirmación final."
+       "texto": "Carga las novedades conciliadas y las comisiones validadas en el sistema de nómina y remite el detalle cargado al Gerente Comercial para su confirmación final."
       },
       {
        "id": "a6",
-       "rol": "Gerentes de área y Gerentes de Tienda",
-       "texto": "El gerente del área comercial revisa y confirma las comisiones cargadas en nómina antes de avanzar a la generación de la prenómina, señalando cualquier ajuste necesario."
+       "rol": "Gerente Comercial",
+       "texto": "Revisa y confirma las comisiones cargadas en nómina antes de avanzar a la generación de la prenómina, señalando cualquier ajuste necesario."
       },
       {
        "id": "a7",
@@ -53492,7 +53492,7 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Analista de Recursos Humanos / Nómina",
-       "Gerentes de área y Gerentes de Tienda",
+       "Gerente Comercial",
        "Coordinador(a) de Recursos Humanos",
        "Gerente de Contabilidad / Administración",
        "Gerente de Tesorería"
@@ -53512,7 +53512,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerentes de área y Gerentes de Tienda",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Enviar el reporte de novedades del equipo"
        },
@@ -53542,7 +53542,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Gerentes de área y Gerentes de Tienda",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Revisar y confirmar comisiones antes de avanzar"
        },

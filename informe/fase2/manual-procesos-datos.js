@@ -7042,7 +7042,7 @@ window.MANUAL_FASE2 = {
       "participantes": [
        "Analista de Recursos Humanos / Nómina",
        "Coordinador(a) de Recursos Humanos",
-       "Gerentes de área y Gerentes de Tienda (reporte de novedades)",
+       "Gerente Comercial (reporte de novedades y confirmación de comisiones)",
        "Gerente de Tesorería (ejecución del pago)",
        "Gerente de Contabilidad / Administración (contabilización y cuadre con los entes)",
        "empresa de servicios de personal donde la relación está tercerizada (actor externo)"
