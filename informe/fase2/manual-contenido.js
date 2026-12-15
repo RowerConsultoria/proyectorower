@@ -12843,31 +12843,31 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "6.1 Planificación de demanda y S&OP",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente Regional Comercial / Retail",
-      "Analista de Sistemas / Datos · Planificador Financiero",
+      "Coordinador(a) de Logística y Bodega · Analista de Sistemas / Datos",
+      "Comité Comercial / Director de Compras",
+      "Gerente Comercial (País / Canal) · Gerente de Contabilidad / Administración",
       "Junta / Comité Directivo"
      ],
      [
       "6.2 Gestión del ciclo de vida del proveedor (SRM)",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente Regional Comercial / Retail",
-      "Gerente de Contabilidad / Administración",
-      "Planificador Financiero"
-     ],
-     [
-      "6.3 Compra internacional a marca representada (Casio)",
-      "Analista/Ejecutivo(a) Comercial (KAM Casio)",
-      "Gerente Regional Comercial / Retail",
-      "Coordinador(a) de Logística y Bodega",
+      "Especialista de Producto / Proyecto · Encargado(a) de Sourcing (China) · Coordinador(a) de Logística y Bodega",
+      "Comité Comercial / Director de Compras",
+      "Gerente de Contabilidad / Administración · Gerente de Operaciones y Logística",
       "Junta / Comité Directivo"
      ],
      [
+      "6.3 Compra internacional a marca representada (Casio)",
+      "Analista de Compras",
+      "Comité Comercial / Director de Compras",
+      "Gerente de Contabilidad / Administración · Gerente de Operaciones y Logística",
+      "Gerente de Marca Casio"
+     ],
+     [
       "6.4 Compra internacional a marca propia (Cubitt)",
-      "Sourcing en China",
-      "Gerente Corporativo(a) de Mercadeo",
-      "Director(a) Ventas Regional Cubitt · Coordinador(a) de Logística y Bodega",
-      "Gerente Regional Comercial / Retail"
+      "Director Corporativo Comercial · Encargado(a) de Sourcing (China)",
+      "Comité Comercial / Director de Compras",
+      "Gerente Regional Comercial / Retail · Gerente Comercial (País / Canal) · Gerente de Contabilidad / Administración",
+      "Gerente de Operaciones y Logística"
      ],
      [
       "6.5 Compra local de bienes y servicios por país",
@@ -12925,10 +12925,10 @@ window.MANUAL_CONTENIDO = {
       "Analista de Sistemas / Datos"
      ],
      [
-      "\"Archivo de compras\" (Excel)",
-      "Reconciliación mensual PCI",
+      "\"Archivo de compras\" (Excel) + apoyo de IA",
+      "Preparación de archivo mensual, sugerido de pedido y reconciliación PCI (con datos provistos por Sistemas)",
       "6.3",
-      "Sin responsable formal — depende de una persona"
+      "Analista de Compras"
      ],
      [
       "Lark (tablero de producción/tránsito Cubitt)",
@@ -13008,7 +13008,7 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "nota_estado": "Proceso PROPUESTO. Hoy no existe una planificación de demanda consolidada: cada marca planifica en su propia rutina de compra (6.3 y 6.4), el país de mayor peso lleva su archivo de reposición aparte y los socios proyectan una vez al año. Lo que sigue describe cómo debería operar, no cómo opera.",
-     "texto": "Cubre la consolidación periódica de la demanda estimada, el inventario disponible, la mercancía en tránsito y el techo presupuestario del ciclo, y la decisión colegiada del plan de suministro por marca y país. El plan que produce es el punto de partida de las dos compras internacionales (6.3 y 6.4), y por eso ambas se cierran aquí: el Comité Comercial / Director de Compras aprueba un solo plan y lo entrega separado por marca a quien ejecuta cada compra. No incluye la ejecución de esas compras ni la reposición física a cada país o punto de venta (6.6 y 6.7)."
+     "texto": "Cubre la consolidación periódica de la demanda estimada, el inventario disponible, la mercancía en tránsito y el techo presupuestario del ciclo, y la decisión colegiada del plan de suministro por marca y país —incluyendo las marcas del grupo: Casio, Cubitt y Q&Q (Citizen) en Panamá—. El plan que produce es el punto de partida de las compras internacionales (6.3 para marcas representadas —Casio y Q&Q (Citizen) en Panamá— y 6.4 para la marca propia Cubitt), y por eso se cierran aquí: el Comité Comercial / Director de Compras aprueba un solo plan y lo entrega separado por marca a quien ejecuta cada compra. No incluye la ejecución de esas compras ni la reposición física a cada país o punto de venta (6.6 y 6.7)."
     },
     "dueno": {
      "estado": "borrador",
@@ -13089,7 +13089,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a8",
        "rol": "Comité Comercial / Director de Compras",
-       "texto": "Aprueba el plan del ciclo y lo entrega separado por marca: la parte de la marca representada es la base de la compra de 6.3 y la de la marca propia, la de 6.4."
+       "texto": "Aprueba el plan del ciclo y lo entrega separado por marca: la parte de las marcas representadas (Casio y Q&Q (Citizen) en Panamá) es la base de la compra de 6.3 y la de la marca propia (Cubitt), la de 6.4."
       }
      ],
      "diagrama": {
@@ -13322,8 +13322,8 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "dueno": "Comité Comercial / Director de Compras",
      "participantes": [
-      "Comité Comercial / Director de Compras — homologa al proveedor, autoriza la relación y decide su continuidad. Es el mismo cuerpo que decide el plan de suministro en 6.1: un solo comité gobierna qué se compra y con quién se trabaja.",
-      "Especialista de Producto / Proyecto — detecta la necesidad de proveedor nuevo y evalúa las muestras, la capacidad de producción y la compatibilidad técnica del candidato. Evalúa y propone; no homologa.",
+      "Comité Comercial / Director de Compras — participa junto con el Especialista de Producto / Proyecto en la evaluación de muestras y capacidad del candidato, homologa al proveedor, autoriza la relación y decide su continuidad. Es el mismo cuerpo que decide el plan de suministro en 6.1: un solo comité gobierna qué se compra y con quién se trabaja.",
+      "Especialista de Producto / Proyecto — detecta la necesidad de proveedor nuevo y evalúa, en conjunto con el Comité Comercial / Director de Compras, las muestras, la capacidad de producción y la compatibilidad técnica del candidato. Evalúa y propone; la homologación final la otorga el comité.",
       "Encargado(a) de Sourcing (China) — busca y preselecciona candidatos en origen, y gestiona muestras y cotizaciones.",
       "Coordinador(a) de Logística y Bodega — arma el expediente del proveedor candidato y consolida el scorecard del ciclo. Aporta y ordena, no decide.",
       "Gerente de Contabilidad / Administración — revisa las condiciones comerciales y de pago propuestas antes de la homologación.",
@@ -13368,7 +13368,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a3",
        "rol": "Especialista de Producto / Proyecto",
-       "texto": "Evalúa las muestras, la capacidad de producción y la compatibilidad técnica del candidato, y propone con cuál avanzar."
+       "texto": "Evalúa, en conjunto con el Comité Comercial / Director de Compras, las muestras, la capacidad de producción y la compatibilidad técnica y comercial del candidato, y propone con cuál avanzar."
       },
       {
        "id": "a4",
@@ -13427,7 +13427,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n2",
         "carril": "Especialista de Producto / Proyecto",
         "tipo": "tarea",
-        "n": "Evaluar muestras y capacidad del candidato"
+        "n": "Evaluar muestras y capacidad (junto con el Comité Comercial / Director de Compras)"
        },
        {
         "id": "n3",
@@ -13631,15 +13631,14 @@ window.MANUAL_CONTENIDO = {
    "6.3": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Cubre cómo se compone y se coloca cada mes la compra internacional de la marca representada: la recepción de la oferta mensual de la fábrica, la preparación del archivo de compras que cruza venta histórica, inventario y tránsito, la decisión de qué pedir de esa oferta, la colocación de la orden, la instrucción del pago según el calendario de la fábrica, la aprobación del flete y la reconciliación posterior. El pago va dentro del proceso porque condiciona el embarque: el flete se arma después de pagar, no antes. No incluye la recepción física ni la nacionalización (macro 7, Logística y Operaciones); ni la distribución a cada país (procesos 6.6 y 6.7); ni la ejecución del pago y la consecución de los fondos, que son 13.1 (cuentas por pagar a proveedores) y 13.2 (flujo de caja y ejecución de pagos)."
+     "texto": "Cubre cómo se compone y se coloca cada mes la compra internacional de la marca representada: la recepción de la oferta mensual de la fábrica, la preparación del archivo de compras y del sugerido de pedido (apoyado en datos provistos por Sistemas e IA), la composición y aprobación de qué pedir de esa oferta, la colocación de la orden por el Analista de Compras, la instrucción del pago según el calendario de la fábrica, la aprobación del flete y la reconciliación posterior. El pago va dentro del proceso porque condiciona el embarque: el flete se arma después de pagar, no antes. No incluye la recepción física ni la nacionalización (macro 7, Logística y Operaciones); ni la distribución a cada país (procesos 6.6 y 6.7); ni la ejecución del pago y la consecución de los fondos, que son 13.1 (cuentas por pagar a proveedores) y 13.2 (flujo de caja y ejecución de pagos)."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Comité Comercial / Director de Compras",
      "participantes": [
-      "Comité Comercial / Director de Compras — compone y coloca la compra de la marca representada, es el único contacto con la fábrica y aprueba la cotización del flete. Lo atiende el director que lleva esta marca; interviene como instancia de gobierno, no porque exista una unidad de compras que lo respalde.",
-      "Analista de Compras — prepara cada mes el archivo de compras: la venta del año mes a mes, el inventario en stock, la mercancía en tránsito y la oferta recibida de la fábrica. No forma parte de la plantilla.",
-      "Analista de Sistemas / Datos — mantiene el modelo que produce el sugerido de pedido con el que se contrasta la decisión.",
+      "Comité Comercial / Director de Compras — compone y aprueba la compra de la marca representada, lidera la relación con la fábrica, instruye el pago y aprueba la cotización del flete.",
+      "Analista de Compras — prepara cada mes el archivo de compras (venta del año mes a mes, inventario en stock, mercancía en tránsito y oferta recibida de la fábrica) y elabora el sugerido de pedido apoyándose en los datos provistos por Sistemas y herramientas de IA; una vez aprobada la compra por el Comité Comercial / Director de Compras, coloca la orden con la fábrica y realiza la reconciliación posterior.",
       "Gerente de Contabilidad / Administración — recibe la instrucción de pago, verifica que corresponda a una orden colocada y que encaje en el ciclo de caja del mes, y lo ejecuta contra 13.2. Es la entidad que paga; el proceso de compra no mueve dinero por su cuenta.",
       "Gerente de Operaciones y Logística — solicita la cotización del flete a la fábrica, ejecuta el embarque una vez aprobado y da seguimiento hasta el hub de Zona Libre.",
       "Gerente de Marca Casio — incorporado recientemente para la marca representada; todavía no asume la relación con la fábrica, y es la vía prevista para que deje de depender de una sola persona."
@@ -13672,22 +13671,17 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a2",
        "rol": "Analista de Compras",
-       "texto": "Prepara el archivo de compras del mes, que reúne la venta del año mes a mes, el inventario en stock, la mercancía en tránsito y la oferta recibida."
-      },
-      {
-       "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
-       "texto": "Aporta el sugerido de pedido que produce el modelo, como apoyo a la decisión."
+       "texto": "Prepara el archivo de compras del mes y el sugerido de pedido, apoyándose en los datos provistos por Sistemas y herramientas de IA: reúne la venta del año mes a mes, el inventario en stock, la mercancía en tránsito y la oferta recibida de la fábrica."
       },
       {
        "id": "a4",
        "rol": "Comité Comercial / Director de Compras",
-       "texto": "Compone la compra decidiendo qué pedir de la oferta, cruzando la venta pasada, el inventario, lo que ya viene en camino y el sugerido."
+       "texto": "Compone y aprueba la compra decidiendo qué pedir de la oferta, cruzando la venta pasada, el inventario, lo que ya viene en camino y el sugerido de pedido."
       },
       {
        "id": "a5",
-       "rol": "Comité Comercial / Director de Compras",
-       "texto": "Coloca la orden de compra con la fábrica."
+       "rol": "Analista de Compras",
+       "texto": "Una vez aprobada la compra por el Comité Comercial / Director de Compras, coloca la orden de compra con la fábrica."
       },
       {
        "id": "a5b",
@@ -13724,7 +13718,6 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Comité Comercial / Director de Compras",
        "Analista de Compras",
-       "Analista de Sistemas / Datos",
        "Gerente de Contabilidad / Administración",
        "Gerente de Operaciones y Logística"
       ],
@@ -13739,31 +13732,23 @@ window.MANUAL_CONTENIDO = {
         "id": "n1",
         "carril": "Analista de Compras",
         "tipo": "tarea",
-        "n": "Preparar el archivo de compras del mes",
+        "n": "Preparar el archivo de compras y sugerido (con datos provistos por Sistemas e IA)",
         "sistemas": [
-         "Archivo de compras (Excel)"
-        ]
-       },
-       {
-        "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
-        "tipo": "tarea",
-        "n": "Aportar el sugerido de pedido del modelo",
-        "sistemas": [
-         "Power BI"
+         "Archivo de compras (Excel)",
+         "Datos de Sistemas / IA"
         ]
        },
        {
         "id": "n3",
         "carril": "Comité Comercial / Director de Compras",
         "tipo": "tarea",
-        "n": "Componer la compra: qué pedir de la oferta"
+        "n": "Componer y aprobar la compra de la oferta"
        },
        {
         "id": "n4",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Analista de Compras",
         "tipo": "tarea",
-        "n": "Colocar la orden con la fábrica"
+        "n": "Colocar la orden aprobada con la fábrica"
        },
        {
         "id": "n4b",
@@ -13817,15 +13802,7 @@ window.MANUAL_CONTENIDO = {
         "a": "n1"
        },
        {
-        "de": "n0",
-        "a": "n2"
-       },
-       {
         "de": "n1",
-        "a": "n3"
-       },
-       {
-        "de": "n2",
         "a": "n3"
        },
        {
@@ -13872,53 +13849,18 @@ window.MANUAL_CONTENIDO = {
      ],
      "filas": [
       [
-       "Toda la compra de la marca representada en una sola persona",
-       "El mismo responsable recibe la oferta, compone la compra, coloca la orden y aprueba el flete, y es además el único contacto con la fábrica. No hay segregación entre quien decide y quien compromete, ni respaldo si falta.",
+       "Concentración de la relación con la fábrica y la aprobación en una sola persona",
+       "Aunque el Analista de Compras prepara el archivo y coloca la orden aprobada, la aprobación de la compra, la aprobación del flete y la relación principal con la fábrica recaen en un solo responsable, sin respaldo formal si falta.",
        "Alta",
        "Alto",
-       "Completar la incorporación del perfil de marca ya contratado a la relación con la fábrica y al armado de la compra, y documentar el método para que no dependa de una persona."
+       "Completar la incorporación del Gerente de Marca Casio a la relación con la fábrica y al armado de la compra, y documentar el método para que no dependa de una sola persona."
       ],
       [
-       "El archivo de compras lo prepara alguien fuera de la plantilla",
-       "La pieza que sostiene la decisión mensual la construye una persona que no es personal propio, sin respaldo ni continuidad formal prevista.",
-       "Alta",
-       "Alto",
-       "Definir el encaje de esa función en la estructura y formar un respaldo interno que pueda armar el archivo."
-      ],
-      [
-       "El archivo de compras es enteramente manual",
-       "Se arma a mano cada mes cruzando venta, stock, tránsito y oferta. Una herramienta de apoyo que se probó se retiró por costo y por no reducir el trabajo, y el equipo estuvo varios meses sin nada.",
-       "Alta",
+       "Dependencia de la calidad de datos y calibración del apoyo de IA en el archivo de compras",
+       "El archivo de compras ya no es enteramente manual gracias al apoyo de herramientas de IA, pero la confiabilidad del sugerido depende de la calidad de los datos provistos por Sistemas y de la validación periódica de sus parámetros.",
+       "Baja",
        "Medio",
-       "Automatizar el cruce a partir del sugerido del modelo, midiendo antes cuánto trabajo evita para no repetir el intento fallido."
-      ],
-      [
-       "Sin criterio escrito de qué pedir de la oferta",
-       "La composición de la compra descansa en criterio experto sobre venta pasada, inventario y tránsito; el sugerido del modelo acompaña pero no hay regla escrita de cuándo apartarse de él.",
-       "Media",
-       "Alto",
-       "Documentar el criterio ya usado de facto y dejar constancia de los apartamientos del sugerido y su motivo."
-      ],
-      [
-       "Logística depende del comprador para saber qué viene",
-       "La información del embarque baja por la vía del comprador; el hub llega a enterarse con días de margen, lo que altera la planificación de recepción.",
-       "Alta",
-       "Medio",
-       "Que la colocación de la orden dispare el aviso a Logística con mercancía, contenedores y fecha estimada."
-      ],
-      [
-       "La relación con la fábrica consume la agenda del dueño",
-       "El contacto con la casa matriz de la marca es semanal y con viajes frecuentes, y recae en la misma persona que compone la compra: la operativa compite con la relación comercial.",
-       "Media",
-       "Medio",
-       "Separar la relación institucional con la marca de la ejecución mensual de la compra al incorporar el perfil de marca."
-      ],
-      [
-       "Reconciliación posterior manual y sin trazabilidad",
-       "El cruce entre lo pedido, lo confirmado y la venta real se rehace a mano cada mes sobre el mismo archivo, sin dejar registro de versiones.",
-       "Media",
-       "Medio",
-       "Versionar el archivo por mes y dejar el resultado de la reconciliación como dato consultable, no como hoja de cálculo."
+       "Validar periódicamente la integridad de los datos entregados por Sistemas y documentar las reglas de calibración del modelo asistido por IA."
       ]
      ]
     },
@@ -13943,7 +13885,7 @@ window.MANUAL_CONTENIDO = {
        "Apego al sugerido del modelo",
        "Líneas pedidas que coinciden con el sugerido ÷ líneas pedidas",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Compras",
        "Referencia — mide cuánto aporta el modelo, no cuánto se le obedece"
       ],
       [
@@ -13970,9 +13912,10 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director Corporativo Comercial",
+     "dueno": "Comité Comercial / Director de Compras",
      "participantes": [
-      "Comité Comercial / Director de Compras — decide qué pedir y cuánto, y confirma las condiciones finales antes de que se coloque la orden. Lo integran el Director Corporativo Comercial, el Gerente Comercial (País / Canal), el Gerente Regional Comercial / Retail y el Gerente Regional de Ventas (Cubitt). Es el mismo cuerpo que decide el plan de suministro en 6.1 y homologa proveedores en 6.2: un solo comité gobierna qué se compra, con quién y en qué condiciones.",
+      "Comité Comercial / Director de Compras — dueño del proceso; decide qué pedir y cuánto, y confirma las condiciones finales antes de que se coloque la orden. Lo integran el Director Corporativo Comercial, el Gerente Comercial (País / Canal), el Gerente Regional Comercial / Retail y el Gerente Regional de Ventas (Cubitt). Es el mismo cuerpo que decide el plan de suministro en 6.1 y homologa proveedores en 6.2: un solo comité gobierna qué se compra, con quién y en qué condiciones.",
+      "Director Corporativo Comercial — dimensiona la compra por país, selecciona fábrica y negocia condiciones con el apoyo de Sourcing, coloca la orden confirmada, instruye el anticipo y decide la modalidad aérea o marítima.",
       "Gerente Regional Comercial / Retail — lleva el control de venta mensual, inventario y sugerido de pedido que alimenta la decisión del comité.",
       "Gerente Comercial (País / Canal) — aporta el forecast de los canales y la venta esperada de sus clientes.",
       "Coordinador(a) de Logística y Bodega (Venezuela) — incorporada recientemente al comité; aporta el requerimiento del país que concentra la mayor parte de la compra.",
@@ -13983,8 +13926,8 @@ window.MANUAL_CONTENIDO = {
     },
     "disparador": {
      "estado": "borrador",
-     "disparador": "Reunión periódica de compras del comité Cubitt, alimentada por el control de venta mensual, inventario y sugerido de pedido que mantiene el Gerente Regional Comercial / Retail, y por el forecast que aportan los canales. En la práctica se complementa con la revisión que el propio dueño del proceso hace de memoria cuando detecta que el stock está corto.",
-     "cadencia": "Sin periodicidad fija — «cada cierto tiempo», según disponibilidad de agenda de los cuatro integrantes.",
+     "disparador": "Reunión mensual de compras del Comité Comercial / Director de Compras, alimentada por el control de venta mensual, inventario y sugerido de pedido que mantiene el Gerente Regional Comercial / Retail, y por el forecast que aportan los canales.",
+     "cadencia": "Mensual (cadencia recomendada de 1 mes para la revisión de compra Cubitt), complementada con sesiones extraordinarias por lanzamiento o cobertura crítica.",
      "output": "Orden de compra colocada con la fábrica en China, con el modo de envío decidido por producto.",
      "evidencia": [
       "E-06 (partes 1 y 2)"
@@ -14333,8 +14276,8 @@ window.MANUAL_CONTENIDO = {
       [
        "Sourcing concentrado en una sola persona en China",
        "El enlace con las fábricas es un único punto de contacto, sin respaldo; el control de producción, tránsito y pagos depende de esa persona.",
-       "Alta",
-       "Alto",
+       "Media",
+       "Medio",
        "Formar un segundo contacto de sourcing y dejar el control por fábrica en un repositorio compartido, no personal."
       ],
       [
@@ -14343,13 +14286,6 @@ window.MANUAL_CONTENIDO = {
        "Alta",
        "Alto",
        "Pedir a cada país un requerimiento por producto antes de la reunión de compra, aunque sea una estimación gruesa, y dejar constancia de qué países respondieron."
-      ],
-      [
-       "El surtido depende de lo que ofrece el proveedor",
-       "No hay estudio de producto propio: la definición de qué desarrollar se apoya en lo que las fábricas ofrecen y en pruebas pequeñas del equipo.",
-       "Media",
-       "Medio",
-       "Incorporar un perfil de producto dedicado que sustente la decisión de surtido con criterio técnico y de segmento."
       ]
      ]
     },

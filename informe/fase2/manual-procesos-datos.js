@@ -1630,8 +1630,8 @@ window.MANUAL_FASE2 = {
      "n": "Planificación de demanda y S&OP",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Consolidación de inventario, sell-in y sell-out, proyección de forecast de demanda por SKU/país/canal, y validación cross-funcional en la reunión mensual de S&OP para producir el plan único de suministro aprobado.",
-      "dueno": "Coordinador(a) de Logística y Bodega",
+      "alcance": "Consolidación de inventario, sell-in y sell-out, proyección de forecast de demanda por SKU/país/canal y validación colegiada en la sesión mensual de S&OP para producir el plan único de suministro aprobado por marca (Casio, Cubitt y Q&Q Citizen en Panamá) y país.",
+      "dueno": "Comité Comercial / Director de Compras",
       "participantes": [
        "Gerente Regional Comercial / Retail",
        "Gerente Regional de Marketing",
@@ -1672,8 +1672,8 @@ window.MANUAL_FASE2 = {
      "n": "Gestión del ciclo de vida del proveedor (SRM)",
      "madurez": "to-be",
      "mapa": {
-      "alcance": "Homologación de nuevos proveedores, contratación formal, evaluación periódica de desempeño mediante scorecards y decisiones de continuidad, renovación o baja del proveedor.",
-      "dueno": "Coordinador(a) de Logística y Bodega (con validación de Gerente Regional Comercial / Retail para proveedores estratégicos)",
+      "alcance": "Homologación de nuevos proveedores (incluyendo la evaluación conjunta de muestras entre Especialista de Producto / Proyecto y Comité Comercial / Director de Compras), contratación formal, evaluación periódica de desempeño mediante scorecards y decisiones de continuidad, renovación o baja del proveedor.",
+      "dueno": "Comité Comercial / Director de Compras",
       "participantes": [
        "Gerente Regional Comercial / Retail",
        "Gerente Regional de Marketing",
@@ -1711,12 +1711,13 @@ window.MANUAL_FASE2 = {
      "n": "Compra internacional a marca representada (Casio)",
      "madurez": "as-is",
      "mapa": {
-      "alcance": "Recepción de la cuota o asignación de casa matriz Casio, validación de cantidades por país, confirmación de la orden de compra y seguimiento del pedido hasta el arribo al hub Kenex Panamá.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "alcance": "Recepción mensual de la oferta («order sheet») de la fábrica, preparación del archivo de compras y sugerido por Analista de Compras (apoyado en datos provistos por Sistemas e IA), composición y aprobación de la compra por el Comité Comercial / Director de Compras, colocación de la orden por Analista de Compras, pago, flete y seguimiento hasta el hub Kenex Panamá.",
+      "dueno": "Comité Comercial / Director de Compras",
       "participantes": [
-       "Coordinador(a) de Logística y Bodega",
-       "Gerente Regional Comercial / Retail",
-       "Analista/Ejecutivo(a) Comercial (KAM Casio)"
+       "Analista de Compras (con datos provistos por Sistemas e IA)",
+       "Gerente de Contabilidad / Administración",
+       "Gerente de Operaciones y Logística",
+       "Gerente de Marca Casio"
       ],
       "cadencia": "Mensual",
       "disparador": "Recepción de la asignación mensual de cuota Casio desde casa matriz",
@@ -1749,14 +1750,17 @@ window.MANUAL_FASE2 = {
      "n": "Compra internacional a marca propia (Cubitt)",
      "madurez": "as-is",
      "mapa": {
-      "alcance": "Comité informal revisa necesidades de Cubitt, decisión de compra con la fábrica china seleccionada, coordinación de sourcing con Marina, gestión de muestras, decisión aéreo/marítimo y confirmación de la orden.",
-      "dueno": "Gerente Regional de Marketing (con decisión colegiada del comité Cubitt: Gerente Regional Comercial / Retail, Gerente Regional Cubitt, Director Ventas Regional Cubitt)",
+      "alcance": "Revisión mensual en el Comité Comercial / Director de Compras de necesidades de Cubitt, decisión de compra con la fábrica en China seleccionada, coordinación con Encargado(a) de Sourcing (China), gestión de muestras, confirmación final, anticipo, decisión aéreo/marítimo y seguimiento hasta el hub de Colón.",
+      "dueno": "Comité Comercial / Director de Compras",
       "participantes": [
-       "Sourcing en China (Marina)",
-       "Coordinador(a) de Logística y Bodega",
-       "PMO"
+       "Director Corporativo Comercial",
+       "Gerente Regional Comercial / Retail",
+       "Gerente Comercial (País / Canal)",
+       "Encargado(a) de Sourcing (China)",
+       "Gerente de Contabilidad / Administración",
+       "Gerente de Operaciones y Logística"
       ],
-      "cadencia": "Por evento (lanzamiento, reposición ad-hoc); menos estructurado que Casio",
+      "cadencia": "Mensual (cadencia recomendada de 1 mes), más sesiones extraordinarias por lanzamiento o cobertura crítica",
       "disparador": "Necesidad detectada por el comité (nuevo lanzamiento, cobertura de stock crítica, oportunidad comercial)",
       "output": "Orden de compra Cubitt confirmada con fábrica y modo de envío decidido",
       "fuentes": "E5 Andrés F1; E6 Alejandro F1; E3 Fernando/Alejandra F1"
