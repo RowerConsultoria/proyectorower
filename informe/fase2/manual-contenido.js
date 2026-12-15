@@ -8993,9 +8993,9 @@ window.MANUAL_CONTENIDO = {
      [
       "4.7 Presupuesto de proyecto",
       "Gerente de Proyectos (PMO)",
-      "Director(a) de Proyectos (PMO)",
+      "Director(a) de Proyectos (PMO) · Junta Directiva",
       "Gerente de Contabilidad / Administración · Gerente de Tesorería",
-      "Junta Directiva"
+      "Gerentes de área"
      ]
     ],
     "catalogo_sistemas": [
@@ -10364,15 +10364,15 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "texto": "Mantiene el portafolio de proyectos en un repositorio único y lo convierte en información para decidir: la actualización semanal de cada proyecto, el comité interno de la oficina, el escalamiento de los proyectos en rojo, el reporte automático a la Junta y la sesión mensual de la Junta con la oficina de proyectos.",
-     "nota_estado": "El proceso ya opera: base del portafolio en Lark, comité interno semanal y un reporte automático a la Junta cada viernes a las 4 de la tarde. Lo que se incorpora es el escalamiento formal de los proyectos en rojo y una sesión mensual con la Junta, porque el correo del viernes se lee poco y la oficina no tiene hoy un espacio para proponerle decisiones."
+     "nota_estado": "El proceso ya opera parcialmente: base del portafolio en Lark, comité interno semanal y reporte automático a la Junta cada viernes a las 4 de la tarde. En la práctica actual ni el Presidente ni la Junta están reservando el espacio para las reuniones de revisión; el compromiso del To-Be que se formaliza aquí es instituir la revisión cada dos semanas con el Presidente y la sesión mensual con la Junta Directiva, además del escalamiento formal de los proyectos en rojo."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Director(a) de Proyectos (PMO)",
      "participantes": [
       "Gerente de Proyectos (PMO) — actualizan cada semana sus proyectos en la base y preparan el resumen para cada miembro de la Junta.",
-      "Presidente(a) de Junta Directiva — se reúne cada dos semanas con la dirección de proyectos y recibe los escalamientos.",
-      "Junta Directiva — sesiona una vez al mes con la oficina de proyectos para revisar el portafolio y decidir."
+      "Presidente(a) de Junta Directiva — se reúne cada dos semanas con la dirección de proyectos y recibe los escalamientos (cadencia objetivo acordada para el To-Be).",
+      "Junta Directiva — sesiona una vez al mes con la oficina de proyectos para revisar el portafolio y decidir (cadencia objetivo acordada para el To-Be)."
      ],
      "evidencia": [
       "E-09",
@@ -10552,11 +10552,11 @@ window.MANUAL_CONTENIDO = {
        "Sesión mensual con la Junta y resumen de dos líneas por proyecto."
       ],
       [
-       "Sin espacio para proponer a la Junta",
-       "La oficina no tiene un espacio fijo para llevar a la Junta las propuestas que llegan por el formulario.",
+       "Falta de espacio en agenda con Presidencia y Junta",
+       "Actualmente ni el Presidente ni la Junta reservan espacio periódico para revisar el portafolio ni atender las propuestas de la oficina, lo que retrasa decisiones y bloquea escalamientos.",
        "Alta",
-       "Medio",
-       "Sesión mensual de la Junta con la oficina de proyectos."
+       "Alto",
+       "Institucionalizar en calendario la reunión quincenal con Presidencia y la sesión mensual fija de la Junta Directiva con la PMO."
       ],
       [
        "Hitos no actualizados",
@@ -10618,14 +10618,14 @@ window.MANUAL_CONTENIDO = {
    "4.6": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Controla que el volumen de proyectos no supere la capacidad de la oficina: mide cada mes la carga por gerente de proyecto, compara con un umbral, decide suspender la recepción o repriorizar con la Junta cuando se satura, distingue el pico de la tendencia y sustenta cuándo hace falta incorporar capacidad.",
-     "nota_estado": "Proceso a implementar. La oficina ya vivió la saturación —52 proyectos inscritos para tres gerentes de proyecto— y cerró la recepción de nuevos proyectos por decisión propia. Lo que se incorpora es la medición mensual, un umbral acordado y la decisión de la Junta sobre repriorizar o sumar capacidad."
+     "texto": "Controla que el volumen de proyectos no supere la capacidad de la oficina: mide cada mes la carga por gerente de proyecto, compara con un umbral, decide suspender la recepción, repriorizar o pausar proyectos con la Junta cuando se satura, distingue el pico de la tendencia y sustenta cuándo hace falta aprobar la incorporación de otro PM (temporal por proyecto o permanente).",
+     "nota_estado": "Proceso a implementar. La oficina ya vivió la saturación —52 proyectos inscritos para tres gerentes de proyecto— y cerró la recepción de nuevos proyectos por decisión propia. Lo que se incorpora es la medición mensual, un umbral acordado y la decisión de la Junta sobre repriorizar, pausar proyectos o aprobar la incorporación de otro PM (temporal por proyecto)."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Director(a) de Proyectos (PMO)",
      "participantes": [
-      "Junta Directiva — decide repriorizar o pausar proyectos y aprueba la incorporación de capacidad.",
+      "Junta Directiva — decide repriorizar, pausar proyectos o aprobar la incorporación de otro PM (temporal por proyecto o permanente según tendencia).",
       "Gerentes Regionales/Gerentes Corporativos — por la gerencia corporativa de recursos humanos, gestionan la incorporación del perfil aprobado."
      ],
      "evidencia": [
@@ -10670,12 +10670,12 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a5",
        "rol": "Director(a) de Proyectos (PMO)",
-       "texto": "Presenta a la Junta la necesidad de capacidad con su caso: perfil —gerente de proyecto junior, gerente por área o controlador de proyectos—, costo y proyectos que libera."
+       "texto": "Presenta a la Junta la necesidad de capacidad con su caso: modalidad y perfil —otro PM temporal por proyecto, gerente de proyecto junior, gerente por área o controlador de proyectos—, costo y proyectos que libera."
       },
       {
        "id": "a6",
        "rol": "Junta Directiva",
-       "texto": "Aprueba o rechaza la incorporación de capacidad con su presupuesto, y deja la decisión en el registro de acuerdos."
+       "texto": "Decide repriorizar, pausar proyectos o aprobar la incorporación de otro PM (temporal por proyecto o permanente) con su presupuesto, y deja la decisión en el registro de acuerdos."
       },
       {
        "id": "a7",
@@ -10803,13 +10803,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "d2",
-        "a": "t6",
-        "etq": "Sí"
+        "a": "f3",
+        "etq": "No"
        },
        {
         "de": "d2",
-        "a": "f3",
-        "etq": "No"
+        "a": "t6",
+        "etq": "Sí"
        },
        {
         "de": "t6",
@@ -10875,11 +10875,11 @@ window.MANUAL_CONTENIDO = {
        "≤ 2"
       ],
       [
-       "Tiempo de espera de solicitudes",
-       "Días entre la categorización y el arranque de un proyecto aprobado",
+       "Tiempo de espera para aprobación de proyecto",
+       "Días transcurridos desde la recepción de la solicitud hasta la aprobación o rechazo del proyecto",
        "Mensual",
        "Director(a) de Proyectos (PMO)",
-       "Referencia de seguimiento"
+       "≤ 2 semanas (10 días hábiles), alineado con 4.1"
       ]
      ]
     }
@@ -10887,11 +10887,19 @@ window.MANUAL_CONTENIDO = {
    "4.7": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Da a cada proyecto un presupuesto y lo controla: la estimación por rubros con cotizaciones múltiples, el código de proyecto enlazado con finanzas, la aprobación según su monto, el registro de cada gasto contra el código, el reporte mensual de consumo y el escalamiento cuando se desvía.",
-     "nota_estado": "Proceso a implementar sobre piezas recientes: desde mediados de 2026 cada proyecto tiene un código enlazado con finanzas y todo pago a proveedores se aprueba en Lark indicando el proyecto, y se exige tres cotizaciones. Lo que falta es el seguimiento de la desviación, que hoy no hacen ni la oficina ni finanzas."
+     "texto": "Da a cada proyecto un presupuesto y lo controla: la estimación por rubros con cotizaciones múltiples, la asignación del código de proyecto por la PMO enlazado con Finanzas, la aprobación de todos los presupuestos por la Junta Directiva, el registro de cada gasto contra el código, el reporte mensual de consumo y el escalamiento cuando se desvía.",
+     "nota_estado": "Proceso a implementar. Aunque existe el esquema de código de proyecto enlazado con Finanzas, en la práctica actual los proyectos todavía se ejecutan sin presupuesto aprobado, sin respetar el flujo de aprobación ni solicitar las tres cotizaciones, y sin seguimiento sistemático de desviaciones."
     },
     "dueno": {
-     "estado": "borrador"
+     "estado": "borrador",
+     "dueno": "Director(a) de Proyectos (PMO)",
+     "participantes": [
+      "Gerente de Proyectos (PMO) — estima el presupuesto por rubros con tres cotizaciones, asigna el código oficial de proyecto enlazado con Finanzas, escala desviaciones mayores al 10 % y compara el costo real al cierre.",
+      "Director(a) de Proyectos (PMO) — valida la estimación y las cotizaciones y eleva todos los presupuestos de proyectos a la Junta Directiva.",
+      "Junta Directiva — aprueba el presupuesto de todos los proyectos, dado que en su mayoría involucran montos elevados.",
+      "Gerente de Contabilidad / Administración — registra el presupuesto aprobado vinculado al código de proyecto y reporta cada mes el consumo acumulado.",
+      "Gerente de Tesorería — ejecuta cada pago a proveedores exclusivamente con código de proyecto a través del flujo de aprobación de Lark."
+     ]
     },
     "disparador": {
      "estado": "borrador"
@@ -10911,18 +10919,18 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Contabilidad / Administración",
-       "texto": "Asigna el código de proyecto enlazado con finanzas y registra el presupuesto aprobado, para que todo gasto se pueda atribuir al proyecto que lo originó."
+       "rol": "Gerente de Proyectos (PMO)",
+       "texto": "Asigna el código oficial de proyecto desde la PMO y lo enlaza con Contabilidad / Finanzas para registrar el presupuesto aprobado y atribuir todo gasto al proyecto que lo originó."
       },
       {
        "id": "a3",
        "rol": "Director(a) de Proyectos (PMO)",
-       "texto": "Aprueba el presupuesto de los proyectos dentro de su umbral; los que lo superan los lleva a la Junta con su justificación."
+       "texto": "Valida la estimación presupuestaria y las tres cotizaciones, y eleva el presupuesto del proyecto a la Junta Directiva para su aprobación."
       },
       {
        "id": "a4",
        "rol": "Junta Directiva",
-       "texto": "Aprueba el presupuesto de los proyectos que superan el umbral de la dirección de proyectos, en su sesión mensual con la oficina."
+       "texto": "Aprueba el presupuesto de todos los proyectos —dado que la mayoría corresponde a montos elevados— en su sesión con la oficina de proyectos."
       },
       {
        "id": "a5",
@@ -10948,10 +10956,10 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Proyectos (PMO)",
-       "Gerente de Contabilidad / Administración",
        "Director(a) de Proyectos (PMO)",
        "Junta Directiva",
-       "Gerente de Tesorería"
+       "Gerente de Tesorería",
+       "Gerente de Contabilidad / Administración"
       ],
       "nodos": [
        {
@@ -10968,30 +10976,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Asignar el código de proyecto",
+        "n": "Asignar código de proyecto y enlazar con Finanzas",
         "sistemas": [
+         "Lark",
          "Odoo"
         ]
-       },
-       {
-        "id": "d1",
-        "carril": "Director(a) de Proyectos (PMO)",
-        "tipo": "decision",
-        "n": "¿Supera el umbral de la dirección?"
        },
        {
         "id": "t3",
         "carril": "Director(a) de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Aprobar el presupuesto"
+        "n": "Validar y elevar presupuesto a la Junta"
        },
        {
         "id": "t4",
         "carril": "Junta Directiva",
         "tipo": "tarea",
-        "n": "Aprobar el presupuesto en sesión"
+        "n": "Aprobar presupuesto del proyecto"
        },
        {
         "id": "t5",
@@ -11048,21 +11051,11 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "de": "t2",
-        "a": "d1"
-       },
-       {
-        "de": "d1",
-        "a": "t4",
-        "etq": "Sí"
-       },
-       {
-        "de": "d1",
-        "a": "t3",
-        "etq": "No"
+        "a": "t3"
        },
        {
         "de": "t3",
-        "a": "t5"
+        "a": "t4"
        },
        {
         "de": "t4",
@@ -11107,10 +11100,10 @@ window.MANUAL_CONTENIDO = {
      "filas": [
       [
        "Proyectos sin presupuesto",
-       "Hasta hace poco los proyectos no tenían presupuesto: se tomaba la primera cotización y se abrían tiendas sin saber cuánto costarían.",
+       "Los proyectos siguen ejecutándose hoy sin presupuesto aprobado: no se respeta el flujo de aprobación ni se buscan las tres cotizaciones previas, comprometiéndose gastos sin saber cuánto costará el proyecto.",
        "Alta",
        "Alto",
-       "Presupuesto por rubros aprobado antes de ejecutar."
+       "Exigir presupuesto por rubros con tres cotizaciones y aprobación previa de la Junta Directiva antes de habilitar pagos o iniciar la ejecución."
       ],
       [
        "Desviación sin seguimiento",

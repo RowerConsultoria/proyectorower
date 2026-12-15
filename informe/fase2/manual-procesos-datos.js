@@ -1338,14 +1338,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Mantenimiento del repositorio único del portafolio con el estado, progreso, hito de la semana, área responsable, tipo, prioridad y país de cada iniciativa; comité interno semanal de la oficina para revisar avances, cuellos de botella, riesgos y desviaciones de presupuesto o cronograma; y emisión automatizada del reporte ejecutivo semanal a la Junta Directiva.",
-      "dueno": "Gerente de Proyectos (PMO)",
+      "dueno": "Director(a) de Proyectos (PMO)",
       "participantes": [
-       "Gerente de Proyectos",
-       "Gerente de Proyectos",
-       "Junta Directiva (destinataria del reporte)",
-       "Country Manager (sesión de alineación quincenal)"
+       "Gerente de Proyectos (PMO)",
+       "Presidente(a) de Junta Directiva (sesión quincenal acordada)",
+       "Junta Directiva (sesión mensual de portafolio acordada)"
       ],
-      "cadencia": "Semanal (comité interno de la oficina y emisión automática del reporte); quincenal (alineación con el CEO)",
+      "cadencia": "Semanal (comité interno y reporte automático); quincenal (revisión con Presidencia); mensual (sesión con la Junta Directiva)",
       "disparador": "Corte semanal del portafolio; actualización de avance cargada por cada gestor",
       "output": "Reporte ejecutivo del portafolio emitido a la Junta con el estado y el progreso de cada proyecto y lanzamiento",
       "fuentes": "E-09 F1 (2026-06-23) — líneas 48, 54, 56, 58, 62, 66, 72, 118"
@@ -1377,12 +1376,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Control del volumen de entrada de solicitudes frente a la capacidad real de la oficina: medición de la carga por gestor, identificación del punto de saturación, decisión de suspender temporalmente la recepción de nuevas solicitudes, análisis de la serie histórica para distinguir el pico de la media, y sustentación de la necesidad de incorporar capacidad adicional.",
-      "dueno": "Gerente de Proyectos (PMO)",
+      "dueno": "Director(a) de Proyectos (PMO)",
       "participantes": [
-       "Gerente de Proyectos",
-       "Gerente de Proyectos",
-       "Country Manager (aprueba la incorporación de capacidad)",
-       "Gerente de Recursos Humanos"
+       "Junta Directiva (decide repriorizar, pausar proyectos o aprobar la incorporación de otro PM temporal por proyecto)",
+       "Gerente de Proyectos (PMO)",
+       "Gerentes Regionales/Gerentes Corporativos (gestión de incorporación con Recursos Humanos)"
       ],
       "cadencia": "Revisión mensual de carga; decisión de suspensión o de incorporación de capacidad por evento",
       "disparador": "Superación del umbral de proyectos simultáneos por gestor, o cierre de un lote de proyectos que libera capacidad",
@@ -1415,14 +1413,14 @@ window.MANUAL_FASE2 = {
      "n": "Gestión del presupuesto de proyecto",
      "madurez": "to-be",
      "mapa": {
-      "alcance": "Asignación de un código de proyecto enlazado con Finanzas y del presupuesto correspondiente, exigencia de cotizaciones múltiples antes de comprometer un gasto, seguimiento del consumo contra lo asignado durante la ejecución, y alerta y reescalamiento cuando el proyecto se desvía.",
-      "dueno": "Gerente de Proyectos (PMO)",
+      "alcance": "Estimación por rubros con cotizaciones múltiples, asignación del código de proyecto por la PMO enlazado con Finanzas, aprobación de todos los presupuestos por la Junta Directiva, seguimiento mensual del consumo contra lo aprobado y escalamiento cuando el proyecto se desvía.",
+      "dueno": "Director(a) de Proyectos (PMO)",
       "participantes": [
-       "Planificador Financiero (asignación y control del código)",
-       "Gerente de Proyectos",
-       "Gerente de Tesorería",
-       "Junta Directiva (aprueba el presupuesto del proyecto)",
-       "proveedores cotizantes (actores externos)"
+       "Gerente de Proyectos (PMO) — estima presupuesto, asigna el código de proyecto y escala desviaciones",
+       "Junta Directiva (aprueba todos los presupuestos de proyectos)",
+       "Gerente de Contabilidad / Administración (registro contable y reporte mensual de consumo)",
+       "Gerente de Tesorería (pago contra código de proyecto)",
+       "Proveedores cotizantes (actores externos)"
       ],
       "cadencia": "Por proyecto; seguimiento del consumo en el comité interno semanal",
       "disparador": "Aprobación de un proyecto que requiere desembolso, o solicitud de compra o contratación asociada a un proyecto en curso",
