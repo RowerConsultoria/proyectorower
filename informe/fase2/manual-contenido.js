@@ -2985,7 +2985,7 @@ window.MANUAL_CONTENIDO = {
         "id": "i",
         "carril": "Director de Desarrollo Corporativo",
         "tipo": "inicio",
-        "n": "Solicitud de gerente, directriz de Junta, asunto mandatorio o revisión anual"
+        "n": "Solicitud de ajuste, directriz o revisión anual"
        },
        {
         "id": "t1",
@@ -3652,7 +3652,7 @@ window.MANUAL_CONTENIDO = {
         "id": "f1",
         "carril": "Presidente(a) de Junta Directiva",
         "tipo": "fin",
-        "n": "Comunicación interna, cultura y marca empleadora alineadas"
+        "n": "Comunicación, cultura y marca empleadora alineadas"
        }
       ],
       "aristas": [
@@ -6940,7 +6940,7 @@ window.MANUAL_CONTENIDO = {
         "id": "i",
         "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "inicio",
-        "n": "Ciclo anual de desarrollo (post-viaje a fábricas, ~2 veces/año) o idea de mercado"
+        "n": "Ciclo anual post-viaje o nueva idea de mercado"
        },
        {
         "id": "t0",
@@ -7243,7 +7243,7 @@ window.MANUAL_CONTENIDO = {
         "id": "i",
         "carril": "Director de Innovación y Desarrollo de Productos",
         "tipo": "inicio",
-        "n": "Ampliación de catálogo, nueva categoría o desempeño insuficiente"
+        "n": "Ampliación de catálogo o nueva categoría"
        },
        {
         "id": "t1",
@@ -7559,7 +7559,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t4",
         "carril": "Director de Mercadeo",
         "tipo": "tarea",
-        "n": "Aportar customer insights y definir posicionamiento / listings"
+        "n": "Aportar insights, posicionamiento y listings"
        },
        {
         "id": "t4b",
@@ -8123,7 +8123,7 @@ window.MANUAL_CONTENIDO = {
         "id": "t1",
         "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
         "tipo": "tarea",
-        "n": "Registrar falla o requerimiento y clasificar (app vs. firmware)",
+        "n": "Registrar falla/mejora y clasificar (app o firmware)",
         "sistemas": [
          "Lark"
         ]
@@ -8447,7 +8447,7 @@ window.MANUAL_CONTENIDO = {
         "id": "i",
         "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "inicio",
-        "n": "Renovación de colección o propuesta de nueva licencia / co-branding"
+        "n": "Renovación o nueva licencia / co-branding"
        },
        {
         "id": "d0",
@@ -8492,7 +8492,7 @@ window.MANUAL_CONTENIDO = {
         "id": "d1",
         "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "decision",
-        "n": "¿Arte y muestras aprobados por el licenciante?"
+        "n": "¿Arte y muestras aprobados?"
        },
        {
         "id": "t5",
@@ -9172,7 +9172,7 @@ window.MANUAL_CONTENIDO = {
         "id": "i",
         "carril": "Gerentes de primera línea",
         "tipo": "inicio",
-        "n": "Solicitud de un gerente o requerimiento de la Junta"
+        "n": "Solicitud de gerente o requerimiento de Junta"
        },
        {
         "id": "t1",
@@ -9565,7 +9565,7 @@ window.MANUAL_CONTENIDO = {
         "id": "d2",
         "carril": "Director(a) de Proyectos (PMO)",
         "tipo": "decision",
-        "n": "¿Desviación relevante de alcance, fecha o costo?"
+        "n": "¿Desviación en alcance, fecha o costo?"
        },
        {
         "id": "t8",
@@ -13428,7 +13428,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n2",
         "carril": "Especialista de Producto / Proyecto",
         "tipo": "tarea",
-        "n": "Evaluar muestras y capacidad (junto con el Comité Comercial / Director de Compras)"
+        "n": "Evaluar muestras y capacidad con Comité de Compras"
        },
        {
         "id": "n3",
@@ -13733,7 +13733,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n1",
         "carril": "Analista de Compras",
         "tipo": "tarea",
-        "n": "Preparar el archivo de compras y sugerido (con datos provistos por Sistemas e IA)",
+        "n": "Preparar archivo de compras y sugerido (datos Sistemas / IA)",
         "sistemas": [
          "Archivo de compras (Excel)",
          "Datos de Sistemas / IA"
@@ -52824,7 +52824,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n12",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Aplicar pruebas técnicas, psicotécnicas / assessment (Coord. y/o Analista)"
+        "n": "Aplicar pruebas técnicas, psicotécnicas / assessment"
        },
        {
         "id": "n13",
@@ -53096,12 +53096,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "gerente del área receptora",
+       "rol": "Gerente del área receptora",
        "texto": "Presenta al colaborador al equipo de trabajo y le entrega la descripción de su cargo, su puesto de trabajo y los insumos de oficina."
       },
       {
        "id": "a8",
-       "rol": "gerente del área receptora",
+       "rol": "Gerente del área receptora",
        "texto": "Realiza, o delega en un compañero de trabajo, la capacitación inicial sobre las funciones y las herramientas que el colaborador va a utilizar en el puesto."
       },
       {
@@ -53111,7 +53111,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a10",
-       "rol": "gerente del área receptora",
+       "rol": "Gerente del área receptora",
        "texto": "Da seguimiento al colaborador durante el periodo de prueba y, antes de que se cumpla, informa a Recursos Humanos su valoración sobre el desempeño mostrado."
       },
       {
@@ -53135,7 +53135,7 @@ window.MANUAL_CONTENIDO = {
        "Coordinador(a) de Formación (Universidad Corporativa)",
        "Coordinador(a) de Recursos Humanos",
        "Coordinador(a) de Sistemas",
-       "gerente del área receptora",
+       "Gerente del área receptora",
        "Gerente de Recursos Humanos"
       ],
       "nodos": [
@@ -53143,7 +53143,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
         "tipo": "inicio",
-        "n": "Programa de inducción diseñado y fecha de ingreso confirmada"
+        "n": "Programa de inducción y fecha de ingreso listos"
        },
        {
         "id": "n0b",
@@ -53193,21 +53193,21 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "gerente del área receptora",
+        "carril": "Gerente del área receptora",
         "tipo": "tarea",
         "n": "Presentar al colaborador al equipo y entregar su puesto"
        },
        {
         "id": "n8",
-        "carril": "gerente del área receptora",
+        "carril": "Gerente del área receptora",
         "tipo": "tarea",
         "n": "Capacitar en funciones y herramientas del puesto"
        },
        {
         "id": "n9",
-        "carril": "gerente del área receptora",
+        "carril": "Gerente del área receptora",
         "tipo": "decision",
-        "n": "¿Rol de tienda o estratégico con inducción específica?"
+        "n": "¿Requiere inducción específica?"
        },
        {
         "id": "n9alt",
@@ -53217,7 +53217,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "gerente del área receptora",
+        "carril": "Gerente del área receptora",
         "tipo": "tarea",
         "n": "Dar seguimiento durante el periodo de prueba"
        },
@@ -53586,7 +53586,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n13",
         "carril": "Analista de Recursos Humanos / Nómina",
         "tipo": "fin",
-        "n": "Nómina pagada, conciliada y obligaciones declaradas"
+        "n": "Nómina pagada y obligaciones declaradas"
        }
       ],
       "aristas": [
@@ -53743,7 +53743,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "gerentes de área y Gerentes de Tienda",
+       "rol": "Gerentes de área y Gerentes de Tienda",
        "texto": "Reciben la solicitud del colaborador —permiso, constancia, vacaciones— o detectan una incidencia disciplinaria o un conflicto en su equipo, y la trasladan a Recursos Humanos."
       },
       {
@@ -53758,7 +53758,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "gerentes de área y Gerentes de Tienda",
+       "rol": "Gerentes de área y Gerentes de Tienda",
        "texto": "Intentan resolver directamente con el colaborador cualquier conflicto o falta menor antes de escalarlo a Recursos Humanos."
       },
       {
@@ -53773,7 +53773,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo y asesoría laboral externa",
+       "rol": "Asesor Jurídico Externo y asesoría laboral",
        "texto": "Es consultado por Recursos Humanos en los casos disciplinarios graves o reincidentes, antes de que la empresa aplique una medida."
       },
       {
@@ -53793,7 +53793,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a11",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo y asesoría laboral externa",
+       "rol": "Asesor Jurídico Externo y asesoría laboral",
        "texto": "Acompaña a Recursos Humanos en las inspecciones o fiscalizaciones que lo requieran, y asesora sobre la respuesta a las observaciones del ente."
       },
       {
@@ -53804,17 +53804,17 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "gerentes de área y Gerentes de Tienda",
+       "Gerentes de área y Gerentes de Tienda",
        "Coordinador(a) de Recursos Humanos",
        "Analista de Recursos Humanos / Nómina",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo y asesoría laboral externa"
+       "Asesor Jurídico Externo y asesoría laboral"
       ],
       "nodos": [
        {
         "id": "n0",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "inicio",
-        "n": "Solicitud del colaborador, incidencia o visita de fiscalización"
+        "n": "Solicitud, incidencia o visita de fiscalización"
        },
        {
         "id": "n1",
@@ -53842,19 +53842,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "gerentes de área y Gerentes de Tienda",
+        "carril": "Gerentes de área y Gerentes de Tienda",
         "tipo": "tarea",
         "n": "Intentar resolver el conflicto internamente"
        },
        {
         "id": "n6",
-        "carril": "gerentes de área y Gerentes de Tienda",
+        "carril": "Gerentes de área y Gerentes de Tienda",
         "tipo": "decision",
         "n": "¿Se resuelve internamente?"
        },
        {
         "id": "n9a",
-        "carril": "gerentes de área y Gerentes de Tienda",
+        "carril": "Gerentes de área y Gerentes de Tienda",
         "tipo": "fin",
         "n": "Conflicto resuelto en el área"
        },
@@ -53872,7 +53872,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo y asesoría laboral externa",
+        "carril": "Asesor Jurídico Externo y asesoría laboral",
         "tipo": "tarea",
         "n": "Asesorar en casos disciplinarios graves"
        },
@@ -53902,7 +53902,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo y asesoría laboral externa",
+        "carril": "Asesor Jurídico Externo y asesoría laboral",
         "tipo": "tarea",
         "n": "Acompañar la inspección y asesorar la respuesta"
        },
@@ -54158,7 +54158,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Coordinador(a) de Recursos Humanos",
         "tipo": "inicio",
-        "n": "Ingreso o movimiento de un colaborador, o revisión anual de la escala"
+        "n": "Ingreso, movimiento o revisión anual de escala"
        },
        {
         "id": "n1",
@@ -54176,7 +54176,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n3",
         "carril": "Gerente de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Elevar propuesta de ajuste a Desarrollo Corporativo y presupuesto a Finanzas"
+        "n": "Elevar ajuste a Desarrollo Corp. y monto a Finanzas"
        },
        {
         "id": "n4",
@@ -54236,7 +54236,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n11",
         "carril": "Analista de Recursos Humanos / Nómina",
         "tipo": "fin",
-        "n": "Colaborador ubicado en la escala con su paquete de beneficios activo"
+        "n": "Colaborador en escala con beneficios activos"
        }
       ],
       "aristas": [
@@ -54413,7 +54413,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "gerentes de área",
+       "rol": "Gerentes de área",
        "texto": "Detecta la necesidad de crear una posición nueva o de modificar una existente, y lo comunica a Recursos Humanos con la justificación del cambio."
       },
       {
@@ -54438,7 +54438,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "gerentes de área",
+       "rol": "Gerentes de área",
        "texto": "Revisa y valida que la descripción del cargo refleje las funciones reales que la posición ejerce."
       },
       {
@@ -54469,7 +54469,7 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "gerentes de área",
+       "Gerentes de área",
        "Gerente de Recursos Humanos",
        "Director(a) de Desarrollo Corporativo",
        "Coordinador(a) de Recursos Humanos",
@@ -54478,13 +54478,13 @@ window.MANUAL_CONTENIDO = {
       "nodos": [
        {
         "id": "n0",
-        "carril": "gerentes de área",
+        "carril": "Gerentes de área",
         "tipo": "inicio",
-        "n": "Necesidad de crear o modificar una posición, o brecha detectada"
+        "n": "Necesidad de crear o ajustar una posición"
        },
        {
         "id": "n1",
-        "carril": "gerentes de área",
+        "carril": "Gerentes de área",
         "tipo": "tarea",
         "n": "Comunicar la necesidad con su justificación"
        },
@@ -54514,7 +54514,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "gerentes de área",
+        "carril": "Gerentes de área",
         "tipo": "tarea",
         "n": "Validar que la descripción refleje las funciones reales"
        },
@@ -54552,7 +54552,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n11",
         "carril": "Gerente de Recursos Humanos",
         "tipo": "fin",
-        "n": "Organigrama y descripciones actualizados con revisión salarial o transferencia"
+        "n": "Organigrama, cargo y revisión salarial al día"
        }
       ],
       "aristas": [
@@ -54727,12 +54727,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "gerentes y supervisores de área",
+       "rol": "Gerentes y supervisores de área",
        "texto": "Fijan con cada colaborador los objetivos individuales del período, alineados con los indicadores del área y los lineamientos emitidos por el Director(a) de Desarrollo Corporativo al inicio del ciclo o al ingreso del colaborador."
       },
       {
        "id": "a2",
-       "rol": "gerentes y supervisores de área",
+       "rol": "Gerentes y supervisores de área",
        "texto": "Sostiene con cada colaborador una conversación de seguimiento durante el período —trimestral o semestral— sobre el avance de sus objetivos."
       },
       {
@@ -54742,12 +54742,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "gerentes y supervisores de área",
+       "rol": "Gerentes y supervisores de área",
        "texto": "Se reúne con el colaborador, quien se autoevalúa primero en cada dimensión del instrumento; el gerente da su valoración y una retroalimentación directa sobre las diferencias entre ambas."
       },
       {
        "id": "a5",
-       "rol": "gerentes y supervisores de área",
+       "rol": "Gerentes y supervisores de área",
        "texto": "Completa con el colaborador el acuerdo de fortalezas, oportunidades de mejora y el plan de acción de mejora que se compromete a seguir durante el próximo período."
       },
       {
@@ -54784,7 +54784,7 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Director(a) de Desarrollo Corporativo",
-       "gerentes y supervisores de área",
+       "Gerentes y supervisores de área",
        "Gerente de Recursos Humanos",
        "Coordinador(a) de Recursos Humanos",
        "Director(a) de Finanzas",
@@ -54795,17 +54795,17 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Director(a) de Desarrollo Corporativo",
         "tipo": "inicio",
-        "n": "Apertura o cierre del ciclo anual de desempeño, o ingreso de colaborador"
+        "n": "Apertura o cierre del ciclo anual de desempeño"
        },
        {
         "id": "n1",
-        "carril": "gerentes y supervisores de área",
+        "carril": "Gerentes y supervisores de área",
         "tipo": "tarea",
         "n": "Fijar los objetivos individuales del período con el colaborador"
        },
        {
         "id": "n2",
-        "carril": "gerentes y supervisores de área",
+        "carril": "Gerentes y supervisores de área",
         "tipo": "tarea",
         "n": "Sostener la conversación de seguimiento periódica"
        },
@@ -54817,13 +54817,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "gerentes y supervisores de área",
+        "carril": "Gerentes y supervisores de área",
         "tipo": "tarea",
         "n": "Aplicar la autoevaluación y dar retroalimentación"
        },
        {
         "id": "n5",
-        "carril": "gerentes y supervisores de área",
+        "carril": "Gerentes y supervisores de área",
         "tipo": "tarea",
         "n": "Acordar fortalezas, oportunidades de mejora y plan de acción"
        },
@@ -54855,13 +54855,13 @@ window.MANUAL_CONTENIDO = {
         "id": "n10",
         "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
         "tipo": "tarea",
-        "n": "Diseñar planes formativos con Gerente País y Desarrollo Corporativo"
+        "n": "Diseñar planes con Gerente País y Des. Corporativo"
        },
        {
         "id": "n11",
         "carril": "Director(a) de Desarrollo Corporativo",
         "tipo": "fin",
-        "n": "Evaluación registrada, planes de desarrollo aprobados y sucesión actualizada"
+        "n": "Evaluación, planes de desarrollo y sucesión al día"
        }
       ],
       "aristas": [
@@ -57374,7 +57374,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "bufetes locales por país y asesoría laboral externa (actores externos)",
+       "rol": "Bufetes locales y asesoría laboral externa",
        "texto": "Remiten su criterio jurídico sobre la norma local, el tipo de tercero o la particularidad del país que la política corporativa debe incorporar."
       },
       {
@@ -57417,7 +57417,7 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Country Manager",
        "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
-       "bufetes locales por país y asesoría laboral externa (actores externos)",
+       "Bufetes locales y asesoría laboral externa",
        "Planificador Financiero",
        "Gerente de Recursos Humanos",
        "Junta Directiva"
@@ -57449,7 +57449,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "bufetes locales por país y asesoría laboral externa (actores externos)",
+        "carril": "Bufetes locales y asesoría laboral externa",
         "tipo": "tarea",
         "n": "Remitir el criterio jurídico local"
        },
@@ -57457,7 +57457,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n5",
         "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
         "tipo": "tarea",
-        "n": "Redactar los criterios, el modelo de confidencialidad y los umbrales"
+        "n": "Redactar criterios, confidencialidad y umbrales"
        },
        {
         "id": "n6",
@@ -57493,7 +57493,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n10alt",
         "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
         "tipo": "fin",
-        "n": "Propuesta devuelta con observaciones, pendiente de ajuste y nueva presentación"
+        "n": "Propuesta devuelta con observaciones para ajuste"
        },
        {
         "id": "n11",
@@ -57675,7 +57675,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "bufetes locales (actor externo)",
+       "rol": "Bufetes locales (actor externo)",
        "texto": "Emiten su criterio cuando el contrato involucra una norma local específica —laboral, de importación o de protección al consumidor— que el asesor jurídico corporativo no domina en el detalle de cada país."
       },
       {
@@ -57708,7 +57708,7 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Gerente del área que origina la relación",
        "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
-       "bufetes locales (actor externo)",
+       "Bufetes locales (actor externo)",
        "Country Manager",
        "Junta Directiva"
       ],
@@ -57717,7 +57717,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Gerente del área que origina la relación",
         "tipo": "inicio",
-        "n": "Necesidad de formalizar una relación con un tercero"
+        "n": "Necesidad de formalizar relación con un tercero"
        },
        {
         "id": "n1",
@@ -57733,7 +57733,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "bufetes locales (actor externo)",
+        "carril": "Bufetes locales (actor externo)",
         "tipo": "tarea",
         "n": "Emitir criterio sobre la norma local aplicable"
        },
@@ -57747,7 +57747,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n5",
         "carril": "Country Manager",
         "tipo": "decision",
-        "n": "¿El compromiso está dentro de la facultad de firma del Country Manager?"
+        "n": "¿Dentro de la facultad del Country Manager?"
        },
        {
         "id": "n5alt",
@@ -57923,7 +57923,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "bufete corporativo de la jurisdicción (actor externo)",
+       "rol": "Bufete corporativo de la jurisdicción (externo)",
        "texto": "Ejecuta el trámite ante el registro mercantil del país y devuelve la sociedad constituida, modificada o con sus poderes y representantes actualizados."
       },
       {
@@ -57956,7 +57956,7 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Country Manager",
        "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "bufete corporativo de la jurisdicción (actor externo)",
+       "Bufete corporativo de la jurisdicción (externo)",
        "Gerente de Contabilidad / Administración",
        "Planificador Financiero",
        "Junta Directiva"
@@ -57966,7 +57966,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Country Manager",
         "tipo": "inicio",
-        "n": "Necesidad de constituir, modificar o dar de baja una sociedad"
+        "n": "Constituir, modificar o cerrar una sociedad"
        },
        {
         "id": "n1",
@@ -57982,7 +57982,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "bufete corporativo de la jurisdicción (actor externo)",
+        "carril": "Bufete corporativo de la jurisdicción (externo)",
         "tipo": "tarea",
         "n": "Ejecutar el trámite ante el registro mercantil"
        },
@@ -58002,7 +58002,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n6",
         "carril": "Country Manager",
         "tipo": "decision",
-        "n": "¿La decisión compromete la propiedad o la estructura patrimonial del grupo?"
+        "n": "¿Compromete propiedad o patrimonio?"
        },
        {
         "id": "n6alt",
@@ -58160,7 +58160,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Director Creativo · Contenido Audiovisual",
        "texto": "Identifica la necesidad de proteger un activo de propiedad intelectual —la entrada a un mercado nuevo, el desarrollo de una colección bajo licencia de un tercero, o la detección de un uso indebido de la marca o de producto no autorizado en circulación— y lo traslada al asesor jurídico corporativo."
       },
       {
@@ -58180,7 +58180,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "licenciantes y agentes de propiedad industrial (actores externos)",
+       "rol": "Licenciantes y agentes de PI (externos)",
        "texto": "Formalizan el registro de la marca o las condiciones de la licencia, incluida la titularidad de los desarrollos derivados —como una aplicación de software vinculada al producto— cuando corresponde."
       },
       {
@@ -58190,7 +58190,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Director Creativo · Contenido Audiovisual",
        "texto": "Da seguimiento al uso de la marca por parte de franquiciados, socios y distribuidores, y reporta al asesor jurídico corporativo cualquier caso de uso indebido o de producto no autorizado en circulación."
       },
       {
@@ -58206,22 +58206,22 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "Director Creativo · Contenido Audiovisual",
        "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
        "Especialista de Producto / Proyecto",
-       "licenciantes y agentes de propiedad industrial (actores externos)",
+       "Licenciantes y agentes de PI (externos)",
        "Gerente Regional Comercial / Retail"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Director Creativo · Contenido Audiovisual",
         "tipo": "inicio",
-        "n": "Mercado nuevo, licencia de un tercero o uso indebido detectado"
+        "n": "Mercado nuevo, licencia o uso indebido"
        },
        {
         "id": "n1",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Director Creativo · Contenido Audiovisual",
         "tipo": "tarea",
         "n": "Trasladar el caso al asesor jurídico corporativo"
        },
@@ -58241,7 +58241,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n4",
         "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
         "tipo": "decision",
-        "n": "¿Es un registro de marca propia o una licencia de un tercero?"
+        "n": "¿Marca propia o licencia de tercero?"
        },
        {
         "id": "n4a",
@@ -58257,7 +58257,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "licenciantes y agentes de propiedad industrial (actores externos)",
+        "carril": "Licenciantes y agentes de PI (externos)",
         "tipo": "tarea",
         "n": "Formalizar el registro o las condiciones de la licencia"
        },
@@ -58265,17 +58265,17 @@ window.MANUAL_CONTENIDO = {
         "id": "n6",
         "carril": "Gerente Regional Comercial / Retail",
         "tipo": "tarea",
-        "n": "Comunicar las condiciones de uso a franquiciados y distribuidores"
+        "n": "Comunicar condiciones de uso a socios y canales"
        },
        {
         "id": "n7",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Director Creativo · Contenido Audiovisual",
         "tipo": "tarea",
         "n": "Dar seguimiento al uso de la marca"
        },
        {
         "id": "n8",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Director Creativo · Contenido Audiovisual",
         "tipo": "decision",
         "n": "¿Se detecta uso indebido o producto no autorizado?"
        },
@@ -58295,7 +58295,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n10",
         "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
         "tipo": "fin",
-        "n": "Marca registrada y vigente, o licencia administrada dentro de las condiciones acordadas"
+        "n": "Marca vigente o licencia bajo condiciones"
        }
       ],
       "aristas": [
@@ -58480,7 +58480,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "entes reguladores (actores externos)",
+       "rol": "Entes reguladores (actores externos)",
        "texto": "Notifican o se presentan para una visita o un requerimiento de información sobre una obligación regulatoria."
       },
       {
@@ -58507,14 +58507,14 @@ window.MANUAL_CONTENIDO = {
        "Gerente de Recursos Humanos",
        "Coordinador(a) de Logística y Bodega",
        "Gerente Corporativo(a) de Mercadeo",
-       "entes reguladores (actores externos)"
+       "Entes reguladores (actores externos)"
       ],
       "nodos": [
        {
         "id": "n0",
         "carril": "Country Manager",
         "tipo": "inicio",
-        "n": "Obligación regulatoria identificada, o visita/requerimiento de un ente"
+        "n": "Obligación regulatoria o visita de un ente"
        },
        {
         "id": "n1",
@@ -58538,17 +58538,17 @@ window.MANUAL_CONTENIDO = {
         "id": "n4",
         "carril": "Coordinador(a) de Logística y Bodega",
         "tipo": "tarea",
-        "n": "Dar seguimiento a la permisología de importación y certificación"
+        "n": "Dar seguimiento a permisología y certificación"
        },
        {
         "id": "n5",
         "carril": "Gerente Corporativo(a) de Mercadeo",
         "tipo": "tarea",
-        "n": "Consultar el marco de protección al consumidor antes de una comunicación de riesgo"
+        "n": "Validar marco de consumidor antes de publicar"
        },
        {
         "id": "n6",
-        "carril": "entes reguladores (actores externos)",
+        "carril": "Entes reguladores (actores externos)",
         "tipo": "tarea",
         "n": "Notificar o presentarse para una visita o un requerimiento"
        },
@@ -58562,7 +58562,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n8",
         "carril": "Country Manager",
         "tipo": "decision",
-        "n": "¿El caso requiere apoyo del asesor jurídico corporativo?"
+        "n": "¿Requiere apoyo del asesor jurídico?"
        },
        {
         "id": "n8alt",
@@ -58580,13 +58580,13 @@ window.MANUAL_CONTENIDO = {
         "id": "n10",
         "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
         "tipo": "tarea",
-        "n": "Dar seguimiento al hallazgo hasta su cierre y actualizar el inventario"
+        "n": "Cerrar hallazgo y actualizar el inventario"
        },
        {
         "id": "n11",
         "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
         "tipo": "fin",
-        "n": "Obligación vigente y documentada, o fiscalización atendida con el hallazgo cerrado"
+        "n": "Obligación vigente o fiscalización cerrada"
        }
       ],
       "aristas": [
@@ -58751,7 +58751,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "asesoría laboral externa y bufetes especializados (actores externos)",
+       "rol": "Asesoría laboral externa y bufetes especializados",
        "texto": "Definen la estrategia de defensa o de negociación del caso y ejecutan las actuaciones que correspondan ante la contraparte o la autoridad."
       },
       {
@@ -58785,7 +58785,7 @@ window.MANUAL_CONTENIDO = {
        "Gerente del área afectada",
        "Country Manager",
        "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "asesoría laboral externa y bufetes especializados (actores externos)",
+       "Asesoría laboral externa y bufetes especializados",
        "Planificador Financiero",
        "Gerente de Recursos Humanos",
        "Junta Directiva"
@@ -58801,7 +58801,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n1",
         "carril": "Gerente del área afectada",
         "tipo": "tarea",
-        "n": "Trasladar el caso al Country Manager y al asesor jurídico corporativo"
+        "n": "Trasladar caso al Country Manager y asesor jurídico"
        },
        {
         "id": "n2",
@@ -58813,7 +58813,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n3",
         "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
         "tipo": "decision",
-        "n": "¿El caso puede resolverse con negociación directa?"
+        "n": "¿Se resuelve con negociación directa?"
        },
        {
         "id": "n3a",
@@ -58829,7 +58829,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "asesoría laboral externa y bufetes especializados (actores externos)",
+        "carril": "Asesoría laboral externa y bufetes especializados",
         "tipo": "tarea",
         "n": "Definir la estrategia y ejecutar las actuaciones del caso"
        },
@@ -58849,7 +58849,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n7",
         "carril": "Country Manager",
         "tipo": "decision",
-        "n": "¿El caso tiene impacto material sobre el grupo?"
+        "n": "¿Tiene impacto material en el grupo?"
        },
        {
         "id": "n7alt",
@@ -58873,7 +58873,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n10",
         "carril": "Planificador Financiero",
         "tipo": "fin",
-        "n": "Caso cerrado con la decisión documentada y la exposición informada"
+        "n": "Caso cerrado, documentado e informado"
        }
       ],
       "aristas": [
@@ -61175,7 +61175,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "dueños de proceso de cada macroproceso",
+       "rol": "Dueños de proceso de cada macroproceso",
        "texto": "Revisa el ajuste propuesto sobre su propio macroproceso y confirma o corrige la asignación de dueño y las fronteras que le corresponden."
       },
       {
@@ -61199,7 +61199,7 @@ window.MANUAL_CONTENIDO = {
        "Country Manager",
        "Gerente de Proyectos (PMO)",
        "Gerente de Tecnología / Sistemas",
-       "dueños de proceso de cada macroproceso",
+       "Dueños de proceso de cada macroproceso",
        "Junta Directiva"
       ],
       "nodos": [
@@ -61207,31 +61207,31 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Country Manager",
         "tipo": "inicio",
-        "n": "Cambio estructural, creación o reorganización de un macroproceso, o revisión anual del mapa"
+        "n": "Cambio estructural o revisión anual del mapa"
        },
        {
         "id": "n1",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Evaluar el impacto sobre niveles, nomenclatura o fronteras entre macroprocesos"
+        "n": "Evaluar impacto en niveles y fronteras de procesos"
        },
        {
         "id": "n2",
         "carril": "Gerente de Tecnología / Sistemas",
         "tipo": "tarea",
-        "n": "Verificar el impacto sobre los sistemas que sostienen los procesos afectados"
+        "n": "Verificar impacto en los sistemas afectados"
        },
        {
         "id": "n3",
-        "carril": "dueños de proceso de cada macroproceso",
+        "carril": "Dueños de proceso de cada macroproceso",
         "tipo": "tarea",
-        "n": "Revisar y confirmar la asignación de dueño y las fronteras de su macroproceso"
+        "n": "Confirmar dueño y fronteras del macroproceso"
        },
        {
         "id": "n4",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Priorizar la cola de macroprocesos por documentar o por actualizar"
+        "n": "Priorizar macroprocesos por documentar o ajustar"
        },
        {
         "id": "n5",
@@ -61249,13 +61249,13 @@ window.MANUAL_CONTENIDO = {
         "id": "n6alt",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "fin",
-        "n": "Mapa devuelto con observaciones, pendiente de ajuste y nueva presentación"
+        "n": "Mapa devuelto con observaciones para ajuste"
        },
        {
         "id": "n7",
         "carril": "Junta Directiva",
         "tipo": "fin",
-        "n": "Mapa de procesos vigente y aprobado, con el dueño de cada proceso asignado y las fronteras resueltas"
+        "n": "Mapa de procesos aprobado con dueños definidos"
        }
       ],
       "aristas": [
@@ -61392,7 +61392,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "actores del proceso en cada país",
+       "rol": "Actores del proceso en cada país",
        "texto": "Describen la operación real del proceso —lo que hacen hoy, no lo que deberían hacer— en las sesiones de levantamiento que coordina el equipo a cargo."
       },
       {
@@ -61424,7 +61424,7 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Proyectos (PMO)",
-       "actores del proceso en cada país",
+       "Actores del proceso en cada país",
        "Gerente de Tecnología / Sistemas",
        "Dueño del proceso documentado",
        "Junta Directiva"
@@ -61434,11 +61434,11 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "inicio",
-        "n": "Proceso priorizado en la cola de documentación, o cambio relevante en un proceso ya documentado"
+        "n": "Proceso priorizado o cambio en uno documentado"
        },
        {
         "id": "n1",
-        "carril": "actores del proceso en cada país",
+        "carril": "Actores del proceso en cada país",
         "tipo": "tarea",
         "n": "Describir la operación real del proceso en la sesión de levantamiento"
        },
@@ -61452,7 +61452,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n3",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Diseñar la versión deber ser y redactar el manual con su flujograma, riesgos e indicadores"
+        "n": "Diseñar To-Be: manual, flujo, riesgos e indicadores"
        },
        {
         "id": "n4",
@@ -61488,7 +61488,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n8",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "fin",
-        "n": "Manual del proceso con su flujograma e instrucciones de trabajo, validado por el dueño y aprobado para publicación"
+        "n": "Manual con flujo e instrucciones aprobado"
        }
       ],
       "aristas": [
@@ -61669,13 +61669,13 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Dueño del proceso",
         "tipo": "inicio",
-        "n": "Manual aprobado listo para publicar, o solicitud de modificación de un proceso ya publicado"
+        "n": "Manual aprobado o solicitud de modificación"
        },
        {
         "id": "n1",
         "carril": "Gerente de Tecnología / Sistemas",
         "tipo": "tarea",
-        "n": "Publicar el manual en el repositorio único con su versión y fecha de vigencia"
+        "n": "Publicar manual en repositorio con versión vigente"
        },
        {
         "id": "n2",
@@ -61711,7 +61711,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n6",
         "carril": "Gerente de Recursos Humanos",
         "tipo": "fin",
-        "n": "Documento publicado en el repositorio con su versión vigente identificada y las versiones superadas retiradas"
+        "n": "Documento vigente publicado y obsoletos retirados"
        }
       ],
       "aristas": [
@@ -61861,7 +61861,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "gerentes de las áreas involucradas",
+       "rol": "Gerentes de las áreas involucradas",
        "texto": "Ejecutan el cambio sobre el proceso en su área, con el acompañamiento de la Oficina de Proyectos durante los primeros ciclos."
       },
       {
@@ -61881,7 +61881,7 @@ window.MANUAL_CONTENIDO = {
        "Gerente de Proyectos (PMO)",
        "Analista de Sistemas / Datos",
        "Gerente de Tecnología / Sistemas",
-       "gerentes de las áreas involucradas",
+       "Gerentes de las áreas involucradas",
        "Dueño del proceso"
       ],
       "nodos": [
@@ -61889,7 +61889,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Dueño del proceso / colaborador proponente",
         "tipo": "inicio",
-        "n": "Hallazgo, dolor reportado, indicador fuera de rango, o propuesta de mejora"
+        "n": "Hallazgo, dolor, desvío o propuesta de mejora"
        },
        {
         "id": "n1",
@@ -61907,7 +61907,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n2alt",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "fin",
-        "n": "Propuesta devuelta al proponente con observaciones, pendiente de ajuste y nueva presentación"
+        "n": "Propuesta devuelta con observaciones para ajuste"
        },
        {
         "id": "n3",
@@ -61929,7 +61929,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "gerentes de las áreas involucradas",
+        "carril": "Gerentes de las áreas involucradas",
         "tipo": "tarea",
         "n": "Ejecutar el cambio sobre el proceso en su área"
        },
@@ -61937,7 +61937,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n7",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Reportar el avance a la Junta Directiva y verificar el resultado contra la situación inicial"
+        "n": "Reportar avance a Junta y verificar resultado"
        },
        {
         "id": "n8",
@@ -61949,7 +61949,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n9",
         "carril": "Dueño del proceso",
         "tipo": "fin",
-        "n": "Mejora implantada sobre el proceso con el documento actualizado y el resultado verificado"
+        "n": "Mejora implantada, documentada y verificada"
        }
       ],
       "aristas": [
@@ -62104,7 +62104,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "gerentes y supervisores de las áreas revisadas",
+       "rol": "Gerentes y supervisores de las áreas revisadas",
        "texto": "Facilitan la revisión y aportan la evidencia de cómo se ejecuta el proceso en su país."
       },
       {
@@ -62123,7 +62123,7 @@ window.MANUAL_CONTENIDO = {
        "Gerente de Proyectos (PMO)",
        "Gerente de Contabilidad / Administración",
        "Asesor(a) Externo de Finanzas y Auditoría",
-       "gerentes y supervisores de las áreas revisadas",
+       "Gerentes y supervisores de las áreas revisadas",
        "Dueño del proceso"
       ],
       "nodos": [
@@ -62131,7 +62131,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n0",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "inicio",
-        "n": "Programación de la revisión del período, o alerta de desviación detectada en la operación o en un indicador"
+        "n": "Revisión programada o alerta de desviación"
        },
        {
         "id": "n1",
@@ -62143,7 +62143,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n2",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "decision",
-        "n": "¿Es una revisión programada o una revisión sorpresiva en un punto crítico?"
+        "n": "¿Revisión programada o sorpresiva?"
        },
        {
         "id": "n2alt",
@@ -62159,7 +62159,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "gerentes y supervisores de las áreas revisadas",
+        "carril": "Gerentes y supervisores de las áreas revisadas",
         "tipo": "tarea",
         "n": "Facilitar la revisión y aportar la evidencia de la operación"
        },
@@ -62173,7 +62173,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n6",
         "carril": "Dueño del proceso",
         "tipo": "decision",
-        "n": "¿La desviación se corrige en la operación o el estándar debe revisarse?"
+        "n": "¿Se corrige operación o se ajusta estándar?"
        },
        {
         "id": "n6alt",
@@ -62191,7 +62191,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n8",
         "carril": "Dueño del proceso",
         "tipo": "fin",
-        "n": "Informe de adherencia con las desviaciones registradas y el plan de corrección acordado con el dueño del proceso"
+        "n": "Informe de adherencia y plan de corrección"
        }
       ],
       "aristas": [
@@ -62369,7 +62369,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "gerentes de las áreas afectadas",
+       "rol": "Gerentes de las áreas afectadas",
        "texto": "Acompañan a su equipo durante los primeros ciclos de operación bajo el estándar nuevo, y reportan la resistencia o los ajustes que surgen."
       },
       {
@@ -62389,14 +62389,14 @@ window.MANUAL_CONTENIDO = {
        "Country Manager",
        "Coordinador(a) de Relaciones Corporativas",
        "Coordinador(a) de Formación (Universidad Corporativa)",
-       "gerentes de las áreas afectadas"
+       "Gerentes de las áreas afectadas"
       ],
       "nodos": [
        {
         "id": "n0",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "inicio",
-        "n": "Publicación de un proceso nuevo o modificado que cambia la forma de trabajar de un equipo"
+        "n": "Publicación de proceso nuevo o modificado"
        },
        {
         "id": "n1",
@@ -62418,21 +62418,21 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "gerentes de las áreas afectadas",
+        "carril": "Gerentes de las áreas afectadas",
         "tipo": "tarea",
-        "n": "Acompañar al equipo durante los primeros ciclos y reportar la resistencia o los ajustes"
+        "n": "Acompañar primeros ciclos y reportar ajustes"
        },
        {
         "id": "n5",
         "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
         "tipo": "decision",
-        "n": "¿Persiste la resistencia o hacen falta ajustes tras el primer ciclo?"
+        "n": "¿Persiste resistencia o faltan ajustes?"
        },
        {
         "id": "n5alt",
         "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
         "tipo": "tarea",
-        "n": "Ajustar la formación o la comunicación y repetir el acompañamiento"
+        "n": "Ajustar formación o comunicación y reforzar"
        },
        {
         "id": "n6",
@@ -62444,13 +62444,13 @@ window.MANUAL_CONTENIDO = {
         "id": "n7",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "tarea",
-        "n": "Confirmar que el estándar quedó instalado en la operación del equipo"
+        "n": "Confirmar estándar instalado en la operación"
        },
        {
         "id": "n8",
         "carril": "Gerente de Proyectos (PMO)",
         "tipo": "fin",
-        "n": "Equipo operando bajo el estándar publicado, con el proceso incorporado a la inducción y la adopción confirmada"
+        "n": "Equipo operando bajo estándar e inducción al día"
        }
       ],
       "aristas": [

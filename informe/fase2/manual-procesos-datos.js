@@ -289,7 +289,7 @@ window.MANUAL_FASE2 = {
        "Director(a) Externo(a) de Junta Directiva",
        "Planificador Financiero",
        "Asesor(a) Externo de Finanzas y Auditoría",
-       "gerentes invitados por punto de agenda"
+       "Gerentes invitados por punto de agenda"
       ],
       "cadencia": "Junta Directiva mensual como deber ser; Comité Directivo quincenal; Comité de Finanzas quincenal; comités funcionales mensuales",
       "disparador": "Llegada de la fecha del calendario del órgano, o punto que requiere decisión colegiada elevado por un director o un gerente",
@@ -329,7 +329,7 @@ window.MANUAL_FASE2 = {
        "Directores de la familia (dueños de acuerdo)",
        "Gerente de Proyectos (PMO) para los acuerdos que derivan en proyecto",
        "Director(a) Externo(a) de Junta Directiva",
-       "gerentes responsables de la ejecución"
+       "Gerentes responsables de la ejecución"
       ],
       "cadencia": "Continua; revisión concentrada al inicio y al cierre de semana, y antes de cada sesión del órgano",
       "disparador": "Decisión tomada en una sesión de gobierno o fuera de ella por el CEO o los directores",
@@ -1639,7 +1639,7 @@ window.MANUAL_FASE2 = {
        "Planificador Financiero",
        "Analista de Sistemas / Datos",
        "Gerente Regional Comercial / Retail",
-       "responsabilidad colegiada en la reunión S&OP"
+       "Responsabilidad colegiada en la reunión S&OP"
       ],
       "cadencia": "Mensual (S&OP); análisis continuo de insumos",
       "disparador": "Cierre del mes comercial e inicio del ciclo de planificación mensual",
@@ -6961,10 +6961,10 @@ window.MANUAL_FASE2 = {
       "participantes": [
        "Analista de Recursos Humanos / Nómina (búsqueda y filtro)",
        "Coordinador(a) de Recursos Humanos",
-       "gerente solicitante",
+       "Gerente solicitante",
        "Country Manager (entrevistas de posiciones clave)",
        "Asistente Administrativo(a) / Servicios Generales",
-       "empresa de servicios de personal en el país donde la relación está tercerizada (actor externo)"
+       "Empresa de servicios de personal en el país donde la relación está tercerizada (actor externo)"
       ],
       "cadencia": "Continua; picos por el ritmo de expansión de la red de tiendas",
       "disparador": "Requisición de personal levantada por un gerente, o vacante generada por una salida",
@@ -7001,7 +7001,7 @@ window.MANUAL_FASE2 = {
       "dueno": "Coordinador(a) de Recursos Humanos",
       "participantes": [
        "Gerente de Recursos Humanos",
-       "gerente del área receptora",
+       "Gerente del área receptora",
        "Gerente de Recursos Humanos (Formación y Desarrollo)",
        "Coordinador(a) de Sistemas (alta de accesos y dotación)",
        "Subgerente de Servicio Técnico (formación de producto para roles de cara al cliente)"
@@ -7045,7 +7045,7 @@ window.MANUAL_FASE2 = {
        "Gerente Comercial (reporte de novedades y confirmación de comisiones)",
        "Gerente de Tesorería (ejecución del pago)",
        "Gerente de Contabilidad / Administración (contabilización y cuadre con los entes)",
-       "empresa de servicios de personal donde la relación está tercerizada (actor externo)"
+       "Empresa de servicios de personal donde la relación está tercerizada (actor externo)"
       ],
       "cadencia": "Quincenal o mensual según el país; declaraciones mensuales, trimestrales y anuales según el ente",
       "disparador": "Cierre del período de nómina, o vencimiento del calendario de declaración de un ente",
@@ -7083,9 +7083,9 @@ window.MANUAL_FASE2 = {
       "participantes": [
        "Gerente de Recursos Humanos",
        "Analista de Recursos Humanos / Nómina",
-       "gerentes de área y Gerentes de Tienda (originan y aprueban la incidencia)",
+       "Gerentes de área y Gerentes de Tienda (originan y aprueban la incidencia)",
        "Asesor(a) Jurídico(a) Externo(a) del Grupo y asesoría laboral externa",
-       "entes laborales y de seguridad social (actores externos)"
+       "Entes laborales y de seguridad social (actores externos)"
       ],
       "cadencia": "Continua; por evento para las fiscalizaciones",
       "disparador": "Solicitud de un colaborador o de su gerente, incidencia disciplinaria, o visita de fiscalización de un ente",
@@ -7125,7 +7125,7 @@ window.MANUAL_FASE2 = {
        "Coordinador(a) de Recursos Humanos",
        "Analista de Recursos Humanos / Nómina",
        "Country Manager (decisiones de compensación de posiciones clave)",
-       "corredores y aseguradoras (actores externos)"
+       "Corredores y aseguradoras (actores externos)"
       ],
       "cadencia": "Continua (aplicación); revisión anual de la escala y por evento ante un cambio de proveedor de beneficios",
       "disparador": "Ingreso o movimiento de un colaborador, revisión anual de la escala, o cambio en las condiciones de un beneficio",
@@ -7163,7 +7163,7 @@ window.MANUAL_FASE2 = {
       "participantes": [
        "Gerente de Recursos Humanos",
        "Country Manager (aprueba la creación de posiciones)",
-       "gerentes de área",
+       "Gerentes de área",
        "Coordinador(a) de Recursos Humanos",
        "Director(a) Externo(a) de Junta Directiva"
       ],
@@ -7202,7 +7202,7 @@ window.MANUAL_FASE2 = {
       "dueno": "Gerente de Recursos Humanos",
       "participantes": [
        "Gerente de Recursos Humanos",
-       "gerentes y supervisores de área (evaluadores)",
+       "Gerentes y supervisores de área (evaluadores)",
        "Country Manager",
        "Planificador Financiero (vínculo con compensación)",
        "Director(a) Externo(a) de Junta Directiva"
@@ -7431,7 +7431,7 @@ window.MANUAL_FASE2 = {
       "dueno": "Country Manager",
       "participantes": [
        "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
-       "bufetes locales por país y asesoría laboral externa (actores externos)",
+       "Bufetes locales por país y asesoría laboral externa (actores externos)",
        "Planificador Financiero",
        "Gerente de Recursos Humanos",
        "Junta Directiva (aprueba la política)"
@@ -7474,7 +7474,7 @@ window.MANUAL_FASE2 = {
        "Gerente Regional de Marketing y Gerente Regional Comercial / Retail (contratos con fábricas y proveedores)",
        "Gerente Regional Comercial / Retail (contratos con clientes y distribuidores)",
        "Gerente de Recursos Humanos (contratos de trabajo)",
-       "bufetes locales (actores externos)"
+       "Bufetes locales (actores externos)"
       ],
       "cadencia": "Por evento; revisión periódica del vencimiento de los contratos vigentes",
       "disparador": "Necesidad de formalizar una relación con un tercero, o proximidad del vencimiento de un contrato en vigor",
@@ -7511,7 +7511,7 @@ window.MANUAL_FASE2 = {
       "dueno": "Country Manager",
       "participantes": [
        "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "bufete corporativo de la jurisdicción de las sociedades (actor externo)",
+       "Bufete corporativo de la jurisdicción de las sociedades (actor externo)",
        "Planificador Financiero",
        "Gerente de Contabilidad / Administración",
        "Junta Directiva"
@@ -7553,7 +7553,7 @@ window.MANUAL_FASE2 = {
        "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
        "Especialista de Producto / Proyecto",
        "Gerente Regional Comercial / Retail (franquiciados y distribuidores)",
-       "licenciantes y agentes de propiedad industrial (actores externos)"
+       "Licenciantes y agentes de propiedad industrial (actores externos)"
       ],
       "cadencia": "Por evento (registro, renovación o incidencia); revisión anual del portafolio de marcas y licencias",
       "disparador": "Entrada a un mercado nuevo, desarrollo de una colección bajo licencia de un tercero, vencimiento de un registro, o detección de uso indebido de la marca",
@@ -7594,7 +7594,7 @@ window.MANUAL_FASE2 = {
        "Gerente de Recursos Humanos (fiscalización laboral)",
        "Coordinador(a) de Logística y Bodega (permisología de producto)",
        "Gerente Corporativo(a) de Mercadeo (normativa de protección al consumidor)",
-       "entes reguladores (actores externos)"
+       "Entes reguladores (actores externos)"
       ],
       "cadencia": "Continua (seguimiento de vigencias); por evento (visita o requerimiento de un ente)",
       "disparador": "Vencimiento de un permiso o certificación, cambio normativo en un país, o visita o requerimiento de un ente fiscalizador",
@@ -7631,7 +7631,7 @@ window.MANUAL_FASE2 = {
       "dueno": "Country Manager",
       "participantes": [
        "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "asesoría laboral externa y bufetes especializados (actores externos)",
+       "Asesoría laboral externa y bufetes especializados (actores externos)",
        "Planificador Financiero (provisión y exposición)",
        "Gerente de Recursos Humanos",
        "Junta Directiva (decisión en casos de impacto material)"
@@ -7964,9 +7964,9 @@ window.MANUAL_FASE2 = {
       "participantes": [
        "Country Manager",
        "Junta Directiva (aprueba el mapa)",
-       "dueños de proceso de cada macroproceso",
+       "Dueños de proceso de cada macroproceso",
        "Gerente de Tecnología / Sistemas",
-       "equipo consultor externo (actor externo durante la fase de implantación)"
+       "Equipo consultor externo (actor externo durante la fase de implantación)"
       ],
       "cadencia": "Continua; revisión formal anual del mapa completo",
       "disparador": "Creación o reorganización de un macroproceso, cambio estructural en la organización, o revisión programada del mapa",
@@ -8003,10 +8003,10 @@ window.MANUAL_FASE2 = {
       "dueno": "Gerente de Proyectos (PMO) mientras no exista una función dedicada",
       "participantes": [
        "Dueño del proceso documentado",
-       "actores del proceso en cada país",
+       "Actores del proceso en cada país",
        "Gerente de Tecnología / Sistemas (herramientas y sistemas involucrados)",
        "Junta Directiva (aprobación de los procesos críticos)",
-       "equipo consultor externo (actor externo durante la fase de implantación)"
+       "Equipo consultor externo (actor externo durante la fase de implantación)"
       ],
       "cadencia": "Por proceso; ciclos de semanas según la complejidad y la cantidad de países involucrados",
       "disparador": "Proceso priorizado en la cola de documentación, o cambio relevante en un proceso ya documentado",
@@ -8082,10 +8082,10 @@ window.MANUAL_FASE2 = {
       "dueno": "Gerente de Proyectos (PMO) mientras no exista una función dedicada",
       "participantes": [
        "Dueño del proceso",
-       "gerentes de las áreas involucradas",
+       "Gerentes de las áreas involucradas",
        "Analista de Sistemas / Datos (indicadores)",
        "Gerente de Tecnología / Sistemas (habilitación tecnológica)",
-       "colaboradores proponentes"
+       "Colaboradores proponentes"
       ],
       "cadencia": "Continua (captación); revisión mensual de la cartera de iniciativas priorizadas",
       "disparador": "Hallazgo, dolor reportado, indicador fuera de rango, o propuesta de mejora levantada por un colaborador",
@@ -8124,7 +8124,7 @@ window.MANUAL_FASE2 = {
        "Dueño del proceso",
        "Gerente de Contabilidad / Administración",
        "Gerente de Contabilidad / Administración (control interno contable)",
-       "gerentes y supervisores de las áreas revisadas",
+       "Gerentes y supervisores de las áreas revisadas",
        "Asesor(a) Externo de Finanzas y Auditoría"
       ],
       "cadencia": "Programada por proceso y por país; sorpresiva en los puntos de control críticos",
@@ -8162,8 +8162,8 @@ window.MANUAL_FASE2 = {
       "dueno": "Gerente de Recursos Humanos (Formación y Desarrollo)",
       "participantes": [
        "Gerente de Proyectos (PMO)",
-       "dueño del proceso",
-       "gerentes de las áreas afectadas",
+       "Dueño del proceso",
+       "Gerentes de las áreas afectadas",
        "Country Manager (patrocinio de los cambios transversales)",
        "Gerente Regional de Marketing (comunicación interna)"
       ],
