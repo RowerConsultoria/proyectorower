@@ -203,11 +203,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Sesión anual de formulación estratégica de los accionistas con moderación de un director externo, definición del horizonte a tres años por marca y por país, redacción y aprobación del plan, y revisiones formales de avance durante el año.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
        "Accionistas y Directores de la familia",
        "Director(a) Externo(a) de Junta Directiva (moderación y redacción)",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Junta Directiva como órgano aprobador (responsabilidad colegiada)"
       ],
       "cadencia": "Anual (primera quincena del año); revisión formal de avance semestral como deber ser",
@@ -242,10 +242,10 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Traducción del plan estratégico en un cuadro de indicadores de la Junta Directiva, cascadeo hacia las gerencias regionales y de país, homologación del set de indicadores entre funciones que hoy no miden, y revisión periódica del avance frente a presupuesto y forecast.",
-      "dueno": "Country Manager (con el Planificador Financiero como responsable de la consolidación)",
+      "dueno": "Gerente País (con el Coordinador Corporativo de Planificación y Control Financiero como responsable de la consolidación)",
       "participantes": [
        "Junta Directiva",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Gerentes regionales por función",
        "Asistente Administrativo(a) / Servicios Generales (consolidación y seguimiento)",
        "Director(a) Externo(a) de Junta Directiva"
@@ -282,13 +282,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ciclo de las sesiones de la Junta Directiva, del Comité Directivo y de los comités especializados: convocatoria y reserva del espacio en las tres zonas horarias, construcción de la agenda priorizada en formato de una página, circulación previa con los soportes, conducción de la sesión y captura de las decisiones tomadas.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
        "Asistente Administrativo(a) / Servicios Generales (secretaría del órgano)",
        "Directores de la familia",
        "Director(a) Externo(a) de Junta Directiva",
-       "Planificador Financiero",
-       "Asesor(a) Externo de Finanzas y Auditoría",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Asesor Externo de Finanzas y Auditoría",
        "Gerentes invitados por punto de agenda"
       ],
       "cadencia": "Junta Directiva mensual como deber ser; Comité Directivo quincenal; Comité de Finanzas quincenal; comités funcionales mensuales",
@@ -325,9 +325,9 @@ window.MANUAL_FASE2 = {
       "alcance": "Documentación de la decisión tomada en cualquier instancia de gobierno —incluidas las que se toman fuera de sesión—, asignación de responsable y nivel de urgencia, comunicación de las conclusiones a los participantes, seguimiento periódico del avance y cierre formal del acuerdo o su reescalamiento al órgano.",
       "dueno": "Asistente Administrativo(a) / Servicios Generales",
       "participantes": [
-       "Country Manager",
+       "Gerente País",
        "Directores de la familia (dueños de acuerdo)",
-       "Gerente de Proyectos (PMO) para los acuerdos que derivan en proyecto",
+       "Gerente de Proyectos para los acuerdos que derivan en proyecto",
        "Director(a) Externo(a) de Junta Directiva",
        "Gerentes responsables de la ejecución"
       ],
@@ -363,11 +363,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Mantenimiento y aplicación del protocolo familiar: reglas de relación entre la familia y la empresa, criterios de ingreso y permanencia de familiares consanguíneos y políticos, operación del consejo de familia y del consejo de accionistas, y celebración de la asamblea anual de accionistas con la rendición de resultados.",
-      "dueno": "Junta Directiva (responsabilidad colegiada, presidida por el Country Manager)",
+      "dueno": "Junta Directiva (responsabilidad colegiada, presidida por el Gerente País)",
       "participantes": [
        "Director(a) Externo(a) de Junta Directiva (custodio y redactor del protocolo)",
        "Accionistas y miembros de la familia consanguíneos y políticos",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (revisión legal)",
+       "Consultor Jurídico (revisión legal)",
        "Asistente Administrativo(a) / Servicios Generales (convocatoria y registro)"
       ],
       "cadencia": "Asamblea de accionistas anual; consejo de familia una o dos veces al año; revisión del protocolo por evento",
@@ -441,14 +441,14 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Definición de qué decisiones se rigen desde la capa corporativa y cuáles quedan en el país, constitución de la línea rectora por función, gestión de creaciones o reorganizaciones estructurales con evaluación financiera y gestión del cambio, y aprobación y mantenimiento del organigrama del grupo incluidas todas las entidades legales.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
        "Director de Desarrollo Corporativo (recibe el disparador, gestiona estructura organizativa y mantiene el organigrama con los Gerentes de Recursos Humanos)",
-       "Director de Finanzas (evalúa implicaciones financieras)",
+       "Director Corporativo de Administración y Finanzas (evalúa implicaciones financieras)",
        "Junta Directiva (aprueba)",
        "Gerentes regionales por función",
        "Director(a) Externo(a) de Junta Directiva",
-       "Gerente de Proyectos (PMO)"
+       "Gerente de Proyectos"
       ],
       "cadencia": "Revisión anual; por evento (creación o reorganización de unidades, cargos o líneas de reporte)",
       "disparador": "Solicitud de un gerente a Recursos Humanos, directriz de la Junta Directiva, iniciativa de Recursos Humanos por un asunto mandatorio, o revisión anual del modelo organizativo",
@@ -482,12 +482,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Gobierno de las unidades que no son de operación propia directa: sociedad al cincuenta por ciento en un país, operación tercerizada bajo marca en otro, distribuidores en mercados sin presencia, y la filial de Estados Unidos que opera con estructura y sistemas propios. Incluye la definición del formato y la periodicidad del reporte exigido, la alineación de políticas de marca y la revisión periódica de la relación.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
        "Junta Directiva",
-       "Planificador Financiero (recepción y análisis del reporte)",
+       "Coordinador Corporativo de Planificación y Control Financiero (recepción y análisis del reporte)",
        "Gerente Regional Comercial / Retail",
-       "socio, operador tercerizado o distribuidor (actores externos)",
+       "Socio, operador tercerizado o distribuidor (actores externos)",
        "Gerente Regional de Marketing"
       ],
       "cadencia": "Mensual (reporte financiero y comercial); anual (revisión de la relación y de los acuerdos)",
@@ -522,14 +522,14 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Planificación anual de la comunicación estratégica derivada del plan estratégico; gestión de la comunicación interna (grilla mensual con gerentes de departamento, validación y escalamiento, publicación en canales oficiales, espacios presenciales, identidad, valores e inducción) y de la comunicación externa institucional (posicionamiento como grupo empresarial, relación con gremios y terceros, refuerzo de marca empleadora y vocería en foros y eventos), junto con el gobierno de canales oficiales.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
        "Director de Desarrollo Corporativo",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "Comité de Cultura",
        "Gerente Corporativo de Diseño y Creatividad",
        "Gerentes de departamento / primera línea",
-       "Coordinador(a) de Sistemas (canales oficiales)"
+       "Coordinador de Sistemas (canales oficiales)"
       ],
       "cadencia": "Anual (plan de comunicación estratégica e identidad); mensual (grilla de comunicación interna); continua y por evento (espacios presenciales, gremios, foros, marca empleadora, vocería y canales)",
       "disparador": "Plan estratégico anual e iniciativas del grupo; ciclo mensual de grilla interna con gerentes; hito institucional, participación en gremios/foros o acción de marca empleadora",
@@ -590,14 +590,14 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Adquisición y explotación de data de sell-out de terceros por producto, mercado y punto de venta; análisis del ticket promedio y de la participación de la marca por categoría y país; benchmarking de precio y propuesta de la competencia; identificación de huecos de mercado y de tendencias de temporada que alimentan las decisiones de portafolio, precio y forecast.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "participantes": [
        "Especialista de Marketing / Brand (rol en constitución)",
        "Coordinador(a) Comercial",
-       "Analista de Insights y ROI",
-       "Gerente Regional Comercial / Retail",
-       "Especialista de Producto / Proyecto",
-       "proveedor externo de data de sell-out (actor externo)"
+       "Gerente de Unidad de Negocio de Insights y ROI",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Especialista de Producto y Proyectos",
+       "Proveedor externo de data de sell-out (actor externo)"
       ],
       "cadencia": "Continua (monitoreo de mercado); revisión trimestral consolidada; anual para el ciclo de portafolio del año siguiente",
       "disparador": "Ciclo de planificación del portafolio del año siguiente, movimiento relevante de la competencia, o decisión de entrar en una categoría nueva",
@@ -631,16 +631,14 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Elaboración del forecast anual de venta a partir de la base histórica y del crecimiento esperado por mercado, dilución mensual según el peso histórico de cada mes, desagregación por país, cliente y familia de producto, consolidación de los requerimientos que cada filial presenta para su propio mercado, y revisión trimestral del cumplimiento con reajuste del número.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "participantes": [
        "Coordinador(a) Comercial",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "Gerente Regional de Marketing",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Comercial (País / Canal)",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Comercial",
        "Gerente de E-commerce / Ventas Web",
-       "Coordinador(a) de Logística y Bodega (receptor del forecast)"
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento (receptor del forecast)"
       ],
       "cadencia": "Anual (construcción); trimestral (revisión de cumplimiento y reajuste)",
       "disparador": "Cierre del ciclo comercial anual e inicio de la planificación del año siguiente",
@@ -674,14 +672,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Determinación del precio de referencia por producto y mercado y de la estructura de márgenes: análisis del precio de la competencia en cada país, decisión entre precio regional homogéneo y precio ajustado a la competitividad local, definición de las listas de precio por tipología de cliente, y validación colegiada en el comité de estrategia.",
-      "dueno": "Gerente Regional Comercial / Retail (responsabilidad colegiada con el comité de estrategia comercial)",
+      "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados (responsabilidad colegiada con el comité de estrategia comercial)",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "Gerente Regional de Marketing",
-       "Gerente Regional Comercial / Retail",
        "Coordinador(a) Comercial (análisis de margen y costo)",
-       "Gerente Comercial (País / Canal)",
-       "Planificador Financiero"
+       "Gerente Comercial",
+       "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "cadencia": "Revisión anual de la estructura de precios; por evento (lanzamiento, movimiento de la competencia, cambio de costo o de carga fiscal local)",
       "disparador": "Lanzamiento de un producto, movimiento de precio de un competidor relevante, o cambio en el costo o en la carga fiscal de un mercado",
@@ -715,14 +712,14 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Decisión comercial sobre la composición del ecosistema de producto que se ofrece en cada mercado: qué referencias se incorporan, cuáles se refuerzan por su peso en el Pareto, cuáles se depuran por baja rotación, y con qué peso por color, modelo y variante se planifica cada familia para el ciclo siguiente.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "participantes": [
        "Gerente Regional de Marketing (decisión final sobre el producto)",
        "Coordinador(a) Comercial",
        "Especialista de Marketing / Brand",
-       "Especialista de Producto / Proyecto",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Comercial (País / Canal)"
+       "Especialista de Producto y Proyectos",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Gerente Comercial"
       ],
       "cadencia": "Anual (definición del surtido del ciclo); trimestral (revisión de rotación y depuración)",
       "disparador": "Ciclo anual de definición del surtido, o detección de una referencia con rotación insuficiente o con desempeño excepcional",
@@ -756,15 +753,14 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Construcción del calendario comercial del año: temporadas fuertes, ventanas de descuento por cambio de línea, campañas de alto volumen con cadenas, lanzamientos de producto y activaciones conjuntas con los clientes ancla de cada mercado, con la reserva de inventario y el presupuesto de apoyo que cada acción requiere.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "participantes": [
-       "Gerente Corporativo(a) de Mercadeo",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional Comercial / Retail",
+       "Director de Mercadeo",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "Gerente de E-commerce / Ventas Web",
-       "Coordinador(a) de Logística y Bodega (reserva de inventario)",
-       "Gerente Comercial (País / Canal)",
-       "cliente cadena (actor externo)"
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento (reserva de inventario)",
+       "Gerente Comercial",
+       "Cliente cadena (actor externo)"
       ],
       "cadencia": "Anual (construcción del calendario); revisión trimestral; por evento para las campañas puntuales",
       "disparador": "Inicio del ciclo anual, aproximación de una temporada fuerte, cambio de línea de producto, o campaña de lanzamiento de un cliente ancla",
@@ -798,12 +794,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Distribución del inventario planificado entre los mercados y canales según el forecast aprobado, reserva de stock adicional para los clientes clave y para las campañas, gestión de la preventa comprometida contra tránsito, definición del colchón de cobertura objetivo, y resolución de los conflictos de asignación cuando la demanda de un mercado excede su cuota.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "participantes": [
-       "Coordinador(a) de Logística y Bodega",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Comercial (País / Canal)",
-       "Gerente Regional Comercial / Retail",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Gerente Comercial",
        "Coordinador(a) Comercial"
       ],
       "cadencia": "Mensual (asignación del ciclo); por evento (campaña, preventa comprometida o conflicto de asignación)",
@@ -838,14 +833,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Lectura periódica del desempeño consolidado de los tres canales y las dos marcas contra el plan: avance frente a meta anual y a meta a la fecha, proyección de cierre del mes, comparación interanual y semaforización por país, vendedor, cliente y familia de producto, con la decisión de ajuste del forecast, del surtido o del calendario que corresponda.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "Coordinador(a) Comercial",
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail",
+       "Analista de Tecnología y Sistemas",
        "Gerente de E-commerce / Ventas Web",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "Junta Directiva (destinataria del reporte)"
       ],
       "cadencia": "Diaria (actualización del tablero); semanal (lectura con el equipo); mensual y trimestral (revisión de cumplimiento y ajuste del plan)",
@@ -907,11 +901,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Captación de ideas de producto desde el ciclo anual de desarrollo (alimentado por viajes a fábricas en origen, aprox. dos veces al año), retroalimentación comercial, inteligencia de mercado y propuestas de fábricas; evaluación de encaje en el ecosistema de la marca y viabilidad técnica y comercial; y decisión colegiada en comité de desarrollar, aplazar o descartar.",
-      "dueno": "Director de Innovación y Desarrollo de Productos",
+      "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
       "participantes": [
        "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Director Comercial",
-       "Gerente de Ventas al Mayor",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "Director de Diseño y Estrategia de Marca",
        "Director de Mercadeo",
@@ -949,12 +943,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Búsqueda, calificación técnica (con pruebas de QA) y homologación de las fábricas que desarrollan y producen cada categoría de la marca propia, negociación de condiciones técnicas y comerciales, formalización contractual y sostenimiento de la relación operativa con el hub de sourcing en origen.",
-      "dueno": "Director de Innovación y Desarrollo de Productos",
+      "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
       "participantes": [
-       "Encargado(a) de Sourcing (China)",
+       "Coordinador de Compras / Sourcing China",
        "Gerente Corporativo de Desarrollo y Calidad de Productos",
-       "Especialista de Calidad y Pruebas de Producto (QA)",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (contratos y confidencialidad)",
+       "Especialista de Producto y Proyectos (QA)",
+       "Consultor Jurídico (contratos y confidencialidad)",
        "Fábricas (actores externos)"
       ],
       "cadencia": "Por evento (ampliación de catálogo, nueva categoría o desempeño insuficiente); revisión anual de la cartera de fábricas",
@@ -989,11 +983,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Traducción del brief en un producto especificado: diseño industrial propio o adaptación de fábrica, especificaciones técnicas y funcionales, colores y variantes, empaque y brief de posicionamiento para Mercadeo (campañas y listings), decisión sobre moldes, creación de códigos y cierre del paquete para muestra.",
-      "dueno": "Director de Innovación y Desarrollo de Productos",
+      "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
       "participantes": [
        "Gerente Corporativo de Desarrollo y Calidad de Productos (gestión integral del producto, diseño, códigos y brief a Mercadeo)",
        "Gerente Corporativo de Innovación y Tecnología de Productos (especificaciones técnicas)",
-       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Especialista de Producto y Proyectos (QA)",
        "Director de Mercadeo (customer insights, posicionamiento, campañas y listings)",
        "Director de Diseño y Estrategia de Marca (sistema de marca)",
        "Fábrica (actor externo)"
@@ -1030,12 +1024,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ciclo de la muestra física: solicitud a fábrica, registro con fecha estimada, recepción y prueba técnica con lista de verificación (QA), revisión y decisión go/no-go en Comité Comercial y de Producto, iteración con fábrica hasta corrección, congelamiento de especificación y disposición de muestras descartadas.",
-      "dueno": "Director de Innovación y Desarrollo de Productos",
+      "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
       "participantes": [
        "Gerente Corporativo de Desarrollo y Calidad de Productos (gestión, registro y custodia de muestras)",
-       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Especialista de Producto y Proyectos (QA)",
        "Gerente Corporativo de Innovación y Tecnología de Productos (validación técnica)",
-       "Comité Comercial y de Producto (Director de Innovación y Desarrollo de Productos, Director Comercial, Gerente de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados, Gerente Corporativo de Desarrollo y Calidad de Productos)",
+       "Comité Comercial y de Producto (Director Corporativo de Innovación y Desarrollo de Productos, Director Comercial, Gerente de Unidad de Negocio de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados, Gerente Corporativo de Desarrollo y Calidad de Productos)",
        "Fábrica (actor externo)"
       ],
       "cadencia": "Por muestra; ciclos de iteración de semanas a meses según la categoría",
@@ -1070,11 +1064,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Gestión dual de la evolución tecnológica de los productos conectados: (1) desarrollo, unificación y evolución interna de la aplicación propia (código fuente propio) liderada por Innovación y Tecnología de Productos, y (2) coordinación de actualizaciones y correcciones de firmware con las fábricas, con registro de fallas, testing intensivo de QA antes de cada liberación y verificación post-despliegue.",
-      "dueno": "Director de Innovación y Desarrollo de Productos",
+      "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
       "participantes": [
        "Gerente Corporativo de Innovación y Tecnología de Productos (desarrollo y evolución de la app propia y coordinación técnica de firmware)",
        "Especialista de Calidad y Pruebas de Producto (QA — registro de fallas, testing pre-lanzamiento y verificación de correcciones)",
-       "Gerente de Postventa (escalamiento de reportes de clientes)",
+       "Gerente de Unidad de Negocio de Postventa (escalamiento de reportes de clientes)",
        "Fábrica (actor externo — desarrollo y actualización de firmware)"
       ],
       "cadencia": "Continua (sprints internos de aplicación propia y seguimiento diario de firmware con fábrica); por versión para liberación",
@@ -1111,11 +1105,11 @@ window.MANUAL_FASE2 = {
       "alcance": "Ciclo de colecciones bajo licencia de propiedad intelectual de terceros —tanto personajes como colaboraciones de marca compartida (co-branding)—: análisis de desempeño de colecciones previas (renovaciones) o evaluación en Comité Comercial y de Producto (licencias nuevas), diseño y aprobación de arte y muestras con el licenciante, definición posterior de cantidades y liberación a producción, y control contractual.",
       "dueno": "Gerente Corporativo de Desarrollo y Calidad de Productos",
       "participantes": [
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "Comité Comercial y de Producto (evaluación de licencias nuevas y definición de cantidades post-muestra)",
        "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados (desempeño de colecciones previas)",
        "Gerente Corporativo de Diseño y Creatividad (arte y branding mixto)",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (vigencia y contrato)",
+       "Consultor Jurídico (vigencia y contrato)",
        "Licenciante (actor externo)"
       ],
       "cadencia": "Por colección; ciclos anuales de renovación o evaluación de nuevas licencias",
@@ -1177,11 +1171,11 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Entrada de la solicitud mediante el formulario de requerimiento de proyecto en Lark (solo gerentes de primera línea o requerimientos directivos filtrados por Relaciones Corporativas); evaluación de viabilidad y duplicidad; categorización como proyecto (más de dos departamentos, entregables, cronograma y gestor —diferenciando alta envergadura/criticidad vs. alto impacto de menor criticidad), iniciativa (dos departamentos, mediación) o tarea (un solo departamento, con sesión breve de orientación metodológica); y respuesta en un máximo de 2 semanas (10 días hábiles).",
-      "dueno": "Director(a) de Proyectos (PMO)",
+      "dueno": "Gerente de Proyectos (PMO Corp.)",
       "participantes": [
        "Gerente de Proyectos (PMO)",
        "Gerentes de primera línea solicitantes",
-       "Coordinador(a) de Relaciones Corporativas (filtra e ingresa requerimientos directivos en Lark)",
+       "Coordinador de Relaciones Corporativas (filtra e ingresa requerimientos directivos en Lark)",
        "Junta Directiva (proyectos de alta envergadura y criticidad)"
       ],
       "cadencia": "Continua (recepción); evaluación y respuesta en un máximo de 2 semanas (10 días hábiles / 14 días calendario)",
@@ -1218,11 +1212,11 @@ window.MANUAL_FASE2 = {
       "alcance": "Ciclo completo del proyecto: designación del Sponsor del Proyecto al inicio, arranque con las áreas, elaboración del cronograma con entregables, responsables, riesgos y presupuesto, validación presupuestaria con Contabilidad/Finanzas, asignación del código de proyecto por PMO, ejecución con seguimiento semanal y control de desviaciones de costo con el Sponsor, puesta en marcha y lecciones aprendidas al cierre.",
       "dueno": "Gerente de Proyectos (PMO)",
       "participantes": [
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "Sponsor del Proyecto (Director o Gerente patrocinador — vela por alcance y cumplimiento presupuestario)",
        "Gerentes de las áreas involucradas",
-       "Gerente de Contabilidad / Administración (valida disponibilidad de fondos; PMO asigna el código)",
-       "Director de Finanzas (verificación presupuestaria departamental)",
+       "Gerente de Administración y Finanzas (valida disponibilidad de fondos; PMO asigna el código)",
+       "Director Corporativo de Administración y Finanzas (verificación presupuestaria departamental)",
        "Junta Directiva (invitada a las lecciones aprendidas)"
       ],
       "cadencia": "Por proyecto; seguimiento en el comité interno semanal y actualización del avance por el gestor",
@@ -1259,7 +1253,7 @@ window.MANUAL_FASE2 = {
       "alcance": "Modelo de mediación para las solicitudes de categoría dos: la oficina reúne a los dos departamentos involucrados, levanta lo que cada uno necesita del otro, identifica los bloqueos que han impedido avanzar, entrega un plan inicial acordado y devuelve la ejecución y el reporte de resultados a los gerentes, con verificación a los 30 y 60 días.",
       "dueno": "Gerente de Proyectos (PMO)",
       "participantes": [
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "Gerentes de los dos departamentos involucrados (responsables de la ejecución y del resultado)"
       ],
       "cadencia": "Por iniciativa; el acompañamiento se concentra en la mediación inicial y verificación a los 30 y 60 días",
@@ -1296,15 +1290,15 @@ window.MANUAL_FASE2 = {
       "alcance": "Conducción del lanzamiento como proyecto transversal planificado por Q (Q1–Q4, evitando competencia interna dentro de cada Q): clasificación previa en Categoría A (producto nuevo, simultáneo regional con todos los Gerentes País), Categoría B (producto existente mejorado, por país en fechas cercanas), Categoría C (cambio de color, por país) o Categoría X (colaboración); cronograma transversal con desarrollo de producto, QA, mercadeo, comercial, e-commerce (Shopify), operaciones y logística, y postventa; verificación de preparación y cierre al tercer mes.",
       "dueno": "Gerente de Proyectos (PMO)",
       "participantes": [
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "Gerente Corporativo de Desarrollo y Calidad de Productos (PMO de producto, llegada y cierre)",
        "Especialista de Calidad y Pruebas de Producto (QA — validación técnica)",
-       "Gerente Corporativo(a) de Mercadeo",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Corporativo de E-commerce y Growth (preparación web / Shopify)",
+       "Director de Mercadeo",
+       "Gerente Corporativo Comercial",
+       "Gerente de Unidad de Negocio de E-commerce y Growth (preparación web / Shopify)",
        "Gerente de Operaciones y Logística (provisión y disponibilidad física)",
        "Gerentes País (participación obligatoria en Categoría A)",
-       "Gerente de Postventa"
+       "Gerente de Unidad de Negocio de Postventa"
       ],
       "cadencia": "Por lanzamiento; planificación y seguimiento de la grilla por Q (Q1, Q2, Q3, Q4) para evitar superposición entre productos",
       "disparador": "Producto aprobado para producción clasificado en Categoría A, B, C o X dentro del calendario de lanzamientos por Q",
@@ -1338,10 +1332,10 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Mantenimiento del repositorio único del portafolio con el estado, progreso, hito de la semana, área responsable, tipo, prioridad y país de cada iniciativa; comité interno semanal de la oficina para revisar avances, cuellos de botella, riesgos y desviaciones de presupuesto o cronograma; y emisión automatizada del reporte ejecutivo semanal a la Junta Directiva.",
-      "dueno": "Director(a) de Proyectos (PMO)",
+      "dueno": "Gerente de Proyectos (PMO Corp.)",
       "participantes": [
        "Gerente de Proyectos (PMO)",
-       "Presidente(a) de Junta Directiva (sesión quincenal acordada)",
+       "Presidente de Junta Directiva (sesión quincenal acordada)",
        "Junta Directiva (sesión mensual de portafolio acordada)"
       ],
       "cadencia": "Semanal (comité interno y reporte automático); quincenal (revisión con Presidencia); mensual (sesión con la Junta Directiva)",
@@ -1376,7 +1370,7 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Control del volumen de entrada de solicitudes frente a la capacidad real de la oficina: medición de la carga por gestor, identificación del punto de saturación, decisión de suspender temporalmente la recepción de nuevas solicitudes, análisis de la serie histórica para distinguir el pico de la media, y sustentación de la necesidad de incorporar capacidad adicional.",
-      "dueno": "Director(a) de Proyectos (PMO)",
+      "dueno": "Gerente de Proyectos (PMO Corp.)",
       "participantes": [
        "Junta Directiva (decide repriorizar, pausar proyectos o aprobar la incorporación de otro PM temporal por proyecto)",
        "Gerente de Proyectos (PMO)",
@@ -1414,11 +1408,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Estimación por rubros con cotizaciones múltiples, asignación del código de proyecto por la PMO enlazado con Finanzas, aprobación de todos los presupuestos por la Junta Directiva, seguimiento mensual del consumo contra lo aprobado y escalamiento cuando el proyecto se desvía.",
-      "dueno": "Director(a) de Proyectos (PMO)",
+      "dueno": "Gerente de Proyectos (PMO Corp.)",
       "participantes": [
        "Gerente de Proyectos (PMO) — estima presupuesto, asigna el código de proyecto y escala desviaciones",
        "Junta Directiva (aprueba todos los presupuestos de proyectos)",
-       "Gerente de Contabilidad / Administración (registro contable y reporte mensual de consumo)",
+       "Gerente de Administración y Finanzas (registro contable y reporte mensual de consumo)",
        "Gerente de Tesorería (pago contra código de proyecto)",
        "Proveedores cotizantes (actores externos)"
       ],
@@ -1481,14 +1475,14 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Definición de la política de adopción de inteligencia artificial vinculada a los valores, la estrategia y el código de ética del grupo; criterios de asignación de licencias corporativas; lineamientos de tratamiento y seguridad de la información que se carga en herramientas externas; control de las credenciales privilegiadas usadas para conectar herramientas de IA a los sistemas; y nivelación de expectativas de la dirección sobre lo que la tecnología puede y no puede resolver.",
-      "dueno": "Gerente de Tecnología / Sistemas (responsabilidad colegiada con la Junta Directiva)",
+      "dueno": "Gerente Corporativo de Gobierno de IA (responsabilidad colegiada con la Junta Directiva)",
       "participantes": [
-       "Country Manager",
-       "Coordinador(a) de Sistemas",
-       "Gerente de Proyectos (PMO)",
+       "Gerente País",
+       "Coordinador de Sistemas",
+       "Gerente de Proyectos",
        "Asistente Administrativo(a) / Servicios Generales (levantamiento de uso y necesidades)",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "Planificador Financiero"
+       "Consultor Jurídico",
+       "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "cadencia": "Continua (asignación y acompañamiento); revisión semestral de la política y del inventario de licencias y accesos",
       "disparador": "Solicitud de licencia o de acceso, detección de una herramienta conectada sin autorización, incidente de tratamiento de información, o revisión programada de la política",
@@ -1522,13 +1516,13 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Captura de las iniciativas de automatización que hoy nacen de forma dispersa en cada área, mantenimiento del inventario de casos de uso activos y de las plataformas sobre las que corren, evaluación del valor y del riesgo de cada uno, decisión de si se construye internamente, con el partner o no se construye, y aprobación para pasar a desarrollo.",
-      "dueno": "Gerente de Proyectos (PMO)",
+      "dueno": "Gerente de Proyectos",
       "participantes": [
-       "Gerente de Tecnología / Sistemas",
-       "Coordinador(a) de Sistemas",
-       "Analista de Sistemas / Datos",
-       "gerentes de área proponentes",
-       "Country Manager (aprueba las iniciativas de alcance regional)"
+       "Gerente Corporativo de Gobierno de IA",
+       "Coordinador de Sistemas",
+       "Analista de Tecnología y Sistemas",
+       "Gerentes de área proponentes",
+       "Gerente País (aprueba las iniciativas de alcance regional)"
       ],
       "cadencia": "Continua (captura de iniciativas); revisión mensual del inventario y de la priorización",
       "disparador": "Iniciativa de automatización propuesta por un área, o detección de un desarrollo en curso que no está inventariado",
@@ -1564,10 +1558,10 @@ window.MANUAL_FASE2 = {
       "alcance": "Despliegue del programa de formación en competencias digitales y de inteligencia artificial: definición del grupo piloto de primera línea y de personas clave, ejecución de los módulos y niveles, medición de la adopción real frente a la inscripción, acompañamiento a los rezagados, y lanzamiento masivo escalonado al resto de la organización.",
       "dueno": "Gerente de Recursos Humanos (Formación y Desarrollo)",
       "participantes": [
-       "Country Manager (patrocinio y convocatoria)",
-       "Gerente de Tecnología / Sistemas",
-       "Gerente de Proyectos (PMO)",
-       "gerentes de primera línea (participantes y replicadores)",
+       "Gerente País (patrocinio y convocatoria)",
+       "Gerente Corporativo de Gobierno de IA",
+       "Gerente de Proyectos",
+       "Gerentes de primera línea (participantes y replicadores)",
        "Asistente Administrativo(a) / Servicios Generales (convocatoria y seguimiento)"
       ],
       "cadencia": "Por cohorte (piloto y luego despliegue masivo escalonado); seguimiento semanal de avance durante cada cohorte",

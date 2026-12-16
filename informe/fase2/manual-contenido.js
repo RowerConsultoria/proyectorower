@@ -287,13 +287,13 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual describe cómo se dirige y se gobierna Grupo Kenex: cómo se define el rumbo a plazos determinados, cómo se convierte en metas e indicadores, cómo se conforman, reúnen y deciden sus órganos, cómo se le da seguimiento a lo acordado y cómo se ordena la relación entre la familia propietaria y la empresa. Sirve como referencia única para que la Junta Directiva, el grupo familiar y la primera línea gerencial estén alineados en las reglas de gobierno, constituyendo además la base de la gestión del conocimiento organizacional.",
     "alcance": "Desde la sesión estratégica anual de los accionistas hasta el cierre de los acuerdos de gobierno, incluidos el modelo organizativo y la línea rectora corporativa, la sucesión de la línea directiva, el gobierno de los socios y de las operaciones tercerizadas, y la comunicación institucional y la cultura.",
     "audiencia": [
-     "Presidente(a) de Junta Directiva",
+     "Presidente de Junta Directiva",
      "Holding – grupo familiar propietario",
-     "Asesor(a) Externo(a) de Junta Directiva (opcional)",
+     "Asesor Externo de Junta Directiva (opcional)",
      "Gerentes Regionales",
      "Gerentes Corporativos",
-     "Gerencia de Proyectos (PMO)",
-     "Coordinador(a) de Relaciones Corporativas",
+     "Gerente de Proyectos",
+     "Coordinador de Relaciones Corporativas",
      "Junta Directiva ampliada (opción): incluye a las Gerencias de primera línea y a la Gerencia/Dirección General por país, acorde al enfoque o propósito de la sesión"
     ]
    },
@@ -303,7 +303,7 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Grupo",
-      "Presidente(a) de Junta Directiva",
+      "Presidente de Junta Directiva",
       "Preside la Junta Directiva, convoca la sesión estratégica anual, conduce las sesiones y emite los mensajes institucionales del grupo."
      ],
      [
@@ -313,7 +313,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Grupo",
-      "Asesor(a) Externo(a) de Junta Directiva",
+      "Asesor Externo de Junta Directiva",
       "Modera la sesión estratégica y redacta el plan, custodia el protocolo familiar y facilita los ejercicios de sucesión y de modelo organizativo."
      ],
      [
@@ -323,12 +323,12 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Grupo",
-      "Gerencia de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Organiza y propone el cuadro de indicadores de su área, y presenta el reporte del portafolio de proyectos."
      ],
      [
       "Presidencia",
-      "Coordinador(a) de Relaciones Corporativas",
+      "Coordinador de Relaciones Corporativas",
       "Arma las agendas, convoca las sesiones, registra las decisiones y da seguimiento a los pendientes de la Presidencia y de la Junta."
      ]
     ],
@@ -379,7 +379,7 @@ window.MANUAL_CONTENIDO = {
       "Operador tercerizado de Guatemala",
       "Guatemala",
       "Operación tercerizada bajo marca",
-      "El operador administra las tiendas bajo las políticas del grupo a cambio de un fee; el grupo mantiene un(a) Gerente/Director(a) General País para las ventas al mayor."
+      "El operador administra las tiendas bajo las políticas del grupo a cambio de un fee; el grupo mantiene un(a) Gerente País para las ventas al mayor."
      ]
     ],
     "sistemas": [
@@ -390,17 +390,17 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Lark",
-      "Comunicación interna, reuniones y documentos donde el/la Coordinador(a) de Relaciones Corporativas lleva tareas con recordatorios; la Junta lo usa poco y sigue prefiriendo la mensajería. En su base de proyectos, la oficina de proyectos registra todos los proyectos, iniciativas y tareas, con fechas, avance, hito de la semana y responsable; de allí sale cada viernes a las 4 de la tarde un resumen automático de estado que se envía por correo a la Junta Directiva.",
+      "Comunicación interna, reuniones y documentos donde el/la Coordinador de Relaciones Corporativas lleva tareas con recordatorios; la Junta lo usa poco y sigue prefiriendo la mensajería. En su base de proyectos, la oficina de proyectos registra todos los proyectos, iniciativas y tareas, con fechas, avance, hito de la semana y responsable; de allí sale cada viernes a las 4 de la tarde un resumen automático de estado que se envía por correo a la Junta Directiva.",
       "1.3 · 1.4 · 1.9"
      ],
      [
       "Base de seguimiento de la Presidencia",
-      "Registro tipo grilla, con dueños por tema, donde el/la Coordinador(a) de Relaciones Corporativas sigue los pendientes de la Presidencia y de la Junta; lo consultan pocos directores. No hay evidencia de en qué herramienta vive ni de quién más tiene acceso.",
+      "Registro tipo grilla, con dueños por tema, donde el/la Coordinador de Relaciones Corporativas sigue los pendientes de la Presidencia y de la Junta; lo consultan pocos directores. No hay evidencia de en qué herramienta vive ni de quién más tiene acceso.",
       "1.3 · 1.4"
      ],
      [
       "Claude",
-      "El/la Coordinador(a) de Relaciones Corporativas lo usa para redactar las minutas de algunas reuniones; el grupo paga licencias y la Junta lo impulsa como herramienta de trabajo. Hay una preocupación abierta sobre qué datos del grupo se cargan en la herramienta.",
+      "El/la Coordinador de Relaciones Corporativas lo usa para redactar las minutas de algunas reuniones; el grupo paga licencias y la Junta lo impulsa como herramienta de trabajo. Hay una preocupación abierta sobre qué datos del grupo se cargan en la herramienta.",
       "1.3 · 1.4"
      ],
      [
@@ -451,7 +451,7 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Presidente(a) de Junta Directiva",
+      "Presidente de Junta Directiva",
       "Grupo",
       "Preside la Junta Directiva y las sesiones del Holding – grupo familiar propietario, convoca la sesión estratégica anual y emite los comunicados institucionales.",
       "Temas de agenda, convocatoria y conducción de las sesiones, y el mensaje institucional.",
@@ -465,14 +465,14 @@ window.MANUAL_CONTENIDO = {
       "A la Junta Directiva cuando la decisión compromete inversión, cruza frentes o países, o debe conocerla un miembro externo."
      ],
      [
-      "Asesor(a) Externo(a) de Junta Directiva",
+      "Asesor Externo de Junta Directiva",
       "Grupo",
       "Modera la sesión estratégica y redacta el plan, custodia el protocolo familiar y facilita los ejercicios de sucesión y de modelo organizativo.",
       "Sin decisión propia sobre el negocio; propone y facilita.",
       "A la Junta Directiva."
      ],
      [
-      "Asesor(a) Externo de Finanzas y Auditoría",
+      "Asesor Externo de Finanzas y Auditoría",
       "Grupo",
       "Participa en la Junta y en los comités de finanzas de los países, revisa documentos legales y participa en la selección del personal administrativo y contable.",
       "Sin decisión propia; asesora.",
@@ -486,21 +486,21 @@ window.MANUAL_CONTENIDO = {
       "A la Presidencia y a la Junta Directiva; en lo financiero, al Comité de Finanzas."
      ],
      [
-      "Gerencia de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Grupo",
       "Organiza y propone el cuadro de indicadores de su área, presenta el reporte del portafolio de proyectos, recibe los requerimientos de la Junta que derivan en proyecto, evalúa su factibilidad y asigna gerente de proyecto.",
       "Si un requerimiento es proyecto, iniciativa o tarea, según el criterio de la oficina de proyectos.",
       "A la Junta cuando el requerimiento exige recursos o prioridad."
      ],
      [
-      "Coordinador(a) de Relaciones Corporativas",
+      "Coordinador de Relaciones Corporativas",
       "Presidencia",
       "Arma las agendas, convoca, registra las decisiones y da seguimiento a los pendientes; canaliza los comunicados de la Presidencia.",
       "Orden de los temas dentro de la agenda, con el criterio que le indica la Presidencia.",
       "A la Presidencia."
      ],
      [
-      "Gerente/Director(a) General País",
+      "Gerente País",
       "País",
       "Responde por los resultados del país y por los equipos locales que le reportan; en la matriz del grupo comparte la autoridad sobre esos equipos con los líderes regionales de cada función.",
       "Decisiones del país que no requieren alinearse con una función regional.",
@@ -539,7 +539,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de Compras (marca propia)",
       "Decidir las compras y el desarrollo de producto, y evaluar las propuestas de los proveedores antes de negociar; funciona de manera informal.",
       "Mensual",
-      "Director(a) de Marca Propia (Cubitt) (preside) · directores comerciales · gerencia regional de planificación comercial · coordinación de planificación de Venezuela cuando se le convoca",
+      "Director Corporativo de Innovación y Desarrollo de Productos (preside) · directores comerciales · gerencia regional de planificación comercial · coordinación de planificación de Venezuela cuando se le convoca",
       "Compras internacionales, desarrollos de producto y decisiones de alto impacto",
       "Propuestas de proveedores que presentan los Product Managers",
       "Órdenes de compra y desarrollos aprobados; sus conversaciones no quedan en un formato registrado"
@@ -548,7 +548,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de Estrategia Comercial",
       "Decidir precio por mercado, curación del portafolio y apuestas comerciales de la marca propia con la visión de mercado, de números y de producto en la misma mesa.",
       "Mensual",
-      "Director(a) Comercial del Grupo · Director(a) de Marca Propia (Cubitt) · gerencia comercial regional · Director(a) Comercial Mayorista (Cubitt) · gerencia regional de planificación comercial",
+      "Director Corporativo Comercial · Director Corporativo de Innovación y Desarrollo de Productos · gerencia comercial regional · Gerente de Unidad de Negocio de Ventas al Mayor · gerencia regional de planificación comercial",
       "Precios por mercado, portafolio, calendario de lanzamientos",
       "Datos de mercado y competencia, márgenes y costos",
       "Decisiones que hoy no quedan registradas"
@@ -566,10 +566,10 @@ window.MANUAL_CONTENIDO = {
       "Reunión de seguimiento con Gerencia/Director(a) País",
       "Dar seguimiento a la operación de cada país con su Gerencia/Dirección General.",
       "Quincenal",
-      "Gerente/Director(a) General País · Presidente(a) de Junta Directiva · Gerentes Regionales/Gerentes Corporativos de finanzas, compras, comercial y mercadeo",
+      "Gerente País · Presidente de Junta Directiva · Gerentes Regionales/Gerentes Corporativos de finanzas, compras, comercial y mercadeo",
       "Ajustes a la operación del país",
       "Cuadro de metas del año por canal, mes a mes, con acumulado y semáforo",
-      "Acuerdos con seguimiento del/de la Coordinador(a) de Relaciones Corporativas"
+      "Acuerdos con seguimiento del/de la Coordinador de Relaciones Corporativas"
      ],
      [
       "Consejo de familia y consejo de accionistas",
@@ -598,10 +598,10 @@ window.MANUAL_CONTENIDO = {
      "Una sola identidad como grupo Kenex: la cultura y la identidad se piensan para todas las marcas y todos los países, no para una marca en particular.",
      "Las unidades rinden cuentas en el formato del grupo: el socio, el operador y la filial rinden cuentas con reportes en los formatos del grupo, aunque operen con sistemas propios.",
      "El seguimiento es mensual: la venta, la compra y el margen se revisan cada mes contra el presupuesto y el forecast, y se ajustan en función de lo que va ocurriendo.",
-     "La estrategia la define la familia y la modera un externo: la sesión anual reúne a los accionistas con el/la Asesor(a) Externo(a) de Junta Directiva, que la conduce y redacta el plan."
+     "La estrategia la define la familia y la modera un externo: la sesión anual reúne a los accionistas con el/la Asesor Externo de Junta Directiva, que la conduce y redacta el plan."
     ],
     "politicas": [
-     "Sesión estratégica anual: los accionistas y directores de la familia se reúnen en las primeras semanas del año, con el/la Asesor(a) Externo(a) de Junta Directiva como moderador(a), para preparar la estrategia del año y el plan a tres años.",
+     "Sesión estratégica anual: los accionistas y directores de la familia se reúnen en las primeras semanas del año, con el/la Asesor Externo de Junta Directiva como moderador(a), para preparar la estrategia del año y el plan a tres años.",
      "Comité de Finanzas mensual: sesiona una vez al mes, con el cierre contable y la caja de las entidades; si no puede celebrarse el día previsto se reprograma dentro de la misma semana, pero no se suspende.",
      "Presupuesto anual y forecast: el presupuesto se define para los doce meses, se revisa mensualmente y a mitad de año se ajusta con los estados financieros disponibles.",
      "Reporte financiero de socios y filiales: el socio de Costa Rica y la filial de Estados Unidos entregan reporte financiero al grupo, en el formato que el grupo define.",
@@ -611,7 +611,7 @@ window.MANUAL_CONTENIDO = {
      "Reporte semanal de proyectos a la Junta: cada viernes a las 4 de la tarde la oficina de proyectos envía por correo a los miembros de la Junta un resumen automático del estado de los proyectos y de los lanzamientos, generado desde su base de proyectos."
     ],
     "normativo": [
-     "Protocolo familiar: define las relaciones entre la familia y la empresa —ingreso de familiares, cambios de estado civil, vacaciones—, distingue a los miembros consanguíneos de los políticos y prevé un consejo de accionistas y un consejo de familia. Está en actualización —se empezó a preparar en 2018 y se está cerrando con apoyo del/de la Asesor(a) Externo(a) de Junta Directiva— y pendiente de revisión legal; incluye un anexo con el inventario de los activos de la familia y contempla la figura de un family office.",
+     "Protocolo familiar: define las relaciones entre la familia y la empresa —ingreso de familiares, cambios de estado civil, vacaciones—, distingue a los miembros consanguíneos de los políticos y prevé un consejo de accionistas y un consejo de familia. Está en actualización —se empezó a preparar en 2018 y se está cerrando con apoyo del/de la Asesor Externo de Junta Directiva— y pendiente de revisión legal; incluye un anexo con el inventario de los activos de la familia y contempla la figura de un family office.",
      "Asamblea anual de accionistas: se celebra una vez al año, entre enero y febrero, en una jornada de un día en Miami, con la Junta Directiva y un accionista de la familia que no participa en el negocio; algunos entrevistados no la mencionan como instancia del grupo y no hay evidencia de que quede un acta.",
      "Relación con la marca representada: el grupo distribuye Casio desde hace unos cuarenta años, sin un contrato de exclusividad y con condiciones que define la marca; el propio grupo la reconoce como un riesgo de continuidad y por eso busca consolidar la marca propia.",
      "Buena práctica de gobierno de empresas familiares (Manual de Gobierno de Empresas Familiares de la IFC): separar las instancias de la familia —consejo de familia, protocolo— de las de la empresa —junta directiva con directores independientes—, y tratar la planificación de la sucesión como parte de la estructura de gobierno.",
@@ -630,7 +630,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "1.4 Registro, seguimiento y cierre de los acuerdos de gobierno",
-      "Hay una base de seguimiento que lleva el/la Coordinador(a) de Relaciones Corporativas, pero la consultan pocos directores, las decisiones fuera de sesión no siempre llegan a todos y no hay un cierre formal de acuerdos.",
+      "Hay una base de seguimiento que lleva el/la Coordinador de Relaciones Corporativas, pero la consultan pocos directores, las decisiones fuera de sesión no siempre llegan a todos y no hay un cierre formal de acuerdos.",
       "Ampliar el uso de la base a toda la Junta, exigir dueño y fecha en cada acuerdo y definir un cierre o reescalamiento formal."
      ],
      [
@@ -657,7 +657,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "1.3 Preparación y conducción de las sesiones de los órganos de gobierno",
-      "La agenda y el resumen los prepara el/la Coordinador(a) de Relaciones Corporativas y el Comité de Finanzas se reúne con regularidad; la Junta no tiene frecuencia fija, las sesiones no siempre llegan preparadas y no hay acta.",
+      "La agenda y el resumen los prepara el/la Coordinador de Relaciones Corporativas y el Comité de Finanzas se reúne con regularidad; la Junta no tiene frecuencia fija, las sesiones no siempre llegan preparadas y no hay acta.",
       "Fijar un calendario de sesiones, exigir presentación previa por punto y emitir un acta mínima con decisión, responsable y fecha."
      ],
      [
@@ -675,7 +675,7 @@ window.MANUAL_CONTENIDO = {
      [
       "Transversal — registro y documentación",
       "Las decisiones se toman en sesión, en chat y en conversaciones directas; no hay un acta ni un repositorio común, y los miembros externos a veces conocen tarde lo decidido.",
-      "Adoptar un registro único de decisiones, con dueño y fecha, y hacer que toda decisión fuera de sesión se informe el mismo día al registro que lleva el/la Coordinador(a) de Relaciones Corporativas."
+      "Adoptar un registro único de decisiones, con dueño y fecha, y hacer que toda decisión fuera de sesión se informe el mismo día al registro que lleva el/la Coordinador de Relaciones Corporativas."
      ],
      [
       "Transversal — seguimiento",
@@ -714,7 +714,7 @@ window.MANUAL_CONTENIDO = {
       "Instancia mensual que revisa los estados financieros, el endeudamiento, la caja y las proyecciones del grupo."
      ],
      [
-      "Gerente/Director(a) General País",
+      "Gerente País",
       "Responsable de los resultados de un país y de sus equipos locales."
      ],
      [
@@ -735,7 +735,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Matriz funcional y geográfica",
-      "Esquema en que un equipo local reporta a la vez al Gerente/Director(a) General País, por el país, y al líder regional de su función."
+      "Esquema en que un equipo local reporta a la vez al Gerente País, por el país, y al líder regional de su función."
      ],
      [
       "Primera línea gerencial",
@@ -747,7 +747,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Sesión estratégica anual",
-      "Reunión cerrada de dos días, en las primeras semanas del año, donde los accionistas definen la estrategia con el/la Asesor(a) Externo(a) de Junta Directiva como moderador(a)."
+      "Reunión cerrada de dos días, en las primeras semanas del año, donde los accionistas definen la estrategia con el/la Asesor Externo de Junta Directiva como moderador(a)."
      ],
      [
       "Tercera generación",
@@ -765,8 +765,8 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "1.1 Formulación y revisión del plan estratégico del grupo",
-      "Asesor(a) Externo(a) de Junta Directiva",
-      "Presidente(a) de Junta Directiva",
+      "Asesor Externo de Junta Directiva",
+      "Presidente de Junta Directiva",
       "Gerentes Regionales/Gerentes Corporativos · Gerentes de primera línea",
       "Junta Directiva"
      ],
@@ -774,56 +774,56 @@ window.MANUAL_CONTENIDO = {
       "1.2 Despliegue de objetivos e indicadores de gestión del grupo",
       "Gerentes Regionales/Gerentes Corporativos",
       "Junta Directiva",
-      "Gerentes regionales por función · Asesor(a) Externo(a) de Junta Directiva",
+      "Gerentes regionales por función · Asesor Externo de Junta Directiva",
       "Gerentes de país"
      ],
      [
       "1.3 Preparación y conducción de las sesiones de los órganos de gobierno",
-      "Coordinador(a) de Relaciones Corporativas",
-      "Presidente(a) de Junta Directiva",
+      "Coordinador de Relaciones Corporativas",
+      "Presidente de Junta Directiva",
       "Gerentes Regionales/Gerentes Corporativos · gerentes invitados",
       "Miembros de la Junta"
      ],
      [
       "1.4 Registro, seguimiento y cierre de los acuerdos de gobierno",
-      "Coordinador(a) de Relaciones Corporativas",
-      "Presidente(a) de Junta Directiva",
+      "Coordinador de Relaciones Corporativas",
+      "Presidente de Junta Directiva",
       "Gerente de Proyectos · Directores de la familia",
       "Gerentes responsables de la ejecución"
      ],
      [
       "1.5 Gobierno de la relación familia-empresa",
-      "Asesor(a) Externo(a) de Junta Directiva",
+      "Asesor Externo de Junta Directiva",
       "Accionistas y miembros de la familia",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+      "Consultor Jurídico",
       "Miembros de la familia"
      ],
      [
       "1.6 Planificación de la sucesión familiar y del relevo de la línea directiva propietaria",
-      "Asesor(a) Externo(a) de Junta Directiva",
+      "Asesor Externo de Junta Directiva",
       "Junta Directiva",
-      "Holding – grupo familiar propietario · Director(a) de Desarrollo Corporativo",
+      "Holding – grupo familiar propietario · Director de Desarrollo Corporativo",
       "Miembros de la familia con potencial de relevo directivo"
      ],
      [
       "1.7 Diseño del modelo organizativo y de la línea rectora corporativa",
       "Director de Desarrollo Corporativo · Gerentes Regionales/Gerentes Corporativos",
-      "Presidente(a) de Junta Directiva",
-      "Director de Finanzas · Gerentes de primera línea · Junta Directiva",
+      "Presidente de Junta Directiva",
+      "Director Corporativo de Administración y Finanzas · Gerentes de primera línea · Junta Directiva",
       "Equipos afectados y toda la organización"
      ],
      [
       "1.8 Gobierno de socios, distribuidores y operaciones tercerizadas",
       "Gerentes Regionales/Gerentes Corporativos",
-      "Presidente(a) de Junta Directiva",
-      "Director(a) Comercial del Grupo · Asesor(a) Jurídico(a) Externo(a) del Grupo",
+      "Presidente de Junta Directiva",
+      "Director Corporativo Comercial · Consultor Jurídico",
       "Socios, operadores y distribuidores"
      ],
      [
       "1.9 Comunicación institucional (interna y externa) y gestión de la cultura",
-      "Coordinador(a) de Relaciones Corporativas · Director de Desarrollo Corporativo",
-      "Presidente(a) de Junta Directiva",
-      "Comité de Cultura · Gerente Corporativo de Diseño y Creatividad · Gerentes de primera línea · Coordinador(a) de Sistemas",
+      "Coordinador de Relaciones Corporativas · Director de Desarrollo Corporativo",
+      "Presidente de Junta Directiva",
+      "Comité de Cultura · Gerente Corporativo de Diseño y Creatividad · Gerentes de primera línea · Coordinador de Sistemas",
       "Toda la organización · gremios y audiencias de marca empleadora"
      ]
     ],
@@ -838,13 +838,13 @@ window.MANUAL_CONTENIDO = {
       "Lark",
       "Comunicación interna, reuniones y documentos con tareas y recordatorios; base de proyectos, iniciativas y tareas con resumen semanal de estado a la Junta",
       "1.3 · 1.4 · 1.9",
-      "Coordinador(a) de Sistemas · Gerencia de Proyectos (PMO) (base de proyectos)"
+      "Coordinador de Sistemas · Gerente de Proyectos (base de proyectos)"
      ],
      [
       "Base de seguimiento de la Presidencia",
       "Registro de temas, dueños y estado de los pendientes de la Presidencia y la Junta",
       "1.3 · 1.4",
-      "Coordinador(a) de Relaciones Corporativas"
+      "Coordinador de Relaciones Corporativas"
      ],
      [
       "Claude",
@@ -856,7 +856,7 @@ window.MANUAL_CONTENIDO = {
       "Odoo",
       "Estados financieros e información de gestión de las áreas, exportable a formatos complementarios para los reportes a la Junta",
       "1.2 · 1.3 · 1.8",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ]
     ],
     "interfaces_detalle": [
@@ -909,8 +909,8 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Colombia",
-      "Tiene una reunión de seguimiento —hoy semanal, los martes; quincenal en el esquema de este manual— con la Presidencia y las direcciones financiera y comercial, sobre un cuadro de metas del año por canal; un plan estratégico de país 2026–2028; y reportes directos al Gerente/Director(a) General País que a la vez responden a líderes regionales.",
-      "Es el país donde más claramente se ve la tensión entre la función regional y el Gerente/Director(a) General País."
+      "Tiene una reunión de seguimiento —hoy semanal, los martes; quincenal en el esquema de este manual— con la Presidencia y las direcciones financiera y comercial, sobre un cuadro de metas del año por canal; un plan estratégico de país 2026–2028; y reportes directos al Gerente País que a la vez responden a líderes regionales.",
+      "Es el país donde más claramente se ve la tensión entre la función regional y el Gerente País."
      ],
      [
       "Costa Rica",
@@ -919,7 +919,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Guatemala",
-      "Operación tercerizada a un operador bajo marca, con un(a) Gerente/Director(a) General País del grupo para las ventas al mayor.",
+      "Operación tercerizada a un operador bajo marca, con un(a) Gerente País del grupo para las ventas al mayor.",
       "El control de las políticas de marca se ejerce a distancia."
      ],
      [
@@ -959,12 +959,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Presidente(a) de Junta Directiva",
+     "dueno": "Presidente de Junta Directiva",
      "participantes": [
       "Junta Directiva — define los objetivos a 1, 3 y 5 años con sus focos diferenciados, y aprueba el plan en sesión formal.",
-      "Asesor(a) Externo(a) de Junta Directiva — modera la sesión anual y redacta el plan a partir de lo acordado.",
+      "Asesor Externo de Junta Directiva — modera la sesión anual y redacta el plan a partir de lo acordado.",
       "Gerentes Regionales/Gerentes Corporativos — por la Dirección de Finanzas, presentan el cierre financiero y la capacidad de inversión, y validan que cada objetivo tenga respaldo financiero.",
-      "Coordinador(a) de Relaciones Corporativas — convoca la sesión, custodia el documento vigente y agenda las revisiones de avance.",
+      "Coordinador de Relaciones Corporativas — convoca la sesión, custodia el documento vigente y agenda las revisiones de avance.",
       "Gerentes de primera línea — presentan el cierre del año de su área y reciben el plan para derivar sus metas."
      ],
      "evidencia": [
@@ -994,7 +994,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Convoca la sesión estratégica anual —dos días en las primeras semanas de enero— y pide a cada gerente de primera línea y a la dirección de finanzas el cierre del año de su área con fecha de entrega previa."
       },
       {
@@ -1009,7 +1009,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Asesor(a) Externo(a) de Junta Directiva",
+       "rol": "Asesor Externo de Junta Directiva",
        "texto": "Modera la sesión: repasa el avance del plan vigente, conduce el análisis de fortalezas, debilidades, oportunidades y amenazas por marca y país, y mantiene la conversación orientada a decisiones concretas."
       },
       {
@@ -1024,7 +1024,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Asesor(a) Externo(a) de Junta Directiva",
+       "rol": "Asesor Externo de Junta Directiva",
        "texto": "Redacta el plan en un documento único con objetivos, focos, responsables, criterios de inversión y fechas de revisión, y lo circula a los miembros de la Junta antes de su aprobación."
       },
       {
@@ -1034,7 +1034,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Presidente(a) de Junta Directiva",
+       "rol": "Presidente de Junta Directiva",
        "texto": "Comunica el plan aprobado a los gerentes de primera línea en una reunión dedicada, con los objetivos que corresponden a cada área y el calendario de revisiones del año."
       },
       {
@@ -1044,7 +1044,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a11",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Agenda desde enero las revisiones formales de avance del plan —al menos una semestral— y prepara para cada una el estado de cada objetivo con su responsable."
       },
       {
@@ -1055,23 +1055,23 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "Gerentes de primera línea",
        "Gerentes Regionales/Gerentes Corporativos",
-       "Asesor(a) Externo(a) de Junta Directiva",
+       "Asesor Externo de Junta Directiva",
        "Junta Directiva",
-       "Presidente(a) de Junta Directiva"
+       "Presidente de Junta Directiva"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "inicio",
         "n": "Inicio del ciclo anual del grupo"
        },
        {
         "id": "t1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Convocar la sesión estratégica anual",
         "sistemas": [
@@ -1095,7 +1095,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Asesor(a) Externo(a) de Junta Directiva",
+        "carril": "Asesor Externo de Junta Directiva",
         "tipo": "tarea",
         "n": "Moderar la sesión estratégica"
        },
@@ -1119,7 +1119,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Asesor(a) Externo(a) de Junta Directiva",
+        "carril": "Asesor Externo de Junta Directiva",
         "tipo": "tarea",
         "n": "Redactar el plan en un documento único"
        },
@@ -1131,7 +1131,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t9",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "tarea",
         "n": "Comunicar el plan a la primera línea"
        },
@@ -1143,7 +1143,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t11",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Agendar las revisiones semestrales",
         "sistemas": [
@@ -1176,7 +1176,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f2",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "fin",
         "n": "Plan vigente sin cambios"
        }
@@ -1286,7 +1286,7 @@ window.MANUAL_CONTENIDO = {
        "Los intentos de revisar la estrategia durante el año no se han mantenido; pasan meses sin tocar el tema y el plan deja de guiar decisiones.",
        "Alta",
        "Alto",
-       "Fechas de revisión fijadas en enero, con el estado de cada objetivo preparado por el/la Coordinador(a) de Relaciones Corporativas."
+       "Fechas de revisión fijadas en enero, con el estado de cada objetivo preparado por el/la Coordinador de Relaciones Corporativas."
       ],
       [
        "Objetivos e inversiones sin respaldo financiero",
@@ -1300,11 +1300,11 @@ window.MANUAL_CONTENIDO = {
        "La versión acordada queda en notas personales; si no hay un documento único y un acta, cada director recuerda una versión distinta y los miembros externos no pueden darle seguimiento.",
        "Media",
        "Medio",
-       "Documento único redactado por el/la Asesor(a) Externo(a) de Junta Directiva, aprobado en acta y guardado en el repositorio de la Junta."
+       "Documento único redactado por el/la Asesor Externo de Junta Directiva, aprobado en acta y guardado en el repositorio de la Junta."
       ],
       [
        "Dependencia de una sola persona para conducir el ejercicio",
-       "La moderación y la redacción del plan descansan en el/la Asesor(a) Externo(a) de Junta Directiva; su ausencia dejaría el ciclo sin metodología documentada.",
+       "La moderación y la redacción del plan descansan en el/la Asesor Externo de Junta Directiva; su ausencia dejaría el ciclo sin metodología documentada.",
        "Baja",
        "Medio",
        "Dejar escrita la metodología de la sesión y del documento para que otro miembro pueda conducirla."
@@ -1325,21 +1325,21 @@ window.MANUAL_CONTENIDO = {
        "Plan aprobado a tiempo",
        "Plan aprobado en acta antes del cierre de febrero (sí / no)",
        "Anual",
-       "Asesor(a) Externo(a) de Junta Directiva",
+       "Asesor Externo de Junta Directiva",
        "100 %"
       ],
       [
        "Revisiones de avance celebradas",
        "Revisiones realizadas ÷ revisiones programadas en el año",
        "Semestral",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "100 %"
       ],
       [
        "Cobertura del despliegue",
        "Gerentes de primera línea con metas derivadas del plan ÷ total de gerentes de primera línea",
        "Anual",
-       "Presidente(a) de Junta Directiva",
+       "Presidente de Junta Directiva",
        "100 %"
       ],
       [
@@ -1353,7 +1353,7 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento de los objetivos del plan estratégico",
        "Objetivos cumplidos en plazo ÷ total de objetivos vigentes del plan (con seguimiento por estatus: cumplido, en curso, con demoras o no cumplido)",
        "Semestral",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "≥ 85 % cumplidos en plazo y 100 % con estatus reportado"
       ]
      ]
@@ -1370,9 +1370,9 @@ window.MANUAL_CONTENIDO = {
      "dueno": "Gerentes Regionales/Gerentes Corporativos",
      "participantes": [
       "Junta Directiva — aprueba el cuadro de indicadores y las metas anuales, y decide las acciones ante desvíos.",
-      "Gerente de Contabilidad / Administración — consolida cada mes el resultado real contra la meta, a partir de las cifras que cierra contabilidad.",
+      "Gerente de Administración y Finanzas — consolida cada mes el resultado real contra la meta, a partir de las cifras que cierra contabilidad.",
       "Gerentes de primera línea — definen los indicadores de su función, los despliegan a sus equipos y explican sus desvíos.",
-      "Asesor(a) Externo(a) de Junta Directiva — acompaña la definición del cuadro para que refleje los objetivos del plan."
+      "Asesor Externo de Junta Directiva — acompaña la definición del cuadro para que refleje los objetivos del plan."
      ],
      "evidencia": [
       "E-15",
@@ -1426,7 +1426,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Al cierre de cada mes consolida el resultado real contra la meta de cada indicador, usando las cifras cerradas por contabilidad y no las de reportes paralelos, con semáforo por nivel de cumplimiento."
       },
       {
@@ -1445,7 +1445,7 @@ window.MANUAL_CONTENIDO = {
        "Gerentes Regionales/Gerentes Corporativos",
        "Junta Directiva",
        "Gerentes de primera línea",
-       "Gerente de Contabilidad / Administración"
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
@@ -1495,7 +1495,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Consolidar el resultado real contra la meta",
         "sistemas": [
@@ -1658,14 +1658,14 @@ window.MANUAL_CONTENIDO = {
        "Puntualidad del cuadro mensual",
        "Días hábiles entre el cierre contable del mes y la entrega del cuadro",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "≤ 10 días hábiles"
       ],
       [
        "Indicadores con fuente oficial",
        "Indicadores alimentados desde una fuente oficial ÷ indicadores del cuadro",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "≥ 90 %"
       ],
       [
@@ -1686,9 +1686,9 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Presidente(a) de Junta Directiva",
+     "dueno": "Presidente de Junta Directiva",
      "participantes": [
-      "Coordinador(a) de Relaciones Corporativas — mantiene el calendario, arma la agenda, circula los soportes y registra las decisiones; actúa como secretaría de los órganos.",
+      "Coordinador de Relaciones Corporativas — mantiene el calendario, arma la agenda, circula los soportes y registra las decisiones; actúa como secretaría de los órganos.",
       "Junta Directiva — cinco directores de la familia, asesores externos (opcional) y la dirección de finanzas; delibera y decide cada punto.",
       "Gerentes de primera línea — preparan y presentan los puntos de su área cuando son invitados, con el soporte enviado antes de la sesión."
      ],
@@ -1722,32 +1722,32 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Mantiene el calendario anual de sesiones —Junta Directiva mensual; Comité Directivo en sus dos líneas de trabajo (operativa con mayor cadencia y estratégica quincenal); Holding, Comité de Finanzas y comités funcionales según su cadencia; seguimiento con cada país cada quince días; y consejo de familia cada trimestre— en la franja común de Venezuela, Panamá y Miami, publicado a inicio de año y abierto a comités extraordinarios cuando el negocio lo requiera."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Arma la agenda de una página a partir de los acuerdos pendientes y de los puntos que elevan directores o gerentes, indicando para cada punto si es informativo o de decisión y quién lo presenta."
       },
       {
        "id": "a3",
-       "rol": "Presidente(a) de Junta Directiva",
+       "rol": "Presidente de Junta Directiva",
        "texto": "Revisa y aprueba la agenda, define qué gerentes se invitan por punto y confirma que los temas decididos fuera de sesión por el Holding – grupo familiar propietario entren a la Junta para informarse o ratificarse."
       },
       {
        "id": "a4",
        "rol": "Gerentes de primera línea",
-       "texto": "Preparan una presentación breve de su punto —no el archivo de trabajo— con la decisión que se solicita, y la envían al/a la Coordinador(a) de Relaciones Corporativas al menos dos días hábiles antes."
+       "texto": "Preparan una presentación breve de su punto —no el archivo de trabajo— con la decisión que se solicita, y la envían al/a la Coordinador de Relaciones Corporativas al menos dos días hábiles antes."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Circula la agenda y los soportes a los miembros; el punto cuyo soporte no llegó a tiempo pasa a la sesión siguiente, salvo que la Presidencia lo declare urgente."
       },
       {
        "id": "a6",
-       "rol": "Presidente(a) de Junta Directiva",
+       "rol": "Presidente de Junta Directiva",
        "texto": "Conduce la sesión dentro de su tiempo, cuida que cada punto termine en una decisión, un pedido de análisis o una toma de conocimiento, y no permite que la sesión derive a temas fuera de agenda."
       },
       {
@@ -1757,27 +1757,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Registra al cierre cada decisión con su responsable, fecha y nivel de urgencia, y la pasa al registro de acuerdos para su distribución y seguimiento."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Relaciones Corporativas",
-       "Presidente(a) de Junta Directiva",
+       "Coordinador de Relaciones Corporativas",
+       "Presidente de Junta Directiva",
        "Gerentes de primera línea",
        "Junta Directiva / Comité Directivo"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "inicio",
         "n": "Fecha de sesión del calendario o punto urgente"
        },
        {
         "id": "t1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Armar la agenda de una página",
         "sistemas": [
@@ -1786,7 +1786,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "tarea",
         "n": "Aprobar la agenda y los invitados"
        },
@@ -1798,19 +1798,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "decision",
         "n": "¿Soporte recibido a tiempo?"
        },
        {
         "id": "t4",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Pasar el punto a la sesión siguiente"
        },
        {
         "id": "t5",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Circular agenda y soportes",
         "sistemas": [
@@ -1819,7 +1819,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "tarea",
         "n": "Conducir la sesión por agenda"
        },
@@ -1843,7 +1843,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t9",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Registrar decisión, responsable y fecha",
         "sistemas": [
@@ -1852,7 +1852,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "fin",
         "n": "Sesión cerrada con decisiones registradas"
        }
@@ -1979,28 +1979,28 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento del calendario",
        "Sesiones celebradas ÷ sesiones programadas, por órgano",
        "Trimestral",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "≥ 90 %"
       ],
       [
        "Puntos con soporte previo",
        "Puntos de decisión con soporte recibido dos días hábiles antes ÷ puntos de decisión",
        "Mensual",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "≥ 90 %"
       ],
       [
        "Puntos cerrados en sesión",
        "Puntos de decisión con decisión o análisis asignado ÷ puntos de decisión tratados",
        "Mensual",
-       "Presidente(a) de Junta Directiva",
+       "Presidente de Junta Directiva",
        "100 %"
       ],
       [
        "Asistencia de los miembros",
        "Asistencias ÷ (miembros × sesiones)",
        "Trimestral",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "≥ 85 %"
       ]
      ]
@@ -2014,10 +2014,10 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Relaciones Corporativas",
+     "dueno": "Coordinador de Relaciones Corporativas",
      "participantes": [
       "Holding – grupo familiar propietario — informa al registro el mismo día las decisiones que sus miembros toman fuera de sesión.",
-      "Gerente de Proyectos (PMO) — recibe los acuerdos que derivan en proyecto y los gestiona con su propio método.",
+      "Gerente de Proyectos — recibe los acuerdos que derivan en proyecto y los gestiona con su propio método.",
       "Gerentes responsables de la ejecución — ejecutan el acuerdo y actualizan su avance en el registro.",
       "Junta Directiva — cierra los acuerdos cumplidos o reasigna plazo y responsable de los que no avanzan."
      ],
@@ -2047,26 +2047,26 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a1",
        "rol": "Holding – grupo familiar propietario",
-       "texto": "Informa al/a la Coordinador(a) de Relaciones Corporativas, el mismo día, toda decisión que sus miembros tomen fuera de sesión —por llamada, en persona o por mensajería— para que entre al registro como cualquier otro acuerdo."
+       "texto": "Informa al/a la Coordinador de Relaciones Corporativas, el mismo día, toda decisión que sus miembros tomen fuera de sesión —por llamada, en persona o por mensajería— para que entre al registro como cualquier otro acuerdo."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Registra cada acuerdo en el registro único de la Junta con la decisión, el responsable, la fecha compromiso, el nivel de urgencia y el órgano o la conversación de la que salió."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Distribuye el acta o el resumen de acuerdos dentro de las 48 horas a los miembros del órgano y a los responsables, por el canal oficial y no solo por mensajería."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Revisa si el acuerdo exige coordinar a varios departamentos, entregables y fechas; en ese caso lo remite a la oficina de proyectos como requerimiento de la Junta con su prioridad."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Recibe el requerimiento, lo evalúa y lo gestiona en su base de proyectos; el avance vuelve a la Junta por el reporte semanal de la oficina de proyectos."
       },
       {
@@ -2076,12 +2076,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Revisa los vencimientos los lunes y los viernes, envía recordatorios a los responsables y prepara el resumen semanal de pendientes para la Presidencia."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Antes de cada sesión lleva a la agenda los acuerdos vencidos o bloqueados, para que el órgano decida sobre ellos en lugar de dejarlos abiertos."
       },
       {
@@ -2093,8 +2093,8 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Holding – grupo familiar propietario",
-       "Coordinador(a) de Relaciones Corporativas",
-       "Gerente de Proyectos (PMO)",
+       "Coordinador de Relaciones Corporativas",
+       "Gerente de Proyectos",
        "Gerentes responsables de la ejecución",
        "Junta Directiva"
       ],
@@ -2113,7 +2113,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Registrar el acuerdo con dueño y fecha",
         "sistemas": [
@@ -2122,7 +2122,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Distribuir el acta en 48 horas",
         "sistemas": [
@@ -2131,13 +2131,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "decision",
         "n": "¿El acuerdo deriva en proyecto?"
        },
        {
         "id": "t4",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Evaluar y gestionar el requerimiento",
         "sistemas": [
@@ -2155,7 +2155,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Revisar vencimientos y recordar",
         "sistemas": [
@@ -2164,7 +2164,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Llevar los vencidos a la agenda"
        },
@@ -2304,7 +2304,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Dependencia de una sola persona",
-       "Todo el seguimiento descansa en el/la Coordinador(a) de Relaciones Corporativas; su ausencia detendría el cierre de los acuerdos.",
+       "Todo el seguimiento descansa en el/la Coordinador de Relaciones Corporativas; su ausencia detendría el cierre de los acuerdos.",
        "Media",
        "Medio",
        "Registro compartido con la Junta y procedimiento escrito para que otra persona pueda sostenerlo."
@@ -2318,28 +2318,28 @@ window.MANUAL_CONTENIDO = {
        "Acuerdos con dueño y fecha",
        "Acuerdos registrados con responsable y fecha ÷ acuerdos registrados",
        "Mensual",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "100 %"
       ],
       [
        "Cierre en plazo",
        "Acuerdos cerrados a más tardar en su fecha compromiso ÷ acuerdos vencidos en el período",
        "Mensual",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "≥ 80 %"
       ],
       [
        "Acuerdos desactualizados",
        "Acuerdos abiertos con más de 30 días de vencidos",
        "Mensual",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "0"
       ],
       [
        "Distribución oportuna del acta",
        "Actas distribuidas dentro de 48 horas ÷ sesiones celebradas",
        "Mensual",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "100 %"
       ]
      ]
@@ -2355,10 +2355,10 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "dueno": "Accionistas y miembros de la familia",
      "participantes": [
-      "Asesor(a) Externo(a) de Junta Directiva — custodia el protocolo, conduce su actualización y facilita el consejo de familia.",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo — revisa legalmente el protocolo antes de su firma.",
+      "Asesor Externo de Junta Directiva — custodia el protocolo, conduce su actualización y facilita el consejo de familia.",
+      "Consultor Jurídico — revisa legalmente el protocolo antes de su firma.",
       "Gerentes Regionales/Gerentes Corporativos — por la Dirección de Finanzas, presentan a la asamblea los resultados del ejercicio.",
-      "Coordinador(a) de Relaciones Corporativas — convoca la asamblea y el consejo de familia y custodia sus actas."
+      "Coordinador de Relaciones Corporativas — convoca la asamblea y el consejo de familia y custodia sus actas."
      ],
      "evidencia": [
       "E-20",
@@ -2382,12 +2382,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) Externo(a) de Junta Directiva",
+       "rol": "Asesor Externo de Junta Directiva",
        "texto": "Conduce la actualización del protocolo familiar en una versión más simple que la anterior: instancias de la familia, reglas de ingreso y permanencia de familiares consanguíneos y políticos, y separación entre patrimonio familiar y empresa."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Revisa legalmente el borrador del protocolo, verifica su coherencia con los estatutos de las sociedades del grupo y devuelve las observaciones que deben incorporarse antes de la firma."
       },
       {
@@ -2397,7 +2397,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Convoca con anticipación la asamblea anual de accionistas —entre enero y febrero— y el consejo de familia, cada trimestre, con su orden del día."
       },
       {
@@ -2412,39 +2412,39 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Registra las actas de la asamblea y del consejo de familia y las guarda en un repositorio de acceso restringido a los accionistas y a los asesores externos."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Identifica los acuerdos familiares que tocan a la empresa —por ejemplo, el ingreso de un familiar a un cargo— y los remite a la Junta Directiva para su tratamiento con las reglas de la empresa."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) Externo(a) de Junta Directiva",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Asesor Externo de Junta Directiva",
+       "Consultor Jurídico",
        "Accionistas y miembros de la familia",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "Gerentes Regionales/Gerentes Corporativos"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Asesor(a) Externo(a) de Junta Directiva",
+        "carril": "Asesor Externo de Junta Directiva",
         "tipo": "inicio",
         "n": "Cierre del ejercicio o evento familiar previsto"
        },
        {
         "id": "t1",
-        "carril": "Asesor(a) Externo(a) de Junta Directiva",
+        "carril": "Asesor Externo de Junta Directiva",
         "tipo": "tarea",
         "n": "Actualizar el protocolo familiar"
        },
        {
         "id": "t2",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Revisar legalmente el protocolo"
        },
@@ -2456,7 +2456,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Convocar asamblea y consejo de familia"
        },
@@ -2477,31 +2477,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Registrar actas y acuerdos"
        },
        {
         "id": "d1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "decision",
         "n": "¿Algún acuerdo toca a la empresa?"
        },
        {
         "id": "t8",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Remitir el acuerdo a la Junta Directiva"
        },
        {
         "id": "f1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "fin",
         "n": "Acuerdo llevado al gobierno de la empresa"
        },
        {
         "id": "f2",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "fin",
         "n": "Acuerdos familiares registrados"
        }
@@ -2591,11 +2591,11 @@ window.MANUAL_CONTENIDO = {
        "No hay evidencia de acta de la asamblea anual ni de un consejo de familia con calendario; los acuerdos dependen de la memoria de los presentes.",
        "Media",
        "Medio",
-       "Acta de cada sesión, custodiada por el/la Coordinador(a) de Relaciones Corporativas."
+       "Acta de cada sesión, custodiada por el/la Coordinador de Relaciones Corporativas."
       ],
       [
        "Continuidad del custodio",
-       "El avance del protocolo depende del/de la Asesor(a) Externo(a) de Junta Directiva; si se ausenta, el trabajo puede volver a detenerse.",
+       "El avance del protocolo depende del/de la Asesor Externo de Junta Directiva; si se ausenta, el trabajo puede volver a detenerse.",
        "Baja",
        "Medio",
        "Borrador y calendario de trabajo compartidos con el asesor jurídico y con un accionista designado."
@@ -2609,28 +2609,28 @@ window.MANUAL_CONTENIDO = {
        "Protocolo firmado",
        "Protocolo actualizado firmado por todos los accionistas (sí / no)",
        "Anual",
-       "Asesor(a) Externo(a) de Junta Directiva",
+       "Asesor Externo de Junta Directiva",
        "Sí"
       ],
       [
        "Asamblea con acta",
        "Asamblea anual celebrada con acta registrada (sí / no)",
        "Anual",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "Sí"
       ],
       [
        "Sesiones del consejo de familia",
        "Sesiones del consejo de familia celebradas en el año",
        "Anual",
-       "Asesor(a) Externo(a) de Junta Directiva",
+       "Asesor Externo de Junta Directiva",
        "≥ 1"
       ],
       [
        "Asuntos patrimoniales fuera de la Junta",
        "Asuntos patrimoniales tratados en la Junta de la empresa en el año",
        "Anual",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "0"
       ]
      ]
@@ -2901,10 +2901,10 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Presidente(a) de Junta Directiva",
+     "dueno": "Presidente de Junta Directiva",
      "participantes": [
       "Director de Desarrollo Corporativo — primera instancia que recibe y gestiona el disparador de estructura organizativa, coordina la evaluación de implicaciones financieras, mantiene actualizado el organigrama de todas las entidades y las descripciones de cargo junto con los Gerentes de Recursos Humanos, y acompaña la gestión del cambio.",
-      "Director de Finanzas — evalúa las implicaciones financieras y presupuestarias de toda propuesta de creación o reorganización estructural.",
+      "Director Corporativo de Administración y Finanzas — evalúa las implicaciones financieras y presupuestarias de toda propuesta de creación o reorganización estructural.",
       "Gerentes Regionales/Gerentes Corporativos — analizan los cambios propuestos contra la línea rectora de su función y coadyuvan en la definición de la matriz de decisiones.",
       "Junta Directiva — aprueba los cambios que afectan a la primera línea, a una entidad o a una capa corporativa.",
       "Gerentes de primera línea — solicitan cambios de estructura al Director de Desarrollo Corporativo cuando surge una necesidad operativa y aplican la línea rectora en los países."
@@ -2940,7 +2940,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a1",
        "rol": "Director de Desarrollo Corporativo",
-       "texto": "Recibe y gestiona el disparador del cambio estructural —por solicitud de un gerente, directriz de la Junta Directiva o asunto mandatorio de Recursos Humanos— documentando si se trata de una creación o reorganización, las posiciones afectadas y la evaluación de implicaciones financieras en coordinación con el Director de Finanzas."
+       "texto": "Recibe y gestiona el disparador del cambio estructural —por solicitud de un gerente, directriz de la Junta Directiva o asunto mandatorio de Recursos Humanos— documentando si se trata de una creación o reorganización, las posiciones afectadas y la evaluación de implicaciones financieras en coordinación con el Director Corporativo de Administración y Finanzas."
       },
       {
        "id": "a2",
@@ -2950,11 +2950,11 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a3",
        "rol": "Director de Desarrollo Corporativo",
-       "texto": "Consolida la propuesta estructural final junto con los líderes de función y el Director de Finanzas, incorporando el organigrama resultante, el impacto financiero y una matriz de decisiones que asigna quién propone, quién decide y a quién se informa."
+       "texto": "Consolida la propuesta estructural final junto con los líderes de función y el Director Corporativo de Administración y Finanzas, incorporando el organigrama resultante, el impacto financiero y una matriz de decisiones que asigna quién propone, quién decide y a quién se informa."
       },
       {
        "id": "a4",
-       "rol": "Presidente(a) de Junta Directiva",
+       "rol": "Presidente de Junta Directiva",
        "texto": "Revisa la propuesta y determina su alcance: los cambios dentro de una gerencia los aprueba directamente; los que tocan a la primera línea, a una entidad o a una capa corporativa los lleva a la Junta."
       },
       {
@@ -2969,7 +2969,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Presidente(a) de Junta Directiva",
+       "rol": "Presidente de Junta Directiva",
        "texto": "Comunica el cambio, con acompañamiento del Director de Desarrollo Corporativo en gestión del cambio, tanto a los equipos afectados como al resto de la organización antes de su entrada en vigor, explicando su alcance y propósito."
       }
      ],
@@ -2977,7 +2977,7 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Director de Desarrollo Corporativo",
        "Gerentes Regionales/Gerentes Corporativos",
-       "Presidente(a) de Junta Directiva",
+       "Presidente de Junta Directiva",
        "Junta Directiva"
       ],
       "nodos": [
@@ -3007,7 +3007,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "decision",
         "n": "¿Toca primera línea o una entidad?"
        },
@@ -3019,7 +3019,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t5",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "tarea",
         "n": "Aprobar el cambio dentro de la gerencia"
        },
@@ -3034,13 +3034,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "tarea",
         "n": "Comunicar el cambio a afectados y a toda la organización"
        },
        {
         "id": "f1",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "fin",
         "n": "Modelo organizativo vigente y comunicado"
        }
@@ -3177,12 +3177,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Presidente(a) de Junta Directiva",
+     "dueno": "Presidente de Junta Directiva",
      "participantes": [
       "Junta Directiva — decide el modelo de relación de cada unidad y revisa la relación cada año.",
       "Gerentes Regionales/Gerentes Corporativos — definen, cada uno en su función, el formato y la fecha del reporte de cada unidad y lo revisan.",
-      "Director(a) Comercial del Grupo — sostiene la revisión comercial periódica con el socio o el operador.",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo — formaliza el contrato con metas y obligaciones de reporte.",
+      "Director Corporativo Comercial — sostiene la revisión comercial periódica con el socio o el operador.",
+      "Consultor Jurídico — formaliza el contrato con metas y obligaciones de reporte.",
       "Socio, operador tercerizado o distribuidor — entrega el reporte y aplica las políticas que le corresponden según su modelo."
      ],
      "evidencia": [
@@ -3217,7 +3217,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Formaliza el modelo en un contrato con metas de venta, obligaciones de reporte, políticas de marca aplicables y causales de revisión; las franquicias que hoy operan sin contrato son la primera prioridad."
       },
       {
@@ -3237,7 +3237,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Director(a) Comercial del Grupo",
+       "rol": "Director Corporativo Comercial",
        "texto": "Sostiene una revisión comercial trimestral con la unidad —inventario, sell-out, lanzamientos que vienen— y le anticipa los productos nuevos antes de que lleguen, no después."
       },
       {
@@ -3249,10 +3249,10 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Junta Directiva",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "Gerentes Regionales/Gerentes Corporativos",
        "Socio, operador tercerizado o distribuidor",
-       "Director(a) Comercial del Grupo"
+       "Director Corporativo Comercial"
       ],
       "nodos": [
        {
@@ -3269,7 +3269,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Formalizar el contrato con metas y reporte"
        },
@@ -3299,7 +3299,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Director(a) Comercial del Grupo",
+        "carril": "Director Corporativo Comercial",
         "tipo": "tarea",
         "n": "Revisar la relación comercial trimestral"
        },
@@ -3419,7 +3419,7 @@ window.MANUAL_CONTENIDO = {
        "Unidades con contrato vigente",
        "Unidades con contrato vigente que refleja su modelo ÷ unidades",
        "Trimestral",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "100 %"
       ],
       [
@@ -3433,7 +3433,7 @@ window.MANUAL_CONTENIDO = {
        "Revisiones comerciales realizadas",
        "Revisiones trimestrales realizadas ÷ programadas",
        "Trimestral",
-       "Director(a) Comercial del Grupo",
+       "Director Corporativo Comercial",
        "100 %"
       ],
       [
@@ -3454,15 +3454,15 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Presidente(a) de Junta Directiva",
+     "dueno": "Presidente de Junta Directiva",
      "participantes": [
       "Director de Desarrollo Corporativo — colidera la comunicación interna y cultural, impulsa la estrategia de marca empleadora, coordina el Comité de Cultura e integra la identidad, valores y principios en la inducción y la universidad corporativa junto con los Gerentes de Recursos Humanos.",
-      "Coordinador(a) de Relaciones Corporativas — recibe y consolida la grilla mensual de contenido con los gerentes, valida piezas operativas o escala las estratégicas a Presidencia, coordina publicaciones y espacios presenciales, y gestiona la agenda externa con gremios, foros, eventos y voceros.",
+      "Coordinador de Relaciones Corporativas — recibe y consolida la grilla mensual de contenido con los gerentes, valida piezas operativas o escala las estratégicas a Presidencia, coordina publicaciones y espacios presenciales, y gestiona la agenda externa con gremios, foros, eventos y voceros.",
       "Comité de Cultura — integrado por Recursos Humanos, Relaciones Corporativas, Mercadeo/Diseño y dirección; actualiza la identidad, valores y principios del grupo y vela por la coherencia cultural.",
       "Gerente Corporativo de Diseño y Creatividad — desarrolla la identidad visual y las piezas gráficas y audiovisuales de comunicación interna, cultura, marca empleadora y presencia institucional en foros y eventos.",
       "Gerentes de primera línea — aportan mensualmente a la grilla de contenido los temas e hitos que sus departamentos necesitan que la organización conozca y participan en espacios de comunicación con sus equipos.",
       "Junta Directiva — aprueba la identidad del grupo, los lineamientos de posicionamiento institucional y vocería, y el plan anual de comunicación estratégica.",
-      "Coordinador(a) de Sistemas — administra y gobierna los canales oficiales (Lark, correo corporativo y grupos autorizados)."
+      "Coordinador de Sistemas — administra y gobierna los canales oficiales (Lark, correo corporativo y grupos autorizados)."
      ],
      "evidencia": [
       "E-01",
@@ -3507,7 +3507,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Consolida la grilla mensual de comunicación interna junto con el Director de Desarrollo Corporativo; valida directamente los contenidos operativos y escala a Presidencia aquellos que requieren aprobación superior o definen un espacio presencial."
       },
       {
@@ -3517,7 +3517,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Publica los contenidos de la grilla interna por los canales oficiales y, cuando el tema amerita una reunión o encuentro, coordina los espacios presenciales o virtuales de comunicación interna junto con el Director de Desarrollo Corporativo y la Presidencia."
       },
       {
@@ -3527,12 +3527,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Presidente(a) de Junta Directiva",
-       "texto": "Encabeza los encuentros institucionales con el personal y ejerce, junto a los voceros designados, la vocería externa del grupo ante gremios, foros, eventos y terceros, con mensajes clave preparados por el Coordinador(a) de Relaciones Corporativas y el Director de Desarrollo Corporativo."
+       "rol": "Presidente de Junta Directiva",
+       "texto": "Encabeza los encuentros institucionales con el personal y ejerce, junto a los voceros designados, la vocería externa del grupo ante gremios, foros, eventos y terceros, con mensajes clave preparados por el Coordinador de Relaciones Corporativas y el Director de Desarrollo Corporativo."
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Administra y gobierna los canales oficiales: lo institucional y lo confidencial circula por Lark y el correo corporativo, no por grupos de mensajería personales, y los grupos oficiales tienen administrador y propósito definido."
       }
      ],
@@ -3541,11 +3541,11 @@ window.MANUAL_CONTENIDO = {
        "Comité de Cultura",
        "Junta Directiva",
        "Gerentes de primera línea",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "Gerente Corporativo de Diseño y Creatividad",
        "Director de Desarrollo Corporativo",
-       "Presidente(a) de Junta Directiva",
-       "Coordinador(a) de Sistemas"
+       "Presidente de Junta Directiva",
+       "Coordinador de Sistemas"
       ],
       "nodos": [
        {
@@ -3568,7 +3568,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "decision",
         "n": "¿Frente interno o externo institucional?"
        },
@@ -3580,7 +3580,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Consolidar grilla con Desarrollo Corporativo y evaluar escalamiento",
         "sistemas": [
@@ -3589,13 +3589,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d2",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "decision",
         "n": "¿Requiere validación de Presidencia?"
        },
        {
         "id": "t5",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "tarea",
         "n": "Validar mensaje estratégico o espacio presencial"
        },
@@ -3607,7 +3607,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Publicar grilla y activar espacios presenciales",
         "sistemas": [
@@ -3635,13 +3635,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t11",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "tarea",
         "n": "Ejercer vocería en foros, gremios y eventos"
        },
        {
         "id": "t12",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Gobernar los canales y grupos oficiales",
         "sistemas": [
@@ -3650,7 +3650,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "fin",
         "n": "Comunicación, cultura y marca empleadora alineadas"
        }
@@ -3762,7 +3762,7 @@ window.MANUAL_CONTENIDO = {
        "Participación de representantes en gremios, foros o eventos sin preparación previa, generando mensajes inconsistentes o confundiendo el posicionamiento del grupo empresarial con la comunicación comercial de marcas.",
        "Media",
        "Alto",
-       "Lineamientos de vocería aprobados por la Junta, preparación de mensajes clave por el Coordinador(a) de Relaciones Corporativas y el Director de Desarrollo Corporativo, y respaldo visual del Gerente Corporativo de Diseño y Creatividad."
+       "Lineamientos de vocería aprobados por la Junta, preparación de mensajes clave por el Coordinador de Relaciones Corporativas y el Director de Desarrollo Corporativo, y respaldo visual del Gerente Corporativo de Diseño y Creatividad."
       ],
       [
        "Baja visibilidad o inconsistencia como marca empleadora",
@@ -3787,7 +3787,7 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento de la grilla mensual interna",
        "Publicaciones y espacios de comunicación ejecutados ÷ programados en la grilla mensual",
        "Mensual",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "≥ 90 %"
       ],
       [
@@ -3801,21 +3801,21 @@ window.MANUAL_CONTENIDO = {
        "Ejecución del plan de marca empleadora y presencia externa",
        "Acciones ejecutadas (foros, gremios, eventos y campañas de marca empleadora) ÷ acciones planificadas en el plan anual",
        "Semestral",
-       "Director de Desarrollo Corporativo / Coordinador(a) de Relaciones Corporativas",
+       "Director de Desarrollo Corporativo / Coordinador de Relaciones Corporativas",
        "≥ 85 %"
       ],
       [
        "Vocerías externas preparadas con lineamientos",
        "Participaciones de voceros en foros o eventos con ficha de mensajes clave aprobada ÷ total de participaciones",
        "Semestral",
-       "Coordinador(a) de Relaciones Corporativas",
+       "Coordinador de Relaciones Corporativas",
        "100 %"
       ],
       [
        "Grupos y canales oficiales con administrador",
        "Grupos oficiales con administrador y propósito definidos ÷ grupos oficiales",
        "Semestral",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "100 %"
       ]
      ]
@@ -3830,24 +3830,24 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual describe cómo Grupo Kenex planifica lo que vende: cómo lee el mercado, cuánto espera vender, a qué precio, con qué portafolio, en qué calendario y cómo reparte el inventario entre mercados y canales, y cómo revisa el resultado para ajustar el plan. Es el marco común que usan la venta al mayor, las tiendas propias y el comercio electrónico de las dos marcas.",
     "alcance": "Cubre la inteligencia de mercado, el forecast, la política de precios y márgenes, el portafolio y el surtido, el calendario promocional, la asignación de inventario y la preventa, y la lectura del desempeño comercial, para Casio y Cubitt en todos los mercados. No incluye la ejecución de la venta en cada canal, la compra a las fábricas ni la ejecución de las campañas, que documentan sus propios manuales.",
     "audiencia": [
-     "Director(a) Comercial del Grupo",
-     "Director(a) Comercial Mayorista (Cubitt)",
-     "Gerente Regional Comercial / Retail",
-     "Gerente Comercial (País / Canal)",
-     "Coordinador(a) de Logística y Bodega",
-     "Analista de Sistemas / Datos",
-     "Gerente Corporativo(a) de Mercadeo",
-     "Director(a) de Marca Propia (Cubitt)",
+     "Director Corporativo Comercial",
+     "Gerente de Unidad de Negocio de Ventas al Mayor",
+     "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+     "Gerente Comercial",
+     "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+     "Analista de Tecnología y Sistemas",
+     "Director de Mercadeo",
+     "Director Corporativo de Innovación y Desarrollo de Productos",
      "Gerentes Regionales/Gerentes Corporativos"
     ]
    },
    "contexto": {
     "estado": "borrador",
-    "ubicacion": "Planeación Comercial es el macroproceso estratégico que traduce el plan del grupo en decisiones de venta: qué se vende, cuánto, dónde y a qué precio. Recibe de la dirección los objetivos y el presupuesto, y entrega a compras el forecast y el surtido, a los canales las listas de precio, el calendario y la asignación, y a la Junta la lectura del resultado.\n\nHoy esas decisiones las toman los directores comerciales de la familia y el/la Director(a) Comercial Mayorista (Cubitt), apoyados en un equipo de planificación, en una unidad de datos que normaliza el sell-out de los clientes y construye modelos de inventario, y en mucho Excel. La marca representada y la marca propia se planifican con métodos distintos: la primera con un ciclo mensual fijo marcado por la oferta de la fábrica, que asigna una fracción de lo pedido; la segunda con un forecast por mercado y un comité que decide precio y portafolio.\n\nEste manual describe cómo deberían operar estos procesos. Parte de lo que ya funciona —el forecast anual con revisión trimestral, el precio por mercado, la sesión mensual de promociones de Venezuela, el tablero diario del mayor— y le suma lo que falta: un solo forecast versionado, un margen mínimo escrito que evite escalar cada decisión, una regla de reparto cuando no alcanza el inventario y el registro de lo que se decide. Por ser un macroproceso estratégico, su validación corresponde a la Junta Directiva.",
+    "ubicacion": "Planeación Comercial es el macroproceso estratégico que traduce el plan del grupo en decisiones de venta: qué se vende, cuánto, dónde y a qué precio. Recibe de la dirección los objetivos y el presupuesto, y entrega a compras el forecast y el surtido, a los canales las listas de precio, el calendario y la asignación, y a la Junta la lectura del resultado.\n\nHoy esas decisiones las toman los directores comerciales de la familia y el/la Gerente de Unidad de Negocio de Ventas al Mayor, apoyados en un equipo de planificación, en una unidad de datos que normaliza el sell-out de los clientes y construye modelos de inventario, y en mucho Excel. La marca representada y la marca propia se planifican con métodos distintos: la primera con un ciclo mensual fijo marcado por la oferta de la fábrica, que asigna una fracción de lo pedido; la segunda con un forecast por mercado y un comité que decide precio y portafolio.\n\nEste manual describe cómo deberían operar estos procesos. Parte de lo que ya funciona —el forecast anual con revisión trimestral, el precio por mercado, la sesión mensual de promociones de Venezuela, el tablero diario del mayor— y le suma lo que falta: un solo forecast versionado, un margen mínimo escrito que evite escalar cada decisión, una regla de reparto cuando no alcanza el inventario y el registro de lo que se decide. Por ser un macroproceso estratégico, su validación corresponde a la Junta Directiva.",
     "duenos": [
      [
       "Macroproceso",
-      "Director(a) Comercial del Grupo",
+      "Director Corporativo Comercial",
       "Aprueba precios, asignación en escasez y promociones fuera de margen; lleva el plan de venta de la marca representada."
      ],
      [
@@ -3857,12 +3857,12 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Procesos",
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "Dueño de inteligencia de mercado, forecast, calendario promocional y lectura del desempeño; consolida y publica."
      ],
      [
       "Procesos",
-      "Director(a) Comercial Mayorista (Cubitt)",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
       "Lleva la lectura de la competencia y el precio de la marca propia en el mayor, y las campañas con cadenas ancla."
      ]
     ],
@@ -3978,42 +3978,42 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Director(a) Comercial del Grupo",
+      "Director Corporativo Comercial",
       "Grupo",
       "Aprueba precios nuevos, la asignación cuando la demanda excede la oferta y las promociones fuera de margen; lleva el plan de la marca representada.",
       "Precio, asignación en escasez, excepciones de margen.",
       "Al Comité de Estrategia Comercial y a la Junta cuando compromete el plan."
      ],
      [
-      "Director(a) Comercial Mayorista (Cubitt)",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
       "Regional — mayor de la marca propia",
       "Decide en qué mercados del mayor concentrarse, propone el precio por mercado y lleva las cuentas y campañas con cadenas.",
       "Foco de mercados del mayor y propuesta de precio.",
       "Al Comité de Estrategia Comercial."
      ],
      [
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "Regional",
       "Consolida el forecast, la inteligencia de mercado, el calendario y la lectura del desempeño; aprueba promociones dentro de margen.",
       "Promociones dentro del margen mínimo; publicación de listas.",
       "Al Director Comercial del Grupo."
      ],
      [
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
       "Venezuela y reposición regional",
       "Planifica la reposición de Venezuela y de las tiendas, propone promociones sobre inventario estancado y comunica la asignación.",
       "Cantidades de reposición propuestas.",
       "Al Director Comercial del Grupo."
      ],
      [
-      "Analista de Sistemas / Datos",
+      "Analista de Tecnología y Sistemas",
       "Grupo",
       "Normaliza el sell-out, mantiene los modelos y el tablero oficial, y valida la calidad de la cifra.",
       "Calidad del dato publicado.",
       "A la gerencia regional comercial y a sistemas."
      ],
      [
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Regional",
       "Aporta tendencias y ejecuta la comunicación de campañas y promociones.",
       "Plan de comunicación y presupuesto de marketing.",
@@ -4025,7 +4025,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de Estrategia Comercial",
       "Decidir precio por mercado, portafolio, forecast consolidado y calendario de la marca propia.",
       "Mensual como deber ser; hoy por evento",
-      "Director(a) Comercial del Grupo · Director(a) de Marca Propia (Cubitt) · gerencia comercial regional · Director(a) Comercial Mayorista (Cubitt) · Gerente Regional Comercial / Retail",
+      "Director Corporativo Comercial · Director Corporativo de Innovación y Desarrollo de Productos · gerencia comercial regional · Gerente de Unidad de Negocio de Ventas al Mayor · Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "Precios, portafolio, forecast, calendario, ajustes del plan",
       "Informe de mercado, forecast, márgenes y lectura del desempeño",
       "Decisiones registradas con responsable; hoy sin registro"
@@ -4052,7 +4052,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión de calendario comercial de Colombia",
       "Coordinar el calendario de promociones de todos los canales del país y los problemas de importación y precio.",
       "Periódica",
-      "Gerente/Director(a) General País · líderes comerciales · marketing · finanzas",
+      "Gerente País · líderes comerciales · marketing · finanzas",
       "Calendario y promociones del país",
       "Calendario regional y llegadas",
       "Acuerdos del país"
@@ -4183,51 +4183,51 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "2.1 Inteligencia de mercado y análisis competitivo",
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "Comité de Estrategia Comercial",
-      "Gerente Comercial (País / Canal) · Analista de Sistemas / Datos · Gerente Corporativo(a) de Mercadeo",
-      "Director(a) de Marca Propia (Cubitt)"
+      "Gerente Comercial · Analista de Tecnología y Sistemas · Director de Mercadeo",
+      "Director Corporativo de Innovación y Desarrollo de Productos"
      ],
      [
       "2.2 Forecast comercial regional",
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "Comité de Estrategia Comercial",
-      "Director(a) Comercial del Grupo · Gerente Comercial (País / Canal) · Coordinador(a) de Logística y Bodega · Analista de Sistemas / Datos",
+      "Director Corporativo Comercial · Gerente Comercial · Coordinador Corporativo de Planificación de Compras y Reabastecimiento · Analista de Tecnología y Sistemas",
       "Gerentes Regionales/Gerentes Corporativos · Compras"
      ],
      [
       "2.3 Política de precios y márgenes",
-      "Gerente Regional Comercial / Retail",
-      "Director(a) Comercial del Grupo",
-      "Director(a) Comercial Mayorista (Cubitt) · Gerentes Regionales/Gerentes Corporativos",
-      "Gerente Comercial (País / Canal)"
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+      "Director Corporativo Comercial",
+      "Gerente de Unidad de Negocio de Ventas al Mayor · Gerentes Regionales/Gerentes Corporativos",
+      "Gerente Comercial"
      ],
      [
       "2.4 Portafolio y depuración del surtido",
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "Comité de Estrategia Comercial",
-      "Analista de Sistemas / Datos · Gerente Comercial (País / Canal) · Director(a) de Marca Propia (Cubitt)",
+      "Analista de Tecnología y Sistemas · Gerente Comercial · Director Corporativo de Innovación y Desarrollo de Productos",
       "Compras · canales"
      ],
      [
       "2.5 Calendario promocional y campañas",
-      "Gerente Regional Comercial / Retail",
-      "Director(a) Comercial del Grupo",
-      "Gerente Corporativo(a) de Mercadeo · Director(a) Comercial Mayorista (Cubitt) · Coordinador(a) de Logística y Bodega",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+      "Director Corporativo Comercial",
+      "Director de Mercadeo · Gerente de Unidad de Negocio de Ventas al Mayor · Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
       "Canales"
      ],
      [
       "2.6 Asignación de inventario y preventa",
-      "Coordinador(a) de Logística y Bodega",
-      "Director(a) Comercial del Grupo",
-      "Analista de Sistemas / Datos · Gerente Regional Comercial / Retail",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+      "Director Corporativo Comercial",
+      "Analista de Tecnología y Sistemas · Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "Mercados · bodega del hub"
      ],
      [
       "2.7 Desempeño comercial y ajuste del plan",
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
       "Comité de Estrategia Comercial",
-      "Analista de Sistemas / Datos · Gerente Comercial (País / Canal)",
+      "Analista de Tecnología y Sistemas · Gerente Comercial",
       "Junta Directiva"
      ]
     ],
@@ -4236,13 +4236,13 @@ window.MANUAL_CONTENIDO = {
       "Odoo",
       "Venta, pedidos, listas e inventario",
       "2.2 · 2.3 · 2.6 · 2.7",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "Plataforma de datos y modelos (Power BI / Fabric)",
       "Sell-out normalizado y modelos de inventario",
       "2.1 · 2.2 · 2.4 · 2.6",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Excel",
@@ -4260,7 +4260,7 @@ window.MANUAL_CONTENIDO = {
       "Lark",
       "Solicitudes a marketing y comunicación",
       "2.5 · 2.6",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ]
     ],
     "interfaces_detalle": [
@@ -4337,11 +4337,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Regional Comercial / Retail",
+     "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
      "participantes": [
-      "Gerente Comercial (País / Canal) — los vendedores y ejecutivos de cuenta recogen el sell-out de sus clientes y los precios de la competencia en el punto de venta.",
-      "Analista de Sistemas / Datos — normaliza el sell-out en la tabla única y valida su calidad.",
-      "Analista de Insights y ROI — aporta la lectura del consumidor y las tendencias de consumo que estudia mercadeo; no decide sobre producto ni cantidades.",
+      "Gerente Comercial — los vendedores y ejecutivos de cuenta recogen el sell-out de sus clientes y los precios de la competencia en el punto de venta.",
+      "Analista de Tecnología y Sistemas — normaliza el sell-out en la tabla única y valida su calidad.",
+      "Gerente de Unidad de Negocio de Insights y ROI — aporta la lectura del consumidor y las tendencias de consumo que estudia mercadeo; no decide sobre producto ni cantidades.",
       "Comité de Estrategia Comercial — recibe el informe y decide qué oportunidades pasan a precio, portafolio o desarrollo de producto."
      ],
      "evidencia": [
@@ -4370,37 +4370,37 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Define el calendario de insumos de mercado del año: qué clientes reportan sell-out y en qué fecha, qué data de terceros se compra por categoría y país, y qué precios de la competencia se levantan cada mes."
       },
       {
        "id": "a2",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Recogen cada mes el sell-out y el inventario de sus clientes, en el formato que cada cliente ya maneja, y registran los precios y promociones de la competencia observados en los puntos de venta de su mercado."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Normaliza el sell-out en la tabla única del grupo —país, fecha, cliente, tienda, producto y unidades— y revisa ceros, faltantes, productos sin homologar y valores atípicos."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Cuando la data de un cliente llega incompleta o fuera de fecha, marca el faltante en la tabla y lo avisa al responsable de la cuenta, en lugar de completar el dato por estimación sin dejar constancia."
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Analiza la participación de la marca, el ticket promedio por categoría y país, los rangos de precio con más volumen y los huecos donde la competencia vende y el grupo no tiene producto."
       },
       {
        "id": "a6",
-       "rol": "Analista de Insights y ROI",
+       "rol": "Gerente de Unidad de Negocio de Insights y ROI",
        "texto": "Aporta la lectura del consumidor —tendencias de consumo y de comunicación, investigación y la data de la app y de ventas— que Insights y ROI produce para mercadeo, como insumo de la lectura de mercado y no como decisión de producto."
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Consolida cada trimestre el informe de inteligencia de mercado con las oportunidades priorizadas por valor esperado, y lo presenta en el comité de estrategia comercial."
       },
       {
@@ -4411,28 +4411,28 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Comercial (País / Canal)",
-       "Analista de Sistemas / Datos",
-       "Analista de Insights y ROI",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Gerente Comercial",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Unidad de Negocio de Insights y ROI",
        "Comité de Estrategia Comercial"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "inicio",
         "n": "Ciclo trimestral o movimiento relevante del mercado"
        },
        {
         "id": "t1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Definir el calendario de insumos de mercado"
        },
        {
         "id": "t2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Recoger sell-out y precios de competencia",
         "sistemas": [
@@ -4441,7 +4441,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Normalizar el sell-out en la tabla única",
         "sistemas": [
@@ -4450,19 +4450,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Data completa y validada?"
        },
        {
         "id": "t4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Marcar el faltante y avisar al responsable"
        },
        {
         "id": "t5",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Analizar participación, precios y huecos",
         "sistemas": [
@@ -4471,13 +4471,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Analista de Insights y ROI",
+        "carril": "Gerente de Unidad de Negocio de Insights y ROI",
         "tipo": "tarea",
         "n": "Aportar tendencias de consumo"
        },
        {
         "id": "t7",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Consolidar el informe trimestral"
        },
@@ -4600,14 +4600,14 @@ window.MANUAL_CONTENIDO = {
        "Sell-out recibido en fecha",
        "Clientes que reportan sell-out en la fecha acordada ÷ clientes con reporte pactado",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "≥ 85 %"
       ],
       [
        "Informe trimestral emitido",
        "Informes presentados al comité ÷ trimestres del año",
        "Trimestral",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "100 %"
       ],
       [
@@ -4621,7 +4621,7 @@ window.MANUAL_CONTENIDO = {
        "Precios de competencia al día",
        "Categorías con precio de competencia actualizado en el mes ÷ categorías activas",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "≥ 90 %"
       ]
      ]
@@ -4635,12 +4635,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Regional Comercial / Retail",
+     "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
      "participantes": [
-      "Analista de Sistemas / Datos — prepara la base histórica y el cálculo de referencia a partir de Odoo y del sell-out.",
-      "Director(a) Comercial del Grupo — construye el plan de venta de la marca representada y aprueba sus cifras.",
-      "Gerente Comercial (País / Canal) — validan el forecast de su mercado cliente por cliente y, en retail, tienda por tienda.",
-      "Coordinador(a) de Logística y Bodega — presenta la necesidad de reposición de Venezuela, el cliente interno de mayor volumen.",
+      "Analista de Tecnología y Sistemas — prepara la base histórica y el cálculo de referencia a partir de Odoo y del sell-out.",
+      "Director Corporativo Comercial — construye el plan de venta de la marca representada y aprueba sus cifras.",
+      "Gerente Comercial — validan el forecast de su mercado cliente por cliente y, en retail, tienda por tienda.",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — presenta la necesidad de reposición de Venezuela, el cliente interno de mayor volumen.",
       "Comité de Estrategia Comercial — revisa unidades, modelos y colores y aprueba el forecast consolidado.",
       "Gerentes Regionales/Gerentes Corporativos — reciben el forecast mensualizado para el presupuesto, la proyección de caja y la de compras."
      ],
@@ -4680,32 +4680,32 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Prepara la base histórica de uno a dos años por país, canal, cliente, familia y producto desde Odoo y la tabla de sell-out, con un cálculo de referencia de la demanda validado con el área comercial."
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Construye el forecast de la marca propia: venta del año anterior más el crecimiento esperado en cada mercado, distribuida por el peso histórico de cada mes y con la política de inventario de seguridad aplicada."
       },
       {
        "id": "a3",
-       "rol": "Director(a) Comercial del Grupo",
+       "rol": "Director Corporativo Comercial",
        "texto": "Construye el plan de venta de la marca representada con su historial por línea, margen y estrategias del año, coherente con el forecast que se comprometerá ante la marca en sus convenciones."
       },
       {
        "id": "a4",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Validan el forecast de su mercado cliente por cliente y, en tiendas propias, tienda por tienda con su estacionalidad; señalan aperturas, cierres y clientes nuevos que la base histórica no refleja."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Presenta el forecast de necesidades de Venezuela, el cliente interno de mayor volumen, con su cobertura objetivo, para que el pedido del país deje de construirse sin proyección."
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Consolida los ejercicios en un solo forecast regional por marca, país, canal, familia y mes, con una versión fechada y la explicación de cada diferencia frente al año anterior."
       },
       {
@@ -4720,30 +4720,30 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Publica la versión aprobada para compras y para marca propia como insumo explícito del plan de compra, y cada trimestre compara lo real contra lo previsto y propone el ajuste documentado cuando el desvío se sostiene."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail",
-       "Director(a) Comercial del Grupo",
-       "Gerente Comercial (País / Canal)",
-       "Coordinador(a) de Logística y Bodega",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Director Corporativo Comercial",
+       "Gerente Comercial",
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "Comité de Estrategia Comercial",
        "Gerentes Regionales/Gerentes Corporativos"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Cierre del año comercial o desvío sostenido"
        },
        {
         "id": "t1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Preparar la base histórica y la referencia",
         "sistemas": [
@@ -4753,7 +4753,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Construir el forecast de la marca propia",
         "sistemas": [
@@ -4762,7 +4762,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Director(a) Comercial del Grupo",
+        "carril": "Director Corporativo Comercial",
         "tipo": "tarea",
         "n": "Construir el plan de la marca representada",
         "sistemas": [
@@ -4771,19 +4771,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Validar el forecast de cada mercado"
        },
        {
         "id": "t5",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Presentar la necesidad de Venezuela"
        },
        {
         "id": "t6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Consolidar el forecast regional versionado"
        },
@@ -4795,7 +4795,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Incorporar los ajustes pedidos"
        },
@@ -4813,7 +4813,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t10",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Publicar para compras y revisar cada trimestre",
         "sistemas": [
@@ -4822,7 +4822,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "fin",
         "n": "Forecast vigente y versionado"
        }
@@ -4946,21 +4946,21 @@ window.MANUAL_CONTENIDO = {
        "Precisión del forecast",
        "1 − (|venta real − forecast| ÷ venta real), por familia y mercado",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "≥ 80 %"
       ],
       [
        "Forecast aprobado a tiempo",
        "Forecast del año aprobado antes del 31 de enero (sí / no)",
        "Anual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "Sí"
       ],
       [
        "Mercados con forecast propio",
        "Mercados que presentan su forecast de necesidades ÷ mercados activos",
        "Anual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "100 %"
       ],
       [
@@ -4981,13 +4981,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) Comercial del Grupo",
+     "dueno": "Director Corporativo Comercial",
      "participantes": [
       "Comité de Estrategia Comercial — aprueba la estructura de precios por mercado y la política de márgenes.",
-      "Director(a) Comercial Mayorista (Cubitt) — lee el precio de la competencia en cada mercado del mayor y propone el precio de la marca propia.",
-      "Gerente Regional Comercial / Retail — calcula costos y márgenes por producto y mercado, y publica las listas vigentes.",
+      "Gerente de Unidad de Negocio de Ventas al Mayor — lee el precio de la competencia en cada mercado del mayor y propone el precio de la marca propia.",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados — calcula costos y márgenes por producto y mercado, y publica las listas vigentes.",
       "Gerentes Regionales/Gerentes Corporativos — por la Dirección de Finanzas, analizan la rentabilidad por país y el efecto cambiario sobre las listas.",
-      "Gerente Comercial (País / Canal) — aplica las listas y solicita, con motivo, cualquier precio fuera de rango."
+      "Gerente Comercial — aplica las listas y solicita, con motivo, cualquier precio fuera de rango."
      ],
      "evidencia": [
       "E-08",
@@ -5015,12 +5015,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Calcula el costo aterrizado y el margen de cada producto por mercado —costo de fábrica, flete, aranceles e impuestos locales— cada vez que cambia un costo o entra un producto nuevo."
       },
       {
        "id": "a2",
-       "rol": "Director(a) Comercial Mayorista (Cubitt)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Levanta el precio de la competencia para cada categoría y mercado del mayor y propone el precio de la marca propia que ese mercado sostiene una vez aplicado el impuesto local."
       },
       {
@@ -5030,7 +5030,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Director(a) Comercial del Grupo",
+       "rol": "Director Corporativo Comercial",
        "texto": "Propone las listas por mercado y tipología de cliente, con el margen mínimo por canal y el rango de descuento que cada nivel puede autorizar sin escalar."
       },
       {
@@ -5040,39 +5040,39 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Director(a) Comercial del Grupo",
+       "rol": "Director Corporativo Comercial",
        "texto": "Documenta cada excepción aprobada —mercado, cliente o producto, motivo y fecha de revisión— para que no se convierta en precio de lista por costumbre."
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Publica las listas vigentes con su fecha en Odoo, las comunica a los canales y prepara la lista de disponibilidad y precio que se envía cada semana a los clientes del mayor."
       },
       {
        "id": "a8",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Aplican las listas; todo precio fuera del rango autorizado se solicita con motivo y se aprueba antes de facturar, y cada trimestre se revisa el margen realizado contra el objetivo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial / Retail",
-       "Director(a) Comercial Mayorista (Cubitt)",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Gerentes Regionales/Gerentes Corporativos",
-       "Director(a) Comercial del Grupo",
+       "Director Corporativo Comercial",
        "Comité de Estrategia Comercial",
-       "Gerente Comercial (País / Canal)"
+       "Gerente Comercial"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "inicio",
-        "n": "Cambio de costo, lanzamiento o movimiento de competencia"
+        "n": "Cambio de costo, lanzamiento o competencia"
        },
        {
         "id": "t1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Calcular costo aterrizado y margen",
         "sistemas": [
@@ -5082,7 +5082,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Director(a) Comercial Mayorista (Cubitt)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Levantar precio de competencia y proponer"
        },
@@ -5094,7 +5094,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Director(a) Comercial del Grupo",
+        "carril": "Director Corporativo Comercial",
         "tipo": "tarea",
         "n": "Proponer listas, margen mínimo y rangos"
        },
@@ -5112,13 +5112,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Director(a) Comercial del Grupo",
+        "carril": "Director Corporativo Comercial",
         "tipo": "tarea",
         "n": "Documentar la excepción aprobada"
        },
        {
         "id": "t7",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Publicar las listas y comunicarlas",
         "sistemas": [
@@ -5127,7 +5127,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t8",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Aplicar las listas y solicitar excepciones",
         "sistemas": [
@@ -5136,7 +5136,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "fin",
         "n": "Listas vigentes aplicadas por los canales"
        }
@@ -5251,28 +5251,28 @@ window.MANUAL_CONTENIDO = {
        "Margen realizado frente a objetivo",
        "Margen bruto real ÷ margen objetivo, por mercado y canal",
        "Mensual",
-       "Director(a) Comercial del Grupo",
+       "Director Corporativo Comercial",
        "≥ 100 %"
       ],
       [
        "Venta dentro de rango autorizado",
        "Venta facturada a precio de lista o dentro del rango ÷ venta total",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "≥ 95 %"
       ],
       [
        "Excepciones documentadas",
        "Excepciones con motivo y fecha de revisión ÷ excepciones aprobadas",
        "Trimestral",
-       "Director(a) Comercial del Grupo",
+       "Director Corporativo Comercial",
        "100 %"
       ],
       [
        "Publicación oportuna de listas",
        "Días entre el cambio de costo y la publicación de la lista ajustada",
        "Por evento",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "≤ 5 días hábiles"
       ]
      ]
@@ -5288,10 +5288,10 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "dueno": "Comité de Estrategia Comercial",
      "participantes": [
-      "Analista de Sistemas / Datos — prepara el análisis de rotación, Pareto y salud del inventario por mercado.",
-      "Gerente Regional Comercial / Retail — propone el surtido por mercado y el plan de salida de lo que se depura.",
-      "Gerente Comercial (País / Canal) — traen lo que piden y rechazan los clientes de su mercado.",
-      "Director(a) de Marca Propia (Cubitt) — evalúa con las fábricas la factibilidad de sustitutos y productos nuevos."
+      "Analista de Tecnología y Sistemas — prepara el análisis de rotación, Pareto y salud del inventario por mercado.",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados — propone el surtido por mercado y el plan de salida de lo que se depura.",
+      "Gerente Comercial — traen lo que piden y rechazan los clientes de su mercado.",
+      "Director Corporativo de Innovación y Desarrollo de Productos — evalúa con las fábricas la factibilidad de sustitutos y productos nuevos."
      ],
      "evidencia": [
       "E-63",
@@ -5319,22 +5319,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Prepara cada trimestre el análisis de rotación, Pareto de venta y salud del inventario por mercado, señalando las referencias con más de seis meses de inventario y las que se agotan antes de reponerse."
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Propone el surtido de cada mercado: referencias a incorporar, a reforzar y a depurar, y el peso planificado por color, modelo y variante para el ciclo siguiente."
       },
       {
        "id": "a3",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Aportan la retroalimentación de sus clientes —qué producto piden a qué precio, cuál ya no quieren— y cuidan que el surtido de cada cliente no se reduzca a las pocas referencias que rotan."
       },
       {
        "id": "a4",
-       "rol": "Director(a) de Marca Propia (Cubitt)",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Evalúa con las fábricas la factibilidad y el tiempo de los sustitutos o productos nuevos que el surtido requiere, y lo que implica retirar una referencia en producción."
       },
       {
@@ -5344,33 +5344,33 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Para cada referencia depurada define el plan de salida —promoción, liquidación o traslado a otro mercado— que se lleva al calendario promocional antes de que el inventario envejezca."
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Publica el surtido aprobado a compras, a marca propia y a los canales, como base del forecast y de la asignación del ciclo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Comercial (País / Canal)",
-       "Director(a) de Marca Propia (Cubitt)",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Gerente Comercial",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "Comité de Estrategia Comercial"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Ciclo trimestral o referencia con desempeño atípico"
        },
        {
         "id": "t1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Analizar rotación, Pareto y salud del inventario",
         "sistemas": [
@@ -5379,19 +5379,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Proponer el surtido por mercado"
        },
        {
         "id": "t3",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Aportar la retroalimentación de clientes"
        },
        {
         "id": "t4",
-        "carril": "Director(a) de Marca Propia (Cubitt)",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Evaluar sustitutos y productos nuevos"
        },
@@ -5409,13 +5409,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Definir el plan de salida"
        },
        {
         "id": "t7",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Publicar el surtido aprobado",
         "sistemas": [
@@ -5424,7 +5424,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "fin",
         "n": "Surtido vigente por mercado"
        }
@@ -5531,21 +5531,21 @@ window.MANUAL_CONTENIDO = {
        "Inventario envejecido",
        "Valor del inventario con más de seis meses ÷ valor del inventario total",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "≤ 15 %"
       ],
       [
        "Depuraciones con plan de salida",
        "Referencias depuradas con plan de salida en el calendario ÷ referencias depuradas",
        "Trimestral",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "100 %"
       ],
       [
        "Concentración de la venta",
        "Venta de las referencias Pareto ÷ venta total, por mercado",
        "Trimestral",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "Referencia de seguimiento"
       ],
       [
@@ -5566,13 +5566,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Regional Comercial / Retail",
+     "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
      "participantes": [
-      "Gerente Corporativo(a) de Mercadeo — mapea las campañas de comunicación sobre el calendario y encarga las piezas a Diseño y Estrategia de Marca; no define las promociones ni decide sobre el stock.",
-      "Director(a) Comercial Mayorista (Cubitt) — incorpora al calendario las campañas con las cadenas ancla de cada mercado y la reserva de mercancía que requieren.",
+      "Director de Mercadeo — mapea las campañas de comunicación sobre el calendario y encarga las piezas a Diseño y Estrategia de Marca; no define las promociones ni decide sobre el stock.",
+      "Gerente de Unidad de Negocio de Ventas al Mayor — incorpora al calendario las campañas con las cadenas ancla de cada mercado y la reserva de mercancía que requieren.",
       "Comité de Estrategia Comercial — aprueba el calendario anual.",
-      "Coordinador(a) de Logística y Bodega — detecta el inventario que necesita rotación y propone las promociones del mes en cada país.",
-      "Director(a) Comercial del Grupo — único aprobador de las promociones que no cumplen el margen mínimo."
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — detecta el inventario que necesita rotación y propone las promociones del mes en cada país.",
+      "Director Corporativo Comercial — único aprobador de las promociones que no cumplen el margen mínimo."
      ],
      "evidencia": [
       "E-22",
@@ -5603,17 +5603,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Arma a inicio de año el calendario comercial: temporadas fuertes, fechas especiales por país, la grilla anual de lanzamientos de producto y las ventanas de descuento por cambio de línea, sin que dos lanzamientos compitan entre sí."
       },
       {
        "id": "a2",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Mapea sobre ese calendario las campañas de comunicación y su presupuesto por canal, y señala los plazos mínimos que necesita Diseño y Estrategia de Marca para producir cada una."
       },
       {
        "id": "a3",
-       "rol": "Director(a) Comercial Mayorista (Cubitt)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Incorpora las campañas con las cadenas ancla de cada mercado y la reserva de mercancía para ellas antes del lanzamiento, de modo que el mayor participe desde el inicio y no se entere después."
       },
       {
@@ -5623,61 +5623,61 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Cada mes, en la sesión de promociones de cada país con retail, tiendas y comercio electrónico, propone las promociones sobre el inventario que necesita rotar, con su margen resultante."
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Aprueba directamente las promociones que respetan el margen mínimo escrito y el stock disponible, y verifica los permisos regulatorios que exige cada país antes de publicarlas."
       },
       {
        "id": "a7",
-       "rol": "Director(a) Comercial del Grupo",
+       "rol": "Director Corporativo Comercial",
        "texto": "Aprueba o rechaza, como único aprobador, las promociones por debajo del margen mínimo, en un plazo máximo de dos días hábiles y sin reabrir las ya aprobadas."
       },
       {
        "id": "a8",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Ejecuta la comunicación de la promoción aprobada en los canales del país —las piezas las produce Diseño y Estrategia de Marca y las adapta cada Mercadeo país— con el brief que recibe de comercial y sin cambios a mitad de la campaña salvo quiebre de stock."
       },
       {
        "id": "a9",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Mide el resultado de cada promoción —venta en el período frente a un período comparable sin promoción— y lo lleva a la sesión siguiente para ajustar las próximas."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Corporativo(a) de Mercadeo",
-       "Director(a) Comercial Mayorista (Cubitt)",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
+       "Director de Mercadeo",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Comité de Estrategia Comercial",
-       "Coordinador(a) de Logística y Bodega",
-       "Director(a) Comercial del Grupo"
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento",
+       "Director Corporativo Comercial"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "inicio",
         "n": "Inicio del año o sesión mensual de promociones"
        },
        {
         "id": "t1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Armar el calendario comercial anual"
        },
        {
         "id": "t2",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Mapear campañas y presupuesto de comunicación"
        },
        {
         "id": "t3",
-        "carril": "Director(a) Comercial Mayorista (Cubitt)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Incorporar campañas con cadenas ancla"
        },
@@ -5689,7 +5689,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t5",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Proponer las promociones del mes",
         "sistemas": [
@@ -5699,25 +5699,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "decision",
         "n": "¿Respeta el margen mínimo?"
        },
        {
         "id": "t6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Aprobar y verificar permisos"
        },
        {
         "id": "t7",
-        "carril": "Director(a) Comercial del Grupo",
+        "carril": "Director Corporativo Comercial",
         "tipo": "tarea",
         "n": "Aprobar como único aprobador"
        },
        {
         "id": "t8",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Ejecutar la comunicación de la promoción",
         "sistemas": [
@@ -5726,7 +5726,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t9",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Medir el resultado de la promoción",
         "sistemas": [
@@ -5735,7 +5735,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "fin",
         "n": "Promoción ejecutada y medida"
        }
@@ -5852,28 +5852,28 @@ window.MANUAL_CONTENIDO = {
        "Calendario aprobado a tiempo",
        "Calendario comercial anual aprobado antes de iniciar el año (sí / no)",
        "Anual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "Sí"
       ],
       [
        "Tiempo de aprobación",
        "Días hábiles entre la propuesta y la aprobación de una promoción",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "≤ 2 días"
       ],
       [
        "Promociones modificadas en curso",
        "Promociones cambiadas después de publicadas ÷ promociones publicadas",
        "Mensual",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "≤ 10 %"
       ],
       [
        "Efecto de la promoción",
        "Venta del período con promoción ÷ venta de un período comparable sin promoción",
        "Por promoción",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "> 1,0"
       ]
      ]
@@ -5887,11 +5887,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) Comercial del Grupo",
+     "dueno": "Director Corporativo Comercial",
      "participantes": [
-      "Coordinador(a) de Logística y Bodega — consolida los pedidos de reposición de países, tiendas y clientes especiales con su cobertura objetivo, y comunica la asignación.",
-      "Analista de Sistemas / Datos — cruza la demanda con el inventario del hub, el tránsito y lo confirmado por la marca representada.",
-      "Gerente Regional Comercial / Retail — gestiona la preventa contra tránsito y las reservas para cuentas clave y campañas."
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — consolida los pedidos de reposición de países, tiendas y clientes especiales con su cobertura objetivo, y comunica la asignación.",
+      "Analista de Tecnología y Sistemas — cruza la demanda con el inventario del hub, el tránsito y lo confirmado por la marca representada.",
+      "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados — gestiona la preventa contra tránsito y las reservas para cuentas clave y campañas."
      ],
      "evidencia": [
       "E-05",
@@ -5918,57 +5918,57 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Consolida cada mes los pedidos de reposición de los países, las tiendas propias y los clientes especiales, cada uno con su cobertura objetivo —de tres a cuatro meses para Venezuela— y la venta que lo respalda."
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Cruza la demanda consolidada con el inventario disponible en el hub de Zona Libre, lo que viene en tránsito con su fecha estimada y lo que la marca representada confirmó para el período."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Determina si la demanda excede lo disponible; cuando no la excede, la asignación se libera tal como fue pedida y solo se revisan los pedidos que rompen el margen o el crédito."
       },
       {
        "id": "a4",
-       "rol": "Director(a) Comercial del Grupo",
+       "rol": "Director Corporativo Comercial",
        "texto": "Cuando la demanda excede lo disponible, aplica la regla de reparto escrita: primero los compromisos firmados y las preventas pagadas, luego las reservas nominales, los mínimos por mercado y el resto en proporción a la venta."
       },
       {
        "id": "a5",
-       "rol": "Director(a) Comercial del Grupo",
+       "rol": "Director Corporativo Comercial",
        "texto": "Registra para cada mercado y referencia lo pedido frente a lo asignado, de modo que la demanda que no se atendió quede visible para el forecast y para la negociación con la marca representada."
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Gestiona la preventa con los clientes clave contra la mercancía en tránsito, con pago anticipado cuando corresponde, y separa las reservas para campañas y cadenas antes de liberar el resto."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Comunica la asignación aprobada a cada mercado y a la bodega del hub para la preparación del despacho, con las cantidades por referencia y la fecha estimada."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Logística y Bodega",
-       "Analista de Sistemas / Datos",
-       "Director(a) Comercial del Grupo",
-       "Gerente Regional Comercial / Retail"
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento",
+       "Analista de Tecnología y Sistemas",
+       "Director Corporativo Comercial",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "inicio",
         "n": "Ciclo mensual o llegada de mercancía"
        },
        {
         "id": "t1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Consolidar pedidos con su cobertura",
         "sistemas": [
@@ -5978,7 +5978,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Cruzar demanda con disponible y tránsito",
         "sistemas": [
@@ -5988,25 +5988,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿La demanda excede lo disponible?"
        },
        {
         "id": "t3",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Liberar la asignación pedida"
        },
        {
         "id": "t4",
-        "carril": "Director(a) Comercial del Grupo",
+        "carril": "Director Corporativo Comercial",
         "tipo": "tarea",
         "n": "Aplicar la regla de reparto escrita"
        },
        {
         "id": "t5",
-        "carril": "Director(a) Comercial del Grupo",
+        "carril": "Director Corporativo Comercial",
         "tipo": "tarea",
         "n": "Registrar lo pedido frente a lo asignado",
         "sistemas": [
@@ -6015,13 +6015,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Gestionar preventa y reservas"
        },
        {
         "id": "t7",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Comunicar la asignación a mercados y bodega",
         "sistemas": [
@@ -6030,7 +6030,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "fin",
         "n": "Asignación comunicada y registrada"
        }
@@ -6136,28 +6136,28 @@ window.MANUAL_CONTENIDO = {
        "Nivel de atención de la demanda",
        "Unidades asignadas ÷ unidades pedidas, por mercado y referencia",
        "Mensual",
-       "Director(a) Comercial del Grupo",
+       "Director Corporativo Comercial",
        "Referencia de seguimiento"
       ],
       [
        "Demanda no atendida registrada",
        "Mercados con registro de lo pedido frente a lo asignado ÷ mercados que pidieron",
        "Mensual",
-       "Director(a) Comercial del Grupo",
+       "Director Corporativo Comercial",
        "100 %"
       ],
       [
        "Tiempo de aprobación del pedido",
        "Días entre la recepción del pedido y su liberación a bodega",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "≤ 2 días hábiles"
       ],
       [
        "Cobertura frente a objetivo",
        "Semanas de inventario por mercado ÷ semanas objetivo",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "0,9 – 1,2"
       ]
      ]
@@ -6171,10 +6171,10 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Regional Comercial / Retail",
+     "dueno": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
      "participantes": [
-      "Analista de Sistemas / Datos — mantiene el tablero oficial y la calidad de la cifra que lo alimenta.",
-      "Gerente Comercial (País / Canal) — leen cada semana el desempeño de su mercado o canal con su equipo y explican los desvíos.",
+      "Analista de Tecnología y Sistemas — mantiene el tablero oficial y la calidad de la cifra que lo alimenta.",
+      "Gerente Comercial — leen cada semana el desempeño de su mercado o canal con su equipo y explican los desvíos.",
       "Comité de Estrategia Comercial — decide los ajustes al forecast, al surtido o al calendario."
      ],
      "evidencia": [
@@ -6205,22 +6205,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Actualiza cada día el tablero oficial con la venta cerrada de Odoo por marca, país, canal, vendedor, cliente y familia, con meta anual, meta a la fecha y semáforo, sobre la infraestructura que administra sistemas."
       },
       {
        "id": "a2",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Leen cada semana el desempeño de su mercado o canal con su equipo, explican los desvíos frente a la meta y registran las acciones comerciales que toman, como ya hacen las tiendas en su reunión de los lunes."
       },
       {
        "id": "a3",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Consolida cada mes el desempeño regional: avance frente a la meta anual y a la fecha, proyección de cierre, comparación con el año anterior y desvíos por país, canal y familia."
       },
       {
        "id": "a4",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Evalúa si algún desvío se sostiene lo suficiente para afectar el plan y, en ese caso, prepara la propuesta de ajuste del forecast, del surtido o del calendario con su efecto en compras."
       },
       {
@@ -6230,27 +6230,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "texto": "Entrega el resumen mensual del desempeño comercial para el cuadro de indicadores de la Junta, con la misma cifra que muestra el tablero oficial."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Gerente Comercial (País / Canal)",
-       "Gerente Regional Comercial / Retail",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Comercial",
+       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
        "Comité de Estrategia Comercial"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Cierre del día, de la semana o del mes"
        },
        {
         "id": "t1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Actualizar el tablero oficial",
         "sistemas": [
@@ -6260,13 +6260,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Leer el desempeño con el equipo"
        },
        {
         "id": "t3",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Consolidar el desempeño regional",
         "sistemas": [
@@ -6275,13 +6275,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "decision",
         "n": "¿Desvío sostenido frente al plan?"
        },
        {
         "id": "t4",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Proponer el ajuste del plan"
        },
@@ -6293,13 +6293,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "tarea",
         "n": "Entregar el resumen a la Junta"
        },
        {
         "id": "f1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados",
         "tipo": "fin",
         "n": "Desempeño leído y plan ajustado"
        }
@@ -6386,7 +6386,7 @@ window.MANUAL_CONTENIDO = {
        "Los vendedores no usan los tableros; los modelos se generan y nadie los consulta.",
        "Media",
        "Medio",
-       "Lectura semanal guiada por el/la Gerente Comercial (País / Canal) de cada mercado con un plan simple por vendedor."
+       "Lectura semanal guiada por el/la Gerente Comercial de cada mercado con un plan simple por vendedor."
       ],
       [
        "Reportes que dependen de una persona",
@@ -6404,21 +6404,21 @@ window.MANUAL_CONTENIDO = {
        "Oportunidad del tablero",
        "Días con el tablero actualizado antes de las 9:00 ÷ días hábiles",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "≥ 95 %"
       ],
       [
        "Cobertura del tablero oficial",
        "Canales y mercados incluidos en el tablero oficial ÷ canales y mercados activos",
        "Trimestral",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Lecturas semanales realizadas",
        "Lecturas semanales registradas ÷ semanas del período, por mercado",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "≥ 90 %"
       ],
       [
@@ -6440,22 +6440,22 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual describe cómo Grupo Kenex desarrolla los productos de su marca propia, Cubitt: cómo nace y se evalúa una idea de producto, cómo se eligen y homologan las fábricas, cómo se diseña y especifica, cómo se prueban y aprueban las muestras, cómo evoluciona el software de la marca y cómo se gestionan las colecciones bajo licencia.",
     "alcance": "Desde la oportunidad de producto hasta la especificación congelada para producción, incluidos el software de la marca y las licencias de terceros. No incluye la compra recurrente a las fábricas, la logística de importación ni el lanzamiento comercial, que documentan Compras y Abastecimiento, Logística y Gobierno de Portafolio. La marca representada no tiene desarrollo propio: lo hace su fabricante.",
     "audiencia": [
-     "Director(a) de Marca Propia (Cubitt)",
-     "Especialista de Producto / Proyecto",
-     "Encargado(a) de Sourcing (China)",
+     "Director Corporativo de Innovación y Desarrollo de Productos",
+     "Especialista de Producto y Proyectos",
+     "Coordinador de Compras / Sourcing China",
      "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
      "Gerente Regional Comercial / Retail",
-     "Gerente Corporativo(a) de Mercadeo",
-     "Gerente de Postventa (corporativo)"
+     "Director de Mercadeo",
+     "Gerente de Unidad de Negocio de Postventa (corporativo)"
     ]
    },
    "contexto": {
     "estado": "borrador",
-    "ubicacion": "R&D y Desarrollo de Producto es el macroproceso estratégico que sostiene la apuesta central del grupo: consolidar una marca propia que ya compite en más de veinte países y que el grupo considera el futuro de la empresa. Recibe de Planeación Comercial las oportunidades y la lectura del mercado, y entrega a Compras y a Gobierno de Portafolio productos especificados, listos para producir y lanzar.\n\nHoy el área está en plena construcción. La dirección de marca propia concentra la relación con las fábricas y las decisiones de producto; tiene un(a) Encargado(a) de Sourcing (China) para buscar fábricas y seguir la producción, un especialista de producto en Panamá que prueba los equipos y canaliza las fallas, una coordinación de producto que crea los códigos y lleva las licencias, y una diseñadora industrial recién incorporada. No existe todavía un analista de mercado ni un equipo propio de software: la aplicación y el firmware dependen de la fábrica.\n\nLa Presidencia fijó un criterio que este manual respeta en todos sus procesos: la necesidad de producto la detecta el área comercial y la decide la dirección de marca propia con su comité; marketing acompaña con tendencias, empaque y campaña, pero no aprueba muestras ni confirma órdenes. Por ser un macroproceso estratégico, su validación corresponde a la Junta Directiva.",
+    "ubicacion": "R&D y Desarrollo de Producto es el macroproceso estratégico que sostiene la apuesta central del grupo: consolidar una marca propia que ya compite en más de veinte países y que el grupo considera el futuro de la empresa. Recibe de Planeación Comercial las oportunidades y la lectura del mercado, y entrega a Compras y a Gobierno de Portafolio productos especificados, listos para producir y lanzar.\n\nHoy el área está en plena construcción. La dirección de marca propia concentra la relación con las fábricas y las decisiones de producto; tiene un(a) Coordinador de Compras / Sourcing China para buscar fábricas y seguir la producción, un especialista de producto en Panamá que prueba los equipos y canaliza las fallas, una coordinación de producto que crea los códigos y lleva las licencias, y una diseñadora industrial recién incorporada. No existe todavía un analista de mercado ni un equipo propio de software: la aplicación y el firmware dependen de la fábrica.\n\nLa Presidencia fijó un criterio que este manual respeta en todos sus procesos: la necesidad de producto la detecta el área comercial y la decide la dirección de marca propia con su comité; marketing acompaña con tendencias, empaque y campaña, pero no aprueba muestras ni confirma órdenes. Por ser un macroproceso estratégico, su validación corresponde a la Junta Directiva.",
     "duenos": [
      [
       "Macroproceso",
-      "Director(a) de Marca Propia (Cubitt)",
+      "Director Corporativo de Innovación y Desarrollo de Productos",
       "Decide qué se desarrolla, con qué fábrica y cuándo se aprueba cada muestra; conduce la relación con las fábricas y la estrategia de software."
      ],
      [
@@ -6465,12 +6465,12 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Procesos",
-      "Especialista de Producto / Proyecto",
+      "Especialista de Producto y Proyectos",
       "Registra oportunidades y muestras, prueba productos y versiones, crea los códigos y gestiona las licencias."
      ],
      [
       "Procesos",
-      "Encargado(a) de Sourcing (China)",
+      "Coordinador de Compras / Sourcing China",
       "Busca y homologa fábricas en origen y lleva su control de producción, tránsito y pagos."
      ]
     ],
@@ -6553,7 +6553,7 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Director(a) de Marca Propia (Cubitt)",
+      "Director Corporativo de Innovación y Desarrollo de Productos",
       "Grupo — marca propia",
       "Dirige el desarrollo de producto y la relación con las fábricas; aprueba muestras y fábricas.",
       "Qué fábrica se homologa, qué muestra se aprueba, qué entra al backlog de software.",
@@ -6567,21 +6567,21 @@ window.MANUAL_CONTENIDO = {
       "A la Junta cuando la inversión lo requiere."
      ],
      [
-      "Especialista de Producto / Proyecto",
+      "Especialista de Producto y Proyectos",
       "Panamá",
       "Prueba productos y versiones, registra muestras y oportunidades, crea códigos y gestiona licencias.",
       "Resultado de la prueba técnica.",
       "A la dirección de marca propia."
      ],
      [
-      "Encargado(a) de Sourcing (China)",
+      "Coordinador de Compras / Sourcing China",
       "China",
       "Busca fábricas, solicita cotizaciones y sigue la producción, el tránsito y los pagos.",
       "Preselección de fábricas.",
       "A la dirección de marca propia."
      ],
      [
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Regional",
       "Aporta tendencias y diseña empaque y campaña.",
       "Empaque y comunicación.",
@@ -6593,7 +6593,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de R&D (Cubitt)",
       "Evaluar y decidir las oportunidades de producto de la marca propia.",
       "Mensual como deber ser; hoy cuando coinciden sus miembros",
-      "Director(a) de Marca Propia (Cubitt) · directores comerciales · gerencia regional de planificación comercial · coordinación de producto",
+      "Director Corporativo de Innovación y Desarrollo de Productos · directores comerciales · gerencia regional de planificación comercial · coordinación de producto",
       "Desarrollar, aplazar o descartar; grilla de lanzamientos",
       "Base de oportunidades con evaluación",
       "Decisión registrada; hoy sin registro"
@@ -6728,42 +6728,42 @@ window.MANUAL_CONTENIDO = {
       "3.1 Generación y evaluación de oportunidades",
       "Gerente Corporativo de Desarrollo y Calidad de Productos",
       "Comité Comercial y de Producto",
-      "Director Comercial · Gerente de Ventas al Mayor · Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados · Director de Diseño y Estrategia de Marca · Director de Mercadeo",
-      "Director de Innovación y Desarrollo de Productos"
+      "Director Comercial · Gerente de Unidad de Negocio de Ventas al Mayor · Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados · Director de Diseño y Estrategia de Marca · Director de Mercadeo",
+      "Director Corporativo de Innovación y Desarrollo de Productos"
      ],
      [
       "3.2 Sourcing y homologación de fábricas",
-      "Encargado(a) de Sourcing (China)",
-      "Director de Innovación y Desarrollo de Productos",
-      "Especialista de Calidad y Pruebas de Producto (QA) · Gerente Corporativo de Desarrollo y Calidad de Productos · Asesor(a) Jurídico(a) Externo(a) del Grupo",
+      "Coordinador de Compras / Sourcing China",
+      "Director Corporativo de Innovación y Desarrollo de Productos",
+      "Especialista de Producto y Proyectos (QA) · Gerente Corporativo de Desarrollo y Calidad de Productos · Consultor Jurídico",
       "Director de Compras"
      ],
      [
       "3.3 Diseño y especificación",
       "Gerente Corporativo de Desarrollo y Calidad de Productos · Gerente Corporativo de Innovación y Tecnología de Productos",
-      "Director de Innovación y Desarrollo de Productos",
-      "Director de Mercadeo · Director de Diseño y Estrategia de Marca · Especialista de Calidad y Pruebas de Producto (QA)",
+      "Director Corporativo de Innovación y Desarrollo de Productos",
+      "Director de Mercadeo · Director de Diseño y Estrategia de Marca · Especialista de Producto y Proyectos (QA)",
       "Director de Compras · Gerente de Proyectos (PMO)"
      ],
      [
       "3.4 Muestras y aprobación",
-      "Gerente Corporativo de Desarrollo y Calidad de Productos · Especialista de Calidad y Pruebas de Producto (QA)",
+      "Gerente Corporativo de Desarrollo y Calidad de Productos · Especialista de Producto y Proyectos (QA)",
       "Comité Comercial y de Producto",
-      "Director de Innovación y Desarrollo de Productos · Gerente Corporativo de Innovación y Tecnología de Productos",
+      "Director Corporativo de Innovación y Desarrollo de Productos · Gerente Corporativo de Innovación y Tecnología de Productos",
       "Director de Compras · Gerente de Proyectos (PMO)"
      ],
      [
       "3.5 Software y aplicación de marca",
-      "Gerente Corporativo de Innovación y Tecnología de Productos · Especialista de Calidad y Pruebas de Producto (QA)",
-      "Director de Innovación y Desarrollo de Productos",
-      "Gerente de Postventa · Fábrica (firmware)",
+      "Gerente Corporativo de Innovación y Tecnología de Productos · Especialista de Producto y Proyectos (QA)",
+      "Director Corporativo de Innovación y Desarrollo de Productos",
+      "Gerente de Unidad de Negocio de Postventa · Fábrica (firmware)",
       "Junta Directiva"
      ],
      [
       "3.6 Licencias de terceros",
       "Gerente Corporativo de Desarrollo y Calidad de Productos",
       "Comité Comercial y de Producto",
-      "Director de Innovación y Desarrollo de Productos · Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados · Gerente Corporativo de Diseño y Creatividad · Asesor(a) Jurídico(a) Externo(a) del Grupo",
+      "Director Corporativo de Innovación y Desarrollo de Productos · Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados · Gerente Corporativo de Diseño y Creatividad · Consultor Jurídico",
       "Director de Compras"
      ]
     ],
@@ -6772,13 +6772,13 @@ window.MANUAL_CONTENIDO = {
       "Lark",
       "Control por fábrica, base de muestras, pruebas, fallas de software",
       "3.2 · 3.4 · 3.5 · 3.6",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Odoo",
       "Códigos de producto y tránsito",
       "3.3",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "WeChat y mensajería",
@@ -6851,12 +6851,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director de Innovación y Desarrollo de Productos",
+     "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
      "participantes": [
-      "Comité Comercial y de Producto — integrado por Director de Innovación y Desarrollo de Productos, Director Comercial, Gerente Corporativo de Desarrollo y Calidad de Productos, Gerente de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados, Director de Diseño y Estrategia de Marca y Director de Mercadeo; decide desarrollar, aplazar o descartar.",
+      "Comité Comercial y de Producto — integrado por Director Corporativo de Innovación y Desarrollo de Productos, Director Comercial, Gerente Corporativo de Desarrollo y Calidad de Productos, Gerente de Unidad de Negocio de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados, Director de Diseño y Estrategia de Marca y Director de Mercadeo; decide desarrollar, aplazar o descartar.",
       "Gerente Corporativo de Desarrollo y Calidad de Productos — registra las oportunidades, consolida los insumos de los viajes a fábricas y prepara la ficha técnica y el seguimiento del portafolio.",
       "Director Comercial — aporta visión estratégica comercial y valida en comité la pertinencia de negocio de cada oportunidad.",
-      "Gerente de Ventas al Mayor — trae las oportunidades detectadas en clientes y canales comerciales con volumen y precio objetivo.",
+      "Gerente de Unidad de Negocio de Ventas al Mayor — trae las oportunidades detectadas en clientes y canales comerciales con volumen y precio objetivo.",
       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados — aporta pronósticos de demanda, brechas de portafolio y evaluación comercial de nuevos mercados.",
       "Director de Diseño y Estrategia de Marca — entra desde la ideación con las tendencias de color, estética, identidad y experiencia de uso.",
       "Director de Mercadeo — aporta la lectura del consumidor, customer insights y el brief de consumidor como insumo de evaluación y posicionamiento."
@@ -6888,12 +6888,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Inicia el ciclo anual de desarrollo de producto incorporando como insumo principal los hallazgos y propuestas recogidos tras los viajes a fábricas en origen (aproximadamente dos veces al año en China)."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Ventas al Mayor",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Aporta, junto con el Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados y el Director Comercial, las oportunidades que surgen de clientes, canales y análisis de demanda con volumen y precio objetivo."
       },
       {
@@ -6908,7 +6908,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Evalúa cada oportunidad: encaje con el ecosistema de la marca, viabilidad técnica con las fábricas, costo estimado incluidos moldes y muestras, y margen esperado frente al precio objetivo."
       },
       {
@@ -6923,14 +6923,14 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Para cada oportunidad aprobada emite el brief inicial junto con el Gerente Corporativo de Desarrollo y Calidad de Productos y la ubica en la grilla anual de lanzamientos para no saturar a los equipos comerciales y de mercadeo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director de Innovación y Desarrollo de Productos",
-       "Gerente de Ventas al Mayor",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Director de Mercadeo",
        "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Comité Comercial y de Producto"
@@ -6938,19 +6938,19 @@ window.MANUAL_CONTENIDO = {
       "nodos": [
        {
         "id": "i",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "inicio",
         "n": "Ciclo anual post-viaje o nueva idea de mercado"
        },
        {
         "id": "t0",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Consolidar insumos post-viaje a fábricas y abrir ciclo anual"
        },
        {
         "id": "t1",
-        "carril": "Gerente de Ventas al Mayor",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Aportar oportunidades comerciales y de demanda (volumen y precio)"
        },
@@ -6971,7 +6971,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Evaluar encaje, viabilidad técnica y margen"
        },
@@ -6992,13 +6992,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Emitir brief inicial y ubicar en la grilla anual"
        },
        {
         "id": "f1",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "fin",
         "n": "Oportunidad aprobada con brief"
        },
@@ -7124,14 +7124,14 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de evaluación",
        "Días entre el registro de la oportunidad y la decisión del comité",
        "Trimestral",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "≤ 30 días"
       ],
       [
        "Productos planificados frente a desarrollados",
        "Productos lanzados ÷ productos aprobados para el año",
        "Anual",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "Referencia de seguimiento"
       ],
       [
@@ -7145,7 +7145,7 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento de reuniones de seguimiento del proceso",
        "Reuniones de seguimiento del Comité Comercial y de Producto realizadas con acta ÷ reuniones programadas en el ciclo",
        "Trimestral",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "100 %"
       ]
      ]
@@ -7159,12 +7159,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director de Innovación y Desarrollo de Productos",
+     "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
      "participantes": [
-      "Encargado(a) de Sourcing (China) — busca y preselecciona fábricas en origen, solicita cotizaciones y lleva el control de producción, tránsito y pagos por fábrica.",
-      "Especialista de Calidad y Pruebas de Producto (QA) — ejecuta las pruebas técnicas sobre las muestras de evaluación y verifica la capacidad técnica de la fábrica con la lista de verificación.",
+      "Coordinador de Compras / Sourcing China — busca y preselecciona fábricas en origen, solicita cotizaciones y lleva el control de producción, tránsito y pagos por fábrica.",
+      "Especialista de Producto y Proyectos (QA) — ejecuta las pruebas técnicas sobre las muestras de evaluación y verifica la capacidad técnica de la fábrica con la lista de verificación.",
       "Gerente Corporativo de Desarrollo y Calidad de Productos — coordina el seguimiento técnico de las pruebas con QA y consolida la evaluación para la decisión de homologación.",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo — formaliza el acuerdo de confidencialidad y el contrato con la fábrica."
+      "Consultor Jurídico — formaliza el acuerdo de confidencialidad y el contrato con la fábrica."
      ],
      "evidencia": [
       "E-60",
@@ -7192,68 +7192,68 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Define la necesidad de una fábrica nueva: una ampliación de catálogo que los proveedores actuales no ofrecen, una categoría o capacidad técnica faltante, o una fábrica con desempeño insuficiente en calidad o tiempos."
       },
       {
        "id": "a2",
-       "rol": "Encargado(a) de Sourcing (China)",
+       "rol": "Coordinador de Compras / Sourcing China",
        "texto": "Busca y preselecciona fábricas en origen por referencias, ferias y visitas, y les solicita cotización, pedido mínimo, tiempos, certificaciones y muestras de su capacidad."
       },
       {
        "id": "a3",
-       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
-       "texto": "Realiza las pruebas técnicas a las muestras y evalúa la capacidad técnica de cada fábrica con la lista de verificación del producto, reportando los hallazgos al Gerente Corporativo de Desarrollo y Calidad de Productos y al Director de Innovación y Desarrollo de Productos."
+       "rol": "Especialista de Producto y Proyectos (QA)",
+       "texto": "Realiza las pruebas técnicas a las muestras y evalúa la capacidad técnica de cada fábrica con la lista de verificación del producto, reportando los hallazgos al Gerente Corporativo de Desarrollo y Calidad de Productos y al Director Corporativo de Innovación y Desarrollo de Productos."
       },
       {
        "id": "a4",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Decide si la fábrica se homologa, con el informe técnico de QA, las condiciones comerciales y el riesgo de depender de ella para una categoría completa."
       },
       {
        "id": "a5",
-       "rol": "Encargado(a) de Sourcing (China)",
+       "rol": "Coordinador de Compras / Sourcing China",
        "texto": "Registra el descarte con su motivo cuando la fábrica no se homologa, para que la búsqueda siguiente no repita la evaluación."
       },
       {
        "id": "a6",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Formaliza con la fábrica homologada el acuerdo de confidencialidad y el contrato: propiedad de diseños y moldes, calidad esperada, plazos y tratamiento de la producción defectuosa."
       },
       {
        "id": "a7",
-       "rol": "Encargado(a) de Sourcing (China)",
+       "rol": "Coordinador de Compras / Sourcing China",
        "texto": "Incorpora la fábrica a la cartera con su carpeta de control compartida: órdenes, producción, tránsito, llegada estimada, destino y pagos."
       },
       {
        "id": "a8",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Evalúa cada año el desempeño de las fábricas de la cartera —calidad medida por garantías, cumplimiento de tiempos, respuesta a fallas— y decide mantener, desarrollar o sustituir cada una."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director de Innovación y Desarrollo de Productos",
-       "Encargado(a) de Sourcing (China)",
-       "Especialista de Calidad y Pruebas de Producto (QA)",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo"
+       "Director Corporativo de Innovación y Desarrollo de Productos",
+       "Coordinador de Compras / Sourcing China",
+       "Especialista de Producto y Proyectos (QA)",
+       "Consultor Jurídico"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "inicio",
         "n": "Ampliación de catálogo o nueva categoría"
        },
        {
         "id": "t1",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Definir la necesidad de fábrica"
        },
        {
         "id": "t2",
-        "carril": "Encargado(a) de Sourcing (China)",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "tarea",
         "n": "Buscar y preseleccionar fábricas",
         "sistemas": [
@@ -7262,19 +7262,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "tarea",
         "n": "Ejecutar pruebas técnicas de QA a muestras y capacidad"
        },
        {
         "id": "d1",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "decision",
         "n": "¿Se homologa la fábrica?"
        },
        {
         "id": "t4",
-        "carril": "Encargado(a) de Sourcing (China)",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "tarea",
         "n": "Registrar el descarte con su motivo",
         "sistemas": [
@@ -7283,13 +7283,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t5",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Formalizar confidencialidad y contrato"
        },
        {
         "id": "t6",
-        "carril": "Encargado(a) de Sourcing (China)",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "tarea",
         "n": "Incorporar la fábrica con su control",
         "sistemas": [
@@ -7298,19 +7298,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Evaluar el desempeño anual de la cartera"
        },
        {
         "id": "f1",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "fin",
         "n": "Fábrica homologada y evaluada"
        },
        {
         "id": "f2",
-        "carril": "Encargado(a) de Sourcing (China)",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "fin",
         "n": "Fábrica descartada con motivo"
        }
@@ -7415,28 +7415,28 @@ window.MANUAL_CONTENIDO = {
        "Fábricas con contrato y confidencialidad",
        "Fábricas activas con contrato y acuerdo de confidencialidad ÷ fábricas activas",
        "Semestral",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "100 %"
       ],
       [
        "Cumplimiento de tiempos",
        "Órdenes entregadas en la fecha comprometida ÷ órdenes entregadas, por fábrica",
        "Trimestral",
-       "Encargado(a) de Sourcing (China)",
+       "Coordinador de Compras / Sourcing China",
        "≥ 85 %"
       ],
       [
        "Calidad por fábrica",
        "Unidades en garantía ÷ unidades vendidas, por fábrica",
        "Trimestral",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "≤ 1 % en relojería"
       ],
       [
        "Evaluación anual realizada",
        "Fábricas evaluadas en el año ÷ fábricas activas",
        "Anual",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "100 %"
       ]
      ]
@@ -7450,11 +7450,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director de Innovación y Desarrollo de Productos",
+     "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
      "participantes": [
       "Gerente Corporativo de Desarrollo y Calidad de Productos — actúa como líder integral de proyecto de cada producto (seguimiento punta a punta), dirige el diseño físico, empaque y manuales (junto al Coordinador de Diseño Industrial), crea los códigos de producto y la ficha maestra, y entrega el brief a Mercadeo (a partir del brief de fábrica) para posicionar el producto en campañas y listings.",
-      "Gerente Corporativo de Innovación y Tecnología de Productos — define y valida junto con el Director de Innovación y Desarrollo de Productos y la fábrica las especificaciones técnicas y funcionales (batería, sensores, conectividad y compatibilidad tecnológica).",
-      "Especialista de Calidad y Pruebas de Producto (QA) — aporta criterio técnico de pruebas, reportes y seguimiento de bugs en relojes (previendo a futuro incorporar especialidad técnica en audio y accesorios tecnológicos).",
+      "Gerente Corporativo de Innovación y Tecnología de Productos — define y valida junto con el Director Corporativo de Innovación y Desarrollo de Productos y la fábrica las especificaciones técnicas y funcionales (batería, sensores, conectividad y compatibilidad tecnológica).",
+      "Especialista de Producto y Proyectos (QA) — aporta criterio técnico de pruebas, reportes y seguimiento de bugs en relojes (previendo a futuro incorporar especialidad técnica en audio y accesorios tecnológicos).",
       "Director de Mercadeo — participa activamente en el desarrollo aportando customer insights y definiendo el posicionamiento del producto, los argumentos de venta, campañas, listings y validación de empaque a partir del brief recibido.",
       "Director de Diseño y Estrategia de Marca — aporta el sistema de marca al que se ajustan el diseño de producto y el empaque."
      ],
@@ -7484,7 +7484,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Asigna el brief aprobado al Gerente Corporativo de Desarrollo y Calidad de Productos y al Gerente Corporativo de Innovación y Tecnología de Productos, con el precio objetivo, la ventana en la grilla de lanzamientos y el presupuesto de muestras y moldes."
       },
       {
@@ -7495,7 +7495,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a3",
        "rol": "Gerente Corporativo de Innovación y Tecnología de Productos",
-       "texto": "Revisa y valida junto con el Director de Innovación y Desarrollo de Productos y la fábrica las especificaciones técnicas y funcionales —materiales, batería, sensores, conectividad y compatibilidad con la aplicación—, apoyándose en los criterios de QA."
+       "texto": "Revisa y valida junto con el Director Corporativo de Innovación y Desarrollo de Productos y la fábrica las especificaciones técnicas y funcionales —materiales, batería, sensores, conectividad y compatibilidad con la aplicación—, apoyándose en los criterios de QA."
       },
       {
        "id": "a4",
@@ -7509,7 +7509,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Decide si el producto requiere molde propio; cuando lo requiere, aprueba la inversión con su presupuesto y la cláusula de propiedad del molde, en lugar de decidirlo sin cuantificar."
       },
       {
@@ -7519,13 +7519,13 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Cierra el paquete de diseño y lo envía a la fábrica con el calendario en cuenta regresiva según el tipo de desarrollo: ~3 meses para productos listos para producir, o sumando de 1 a 8 meses adicionales en productos nuevos para diseño, muestras 3D, muestras finales y testing."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Gerente Corporativo de Innovación y Tecnología de Productos",
        "Director de Mercadeo"
@@ -7533,13 +7533,13 @@ window.MANUAL_CONTENIDO = {
       "nodos": [
        {
         "id": "i",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "inicio",
         "n": "Oportunidad aprobada con brief"
        },
        {
         "id": "t1",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Asignar el brief y horizonte (listo vs. producto nuevo)"
        },
@@ -7569,13 +7569,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "decision",
         "n": "¿Requiere molde propio?"
        },
        {
         "id": "t5",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Aprobar la inversión del molde"
        },
@@ -7590,7 +7590,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Enviar paquete a fábrica con calendario de muestras",
         "sistemas": [
@@ -7599,7 +7599,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "fin",
         "n": "Paquete de diseño enviado a fábrica"
        }
@@ -7708,21 +7708,21 @@ window.MANUAL_CONTENIDO = {
        "Paquetes cerrados a tiempo",
        "Paquetes enviados a fábrica en la fecha de la cuenta regresiva ÷ paquetes del período",
        "Trimestral",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "≥ 90 %"
       ],
       [
        "Productos con diseño propio",
        "Productos lanzados con diseño propio ÷ productos lanzados",
        "Anual",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "Referencia de seguimiento"
       ],
       [
        "Moldes con decisión documentada",
        "Moldes con presupuesto y propiedad definidos ÷ moldes encargados",
        "Semestral",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "100 %"
       ]
      ]
@@ -7736,12 +7736,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director de Innovación y Desarrollo de Productos",
+     "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
      "participantes": [
       "Gerente Corporativo de Desarrollo y Calidad de Productos — solicita, registra y custodia las muestras en la base compartida, coordina las iteraciones con fábrica y ejecuta la disposición final de muestras sobrantes.",
-      "Especialista de Calidad y Pruebas de Producto (QA) — ejecuta las pruebas técnicas y funcionales con la lista de verificación del producto y emite el informe técnico de hallazgos.",
+      "Especialista de Producto y Proyectos (QA) — ejecuta las pruebas técnicas y funcionales con la lista de verificación del producto y emite el informe técnico de hallazgos.",
       "Gerente Corporativo de Innovación y Tecnología de Productos — respalda la validación técnica de componentes electrónicos, audio, baterías, sensores y conectividad.",
-      "Comité Comercial y de Producto — integrado por Director de Innovación y Desarrollo de Productos, Director Comercial, Gerente de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados y Gerente Corporativo de Desarrollo y Calidad de Productos; revisa la muestra y decide si se aprueba (go/no-go).",
+      "Comité Comercial y de Producto — integrado por Director Corporativo de Innovación y Desarrollo de Productos, Director Comercial, Gerente de Unidad de Negocio de Ventas al Mayor, Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados y Gerente Corporativo de Desarrollo y Calidad de Productos; revisa la muestra y decide si se aprueba (go/no-go).",
       "Fábrica (actor externo) — produce las muestras y aplica las correcciones solicitadas."
      ],
      "evidencia": [
@@ -7776,7 +7776,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "rol": "Especialista de Producto y Proyectos (QA)",
        "texto": "Prueba la muestra con la lista de verificación técnica del producto —funciones, conectividad, sensores, batería, audio, aplicación y resistencia— con apoyo técnico del Gerente Corporativo de Innovación y Tecnología de Productos, y entrega el informe con evidencia en un máximo de diez días."
       },
       {
@@ -7786,7 +7786,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Formaliza la decisión del comité: si la muestra es conforme, aprueba y congela la especificación para producción; si requiere ajustes, instruye la iteración con fábrica."
       },
       {
@@ -7804,9 +7804,9 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Fábrica (actor externo)",
-       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Especialista de Producto y Proyectos (QA)",
        "Comité Comercial y de Producto",
-       "Director de Innovación y Desarrollo de Productos"
+       "Director Corporativo de Innovación y Desarrollo de Productos"
       ],
       "nodos": [
        {
@@ -7832,7 +7832,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "tarea",
         "n": "Ejecutar pruebas técnicas con lista de verificación",
         "sistemas": [
@@ -7847,13 +7847,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "decision",
         "n": "¿La muestra es conforme?"
        },
        {
         "id": "t5",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Aprobar y congelar la especificación"
        },
@@ -7998,21 +7998,21 @@ window.MANUAL_CONTENIDO = {
        "Plazo de prueba",
        "Días entre la llegada de la muestra y el informe de prueba",
        "Mensual",
-       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Especialista de Producto y Proyectos (QA)",
        "≤ 10 días"
       ],
       [
        "Iteraciones por producto",
        "Número promedio de muestras hasta la aprobación",
        "Trimestral",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "Referencia de seguimiento"
       ],
       [
        "Aprobación a tiempo",
        "Productos con especificación congelada antes de la fecha de orden ÷ productos del período",
        "Trimestral",
-       "Director de Innovación y Desarrollo de Productos",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "≥ 90 %"
       ]
      ]
@@ -8026,11 +8026,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director de Innovación y Desarrollo de Productos",
+     "dueno": "Director Corporativo de Innovación y Desarrollo de Productos",
      "participantes": [
       "Gerente Corporativo de Innovación y Tecnología de Productos — lidera la arquitectura, desarrollo, unificación y evolución de la aplicación propia (código fuente interno) y coordina técnicamente con las fábricas los requerimientos de firmware e integración.",
-      "Especialista de Calidad y Pruebas de Producto (QA) — centraliza el registro de fallas de software, ejecuta las pruebas funcionales y de regresión en dispositivos reales antes de cada liberación (tanto de la aplicación propia como de actualizaciones de firmware) y verifica que cada corrección quede cerrada.",
-      "Gerente de Postventa — canaliza los reportes de fallas recibidos desde clientes y servicio técnico y difunde las notas de cada liberación al equipo de soporte.",
+      "Especialista de Producto y Proyectos (QA) — centraliza el registro de fallas de software, ejecuta las pruebas funcionales y de regresión en dispositivos reales antes de cada liberación (tanto de la aplicación propia como de actualizaciones de firmware) y verifica que cada corrección quede cerrada.",
+      "Gerente de Unidad de Negocio de Postventa — canaliza los reportes de fallas recibidos desde clientes y servicio técnico y difunde las notas de cada liberación al equipo de soporte.",
       "Fábrica (actor externo) — desarrolla y corrige el firmware de los dispositivos y soporta la integración técnica del hardware con la aplicación propia."
      ],
      "evidencia": [
@@ -8060,12 +8060,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "rol": "Especialista de Producto y Proyectos (QA)",
        "texto": "Registra las fallas de software reportadas desde Postventa y el campo —dispositivo, versión, síntoma y evidencia técnica— distinguiendo fallas de aplicación propia, fallas de firmware y fallas de hardware (que van a garantía)."
       },
       {
        "id": "a2",
-       "rol": "Director de Innovación y Desarrollo de Productos",
+       "rol": "Director Corporativo de Innovación y Desarrollo de Productos",
        "texto": "Prioriza el backlog junto con el Gerente Corporativo de Innovación y Tecnología de Productos: fallas abiertas, nuevas funcionalidades de la aplicación propia, unificación del ecosistema de dispositivos e integraciones deportivas."
       },
       {
@@ -8080,12 +8080,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "rol": "Especialista de Producto y Proyectos (QA)",
        "texto": "Ejecuta un plan intensivo de pruebas en dispositivos reales y sistemas operativos antes de liberar cualquier versión (de aplicación propia o de firmware), validando estabilidad, rendimiento e integraciones."
       },
       {
        "id": "a6",
-       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "rol": "Especialista de Producto y Proyectos (QA)",
        "texto": "Cuando la versión presenta fallas en prueba, devuelve los hallazgos documentados al Gerente Corporativo de Innovación y Tecnología de Productos (si es app) o a la fábrica (si es firmware); ninguna versión se libera sin aprobar testing."
       },
       {
@@ -8095,33 +8095,33 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Gerente de Postventa",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Comunica la liberación a servicio técnico y atención al cliente y acompaña la validación con los clientes afectados."
       },
       {
        "id": "a9",
-       "rol": "Especialista de Calidad y Pruebas de Producto (QA)",
+       "rol": "Especialista de Producto y Proyectos (QA)",
        "texto": "Verifica la estabilidad en producción y confirma que las fallas reportadas quedaron resueltas antes de cerrar el registro."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Especialista de Calidad y Pruebas de Producto (QA)",
-       "Director de Innovación y Desarrollo de Productos",
+       "Especialista de Producto y Proyectos (QA)",
+       "Director Corporativo de Innovación y Desarrollo de Productos",
        "Gerente Corporativo de Innovación y Tecnología de Productos",
        "Fábrica (actor externo)",
-       "Gerente de Postventa"
+       "Gerente de Unidad de Negocio de Postventa"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "inicio",
         "n": "Falla reportada o nueva necesidad de app / firmware"
        },
        {
         "id": "t1",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "tarea",
         "n": "Registrar falla/mejora y clasificar (app o firmware)",
         "sistemas": [
@@ -8130,7 +8130,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Director de Innovación y Desarrollo de Productos",
+        "carril": "Director Corporativo de Innovación y Desarrollo de Productos",
         "tipo": "tarea",
         "n": "Priorizar el backlog de versión con Innovación y Tecnología"
        },
@@ -8154,19 +8154,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "tarea",
         "n": "Ejecutar pruebas intensivas en dispositivos reales"
        },
        {
         "id": "d2",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "decision",
         "n": "¿La versión aprueba todas las pruebas?"
        },
        {
         "id": "t5",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "tarea",
         "n": "Devolver hallazgos para corrección (app o firmware)",
         "sistemas": [
@@ -8181,13 +8181,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Gerente de Postventa",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Comunicar a soporte y acompañar validación con clientes"
        },
        {
         "id": "t8",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "tarea",
         "n": "Verificar estabilidad y cerrar registros",
         "sistemas": [
@@ -8196,13 +8196,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f1",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "fin",
         "n": "Versión liberada y verificada"
        },
        {
         "id": "f2",
-        "carril": "Especialista de Calidad y Pruebas de Producto (QA)",
+        "carril": "Especialista de Producto y Proyectos (QA)",
         "tipo": "fin",
         "n": "Versión devuelta para corrección"
        }
@@ -8287,7 +8287,7 @@ window.MANUAL_CONTENIDO = {
        "Al lanzar y operar la aplicación propia desarrollada internamente existen riesgos de fallas de rendimiento, sincronización con dispositivos o errores en producción que impacten la experiencia del usuario.",
        "Alta",
        "Alto",
-       "Plan intensivo de testing (QA funcional, pruebas en dispositivos reales y liberación progresiva) ejecutado antes de cada despliegue por el Gerente Corporativo de Innovación y Tecnología de Productos y el Especialista de Calidad y Pruebas de Producto (QA)."
+       "Plan intensivo de testing (QA funcional, pruebas en dispositivos reales y liberación progresiva) ejecutado antes de cada despliegue por el Gerente Corporativo de Innovación y Tecnología de Productos y el Especialista de Producto y Proyectos (QA)."
       ],
       [
        "Dependencia residual del proveedor en firmware durante la transición",
@@ -8333,14 +8333,14 @@ window.MANUAL_CONTENIDO = {
        "Versiones liberadas con prueba",
        "Versiones de app y firmware liberadas con informe de prueba QA ÷ versiones liberadas",
        "Por versión",
-       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Especialista de Producto y Proyectos (QA)",
        "100 %"
       ],
       [
        "Fallas reabiertas",
        "Fallas reabiertas tras la liberación ÷ fallas cerradas",
        "Trimestral",
-       "Especialista de Calidad y Pruebas de Producto (QA)",
+       "Especialista de Producto y Proyectos (QA)",
        "≤ 5 %"
       ],
       [
@@ -8363,12 +8363,12 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "dueno": "Gerente Corporativo de Desarrollo y Calidad de Productos",
      "participantes": [
-      "Director de Innovación y Desarrollo de Productos — colidera la evaluación estratégica de licencias y aprueba las colecciones junto al comité.",
+      "Director Corporativo de Innovación y Desarrollo de Productos — colidera la evaluación estratégica de licencias y aprueba las colecciones junto al comité.",
       "Comité Comercial y de Producto — evalúa desde cero las licencias nuevas (incluyendo co-branding con marcas de terceros) y aprueba las cantidades definitivas una vez recibidas y aprobadas las muestras.",
       "Gerente Corporativo de Planificación de la Demanda y Nuevos Mercados — analiza el desempeño histórico de las colecciones licenciadas anteriores (renovaciones) y apoya la estimación de cantidades post-muestra.",
       "Gerente Corporativo de Diseño y Creatividad — prepara el arte y las propuestas de branding mixto o personajes conforme a la guía del licenciante.",
       "Licenciante (actor externo) — revisa y aprueba el arte y las muestras físicas conforme a sus lineamientos de marca.",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo — negocia y controla la vigencia, condiciones y renovación del contrato de licencia."
+      "Consultor Jurídico — negocia y controla la vigencia, condiciones y renovación del contrato de licencia."
      ],
      "evidencia": [
       "E-60",
@@ -8430,7 +8430,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Controla la vigencia del contrato de licencia, sus condiciones de uso y su renovación, avisando con anticipación antes del vencimiento."
       }
      ],
@@ -8440,7 +8440,7 @@ window.MANUAL_CONTENIDO = {
        "Comité Comercial y de Producto",
        "Gerente Corporativo de Diseño y Creatividad",
        "Licenciante (actor externo)",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo"
+       "Consultor Jurídico"
       ],
       "nodos": [
        {
@@ -8517,13 +8517,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t8",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Controlar vigencia y renovación del contrato"
        },
        {
         "id": "f1",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "fin",
         "n": "Colección producida con licencia vigente"
        },
@@ -8671,13 +8671,13 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual describe cómo Grupo Kenex gobierna su portafolio de proyectos: cómo entra y se prioriza una solicitud, cómo se planifica, ejecuta y cierra un proyecto, cómo se acompañan las iniciativas entre dos áreas, cómo se lanzan los productos, cómo se informa a la Junta, cómo se cuida la capacidad de la oficina y cómo se controla el presupuesto de cada proyecto.",
     "alcance": "Todos los proyectos, iniciativas y tareas que pasan por la oficina de proyectos en los países donde opera el grupo, incluidos los lanzamientos de producto y las aperturas de tiendas. No incluye la operación que un proyecto deja instalada, que documenta el macroproceso de cada área.",
     "audiencia": [
-     "Director(a) de Proyectos (PMO)",
+     "Gerente de Proyectos (PMO Corp.)",
      "Gerente de Proyectos (PMO)",
      "Gerentes de primera línea",
      "Junta Directiva",
-     "Presidente(a) de Junta Directiva",
-     "Gerente de Contabilidad / Administración",
-     "Especialista de Producto / Proyecto"
+     "Presidente de Junta Directiva",
+     "Gerente de Administración y Finanzas",
+     "Especialista de Producto y Proyectos"
     ]
    },
    "contexto": {
@@ -8686,7 +8686,7 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Macroproceso",
-      "Director(a) de Proyectos (PMO)",
+      "Gerente de Proyectos (PMO Corp.)",
       "Evalúa, categoriza y prioriza las solicitudes, aprueba los planes, gobierna la capacidad y responde por el portafolio ante la Junta."
      ],
      [
@@ -8780,7 +8780,7 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Director(a) de Proyectos (PMO)",
+      "Gerente de Proyectos (PMO Corp.)",
       "Grupo",
       "Evalúa y prioriza solicitudes, aprueba planes, conduce el comité interno y gobierna la capacidad.",
       "Categoría y prioridad de una solicitud; presupuestos dentro de su umbral.",
@@ -8801,7 +8801,7 @@ window.MANUAL_CONTENIDO = {
       "A la oficina de proyectos."
      ],
      [
-      "Gerente de Contabilidad / Administración",
+      "Gerente de Administración y Finanzas",
       "Grupo",
       "Asigna el código de proyecto, valida el presupuesto y reporta el consumo.",
       "Disponibilidad de fondos.",
@@ -8820,7 +8820,7 @@ window.MANUAL_CONTENIDO = {
       "Comité interno de la oficina de proyectos",
       "Revisar avances, cuellos de botella, riesgos y presupuesto de todo el portafolio.",
       "Semanal, los jueves",
-      "Director(a) de Proyectos (PMO) · Gerentes de Proyectos (PMO)",
+      "Gerente de Proyectos (PMO Corp.) · Gerentes de Proyectos (PMO)",
       "Acciones de la semana y escalamientos",
       "Base del portafolio actualizada",
       "Reporte automático del viernes a la Junta"
@@ -8829,7 +8829,7 @@ window.MANUAL_CONTENIDO = {
       "Sesión mensual de la Junta con la oficina de proyectos",
       "Aprobar proyectos nuevos, decidir sobre los proyectos en rojo y revisar el portafolio.",
       "Mensual como deber ser; hoy no existe",
-      "Junta Directiva · Director(a) de Proyectos (PMO)",
+      "Junta Directiva · Gerente de Proyectos (PMO Corp.)",
       "Aprobación de proyectos, pausas y capacidad",
       "Portafolio y solicitudes pendientes",
       "Decisiones en el registro de acuerdos"
@@ -8838,7 +8838,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión de la Presidencia con la dirección de proyectos",
       "Alinear la visión y las necesidades de la oficina con la Presidencia.",
       "Cada dos semanas",
-      "Presidente(a) de Junta Directiva · Director(a) de Proyectos (PMO)",
+      "Presidente de Junta Directiva · Gerente de Proyectos (PMO Corp.)",
       "Escalamientos y prioridades",
       "Situación del portafolio",
       "Acuerdos de la Presidencia"
@@ -8904,7 +8904,7 @@ window.MANUAL_CONTENIDO = {
     "brechas": [
      [
       "Transversal — roles de la oficina",
-      "El/la Director(a) de Proyectos (PMO) cumple también funciones de gerente de proyecto y de producto.",
+      "El/la Gerente de Proyectos (PMO Corp.) cumple también funciones de gerente de proyecto y de producto.",
       "Separar los roles al sumar capacidad."
      ],
      [
@@ -8950,42 +8950,42 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "4.1 Recepción, categorización y evaluación",
-      "Director(a) de Proyectos (PMO)",
-      "Director(a) de Proyectos (PMO)",
-      "Gerentes de primera línea · Coordinador(a) de Relaciones Corporativas",
+      "Gerente de Proyectos (PMO Corp.)",
+      "Gerente de Proyectos (PMO Corp.)",
+      "Gerentes de primera línea · Coordinador de Relaciones Corporativas",
       "Junta Directiva"
      ],
      [
       "4.2 Planificación, ejecución y cierre",
       "Gerente de Proyectos (PMO)",
-      "Director(a) de Proyectos (PMO)",
-      "Sponsor del Proyecto · Gerente de Contabilidad / Administración · Gerentes de las áreas involucradas",
+      "Gerente de Proyectos (PMO Corp.)",
+      "Sponsor del Proyecto · Gerente de Administración y Finanzas · Gerentes de las áreas involucradas",
       "Junta Directiva"
      ],
      [
       "4.3 Acompañamiento a iniciativas",
       "Gerente de Proyectos (PMO)",
-      "Director(a) de Proyectos (PMO)",
+      "Gerente de Proyectos (PMO Corp.)",
       "Gerentes de las áreas involucradas",
       "—"
      ],
      [
       "4.4 Lanzamientos de producto",
       "Gerente de Proyectos (PMO)",
-      "Director(a) de Proyectos (PMO)",
-      "Gerente Corporativo de Desarrollo y Calidad de Productos · Especialista de Calidad y Pruebas de Producto (QA) · Gerente Corporativo(a) de Mercadeo · Gerente Regional Comercial / Retail · Gerente Corporativo de E-commerce y Growth · Gerente de Operaciones y Logística · Gerentes País · Gerente de Postventa",
+      "Gerente de Proyectos (PMO Corp.)",
+      "Gerente Corporativo de Desarrollo y Calidad de Productos · Especialista de Producto y Proyectos (QA) · Director de Mercadeo · Gerente Corporativo Comercial · Gerente de Unidad de Negocio de E-commerce y Growth · Gerente de Operaciones y Logística · Gerentes País · Gerente de Unidad de Negocio de Postventa",
       "Junta Directiva"
      ],
      [
       "4.5 Seguimiento y reportería a la Junta",
-      "Director(a) de Proyectos (PMO)",
-      "Director(a) de Proyectos (PMO)",
+      "Gerente de Proyectos (PMO Corp.)",
+      "Gerente de Proyectos (PMO Corp.)",
       "Gerente de Proyectos (PMO)",
-      "Junta Directiva · Presidente(a) de Junta Directiva"
+      "Junta Directiva · Presidente de Junta Directiva"
      ],
      [
       "4.6 Demanda y capacidad",
-      "Director(a) de Proyectos (PMO)",
+      "Gerente de Proyectos (PMO Corp.)",
       "Junta Directiva",
       "Gerentes Regionales/Gerentes Corporativos",
       "Gerente de Proyectos (PMO)"
@@ -8993,8 +8993,8 @@ window.MANUAL_CONTENIDO = {
      [
       "4.7 Presupuesto de proyecto",
       "Gerente de Proyectos (PMO)",
-      "Director(a) de Proyectos (PMO) · Junta Directiva",
-      "Gerente de Contabilidad / Administración · Gerente de Tesorería",
+      "Gerente de Proyectos (PMO Corp.) · Junta Directiva",
+      "Gerente de Administración y Finanzas · Gerente de Tesorería",
       "Gerentes de área"
      ]
     ],
@@ -9003,13 +9003,13 @@ window.MANUAL_CONTENIDO = {
       "Lark",
       "Formulario, base del portafolio, reporte automático y aprobación de pagos",
       "4.1 · 4.2 · 4.5 · 4.7",
-      "Director(a) de Proyectos (PMO)"
+      "Gerente de Proyectos (PMO Corp.)"
      ],
      [
       "Odoo",
       "Gasto contable por código de proyecto",
       "4.7",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "WhatsApp",
@@ -9099,7 +9099,7 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos (PMO Corp.)",
      "participantes": [
       "Gerentes de primera línea — validan con su equipo la necesidad, el presupuesto y el tiempo, y levantan el formulario.",
       "Gerente de Proyectos (PMO) — reciben el proyecto asignado y lo arrancan.",
@@ -9131,17 +9131,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Evalúa la solicitud (viabilidad, alineación estratégica y duplicidad con proyectos o iniciativas ya en curso en otras áreas o países) aplicando las definiciones oficiales: Tarea (un solo departamento, sin entregables transversales complejos ni gestor asignado), Iniciativa (dos departamentos que requieren mediación y plan inicial sin acompañamiento continuo) y Proyecto (más de dos departamentos, entregables definidos, cronograma, recursos y gestor asignado)."
       },
       {
        "id": "a3",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Devuelve al solicitante, con el criterio explicado, la solicitud que no es viable o que ya está cubierta por otro proyecto, y lo vincula al responsable de ese proyecto cuando corresponde."
       },
       {
        "id": "a4",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Categoriza la solicitud viable (proyecto, iniciativa o tarea), le asigna prioridad (alta, media o baja) y diferencia los proyectos de alta envergadura y criticidad (requieren aprobación de Junta Directiva) de los proyectos de alto impacto pero menor criticidad/envergadura (resueltos ágilmente dentro del plazo de respuesta)."
       },
       {
@@ -9152,7 +9152,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a6",
        "rol": "Junta Directiva",
-       "texto": "Aprueba los proyectos de alta envergadura y criticidad que comprometen recursos relevantes —alineado a la práctica actual de ofrecer respuesta en un máximo de 2 semanas (10 días hábiles / 14 días calendario)—, confirma prioridad y resultado esperado, y canaliza sus propios requerimientos filtrados e ingresados en Lark por el Coordinador(a) de Relaciones Corporativas."
+       "texto": "Aprueba los proyectos de alta envergadura y criticidad que comprometen recursos relevantes —alineado a la práctica actual de ofrecer respuesta en un máximo de 2 semanas (10 días hábiles / 14 días calendario)—, confirma prioridad y resultado esperado, y canaliza sus propios requerimientos filtrados e ingresados en Lark por el Coordinador de Relaciones Corporativas."
       },
       {
        "id": "a7",
@@ -9163,7 +9163,7 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerentes de primera línea",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "Junta Directiva",
        "Gerente de Proyectos (PMO)"
       ],
@@ -9185,7 +9185,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Evaluar viabilidad y duplicidad",
         "sistemas": [
@@ -9194,19 +9194,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "decision",
         "n": "¿Viable y sin duplicar?"
        },
        {
         "id": "t4",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Categorizar y asignar prioridad"
        },
        {
         "id": "d2",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "decision",
         "n": "¿Qué categoría tiene?"
        },
@@ -9340,7 +9340,7 @@ window.MANUAL_CONTENIDO = {
        "Los pedidos de la Junta llegan por un grupo de mensajería o se conocen por pasillo, sin prioridad, presupuesto ni resultado esperado.",
        "Alta",
        "Alto",
-       "El Coordinador(a) de Relaciones Corporativas (Asistencia de la Presidencia) valida que todas las iniciativas y requerimientos directivos sean filtrados e ingresados en el formulario oficial en Lark, con respuesta en un máximo de 2 semanas."
+       "El Coordinador de Relaciones Corporativas (Asistencia de la Presidencia) valida que todas las iniciativas y requerimientos directivos sean filtrados e ingresados en el formulario oficial en Lark, con respuesta en un máximo de 2 semanas."
       ],
       [
        "Proyectos duplicados",
@@ -9379,14 +9379,14 @@ window.MANUAL_CONTENIDO = {
        "Solicitudes por el formulario",
        "Solicitudes recibidas por el formulario ÷ solicitudes atendidas",
        "Mensual",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "≥ 95 %"
       ],
       [
        "Tiempo de evaluación",
        "Días hábiles entre el formulario y la categorización / respuesta",
        "Mensual",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "≤ 10 días hábiles (2 semanas / 14 días calendario)"
       ],
       [
@@ -9400,7 +9400,7 @@ window.MANUAL_CONTENIDO = {
        "Duplicidades detectadas",
        "Solicitudes devueltas por duplicar un proyecto existente",
        "Trimestral",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "Referencia de seguimiento"
       ]
      ]
@@ -9417,9 +9417,9 @@ window.MANUAL_CONTENIDO = {
      "dueno": "Gerente de Proyectos (PMO)",
      "participantes": [
       "Sponsor del Proyecto (Director o Gerente patrocinador) — designado al inicio una vez aprobado el proyecto; patrocina el alcance, vela por el cumplimiento del presupuesto para mitigar desviaciones de facturación y respalda el desbloqueo de decisiones.",
-      "Director(a) de Proyectos (PMO) — aprueba el plan y su línea base y decide ante las desviaciones relevantes.",
-      "Gerente de Contabilidad / Administración — valida la disponibilidad de fondos contra presupuesto (el código de proyecto lo asigna PMO).",
-      "Director de Finanzas — verifica en coordinación con PMO la asignación y aprobación de presupuestos de los departamentos más relevantes.",
+      "Gerente de Proyectos (PMO Corp.) — aprueba el plan y su línea base y decide ante las desviaciones relevantes.",
+      "Gerente de Administración y Finanzas — valida la disponibilidad de fondos contra presupuesto (el código de proyecto lo asigna PMO).",
+      "Director Corporativo de Administración y Finanzas — verifica en coordinación con PMO la asignación y aprobación de presupuestos de los departamentos más relevantes.",
       "Gerentes de las áreas involucradas — ejecutan los entregables de su área y actualizan su avance.",
       "Junta Directiva — invitada a la sesión de lecciones aprendidas."
      ],
@@ -9452,7 +9452,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Valida el presupuesto contra la disponibilidad de caja y las partidas aprobadas; si no hay fondos, devuelve el plan para ajustar alcance o fuente."
       },
       {
@@ -9462,7 +9462,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Aprueba el plan del proyecto y su línea base de fechas y costo, contra la que se medirán las desviaciones."
       },
       {
@@ -9477,7 +9477,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Ante una desviación relevante de fecha, alcance o costo, decide el ajuste del plan junto con el Sponsor del Proyecto o lo escala a la Presidencia con una propuesta."
       },
       {
@@ -9489,8 +9489,8 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Proyectos (PMO)",
-       "Gerente de Contabilidad / Administración",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Administración y Finanzas",
+       "Gerente de Proyectos (PMO Corp.)",
        "Gerentes de las áreas involucradas"
       ],
       "nodos": [
@@ -9517,13 +9517,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "decision",
         "n": "¿Presupuesto con fondos validados?"
        },
        {
         "id": "t3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Devolver el plan para ajuste financiero"
        },
@@ -9539,7 +9539,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t5",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Aprobar el plan y su línea base"
        },
@@ -9563,13 +9563,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d2",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "decision",
         "n": "¿Desviación en alcance, fecha o costo?"
        },
        {
         "id": "t8",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Ajustar plan con Sponsor o escalar"
        },
@@ -9590,7 +9590,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f2",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Plan devuelto al gestor"
        }
@@ -9679,7 +9679,7 @@ window.MANUAL_CONTENIDO = {
        "Se aprende apenas que un proyecto necesita presupuesto; se toma la primera cotización y el costo final se conoce al terminar.",
        "Alta",
        "Alto",
-       "Presupuesto por rubros, tres cotizaciones, validación financiera, control del Sponsor y verificación en Q1 2027 junto al Director de Finanzas de que los departamentos más relevantes (mayores reportes de gastos en los últimos 3 años) cuenten con presupuesto asignado y aprobado."
+       "Presupuesto por rubros, tres cotizaciones, validación financiera, control del Sponsor y verificación en Q1 2027 junto al Director Corporativo de Administración y Finanzas de que los departamentos más relevantes (mayores reportes de gastos en los últimos 3 años) cuenten con presupuesto asignado y aprobado."
       ],
       [
        "Base desactualizada",
@@ -9711,7 +9711,7 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento de fecha",
        "Proyectos cerrados en la fecha de la línea base ÷ proyectos cerrados",
        "Trimestral",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "≥ 80 %"
       ],
       [
@@ -9789,7 +9789,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Cuando la iniciativa no avanza, decide con los gerentes si se reconvierte en proyecto con gestor asignado, se replantea o se cierra con su motivo."
       }
      ],
@@ -9797,7 +9797,7 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Gerente de Proyectos (PMO)",
        "Gerentes de las áreas involucradas",
-       "Director(a) de Proyectos (PMO)"
+       "Gerente de Proyectos (PMO Corp.)"
       ],
       "nodos": [
        {
@@ -9856,7 +9856,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Reconvertir, replantear o cerrar"
        },
@@ -9868,7 +9868,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f2",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "fin",
         "n": "Iniciativa reconvertida o cerrada con motivo"
        }
@@ -9994,14 +9994,14 @@ window.MANUAL_CONTENIDO = {
      "dueno": "Gerente de Proyectos (PMO)",
      "participantes": [
       "Gerente Corporativo de Desarrollo y Calidad de Productos — ejerce la gestión integral del producto (PMO de producto): avisa la llegada estimada del producto en producción, entrega la ficha técnica/comercial y conduce el cierre al tercer mes.",
-      "Especialista de Calidad y Pruebas de Producto (QA) — rol distinto al anterior: asegura la validación técnica pre-lanzamiento y el soporte técnico de calidad del producto antes de su salida.",
-      "Gerente Corporativo(a) de Mercadeo — brief y campaña del lanzamiento; Diseño y Estrategia de Marca produce las piezas, el empaque y la guía de exhibición.",
-      "Gerente Regional Comercial / Retail — plan comercial: preventa, reservas para cadenas y reparto a tiendas.",
-      "Gerente Corporativo de E-commerce y Growth — prepara el canal digital, carga de catálogo y habilitación web (especialmente en Shopify) para el lanzamiento.",
+      "Especialista de Producto y Proyectos (QA) — rol distinto al anterior: asegura la validación técnica pre-lanzamiento y el soporte técnico de calidad del producto antes de su salida.",
+      "Director de Mercadeo — brief y campaña del lanzamiento; Diseño y Estrategia de Marca produce las piezas, el empaque y la guía de exhibición.",
+      "Gerente Corporativo Comercial — plan comercial: preventa, reservas para cadenas y reparto a tiendas.",
+      "Gerente de Unidad de Negocio de E-commerce y Growth — prepara el canal digital, carga de catálogo y habilitación web (especialmente en Shopify) para el lanzamiento.",
       "Gerente de Operaciones y Logística — garantiza la provisión, recepción, distribución y disponibilidad física de los productos antes de la fecha de lanzamiento.",
       "Gerentes País — participan obligatoriamente todos en los lanzamientos de Categoría A (salida simultánea regional) y coordinan la ejecución local en Categorías B y C.",
-      "Gerente de Postventa — manuales, formación del personal y soporte listos antes de la salida.",
-      "Director(a) de Proyectos (PMO) — aprueba la reprogramación de una fecha o alcance de lanzamiento."
+      "Gerente de Unidad de Negocio de Postventa — manuales, formación del personal y soporte listos antes de la salida.",
+      "Gerente de Proyectos (PMO Corp.) — aprueba la reprogramación de una fecha o alcance de lanzamiento."
      ],
      "evidencia": [
       "E-09",
@@ -10037,7 +10037,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a2",
        "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
-       "texto": "Avisa a la oficina de proyectos y a las áreas que el producto clasificado está en producción, con fecha estimada de llegada y validación técnica pre-lanzamiento del Especialista de Calidad y Pruebas de Producto (QA), para planificar con anticipación."
+       "texto": "Avisa a la oficina de proyectos y a las áreas que el producto clasificado está en producción, con fecha estimada de llegada y validación técnica pre-lanzamiento del Especialista de Producto y Proyectos (QA), para planificar con anticipación."
       },
       {
        "id": "a3",
@@ -10046,17 +10046,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Prepara el brief del lanzamiento y coordina la campaña con los plazos del cronograma: piezas, empaque, guía de exhibición y material de punto de venta con los argumentos de la ficha del producto."
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Prepara el plan comercial en coordinación con los Gerentes País: preventa con clientes, reserva de mercancía para cadenas, reparto a tiendas y comunicación a la fuerza de venta."
       },
       {
        "id": "a6",
-       "rol": "Gerente Corporativo de E-commerce y Growth",
+       "rol": "Gerente de Unidad de Negocio de E-commerce y Growth",
        "texto": "Ejecuta la preparación web del lanzamiento —especialmente en Shopify— habilitando fichas de producto, imágenes, precios, inventario digital y flujo de preventa o salida en línea."
       },
       {
@@ -10066,8 +10066,8 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Gerente de Postventa",
-       "texto": "Deja listos los manuales, la formación del personal de venta y soporte y las respuestas a consultas frecuentes antes de la salida, apoyado en la validación técnica del Especialista de Calidad y Pruebas de Producto (QA)."
+       "rol": "Gerente de Unidad de Negocio de Postventa",
+       "texto": "Deja listos los manuales, la formación del personal de venta y soporte y las respuestas a consultas frecuentes antes de la salida, apoyado en la validación técnica del Especialista de Producto y Proyectos (QA)."
       },
       {
        "id": "a9",
@@ -10076,7 +10076,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a10",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Aprueba la reprogramación de la fecha o del alcance cuando un área no llega, y la comunica a todas las áreas y países involucrados."
       },
       {
@@ -10094,12 +10094,12 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Gerente de Proyectos (PMO)",
        "Gerente Corporativo de Desarrollo y Calidad de Productos",
-       "Gerente Corporativo(a) de Mercadeo",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Corporativo de E-commerce y Growth",
+       "Director de Mercadeo",
+       "Gerente Corporativo Comercial",
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
        "Gerente de Operaciones y Logística",
-       "Gerente de Postventa",
-       "Director(a) de Proyectos (PMO)"
+       "Gerente de Unidad de Negocio de Postventa",
+       "Gerente de Proyectos (PMO Corp.)"
       ],
       "nodos": [
        {
@@ -10134,19 +10134,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Preparar campaña, empaque y exhibición"
        },
        {
         "id": "t5",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Preparar preventa, reservas y reparto con Gerentes País"
        },
        {
         "id": "t5b",
-        "carril": "Gerente Corporativo de E-commerce y Growth",
+        "carril": "Gerente de Unidad de Negocio de E-commerce y Growth",
         "tipo": "tarea",
         "n": "Preparar tienda web y fichas de producto",
         "sistemas": [
@@ -10164,7 +10164,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Gerente de Postventa",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Preparar manuales, formación y soporte"
        },
@@ -10176,7 +10176,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Reprogramar fecha o alcance"
        },
@@ -10368,10 +10368,10 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos (PMO Corp.)",
      "participantes": [
       "Gerente de Proyectos (PMO) — actualizan cada semana sus proyectos en la base y preparan el resumen para cada miembro de la Junta.",
-      "Presidente(a) de Junta Directiva — se reúne cada dos semanas con la dirección de proyectos y recibe los escalamientos (cadencia objetivo acordada para el To-Be).",
+      "Presidente de Junta Directiva — se reúne cada dos semanas con la dirección de proyectos y recibe los escalamientos (cadencia objetivo acordada para el To-Be).",
       "Junta Directiva — sesiona una vez al mes con la oficina de proyectos para revisar el portafolio y decidir (cadencia objetivo acordada para el To-Be)."
      ],
      "evidencia": [
@@ -10400,12 +10400,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Conduce el comité interno semanal de la oficina: revisa avances, cuellos de botella, riesgos y desviaciones de presupuesto o cronograma, y define las acciones de la semana."
       },
       {
        "id": "a3",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Escala a la Presidencia, con una propuesta concreta, los proyectos en rojo que la oficina no puede destrabar por sí misma, en lugar de dejarlos esperar al reporte."
       },
       {
@@ -10415,7 +10415,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Presidente(a) de Junta Directiva",
+       "rol": "Presidente de Junta Directiva",
        "texto": "Revisa cada dos semanas con la dirección de proyectos la situación del portafolio, las necesidades de la oficina y los escalamientos recibidos."
       },
       {
@@ -10427,8 +10427,8 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Proyectos (PMO)",
-       "Director(a) de Proyectos (PMO)",
-       "Presidente(a) de Junta Directiva",
+       "Gerente de Proyectos (PMO Corp.)",
+       "Presidente de Junta Directiva",
        "Junta Directiva"
       ],
       "nodos": [
@@ -10449,19 +10449,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Conducir el comité interno semanal"
        },
        {
         "id": "d1",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "decision",
         "n": "¿Hay proyectos en rojo?"
        },
        {
         "id": "t3",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Escalar con propuesta a la Presidencia"
        },
@@ -10476,7 +10476,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t5",
-        "carril": "Presidente(a) de Junta Directiva",
+        "carril": "Presidente de Junta Directiva",
         "tipo": "tarea",
         "n": "Revisar el portafolio cada dos semanas"
        },
@@ -10567,7 +10567,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Seguimiento duplicado con la Presidencia",
-       "El/la Coordinador(a) de Relaciones Corporativas y la oficina de proyectos seguían los mismos temas sin criterio común.",
+       "El/la Coordinador de Relaciones Corporativas y la oficina de proyectos seguían los mismos temas sin criterio común.",
        "Media",
        "Bajo",
        "Criterio acordado: tareas en el registro de la Junta, proyectos en la base del portafolio."
@@ -10595,21 +10595,21 @@ window.MANUAL_CONTENIDO = {
        "Proyectos en rojo escalados",
        "Proyectos en rojo escalados con propuesta en la semana ÷ proyectos en rojo",
        "Mensual",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "100 %"
       ],
       [
        "Sesiones mensuales con la Junta",
        "Sesiones celebradas ÷ meses del período",
        "Trimestral",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "100 %"
       ],
       [
        "Portafolio en verde",
        "Proyectos en verde ÷ proyectos activos",
        "Mensual",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "Referencia de seguimiento"
       ]
      ]
@@ -10623,7 +10623,7 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos (PMO Corp.)",
      "participantes": [
       "Junta Directiva — decide repriorizar, pausar proyectos o aprobar la incorporación de otro PM (temporal por proyecto o permanente según tendencia).",
       "Gerentes Regionales/Gerentes Corporativos — por la gerencia corporativa de recursos humanos, gestionan la incorporación del perfil aprobado."
@@ -10649,12 +10649,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Mide cada mes la carga de cada gerente de proyecto: proyectos activos por complejidad, iniciativas en acompañamiento y horas comprometidas, desde la base del portafolio."
       },
       {
        "id": "a2",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Compara la carga con el umbral acordado; cuando se supera, propone suspender temporalmente la recepción de nuevos proyectos o pausar los de menor prioridad."
       },
       {
@@ -10664,12 +10664,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Analiza la serie histórica de solicitudes para distinguir un pico pasajero de una tendencia, y sustenta con ella si hace falta capacidad permanente."
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Presenta a la Junta la necesidad de capacidad con su caso: modalidad y perfil —otro PM temporal por proyecto, gerente de proyecto junior, gerente por área o controlador de proyectos—, costo y proyectos que libera."
       },
       {
@@ -10685,20 +10685,20 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "Junta Directiva",
        "Gerentes Regionales/Gerentes Corporativos"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "inicio",
         "n": "Corte mensual de carga"
        },
        {
         "id": "t1",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Medir la carga por gerente de proyecto",
         "sistemas": [
@@ -10707,13 +10707,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "decision",
         "n": "¿La carga supera el umbral?"
        },
        {
         "id": "t2",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Proponer suspender o pausar"
        },
@@ -10725,13 +10725,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Analizar la serie histórica"
        },
        {
         "id": "t5",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Presentar el caso de capacidad"
        },
@@ -10755,7 +10755,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f2",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "fin",
         "n": "Carga dentro del umbral"
        },
@@ -10843,7 +10843,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Director que ejecuta",
-       "El/la Director(a) de Proyectos (PMO) cumple también funciones de gerente de proyecto y de producto, y le queda poco tiempo para gobernar el portafolio.",
+       "El/la Gerente de Proyectos (PMO Corp.) cumple también funciones de gerente de proyecto y de producto, y le queda poco tiempo para gobernar el portafolio.",
        "Alta",
        "Medio",
        "Liberar la dirección de proyectos con capacidad adicional."
@@ -10864,21 +10864,21 @@ window.MANUAL_CONTENIDO = {
        "Carga por gerente de proyecto",
        "Proyectos activos ponderados por complejidad ÷ gerentes de proyecto",
        "Mensual",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "≤ umbral acordado"
       ],
       [
        "Meses sobre el umbral",
        "Meses con carga sobre el umbral en el año",
        "Anual",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "≤ 2"
       ],
       [
        "Tiempo de espera para aprobación de proyecto",
        "Días transcurridos desde la recepción de la solicitud hasta la aprobación o rechazo del proyecto",
        "Mensual",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "≤ 2 semanas (10 días hábiles), alineado con 4.1"
       ]
      ]
@@ -10892,12 +10892,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos (PMO Corp.)",
      "participantes": [
       "Gerente de Proyectos (PMO) — estima el presupuesto por rubros con tres cotizaciones, asigna el código oficial de proyecto enlazado con Finanzas, escala desviaciones mayores al 10 % y compara el costo real al cierre.",
-      "Director(a) de Proyectos (PMO) — valida la estimación y las cotizaciones y eleva todos los presupuestos de proyectos a la Junta Directiva.",
+      "Gerente de Proyectos (PMO Corp.) — valida la estimación y las cotizaciones y eleva todos los presupuestos de proyectos a la Junta Directiva.",
       "Junta Directiva — aprueba el presupuesto de todos los proyectos, dado que en su mayoría involucran montos elevados.",
-      "Gerente de Contabilidad / Administración — registra el presupuesto aprobado vinculado al código de proyecto y reporta cada mes el consumo acumulado.",
+      "Gerente de Administración y Finanzas — registra el presupuesto aprobado vinculado al código de proyecto y reporta cada mes el consumo acumulado.",
       "Gerente de Tesorería — ejecuta cada pago a proveedores exclusivamente con código de proyecto a través del flujo de aprobación de Lark."
      ]
     },
@@ -10924,7 +10924,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos (PMO Corp.)",
        "texto": "Valida la estimación presupuestaria y las tres cotizaciones, y eleva el presupuesto del proyecto a la Junta Directiva para su aprobación."
       },
       {
@@ -10939,7 +10939,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Reporta cada mes el consumo de cada proyecto contra su presupuesto y lo entrega a la oficina de proyectos para el comité semanal."
       },
       {
@@ -10956,10 +10956,10 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Proyectos (PMO)",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos (PMO Corp.)",
        "Junta Directiva",
        "Gerente de Tesorería",
-       "Gerente de Contabilidad / Administración"
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
@@ -10986,7 +10986,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos (PMO Corp.)",
         "tipo": "tarea",
         "n": "Validar y elevar presupuesto a la Junta"
        },
@@ -11008,7 +11008,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Reportar el consumo mensual",
         "sistemas": [
@@ -11149,7 +11149,7 @@ window.MANUAL_CONTENIDO = {
        "Pagos con código de proyecto",
        "Pagos de proveedores de proyectos con código ÷ pagos de proveedores de proyectos",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100 %"
       ],
       [
@@ -11178,9 +11178,9 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual describe cómo Grupo Kenex adopta la inteligencia artificial de forma ordenada: con qué reglas se usa y se protege la información, cómo se encauzan y se aprueban las iniciativas de automatización que nacen en las áreas, y cómo se forma a las personas para que la usen con criterio.",
     "alcance": "El uso de herramientas de inteligencia artificial y los desarrollos de automatización en todas las áreas y países del grupo, la asignación de licencias y accesos, y la formación en competencias digitales. No incluye la operación diaria de los sistemas del grupo ni el plan completo de ciberseguridad, que corresponden a la gestión de tecnología, salvo en lo que toca a la inteligencia artificial.",
     "audiencia": [
-     "Gerente de Tecnología / Sistemas",
-     "Coordinador(a) de Sistemas",
-     "Gerente de Proyectos (PMO)",
+     "Gerente Corporativo de Gobierno de IA",
+     "Coordinador de Sistemas",
+     "Gerente de Proyectos",
      "Gerentes Regionales/Gerentes Corporativos",
      "Gerentes de primera línea",
      "Junta Directiva"
@@ -11192,12 +11192,12 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Macroproceso",
-      "Gerente de Tecnología / Sistemas",
+      "Gerente Corporativo de Gobierno de IA",
       "Dueño de la política de uso, del inventario de licencias y accesos y de la validación técnica de todo desarrollo."
      ],
      [
       "Procesos",
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Lleva el inventario y la cartera de casos de uso de inteligencia artificial."
      ],
      [
@@ -11295,14 +11295,14 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Gerente de Tecnología / Sistemas",
+      "Gerente Corporativo de Gobierno de IA",
       "Grupo",
       "Redacta la política, asigna licencias, valida técnicamente los desarrollos y reporta a la Junta.",
       "Si una solicitud cumple la política; si un desarrollo pasa a producción.",
       "A la Junta Directiva."
      ],
      [
-      "Coordinador(a) de Sistemas",
+      "Coordinador de Sistemas",
       "Grupo",
       "Otorga y retira credenciales, administra el gestor de contraseñas y el inventario de accesos.",
       "Nivel de privilegio de cada credencial.",
@@ -11335,7 +11335,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de Inteligencia Artificial",
       "Compartir buenas prácticas, revisar la política y priorizar los casos de uso de inteligencia artificial.",
       "Mensual como deber ser; hoy no está constituido",
-      "Gerente de Tecnología / Sistemas · Gerente de Proyectos (PMO) · formación y desarrollo · los gerentes con mayor uso de la herramienta",
+      "Gerente Corporativo de Gobierno de IA · Gerente de Proyectos · formación y desarrollo · los gerentes con mayor uso de la herramienta",
       "Prioridad de casos de uso y ajustes de la política",
       "Inventario de casos y de licencias",
       "Casos aprobados o descartados con motivo"
@@ -11444,23 +11444,23 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "5.1 Gobierno de la adopción de IA y de la información",
-      "Gerente de Tecnología / Sistemas",
+      "Gerente Corporativo de Gobierno de IA",
       "Junta Directiva",
-      "Comité de Inteligencia Artificial · Coordinador(a) de Sistemas · asesor jurídico",
+      "Comité de Inteligencia Artificial · Coordinador de Sistemas · asesor jurídico",
       "Gerentes de primera línea"
      ],
      [
       "5.2 Casos de uso de IA y automatización",
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Comité de Inteligencia Artificial",
-      "Gerente de Tecnología / Sistemas · Gerentes de primera línea",
+      "Gerente Corporativo de Gobierno de IA · Gerentes de primera línea",
       "Junta Directiva"
      ],
      [
       "5.3 Formación en competencias digitales y de IA",
       "Gerentes Regionales/Gerentes Corporativos",
       "Junta Directiva",
-      "Gerentes de primera línea · Gerente de Tecnología / Sistemas",
+      "Gerentes de primera línea · Gerente Corporativo de Gobierno de IA",
       "Colaboradores formados"
      ]
     ],
@@ -11469,19 +11469,19 @@ window.MANUAL_CONTENIDO = {
       "Claude",
       "Herramienta de inteligencia artificial corporativa",
       "5.1 · 5.2 · 5.3",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente Corporativo de Gobierno de IA"
      ],
      [
       "Odoo",
       "Sistema central al que se integran los desarrollos",
       "5.2",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente Corporativo de Gobierno de IA"
      ],
      [
       "Lark",
       "Tareas, formularios e inventario",
       "5.1 · 5.2",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Momentum",
@@ -11554,11 +11554,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Tecnología / Sistemas",
+     "dueno": "Gerente Corporativo de Gobierno de IA",
      "participantes": [
       "Junta Directiva — aprueba la política de uso y el presupuesto de licencias.",
       "Comité de Inteligencia Artificial — revisa la política, comparte buenas prácticas entre áreas y prioriza los casos de uso.",
-      "Coordinador(a) de Sistemas — otorga y retira credenciales con mínimo privilegio y administra el inventario de accesos.",
+      "Coordinador de Sistemas — otorga y retira credenciales con mínimo privilegio y administra el inventario de accesos.",
       "Gerentes de primera línea — solicitan licencias con su caso de uso y evalúan cada trimestre el uso real en su equipo, como dueños de la data de su área."
      ],
      "evidencia": [
@@ -11590,7 +11590,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente Corporativo de Gobierno de IA",
        "texto": "Redacta la política de uso de inteligencia artificial: herramientas autorizadas, qué datos se pueden cargar según su sensibilidad, validación humana de todo resultado, uso solo con cuentas corporativas y reglas para los desarrollos que hagan las áreas."
       },
       {
@@ -11610,12 +11610,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente Corporativo de Gobierno de IA",
        "texto": "Evalúa cada solicitud contra la política: si el caso de uso y los datos están autorizados, asigna la licencia corporativa y la registra en el inventario; si no, la devuelve con el criterio."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Otorga las credenciales que el caso requiere con el mínimo privilegio —nunca de administrador—, las guarda en el gestor de contraseñas y registra cada acceso en el inventario."
       },
       {
@@ -11625,28 +11625,28 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente Corporativo de Gobierno de IA",
        "texto": "Revisa cada semestre la política, el inventario de licencias y de accesos, y los incidentes, y presenta a la Junta el resultado junto con el avance del plan de ciberseguridad."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Tecnología / Sistemas",
+       "Gerente Corporativo de Gobierno de IA",
        "Comité de Inteligencia Artificial",
        "Junta Directiva",
        "Gerentes de primera línea",
-       "Coordinador(a) de Sistemas"
+       "Coordinador de Sistemas"
       ],
       "nodos": [
        {
         "id": "i",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "inicio",
         "n": "Revisión semestral o solicitud de licencia"
        },
        {
         "id": "t1",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "tarea",
         "n": "Redactar la política de uso"
        },
@@ -11673,25 +11673,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "decision",
         "n": "¿Caso y datos autorizados?"
        },
        {
         "id": "t5",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "tarea",
         "n": "Devolver la solicitud con el criterio"
        },
        {
         "id": "t6",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "tarea",
         "n": "Asignar la licencia y registrarla"
        },
        {
         "id": "t7",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Otorgar credenciales de mínimo privilegio",
         "sistemas": [
@@ -11706,19 +11706,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t9",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "tarea",
         "n": "Revisar y reportar a la Junta"
        },
        {
         "id": "f1",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "fin",
         "n": "Política vigente con inventario al día"
        },
        {
         "id": "f2",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "fin",
         "n": "Solicitud devuelta"
        }
@@ -11836,7 +11836,7 @@ window.MANUAL_CONTENIDO = {
        "Licencias en inventario",
        "Licencias de inteligencia artificial registradas en el inventario ÷ licencias pagadas por el grupo",
        "Trimestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente Corporativo de Gobierno de IA",
        "100 %"
       ],
       [
@@ -11850,14 +11850,14 @@ window.MANUAL_CONTENIDO = {
        "Accesos con mínimo privilegio",
        "Credenciales de conexión sin privilegios de administrador ÷ credenciales de conexión otorgadas",
        "Semestral",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "100 %"
       ],
       [
        "Revisión semestral realizada",
        "Revisión de política, inventario e incidentes presentada a la Junta (sí / no)",
        "Semestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente Corporativo de Gobierno de IA",
        "Sí"
       ]
      ]
@@ -11871,10 +11871,10 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos",
      "participantes": [
       "Gerentes de primera línea — proponen los casos de uso de su área, los construyen cuando son de autoservicio y miden su beneficio.",
-      "Gerente de Tecnología / Sistemas — evalúa el riesgo y la arquitectura, construye con su equipo o con el partner y valida todo desarrollo antes de producción.",
+      "Gerente Corporativo de Gobierno de IA — evalúa el riesgo y la arquitectura, construye con su equipo o con el partner y valida todo desarrollo antes de producción.",
       "Comité de Inteligencia Artificial — prioriza los casos por valor y riesgo y decide quién los construye."
      ],
      "evidencia": [
@@ -11911,12 +11911,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Incorpora el caso al inventario de casos de uso y verifica si otra área ya resolvió lo mismo, para que dos gerentes no construyan por separado la misma herramienta."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente Corporativo de Gobierno de IA",
        "texto": "Evalúa el riesgo y la arquitectura: qué datos toca, qué credenciales necesita, cómo se integra con Odoo por el canal único y si respeta la política de uso."
       },
       {
@@ -11931,7 +11931,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente Corporativo de Gobierno de IA",
        "texto": "Construye y prueba en un entorno de prueba los casos asignados a sistemas o a su partner, con el mismo estándar técnico de sus demás desarrollos."
       },
       {
@@ -11941,7 +11941,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente Corporativo de Gobierno de IA",
        "texto": "Valida todo desarrollo antes de pasar a producción —seguridad, datos, integración y efecto sobre contabilidad e inventario— sin importar quién lo construyó."
       },
       {
@@ -11953,8 +11953,8 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerentes de primera línea",
-       "Gerente de Proyectos (PMO)",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Proyectos",
+       "Gerente Corporativo de Gobierno de IA",
        "Comité de Inteligencia Artificial"
       ],
       "nodos": [
@@ -11975,7 +11975,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t2",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Inventariar y revisar duplicidad",
         "sistemas": [
@@ -11984,7 +11984,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "tarea",
         "n": "Evaluar riesgo y arquitectura"
        },
@@ -11996,7 +11996,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t4",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Registrar el descarte con su motivo",
         "sistemas": [
@@ -12011,7 +12011,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t5",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "tarea",
         "n": "Construir y probar en entorno de prueba",
         "sistemas": [
@@ -12029,7 +12029,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "tarea",
         "n": "Validar antes de producción"
        },
@@ -12050,7 +12050,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "f2",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "fin",
         "n": "Caso descartado con motivo"
        }
@@ -12173,14 +12173,14 @@ window.MANUAL_CONTENIDO = {
        "Casos en el inventario",
        "Desarrollos en uso registrados en el inventario ÷ desarrollos en uso detectados",
        "Trimestral",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100 %"
       ],
       [
        "Validación antes de producción",
        "Casos en producción validados por sistemas ÷ casos en producción",
        "Trimestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente Corporativo de Gobierno de IA",
        "100 %"
       ],
       [
@@ -12194,7 +12194,7 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de decisión",
        "Días entre el registro del caso y la decisión del comité",
        "Mensual",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "≤ 30 días"
       ]
      ]
@@ -12211,7 +12211,7 @@ window.MANUAL_CONTENIDO = {
      "dueno": "Gerentes Regionales/Gerentes Corporativos",
      "participantes": [
       "Gerentes de primera línea — validan la pertinencia y proponen a quienes van a usar la herramienta con los datos de su área.",
-      "Gerente de Tecnología / Sistemas — deja listas las licencias y los accesos antes de cada cohorte.",
+      "Gerente Corporativo de Gobierno de IA — deja listas las licencias y los accesos antes de cada cohorte.",
       "Junta Directiva — patrocina el programa y decide la ampliación de licencias con el retorno medido."
      ],
      "evidencia": [
@@ -12253,7 +12253,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente Corporativo de Gobierno de IA",
        "texto": "Verifica que cada participante tenga la licencia y los accesos listos antes del taller, porque la formación práctica se hace sobre la herramienta y los datos reales de cada quien."
       },
       {
@@ -12286,7 +12286,7 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Gerentes Regionales/Gerentes Corporativos",
        "Gerentes de primera línea",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente Corporativo de Gobierno de IA",
        "Junta Directiva"
       ],
       "nodos": [
@@ -12310,7 +12310,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t3",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente Corporativo de Gobierno de IA",
         "tipo": "tarea",
         "n": "Dejar listas licencias y accesos"
        },
@@ -12479,7 +12479,7 @@ window.MANUAL_CONTENIDO = {
        "Participantes con licencia lista",
        "Participantes con licencia y accesos antes del taller ÷ participantes",
        "Por cohorte",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente Corporativo de Gobierno de IA",
        "100 %"
       ],
       [
