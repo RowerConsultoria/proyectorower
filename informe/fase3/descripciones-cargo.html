@@ -1358,7 +1358,7 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
     h += '<div class="tit2"><h2>Familias de cargos</h2><div class="tit2-der"><div class="vistas" role="group" aria-label="Organizar las familias">' +
       '<button type="button" data-vista="tarjetas" aria-pressed="' + (vf === 'tarjetas') + '">▦ Tarjetas</button><button type="button" data-vista="lista" aria-pressed="' + (vf === 'lista') + '">☰ Lista</button></div>' +
       '<input class="buscar" id="buscar" type="search" placeholder="Buscar familia, cargo o código…" aria-label="Buscar familia, cargo o código"></div></div>' +
-      '<p style="color:var(--muted);font-size:.88rem;margin:-4px 0 14px">Catálogo optimizado V6 (sección 1, Informe de reclasificación · 67 cargos). Los 4 cargos compartidos aparecen en cada familia correspondiente y se redactan una sola vez con matices por unidad.</p><div class="fams' + (vf === 'lista' ? ' lista' : '') + '" id="fams">';
+      '<p style="color:var(--muted);font-size:.88rem;margin:-4px 0 14px">Catálogo actualizado (V6 + 24 cargos To-Be · sección 1 · 91 cargos en 13 familias). Los 4 cargos compartidos aparecen en cada familia correspondiente y se redactan una sola vez con matices por unidad.</p><div class="fams' + (vf === 'lista' ? ' lista' : '') + '" id="fams">';
     var orden = D.familias.slice().sort(function(a, b){ return (b.piloto ? 1 : 0) - (a.piloto ? 1 : 0); });
     var TONO = {}; D.familias.forEach(function(f){ if (!(f.unidad in TONO)) TONO[f.unidad] = 'var(--f' + (Object.keys(TONO).length % 8 + 1) + ')'; });
     orden.forEach(function(f){
@@ -1548,7 +1548,7 @@ h3.m{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu
     if (EV.estado === 'error' || EV.autorizado === false) return '<div class="ev-msg"><b>🔒 Sección reservada</b>Esta evaluación lleva nombres y datos de las fichas de personal, así que por ahora solo la ven las cuentas autorizadas del equipo consultor.' +
       (EV.estado === 'error' && EV.error !== 'sin-sesion' ? ' No se pudo cargar (' + esc(EV.error) + ').' : '') + '</div>';
     var d = evDatos();
-    if (!d.per.length || !d.tab || !d.inf) return '<div class="ev-msg"><b>Sin evaluaciones cargadas todavía</b>El piloto anterior de Servicios Generales (V5) fue retirado. Con el catálogo optimizado V6 y las 67 descripciones de cargo listos, los lotes de evaluación de perfiles por familia se mostrarán aquí en cuanto se carguen en Supabase.</div>';
+    if (!d.per.length || !d.tab || !d.inf) return '<div class="ev-msg"><b>Sin evaluaciones cargadas todavía</b>El piloto anterior de Servicios Generales (V5) fue retirado. Con el catálogo actualizado (V6 + 24 cargos To-Be) y las 91 descripciones de cargo listos, los lotes de evaluación de perfiles por familia se mostrarán aquí en cuanto se carguen en Supabase.</div>';
     return '';
   }
   function ubiChip(u, g){ var x = UBI[u] || [u, 'var(--muted)']; return '<span class="ev-ubi' + (g ? ' g' : '') + '" style="--u:' + x[1] + '">' + esc(x[0]) + '</span>'; }
