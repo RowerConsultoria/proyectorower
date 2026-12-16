@@ -202,11 +202,11 @@ window.MANUAL_FASE2 = {
      "n": "Formulación y revisión del plan estratégico del grupo",
      "madurez": "híbrido",
      "mapa": {
-      "alcance": "Sesión anual de formulación estratégica de los accionistas con moderación de un director externo, definición del horizonte a tres años por marca y por país, redacción y aprobación del plan, y revisiones formales de avance durante el año.",
+      "alcance": "Sesión anual de formulación estratégica de los accionistas con moderación de un asesor externo, definición del horizonte a tres años por marca y por país, redacción y aprobación del plan, y revisiones formales de avance durante el año.",
       "dueno": "Gerente País",
       "participantes": [
        "Accionistas y Directores de la familia",
-       "Director(a) Externo(a) de Junta Directiva (moderación y redacción)",
+       "Asesor Externo de Junta Directiva (moderación y redacción)",
        "Coordinador Corporativo de Planificación y Control Financiero",
        "Junta Directiva como órgano aprobador (responsabilidad colegiada)"
       ],
@@ -248,7 +248,7 @@ window.MANUAL_FASE2 = {
        "Coordinador Corporativo de Planificación y Control Financiero",
        "Gerentes regionales por función",
        "Asistente Administrativo(a) / Servicios Generales (consolidación y seguimiento)",
-       "Director(a) Externo(a) de Junta Directiva"
+       "Asesor Externo de Junta Directiva"
       ],
       "cadencia": "Anual (definición del set); mensual (revisión de presupuesto y forecast)",
       "disparador": "Aprobación del plan estratégico y del presupuesto del ejercicio",
@@ -286,7 +286,7 @@ window.MANUAL_FASE2 = {
       "participantes": [
        "Asistente Administrativo(a) / Servicios Generales (secretaría del órgano)",
        "Directores de la familia",
-       "Director(a) Externo(a) de Junta Directiva",
+       "Asesor Externo de Junta Directiva",
        "Coordinador Corporativo de Planificación y Control Financiero",
        "Asesor Externo de Finanzas y Auditoría",
        "Gerentes invitados por punto de agenda"
@@ -328,7 +328,7 @@ window.MANUAL_FASE2 = {
        "Gerente País",
        "Directores de la familia (dueños de acuerdo)",
        "Gerente de Proyectos para los acuerdos que derivan en proyecto",
-       "Director(a) Externo(a) de Junta Directiva",
+       "Asesor Externo de Junta Directiva",
        "Gerentes responsables de la ejecución"
       ],
       "cadencia": "Continua; revisión concentrada al inicio y al cierre de semana, y antes de cada sesión del órgano",
@@ -365,7 +365,7 @@ window.MANUAL_FASE2 = {
       "alcance": "Mantenimiento y aplicación del protocolo familiar: reglas de relación entre la familia y la empresa, criterios de ingreso y permanencia de familiares consanguíneos y políticos, operación del consejo de familia y del consejo de accionistas, y celebración de la asamblea anual de accionistas con la rendición de resultados.",
       "dueno": "Junta Directiva (responsabilidad colegiada, presidida por el Gerente País)",
       "participantes": [
-       "Director(a) Externo(a) de Junta Directiva (custodio y redactor del protocolo)",
+       "Asesor Externo de Junta Directiva (custodio y redactor del protocolo)",
        "Accionistas y miembros de la familia consanguíneos y políticos",
        "Consultor Jurídico (revisión legal)",
        "Asistente Administrativo(a) / Servicios Generales (convocatoria y registro)"
@@ -447,7 +447,7 @@ window.MANUAL_FASE2 = {
        "Director Corporativo de Administración y Finanzas (evalúa implicaciones financieras)",
        "Junta Directiva (aprueba)",
        "Gerentes regionales por función",
-       "Director(a) Externo(a) de Junta Directiva",
+       "Asesor Externo de Junta Directiva",
        "Gerente de Proyectos"
       ],
       "cadencia": "Revisión anual; por evento (creación o reorganización de unidades, cargos o líneas de reporte)",
@@ -5595,7 +5595,7 @@ window.MANUAL_FASE2 = {
       "dueno": "Gerente de Tesorería (responsabilidad compartida con el Coordinador Corporativo de Planificación y Control Financiero y la dirección)",
       "participantes": [
        "Coordinador Corporativo de Planificación y Control Financiero",
-       "Junta Directiva y Director Externo de Junta Directiva (aprobación del endeudamiento)",
+       "Junta Directiva y Asesor Externo de Junta Directiva (aprobación del endeudamiento)",
        "Coordinador de Administración y Finanzas (Tesorería)",
        "Gerente de Administración y Finanzas (estados financieros para la banca)",
        "bancos (actores externos)"
@@ -5751,7 +5751,7 @@ window.MANUAL_FASE2 = {
       "dueno": "Coordinador Corporativo de Planificación y Control Financiero",
       "participantes": [
        "Gerente de Administración y Finanzas (cierre e insumos)",
-       "Junta Directiva, Director Externo de Junta Directiva y Asesor Externo de Finanzas y Auditoría (destinatarios)",
+       "Junta Directiva, Asesor Externo de Junta Directiva y Asesor Externo de Finanzas y Auditoría (destinatarios)",
        "Coordinador de Administración y Finanzas (Tesorería) (flujo de caja)",
        "Gerente de Operaciones y Logística (premisas de margen)"
       ],
@@ -7158,7 +7158,7 @@ window.MANUAL_FASE2 = {
        "Gerente País (aprueba la creación de posiciones)",
        "Gerentes de área",
        "Coordinador de Recursos Humanos",
-       "Director Externo de Junta Directiva"
+       "Asesor Externo de Junta Directiva"
       ],
       "cadencia": "Continua (mantenimiento); revisión anual del organigrama por país",
       "disparador": "Creación o modificación de una posición, o detección de una brecha entre el cargo formal y las funciones reales",
@@ -7198,7 +7198,7 @@ window.MANUAL_FASE2 = {
        "Gerentes y supervisores de área (evaluadores)",
        "Gerente País",
        "Coordinador Corporativo de Planificación y Control Financiero (vínculo con compensación)",
-       "Director Externo de Junta Directiva"
+       "Asesor Externo de Junta Directiva"
       ],
       "cadencia": "Anual (ciclo de evaluación); trimestral o semestral (conversación de seguimiento)",
       "disparador": "Cierre del ciclo anual de desempeño, o incorporación de un colaborador que requiere fijar objetivos",

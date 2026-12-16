@@ -39037,7 +39037,7 @@ window.MANUAL_CONTENIDO = {
       "Decisiones de financiamiento, política de crédito o presupuesto del grupo escalan a la Junta Directiva."
      ],
      [
-      "Junta Directiva / Director Externo de Junta Directiva",
+      "Junta Directiva / Asesor Externo de Junta Directiva",
       "Regional",
       "Aprueba el endeudamiento, el presupuesto anual y las líneas de crédito de mayor cuantía.",
       "N/A — instancia de aprobación final.",
@@ -39228,7 +39228,7 @@ window.MANUAL_CONTENIDO = {
       "Gerente de Tesorería",
       "Coordinador Corporativo de Planificación y Control Financiero",
       "Gerente de Administración y Finanzas",
-      "Junta Directiva · Director Externo de Junta Directiva"
+      "Junta Directiva · Asesor Externo de Junta Directiva"
      ],
      [
       "13.5 Evaluación y aprobación de crédito de clientes",
@@ -54389,7 +54389,7 @@ window.MANUAL_CONTENIDO = {
       "Gerentes de área",
       "Director de Desarrollo Corporativo",
       "Coordinador de Recursos Humanos",
-      "Director Externo de Junta Directiva"
+      "Asesor Externo de Junta Directiva"
      ],
      "evidencia": [
       "E-13",
@@ -54397,7 +54397,7 @@ window.MANUAL_CONTENIDO = {
       "E-54",
       "E-37"
      ],
-     "sin_evidencia": "La revisión del Director(a) Externo(a) de Junta Directiva viene de la ficha del mapa: ninguna entrevista de Recursos Humanos la describe en la práctica."
+     "sin_evidencia": "La revisión del Asesor Externo de Junta Directiva viene de la ficha del mapa: ninguna entrevista de Recursos Humanos la describe en la práctica."
     },
     "disparador": {
      "estado": "borrador"
@@ -54452,7 +54452,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a10",
-       "rol": "Director Externo de Junta Directiva",
+       "rol": "Asesor Externo de Junta Directiva",
        "texto": "Revisa exclusivamente los cambios estructurales de mayor envergadura que se presentan a la Junta; los cambios habituales de estructura no requieren su validación y cierran directamente en Desarrollo Corporativo y Recursos Humanos."
       },
       {
@@ -54467,7 +54467,7 @@ window.MANUAL_CONTENIDO = {
        "Gerente de Recursos Humanos",
        "Director de Desarrollo Corporativo",
        "Coordinador de Recursos Humanos",
-       "Director Externo de Junta Directiva"
+       "Asesor Externo de Junta Directiva"
       ],
       "nodos": [
        {
@@ -54538,7 +54538,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Director Externo de Junta Directiva",
+        "carril": "Asesor Externo de Junta Directiva",
         "tipo": "tarea",
         "n": "Revisar el cambio de mayor envergadura"
        },
@@ -56332,7 +56332,7 @@ window.MANUAL_CONTENIDO = {
      "Coordinador Corporativo de Formación",
      "Director Corporativo de Administración y Finanzas",
      "Gerente País (Colombia)",
-     "Director Externo de Junta Directiva"
+     "Asesor Externo de Junta Directiva"
     ]
    },
    "contexto": {
@@ -56495,7 +56495,7 @@ window.MANUAL_CONTENIDO = {
       ""
      ],
      [
-      "Director Externo de Junta Directiva",
+      "Asesor Externo de Junta Directiva",
       "Junta Directiva",
       "Revisa los cambios relevantes de estructura organizativa",
       "No ejecuta directamente",
