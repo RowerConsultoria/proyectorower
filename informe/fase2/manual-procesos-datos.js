@@ -1629,15 +1629,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Consolidación de inventario, sell-in y sell-out, proyección de forecast de demanda por SKU/país/canal y validación colegiada en la sesión mensual de S&OP para producir el plan único de suministro aprobado por marca y país.",
-      "dueno": "Comité Comercial / Director de Compras",
+      "dueno": "Comité Comercial / Director Corporativo de Compras",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional de Marketing",
-       "Gerente Regional Comercial / Retail",
-       "Planificador Financiero",
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail",
-       "Responsabilidad colegiada en la reunión S&OP"
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Comercial",
+       "Gerente de Administración y Finanzas"
       ],
       "cadencia": "Mensual (S&OP); análisis continuo de insumos",
       "disparador": "Cierre del mes comercial e inicio del ciclo de planificación mensual",
@@ -1670,13 +1667,14 @@ window.MANUAL_FASE2 = {
      "n": "Gestión del ciclo de vida del proveedor (SRM)",
      "madurez": "to-be",
      "mapa": {
-      "alcance": "Homologación de nuevos proveedores (incluyendo la evaluación conjunta de muestras entre Especialista de Producto / Proyecto y Comité Comercial / Director de Compras), contratación formal, evaluación periódica de desempeño mediante scorecards y decisiones de continuidad, renovación o baja del proveedor.",
-      "dueno": "Comité Comercial / Director de Compras",
+      "alcance": "Homologación de nuevos proveedores (incluyendo la evaluación conjunta de muestras entre Especialista de Producto y Proyectos y Comité Comercial / Director Corporativo de Compras), contratación formal, evaluación periódica de desempeño mediante scorecards y decisiones de continuidad, renovación o baja del proveedor.",
+      "dueno": "Comité Comercial / Director Corporativo de Compras",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional de Marketing",
-       "Planificador Financiero",
-       "Gerente de Contabilidad / Administración"
+       "Especialista de Producto y Proyectos",
+       "Coordinador de Compras / Sourcing China",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+       "Gerente de Administración y Finanzas",
+       "Gerente de Operaciones y Logística"
       ],
       "cadencia": "Evaluación semestral de proveedores estratégicos; homologación por evento",
       "disparador": "Necesidad de nuevo proveedor, vencimiento de contrato o ciclo de evaluación programada",
@@ -1709,13 +1707,13 @@ window.MANUAL_FASE2 = {
      "n": "Compra internacional a marca representada (Casio)",
      "madurez": "as-is",
      "mapa": {
-      "alcance": "Recepción mensual de la oferta («order sheet») de la fábrica, preparación del archivo de compras y sugerido por Analista de Compras (apoyado en datos provistos por Sistemas e IA), composición y aprobación de la compra por el Comité Comercial / Director de Compras, colocación de la orden por Analista de Compras, pago, flete y seguimiento hasta el hub Kenex Panamá.",
-      "dueno": "Comité Comercial / Director de Compras",
+      "alcance": "Recepción mensual de la oferta («order sheet») de la fábrica, preparación del archivo de compras y sugerido por Coordinador de Compras (Casio) (apoyado en datos provistos por Sistemas e IA), composición y aprobación de la compra por el Comité Comercial / Director Corporativo de Compras, colocación de la orden por Coordinador de Compras (Casio), pago, flete y seguimiento hasta el hub Kenex Panamá.",
+      "dueno": "Comité Comercial / Director Corporativo de Compras",
       "participantes": [
-       "Analista de Compras (con datos provistos por Sistemas e IA)",
-       "Gerente de Contabilidad / Administración",
+       "Coordinador de Compras (Casio) (con datos provistos por Sistemas e IA)",
+       "Gerente de Administración y Finanzas",
        "Gerente de Operaciones y Logística",
-       "Gerente de Marca Casio"
+       "Gerente Corporativo de Marca Casio"
       ],
       "cadencia": "Mensual",
       "disparador": "Recepción de la asignación mensual de cuota Casio desde casa matriz",
@@ -1748,14 +1746,14 @@ window.MANUAL_FASE2 = {
      "n": "Compra internacional a marca propia (Cubitt)",
      "madurez": "as-is",
      "mapa": {
-      "alcance": "Revisión mensual en el Comité Comercial / Director de Compras de necesidades de Cubitt, decisión de compra con la fábrica en China seleccionada, coordinación con Encargado(a) de Sourcing (China), gestión de muestras, confirmación final, anticipo, decisión aéreo/marítimo y seguimiento hasta el hub de Colón.",
-      "dueno": "Comité Comercial / Director de Compras",
+      "alcance": "Revisión mensual en el Comité Comercial / Director Corporativo de Compras de necesidades de Cubitt, decisión de compra con la fábrica en China seleccionada, coordinación con Coordinador de Compras / Sourcing China, gestión de muestras, confirmación final, anticipo, decisión aéreo/marítimo y seguimiento hasta el hub de Colón.",
+      "dueno": "Comité Comercial / Director Corporativo de Compras",
       "participantes": [
        "Director Corporativo Comercial",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Comercial (País / Canal)",
-       "Encargado(a) de Sourcing (China)",
-       "Gerente de Contabilidad / Administración",
+       "Gerente Corporativo Comercial",
+       "Gerente Comercial",
+       "Coordinador de Compras / Sourcing China",
+       "Gerente de Administración y Finanzas",
        "Gerente de Operaciones y Logística"
       ],
       "cadencia": "Mensual (cadencia recomendada de 1 mes), más sesiones extraordinarias por lanzamiento o cobertura crítica",
@@ -1790,10 +1788,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Detección de necesidad puntual en el país (Venezuela al proveedor Mundo, Panamá a proveedor local, Costa Rica y otros), aprobación local por el coordinador responsable y registro de la orden en el ERP local.",
-      "dueno": "Asistente Administrativo(a) / Servicios Generales (según país: Venezuela, Panamá, Costa Rica, Colombia)",
+      "dueno": "Gerente de Administración y Finanzas",
       "participantes": [
-       "Country Manager",
-       "Coordinador(a) de Logística y Bodega (para visibilidad regional)"
+       "Coordinador de Compras (Compras Internas)",
+       "Comité Comercial / Director Corporativo de Compras",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+       "Área solicitante del país",
+       "Proveedor local"
       ],
       "cadencia": "Por evento (necesidad puntual)",
       "disparador": "Necesidad extrema o puntual no cubierta por el hub regional",
@@ -1827,11 +1828,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Armado del pedido de reposición del país contra la disponibilidad del hub Kenex Panamá, validación operativa local, aprobación de cantidades finales por el Director(a) Comercial y de Compras, y transferencia a Logística para preparación y despacho.",
-      "dueno": "Coordinador(a) de Logística y Bodega",
+      "dueno": "Coordinador de Operaciones",
       "participantes": [
-       "Coordinador(a) de Logística y Bodega (validación operativa)",
-       "Gerente Regional Comercial / Retail (aprobación cantidades finales)",
-       "Coordinador(a) Comercial (handoff a Logística)"
+       "Comité Comercial / Director Corporativo de Compras",
+       "Gerente Comercial",
+       "Gerente de Operaciones y Logística",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento"
       ],
       "cadencia": "Mensual (reposición total país); quincenal para mayorista",
       "disparador": "Inicio del ciclo mensual de reposición del país",
@@ -1865,11 +1867,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Análisis de inventario y ventas de tiendas y mayorista local, armado del pedido de reposición al punto de venta y transferencia a Logística local para despacho.",
-      "dueno": "Coordinador(a) de Logística y Bodega (con contraparte local por país)",
+      "dueno": "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
       "participantes": [
-       "Supervisor de Ventas",
-       "Analista/Ejecutivo(a) Comercial (Mayor)",
-       "Coordinador(a) de Logística y Bodega"
+       "Analista de Logística",
+       "Supervisor de Bodega",
+       "Gerente de Tienda",
+       "Gerente de Operaciones y Logística"
       ],
       "cadencia": "Semanal (tiendas VE/PA); por evento para mayorista",
       "disparador": "Ciclo semanal de reposición de tiendas o alerta de cobertura crítica",
@@ -1903,12 +1906,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Aplicación de la política de compras, matriz de aprobación por monto y tipo, tablero de KPIs de compras, gestión de riesgos de la cadena de suministro y estructura del departamento. Capa transversal; puede documentarse con diagrama de gobernanza en lugar de BPMN operativo.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Comité Comercial / Director Corporativo de Compras",
       "participantes": [
-       "Planificador Financiero",
-       "Gerente de Contabilidad / Administración",
-       "Coordinador(a) de Logística y Bodega",
-       "auditoría interna cuando aplique"
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+       "Gerente de Administración y Finanzas",
+       "Junta Directiva"
       ],
       "cadencia": "Continua; revisión trimestral de política y KPIs",
       "disparador": "Aplicación permanente; revisión programada trimestral",
@@ -1942,12 +1944,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Detección de defecto o discrepancia en la mercancía recibida, apertura del reclamo con el proveedor, seguimiento del caso y recuperación del costo o de la mercancía correspondiente.",
-      "dueno": "Coordinador(a) de Logística y Bodega (con soporte del Director(a) responsable de la marca)",
+      "dueno": "Gerente de Operaciones y Logística",
       "participantes": [
-       "Gerente Regional Comercial / Retail (Casio)",
-       "Gerente Regional de Marketing (Cubitt)",
-       "Coordinador(a) de Logística y Bodega (detección en recepción)",
-       "Gerente de Contabilidad / Administración (recuperación de costo)"
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+       "Comité Comercial / Director Corporativo de Compras",
+       "Gerente de Administración y Finanzas"
       ],
       "cadencia": "Por evento",
       "disparador": "Detección de defecto o discrepancia (en recepción o durante operación)",

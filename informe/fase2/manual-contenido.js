@@ -12508,12 +12508,12 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual reúne cómo se opera hoy —y cómo debería operarse de forma homologada— el abastecimiento de mercancía de Grupo Kenex: desde la planificación de demanda hasta la compra internacional a Casio y a las fábricas de Cubitt, la compra local de urgencia, la reposición entre el hub regional y cada país, y la reposición al punto de venta. Sirve como referencia única para que quien asuma el rol de compras en un país nuevo, o quien entre a suplir a quien hoy decide la compra de cada marca, pueda operar bajo el mismo criterio, sin depender de que \"alguien lo sepa de memoria\".",
     "alcance": "Desde la consolidación de demanda (S&OP) hasta la orden de compra confirmada, su seguimiento hasta el arribo al hub regional de Kenex Panamá, y la reposición desde ese hub hacia cada país y hacia el punto de venta. No incluye la nacionalización aduanera ni el despacho físico desde el hub (macro 7, Logística y Operaciones), aunque este manual documenta hasta el punto en que Compras entrega el pedido aprobado a Logística. Tampoco incluye el pronóstico de venta por tienda que usa como insumo (macro 2, Planeación Comercial) ni el ajuste comercial y la recepción en el punto de venta (macro 9, Ventas Retail, proceso 9.3), con el que este manual se cruza a propósito en el proceso 6.7.",
     "audiencia": [
-     "Gerente Regional Comercial / Retail",
-     "Gerente Corporativo(a) de Mercadeo",
-     "Coordinador(a) de Logística y Bodega",
+     "Gerente Corporativo Comercial",
+     "Director de Mercadeo",
+     "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
      "Analista/Ejecutivo(a) Comercial (KAM Casio, Mayor)",
-     "Asistente Administrativo(a) / Servicios Generales (por país)",
-     "Planificador Financiero",
+     "Coordinador de Compras (Compras Internas) (por país)",
+     "Coordinador Corporativo de Planificación y Control Financiero",
      "Gerencia de Contabilidad / Administración",
      "Junta / Comité Directivo (seguimiento de allocation y forecast de compra)"
     ]
@@ -12524,17 +12524,17 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Estratégico / marca",
-      "Gerente Regional Comercial / Retail (Casio) · Gerente Corporativo(a) de Mercadeo (Cubitt, con comité colegiado)",
+      "Gerente Corporativo Comercial (Casio) · Director de Mercadeo (Cubitt, con comité colegiado)",
       "Decide qué y cuánto comprar de cada marca; sin backup formal documentado hoy."
      ],
      [
       "Operativo regional",
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
       "Dueño operativo de la planificación (S&OP), la reposición inter-compañía y a punto de venta, y del ciclo de vida del proveedor."
      ],
      [
       "País",
-      "Asistente Administrativo(a) / Servicios Generales (por país)",
+      "Coordinador de Compras (Compras Internas) (por país)",
       "Ejecuta la compra local de urgencia y la registra en el ERP de su país."
      ]
     ],
@@ -12639,32 +12639,32 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo Comercial",
       "Regional — marca Casio",
       "Decide la compra internacional de Casio; participa en S&OP, en la aprobación de allocation y en el comité informal de Cubitt.",
       "Ajustes de cantidad dentro de la cuota confirmada; decisiones de allocation entre países.",
       "Sin backup documentado hoy — una ausencia detiene la decisión de compra Casio."
      ],
      [
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Regional — marca Cubitt",
       "Encabeza el comité informal de Cubitt; decide sourcing, muestras y modo de envío junto con el comité.",
       "Decisiones de producto y lanzamiento dentro del presupuesto aprobado.",
       "Compras que exceden el presupuesto de lanzamiento escalan a la Junta."
      ],
      [
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
       "Regional — operación",
       "Dueño operativo de la planificación de demanda, la reposición inter-compañía y a punto de venta, y de la homologación de proveedores.",
       "Ajuste del sugerido de reposición dentro del criterio experto ya validado.",
-      "Cantidades finales de reposición inter-compañía escalan al Gerente Regional Comercial / Retail."
+      "Cantidades finales de reposición inter-compañía escalan al Gerente Corporativo Comercial."
      ],
      [
-      "Asistente Administrativo(a) / Servicios Generales (país)",
+      "Coordinador de Compras (Compras Internas)",
       "País",
       "Ejecuta la compra local de urgencia y la registra en el ERP.",
       "Compras puntuales de bajo monto, dentro del criterio local.",
-      "Compras que exceden el criterio local escalan al Country Manager."
+      "Compras que exceden el criterio local escalan al Gerente País."
      ],
      [
       "Comité informal de compras Cubitt",
@@ -12679,7 +12679,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión mensual de S&OP",
       "Consolidar inventario, sell-in, sell-out y forecast para producir el plan de suministro del mes.",
       "Mensual",
-      "Coordinador(a) de Logística y Bodega · Gerente Regional Comercial / Retail · Gerente Corporativo(a) de Mercadeo · Planificador Financiero · Analista de Sistemas / Datos",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento · Gerente Corporativo Comercial · Director de Mercadeo · Coordinador Corporativo de Planificación y Control Financiero · Analista de Tecnología y Sistemas",
       "Plan de suministro por SKU/país/canal",
       "Inventario, sell-in/sell-out, forecast, sugerido de Power BI",
       "Plan de suministro aprobado y propuesta de reposición"
@@ -12688,7 +12688,7 @@ window.MANUAL_CONTENIDO = {
       "Comité informal de compras Cubitt",
       "Decidir la compra internacional de la marca propia, sin estructura ni acta formal.",
       "Por evento (lanzamiento o necesidad)",
-      "Gerente Corporativo(a) de Mercadeo · Gerente Regional Comercial / Retail · Director(a) Ventas Regional Cubitt",
+      "Director de Mercadeo · Gerente Corporativo Comercial · Director(a) Ventas Regional Cubitt",
       "Decisión de compra, sourcing y modo de envío",
       "Necesidad detectada, disponibilidad de la fábrica, sell-in/sell-out",
       "Orden de compra Cubitt confirmada"
@@ -12719,7 +12719,7 @@ window.MANUAL_CONTENIDO = {
      "Bandera amarilla de cobertura crítica: un SKU con menos de dos semanas de cobertura en tienda se marca como alerta y se revisa antes del quiebre.",
      "Decisión colegiada para la compra internacional de Cubitt: el comité informal de compras revisa la necesidad y decide en conjunto, en vez de que una sola persona decida por la marca propia.",
      "Aprobación de cantidades finales de reposición inter-compañía por la gerencia comercial: la cantidad final que sale del hub hacia cada país queda sujeta a una aprobación superior a la propuesta del planificador.",
-     "Compra local como excepción, no como regla: el país solo compra localmente lo que el hub regional no puede cubrir a tiempo, y la aprueba el Country Manager."
+     "Compra local como excepción, no como regla: el país solo compra localmente lo que el hub regional no puede cubrir a tiempo, y la aprueba el Gerente País."
     ],
     "normativo": [
      "Exclusividad territorial de Casio por país, definida por la casa matriz japonesa — no es una norma propia de Kenex, pero condiciona toda la compra de esa marca.",
@@ -12836,66 +12836,66 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "6.1 Planificación de demanda y S&OP",
-      "Coordinador(a) de Logística y Bodega · Analista de Sistemas / Datos",
-      "Comité Comercial / Director de Compras",
-      "Gerente Comercial (País / Canal) · Gerente de Contabilidad / Administración",
-      "Junta / Comité Directivo"
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento · Analista de Tecnología y Sistemas",
+      "Comité Comercial / Director Corporativo de Compras",
+      "Gerente Comercial · Gerente de Administración y Finanzas",
+      "Junta Directiva"
      ],
      [
       "6.2 Gestión del ciclo de vida del proveedor (SRM)",
-      "Especialista de Producto / Proyecto · Encargado(a) de Sourcing (China) · Coordinador(a) de Logística y Bodega",
-      "Comité Comercial / Director de Compras",
-      "Gerente de Contabilidad / Administración · Gerente de Operaciones y Logística",
-      "Junta / Comité Directivo"
+      "Especialista de Producto y Proyectos · Coordinador de Compras / Sourcing China · Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+      "Comité Comercial / Director Corporativo de Compras",
+      "Gerente de Administración y Finanzas · Gerente de Operaciones y Logística",
+      "Junta Directiva"
      ],
      [
       "6.3 Compra internacional a marca representada (Casio)",
-      "Analista de Compras",
-      "Comité Comercial / Director de Compras",
-      "Gerente de Contabilidad / Administración · Gerente de Operaciones y Logística",
-      "Gerente de Marca Casio"
+      "Coordinador de Compras (Casio)",
+      "Comité Comercial / Director Corporativo de Compras",
+      "Gerente de Administración y Finanzas · Gerente de Operaciones y Logística",
+      "Gerente Corporativo de Marca Casio"
      ],
      [
       "6.4 Compra internacional a marca propia (Cubitt)",
-      "Director Corporativo Comercial · Encargado(a) de Sourcing (China)",
-      "Comité Comercial / Director de Compras",
-      "Gerente Regional Comercial / Retail · Gerente Comercial (País / Canal) · Gerente de Contabilidad / Administración",
+      "Director Corporativo Comercial · Coordinador de Compras / Sourcing China",
+      "Comité Comercial / Director Corporativo de Compras",
+      "Gerente Corporativo Comercial · Gerente Comercial · Gerente de Administración y Finanzas",
       "Gerente de Operaciones y Logística"
      ],
      [
       "6.5 Compra local de bienes y servicios por país",
-      "Asistente Administrativo(a) / Servicios Generales",
-      "Country Manager",
-      "Coordinador(a) de Logística y Bodega",
-      "—"
+      "Coordinador de Compras (Compras Internas)",
+      "Gerente de Administración y Finanzas",
+      "Comité Comercial / Director Corporativo de Compras · Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+      "Gerente País"
      ],
      [
       "6.6 Gestión de reposición inter-compañía (país-hub)",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente Regional Comercial / Retail",
-      "Coordinador(a) Comercial",
-      "—"
+      "Coordinador de Operaciones",
+      "Comité Comercial / Director Corporativo de Compras",
+      "Gerente Comercial · Gerente de Operaciones y Logística",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento"
      ],
      [
       "6.7 Gestión de reposición a punto de venta",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente Regional Comercial / Retail",
-      "Supervisor de Ventas · Analista/Ejecutivo(a) Comercial (Mayor)",
-      "Gerente de Ventas al Detal (País)"
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento · Analista de Logística",
+      "Gerente de Operaciones y Logística",
+      "Supervisor de Bodega · Gerente de Tienda",
+      "Gerente Comercial"
      ],
      [
       "6.8 Gobierno, política y control de compras",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente Regional Comercial / Retail",
-      "Planificador Financiero · Gerente de Contabilidad / Administración",
-      "Junta / Comité Directivo"
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+      "Comité Comercial / Director Corporativo de Compras",
+      "Gerente de Administración y Finanzas",
+      "Junta Directiva"
      ],
      [
       "6.9 Devoluciones y no conformidades a proveedor",
-      "Coordinador(a) de Logística y Bodega",
-      "Director(a) responsable de la marca",
-      "Gerente de Contabilidad / Administración",
-      "Gerente Regional Comercial / Retail"
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
+      "Gerente de Operaciones y Logística",
+      "Comité Comercial / Director Corporativo de Compras · Gerente de Administración y Finanzas",
+      "Director Corporativo Comercial"
      ]
     ],
     "catalogo_sistemas": [
@@ -12903,37 +12903,37 @@ window.MANUAL_CONTENIDO = {
       "Odoo (ERP)",
       "Registro de compra local; base de datos para el sugerido",
       "6.5 · 6.6 · 6.7",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Excel de reposición (tablas conectadas a Odoo)",
       "Planificación y armado del pedido — la herramienta real del día a día, ante la falta de reposición automatizada en Odoo",
       "6.1 · 6.6",
-      "Coordinador(a) de Logística y Bodega"
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento"
      ],
      [
       "Módulo de sugerido (Power BI)",
       "Modelo de sugerido de compra/reposición por SKU — nuevo, en prueba",
       "6.1 · 6.3 · 6.6 · 6.7",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "\"Archivo de compras\" (Excel) + apoyo de IA",
       "Preparación de archivo mensual, sugerido de pedido y reconciliación PCI (con datos provistos por Sistemas)",
       "6.3",
-      "Analista de Compras"
+      "Coordinador de Compras (Casio)"
      ],
      [
       "Lark (tablero de producción/tránsito Cubitt)",
       "Seguimiento de órdenes Cubitt",
       "6.4",
-      "Coordinador(a) de Logística y Bodega"
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento"
      ],
      [
       "Lark (self-report)",
       "Registro de planificación de reposición y lanzamientos",
       "6.1 · 6.6 · 6.7",
-      "Coordinador(a) de Logística y Bodega"
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento"
      ]
     ],
     "interfaces_detalle": [
@@ -13001,18 +13001,18 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "nota_estado": "Proceso PROPUESTO. Hoy no existe una planificación de demanda consolidada: cada marca planifica en su propia rutina de compra (6.3 y 6.4), el país de mayor peso lleva su archivo de reposición aparte y los socios proyectan una vez al año. Lo que sigue describe cómo debería operar, no cómo opera.",
-     "texto": "Cubre la consolidación periódica de la demanda estimada, el inventario disponible, la mercancía en tránsito y el techo presupuestario del ciclo, y la decisión colegiada del plan de suministro por marca y país. El plan que produce es el punto de partida de las dos compras internacionales (6.3 y 6.4), y por eso ambas se cierran aquí: el Comité Comercial / Director de Compras aprueba un solo plan y lo entrega separado por marca a quien ejecuta cada compra. No incluye la ejecución de esas compras ni la reposición física a cada país o punto de venta (6.6 y 6.7).",
+     "texto": "Cubre la consolidación periódica de la demanda estimada, el inventario disponible, la mercancía en tránsito y el techo presupuestario del ciclo, y la decisión colegiada del plan de suministro por marca y país. El plan que produce es el punto de partida de las dos compras internacionales (6.3 y 6.4), y por eso ambas se cierran aquí: el Comité Comercial / Director Corporativo de Compras aprueba un solo plan y lo entrega separado por marca a quien ejecuta cada compra. No incluye la ejecución de esas compras ni la reposición física a cada país o punto de venta (6.6 y 6.7).",
      "nota_margen": "**Nota al margen — Alcance de marcas:** Aunque el alcance formal de este proyecto abarca únicamente Casio (marca representada) y Cubitt (marca propia), se deja constancia de que el grupo también gestiona **Q&Q (Citizen)** en Panamá. En operación, este proceso puede incorporar naturalmente a Q&Q (Citizen) dentro de la consolidación periódica por marca y país."
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Comité Comercial / Director de Compras",
+     "dueno": "Comité Comercial / Director Corporativo de Compras",
      "participantes": [
-      "Comité Comercial / Director de Compras — convoca la sesión, contrasta los insumos, decide el plan de suministro y lo entrega separado por marca a los dos procesos de compra. Es dueño del proceso por autoridad, no por tenencia del dato.",
-      "Coordinador(a) de Logística y Bodega — aporta el inventario disponible y la mercancía en tránsito; no arbitra la decisión.",
-      "Analista de Sistemas / Datos — aporta la demanda estimada por SKU, país y canal a partir del modelo.",
-      "Gerente Comercial (País / Canal) — aporta el forecast de los tres canales y las campañas previstas del ciclo.",
-      "Gerente de Contabilidad / Administración — aporta el techo presupuestario del ciclo antes de la decisión, no después."
+      "Comité Comercial / Director Corporativo de Compras — convoca la sesión, contrasta los insumos, decide el plan de suministro y lo entrega separado por marca a los dos procesos de compra. Es dueño del proceso por autoridad, no por tenencia del dato.",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — aporta el inventario disponible y la mercancía en tránsito; no arbitra la decisión.",
+      "Analista de Tecnología y Sistemas — aporta la demanda estimada por SKU, país y canal a partir del modelo.",
+      "Gerente Comercial — aporta el forecast de los tres canales y las campañas previstas del ciclo.",
+      "Gerente de Administración y Finanzas — aporta el techo presupuestario del ciclo antes de la decisión, no después."
      ],
      "evidencia": [
       "E-40",
@@ -13026,7 +13026,7 @@ window.MANUAL_CONTENIDO = {
     },
     "disparador": {
      "estado": "borrador",
-     "disparador": "Cierre del ciclo comercial: el Comité Comercial / Director de Compras convoca la sesión de planificación del siguiente ciclo.",
+     "disparador": "Cierre del ciclo comercial: el Comité Comercial / Director Corporativo de Compras convoca la sesión de planificación del siguiente ciclo.",
      "cadencia": "Mensual (propuesta). Debe anteceder a la fecha en que la marca representada recibe su oferta y a la revisión de compra de la marca propia, o el plan llega tarde para ambas.",
      "output": "Plan de suministro del ciclo aprobado por marca y país, entregado a los dos procesos de compra internacional.",
      "evidencia": [
@@ -13047,63 +13047,63 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Convoca la sesión de planificación del ciclo al cierre del ciclo comercial anterior."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Aporta el inventario disponible por SKU y país y la mercancía ya comprometida en tránsito, con su fecha estimada de arribo."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Aporta la demanda estimada por SKU, país y canal. ⚠️ La estimación corrige la venta de los períodos sin existencias: proyectar sobre la venta registrada arrastra el quiebre, porque se vendió poco por no haber, no por no haber demanda."
       },
       {
        "id": "a4",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Aporta el forecast de los tres canales —mayoreo, detal y comercio electrónico— y las campañas y lanzamientos previstos del ciclo."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Aporta el techo presupuestario del ciclo antes de que se componga el plan, para que la restricción sea un insumo de la decisión y no un filtro que obligue a rehacerla."
       },
       {
        "id": "a6",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Contrasta demanda estimada, inventario, tránsito y techo presupuestario, y compone el plan de suministro por marca y país."
       },
       {
        "id": "a7",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Cuando la demanda estimada excede el techo, prioriza por cobertura crítica y rotación, dejando constancia de qué quedó fuera del plan y por qué."
       },
       {
        "id": "a8",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Aprueba el plan del ciclo y lo entrega separado por marca: la parte de la marca representada es la base de la compra de 6.3 y la de la marca propia, la de 6.4."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Comité Comercial / Director de Compras",
-       "Coordinador(a) de Logística y Bodega",
-       "Analista de Sistemas / Datos",
-       "Gerente Comercial (País / Canal)",
-       "Gerente de Contabilidad / Administración"
+       "Comité Comercial / Director Corporativo de Compras",
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Comercial",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "inicio",
         "n": "Se convoca la sesión de planificación"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Aportar inventario y mercancía en tránsito",
         "sistemas": [
@@ -13113,7 +13113,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Aportar la demanda estimada por SKU y país",
         "sistemas": [
@@ -13122,37 +13122,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Aportar el forecast de los tres canales"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Aportar el techo presupuestario del ciclo"
        },
        {
         "id": "n5",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Componer el plan por marca y país"
        },
        {
         "id": "n6",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Priorizar por cobertura y rotación si excede el techo"
        },
        {
         "id": "n7",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Aprobar y entregar el plan separado por marca"
        },
        {
         "id": "n8",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "fin",
         "n": "Plan del ciclo aprobado"
        }
@@ -13272,35 +13272,35 @@ window.MANUAL_CONTENIDO = {
        "Apego de la compra al plan",
        "Líneas compradas que estaban en el plan ÷ líneas compradas del ciclo",
        "Por ciclo",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "Alto — mide si el plan gobierna la compra"
       ],
       [
        "Cobertura en semanas por SKU y país",
        "Inventario disponible + tránsito ÷ demanda estimada semanal",
        "Por ciclo",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "Dentro del rango definido por categoría"
       ],
       [
        "Error de la demanda estimada",
        "|demanda estimada − demanda real| ÷ demanda real",
        "Por ciclo",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "A la baja, con línea base del primer ciclo"
       ],
       [
        "Plan ajustado al techo sin reproceso",
        "Ciclos cerrados sin rehacer el plan ÷ ciclos del período",
        "Trimestral",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ],
       [
        "Demanda no atendida por falta de existencias",
        "Unidades pedidas y no servidas ÷ unidades pedidas",
        "Por ciclo",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "A la baja"
       ]
      ]
@@ -13314,13 +13314,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Comité Comercial / Director de Compras",
+     "dueno": "Comité Comercial / Director Corporativo de Compras",
      "participantes": [
-      "Comité Comercial / Director de Compras — participa junto con el Especialista de Producto / Proyecto en la evaluación de muestras y capacidad del candidato, homologa al proveedor, autoriza la relación y decide su continuidad. Es el mismo cuerpo que decide el plan de suministro en 6.1: un solo comité gobierna qué se compra y con quién se trabaja.",
-      "Especialista de Producto / Proyecto — detecta la necesidad de proveedor nuevo y evalúa, en conjunto con el Comité Comercial / Director de Compras, las muestras, la capacidad de producción y la compatibilidad técnica del candidato. Evalúa y propone; la homologación final la otorga el comité.",
-      "Encargado(a) de Sourcing (China) — busca y preselecciona candidatos en origen, y gestiona muestras y cotizaciones.",
-      "Coordinador(a) de Logística y Bodega — arma el expediente del proveedor candidato y consolida el scorecard del ciclo. Aporta y ordena, no decide.",
-      "Gerente de Contabilidad / Administración — revisa las condiciones comerciales y de pago propuestas antes de la homologación.",
+      "Comité Comercial / Director Corporativo de Compras — participa junto con el Especialista de Producto y Proyectos en la evaluación de muestras y capacidad del candidato, homologa al proveedor, autoriza la relación y decide su continuidad. Es el mismo cuerpo que decide el plan de suministro en 6.1: un solo comité gobierna qué se compra y con quién se trabaja.",
+      "Especialista de Producto y Proyectos — detecta la necesidad de proveedor nuevo y evalúa, en conjunto con el Comité Comercial / Director Corporativo de Compras, las muestras, la capacidad de producción y la compatibilidad técnica del candidato. Evalúa y propone; la homologación final la otorga el comité.",
+      "Coordinador de Compras / Sourcing China — busca y preselecciona candidatos en origen, y gestiona muestras y cotizaciones.",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — arma el expediente del proveedor candidato y consolida el scorecard del ciclo. Aporta y ordena, no decide.",
+      "Gerente de Administración y Finanzas — revisa las condiciones comerciales y de pago propuestas antes de la homologación.",
       "Gerente de Operaciones y Logística — aporta, por cada proveedor, si entregó en la fecha comprometida, en qué estado llegó la mercancía y qué incidencias hubo."
      ],
      "evidencia": [
@@ -13351,32 +13351,32 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Especialista de Producto / Proyecto",
+       "rol": "Especialista de Producto y Proyectos",
        "texto": "Detecta la necesidad de un proveedor nuevo: desarrollo de un producto que el actual no cubre, reducción de la dependencia de un proveedor único, o incumplimiento del vigente."
       },
       {
        "id": "a2",
-       "rol": "Encargado(a) de Sourcing (China)",
+       "rol": "Coordinador de Compras / Sourcing China",
        "texto": "Busca y preselecciona candidatos en origen, y gestiona las muestras y las cotizaciones iniciales."
       },
       {
        "id": "a3",
-       "rol": "Especialista de Producto / Proyecto",
-       "texto": "Evalúa, en conjunto con el Comité Comercial / Director de Compras, las muestras, la capacidad de producción y la compatibilidad técnica y comercial del candidato, y propone con cuál avanzar."
+       "rol": "Especialista de Producto y Proyectos",
+       "texto": "Evalúa, en conjunto con el Comité Comercial / Director Corporativo de Compras, las muestras, la capacidad de producción y la compatibilidad técnica y comercial del candidato, y propone con cuál avanzar."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Arma el expediente del proveedor candidato: documentación legal, financiera y de capacidad, y referencias verificables."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Revisa las condiciones comerciales y de pago propuestas, y su encaje con el ciclo de caja del grupo."
       },
       {
        "id": "a6",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Homologa al proveedor y autoriza la relación, o descarta al candidato dejando constancia del motivo."
       },
       {
@@ -13386,64 +13386,64 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Consolida ese cumplimiento en el scorecard del ciclo, junto con calidad, cumplimiento de condiciones y concentración de compra."
       },
       {
        "id": "a9",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Decide la continuidad, renovación o baja de cada proveedor. Cuando decide una baja, fija el plan de transición antes de ejecutarla."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Especialista de Producto / Proyecto",
-       "Encargado(a) de Sourcing (China)",
-       "Coordinador(a) de Logística y Bodega",
-       "Gerente de Contabilidad / Administración",
-       "Comité Comercial / Director de Compras",
+       "Especialista de Producto y Proyectos",
+       "Coordinador de Compras / Sourcing China",
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento",
+       "Gerente de Administración y Finanzas",
+       "Comité Comercial / Director Corporativo de Compras",
        "Gerente de Operaciones y Logística"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Producto y Proyectos",
         "tipo": "inicio",
         "n": "Se detecta la necesidad de un proveedor"
        },
        {
         "id": "n1",
-        "carril": "Encargado(a) de Sourcing (China)",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "tarea",
         "n": "Buscar y preseleccionar candidatos"
        },
        {
         "id": "n2",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Producto y Proyectos",
         "tipo": "tarea",
         "n": "Evaluar muestras y capacidad con Comité de Compras"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Armar el expediente del proveedor candidato"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Revisar condiciones comerciales y de pago"
        },
        {
         "id": "n5",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "decision",
         "n": "¿Se homologa al proveedor?"
        },
        {
         "id": "n5alt",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "fin",
         "n": "Candidato descartado"
        },
@@ -13455,19 +13455,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Consolidar el scorecard del ciclo"
        },
        {
         "id": "n8",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Decidir continuidad, renovación o baja"
        },
        {
         "id": "n9",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "fin",
         "n": "Decisión de continuidad documentada"
        }
@@ -13574,7 +13574,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "La relación con la fábrica de la marca representada es de una sola persona",
-       "En esa marca el contacto con la casa matriz recae íntegramente en el Director Comercial y Compras, que además integra el comité que homologaría. Situar la homologación en un cuerpo colegiado reduce el problema, pero no lo elimina mientras siga siendo el único interlocutor.",
+       "En esa marca el contacto con la casa matriz recae íntegramente en el Director Corporativo de Compras, que además integra el comité que homologaría. Situar la homologación en un cuerpo colegiado reduce el problema, pero no lo elimina mientras siga siendo el único interlocutor.",
        "Media",
        "Alto",
        "Incorporar al perfil de marca ya contratado a la relación con la fábrica, de modo que homologación y relación comercial no recaigan en la misma persona."
@@ -13588,21 +13588,21 @@ window.MANUAL_CONTENIDO = {
        "Proveedores críticos con homologación vigente",
        "Proveedores críticos homologados ÷ total de proveedores críticos",
        "Semestral",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "100% al cierre del primer año"
       ],
       [
        "Concentración de compra en el mayor proveedor",
        "Compra al mayor proveedor ÷ compra total de la marca",
        "Semestral",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "A la baja — es la medida del riesgo de dependencia"
       ],
       [
        "Proveedores evaluados en el ciclo",
        "Proveedores con scorecard cerrado ÷ proveedores vigentes",
        "Semestral",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "100%"
       ],
       [
@@ -13616,7 +13616,7 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de homologación de un candidato",
        "Fecha de homologación − fecha de preselección",
        "Por candidato",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "Referencia de seguimiento"
       ]
      ]
@@ -13625,17 +13625,17 @@ window.MANUAL_CONTENIDO = {
    "6.3": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Cubre cómo se compone y se coloca cada mes la compra internacional de la marca representada: la recepción de la oferta mensual de la fábrica, la preparación del archivo de compras y del sugerido de pedido (apoyado en datos provistos por Sistemas e IA), la composición y aprobación de qué pedir de esa oferta, la colocación de la orden por el Analista de Compras, la instrucción del pago según el calendario de la fábrica, la aprobación del flete y la reconciliación posterior. El pago va dentro del proceso porque condiciona el embarque: el flete se arma después de pagar, no antes. No incluye la recepción física ni la nacionalización (macro 7, Logística y Operaciones); ni la distribución a cada país (procesos 6.6 y 6.7); ni la ejecución del pago y la consecución de los fondos, que son 13.1 (cuentas por pagar a proveedores) y 13.2 (flujo de caja y ejecución de pagos)."
+     "texto": "Cubre cómo se compone y se coloca cada mes la compra internacional de la marca representada: la recepción de la oferta mensual de la fábrica, la preparación del archivo de compras y del sugerido de pedido (apoyado en datos provistos por Sistemas e IA), la composición y aprobación de qué pedir de esa oferta, la colocación de la orden por el Coordinador de Compras (Casio), la instrucción del pago según el calendario de la fábrica, la aprobación del flete y la reconciliación posterior. El pago va dentro del proceso porque condiciona el embarque: el flete se arma después de pagar, no antes. No incluye la recepción física ni la nacionalización (macro 7, Logística y Operaciones); ni la distribución a cada país (procesos 6.6 y 6.7); ni la ejecución del pago y la consecución de los fondos, que son 13.1 (cuentas por pagar a proveedores) y 13.2 (flujo de caja y ejecución de pagos)."
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Comité Comercial / Director de Compras",
+     "dueno": "Comité Comercial / Director Corporativo de Compras",
      "participantes": [
-      "Comité Comercial / Director de Compras — compone y aprueba la compra de la marca representada, lidera la relación con la fábrica, instruye el pago y aprueba la cotización del flete.",
-      "Analista de Compras — prepara cada mes el archivo de compras (venta del año mes a mes, inventario en stock, mercancía en tránsito y oferta recibida de la fábrica) y elabora el sugerido de pedido apoyándose en los datos provistos por Sistemas y herramientas de IA; una vez aprobada la compra por el Comité Comercial / Director de Compras, coloca la orden con la fábrica y realiza la reconciliación posterior.",
-      "Gerente de Contabilidad / Administración — recibe la instrucción de pago, verifica que corresponda a una orden colocada y que encaje en el ciclo de caja del mes, y lo ejecuta contra 13.2. Es la entidad que paga; el proceso de compra no mueve dinero por su cuenta.",
+      "Comité Comercial / Director Corporativo de Compras — compone y aprueba la compra de la marca representada, lidera la relación con la fábrica, instruye el pago y aprueba la cotización del flete.",
+      "Coordinador de Compras (Casio) — prepara cada mes el archivo de compras (venta del año mes a mes, inventario en stock, mercancía en tránsito y oferta recibida de la fábrica) y elabora el sugerido de pedido apoyándose en los datos provistos por Sistemas y herramientas de IA; una vez aprobada la compra por el Comité Comercial / Director Corporativo de Compras, coloca la orden con la fábrica y realiza la reconciliación posterior.",
+      "Gerente de Administración y Finanzas — recibe la instrucción de pago, verifica que corresponda a una orden colocada y que encaje en el ciclo de caja del mes, y lo ejecuta contra 13.2. Es la entidad que paga; el proceso de compra no mueve dinero por su cuenta.",
       "Gerente de Operaciones y Logística — solicita la cotización del flete a la fábrica, ejecuta el embarque una vez aprobado y da seguimiento hasta el hub de Zona Libre.",
-      "Gerente de Marca Casio — incorporado recientemente para la marca representada; todavía no asume la relación con la fábrica, y es la vía prevista para que deje de depender de una sola persona."
+      "Gerente Corporativo de Marca Casio — incorporado recientemente para la marca representada; todavía no asume la relación con la fábrica, y es la vía prevista para que deje de depender de una sola persona."
      ]
     },
     "disparador": {
@@ -13659,32 +13659,32 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Recibe de la fábrica el «order sheet» del mes con la mercancía disponible para pedir."
       },
       {
        "id": "a2",
-       "rol": "Analista de Compras",
+       "rol": "Coordinador de Compras (Casio)",
        "texto": "Prepara el archivo de compras del mes y el sugerido de pedido, apoyándose en los datos provistos por Sistemas y herramientas de IA: reúne la venta del año mes a mes, el inventario en stock, la mercancía en tránsito y la oferta recibida de la fábrica."
       },
       {
        "id": "a4",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Compone y aprueba la compra decidiendo qué pedir de la oferta, cruzando la venta pasada, el inventario, lo que ya viene en camino y el sugerido de pedido."
       },
       {
        "id": "a5",
-       "rol": "Analista de Compras",
-       "texto": "Una vez aprobada la compra por el Comité Comercial / Director de Compras, coloca la orden de compra con la fábrica."
+       "rol": "Coordinador de Compras (Casio)",
+       "texto": "Una vez aprobada la compra por el Comité Comercial / Director Corporativo de Compras, coloca la orden de compra con la fábrica."
       },
       {
        "id": "a5b",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Instruye el pago de la orden en la fecha que fija el calendario acordado con la fábrica, indicando a qué orden corresponde. Es lo que habilita el embarque: la fábrica no despacha hasta que la orden está pagada."
       },
       {
        "id": "a5c",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Verifica que el pago corresponda a una orden colocada y que encaje en el ciclo de caja del mes, y lo ejecuta. La consecución de los fondos y el registro de la obligación con la fábrica son 13.2 y 13.1."
       },
       {
@@ -13694,7 +13694,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Aprueba la cotización del flete: cuántos contenedores son y qué mercancía lleva cada uno. Si no la aprueba, se ajustan los contenedores y su contenido y **vuelve a cotizarse: el ciclo se repite hasta que la cotización queda aprobada**, y el embarque no avanza sin esa aprobación."
       },
       {
@@ -13704,27 +13704,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Analista de Compras",
+       "rol": "Coordinador de Compras (Casio)",
        "texto": "Actualiza el archivo de compras con lo efectivamente confirmado y reconcilia lo pedido contra la venta real del período."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Comité Comercial / Director de Compras",
-       "Analista de Compras",
-       "Gerente de Contabilidad / Administración",
+       "Comité Comercial / Director Corporativo de Compras",
+       "Coordinador de Compras (Casio)",
+       "Gerente de Administración y Finanzas",
        "Gerente de Operaciones y Logística"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "inicio",
         "n": "Llega la oferta mensual de la fábrica"
        },
        {
         "id": "n1",
-        "carril": "Analista de Compras",
+        "carril": "Coordinador de Compras (Casio)",
         "tipo": "tarea",
         "n": "Preparar archivo de compras y sugerido (datos Sistemas / IA)",
         "sistemas": [
@@ -13734,25 +13734,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Componer y aprobar la compra de la oferta"
        },
        {
         "id": "n4",
-        "carril": "Analista de Compras",
+        "carril": "Coordinador de Compras (Casio)",
         "tipo": "tarea",
         "n": "Colocar la orden aprobada con la fábrica"
        },
        {
         "id": "n4b",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Instruir el pago según el calendario"
        },
        {
         "id": "n4c",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Verificar y ejecutar el pago a la fábrica"
        },
@@ -13764,7 +13764,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Aprobar la cotización del flete",
         "sistemas": [
@@ -13779,13 +13779,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Analista de Compras",
+        "carril": "Coordinador de Compras (Casio)",
         "tipo": "tarea",
         "n": "Actualizar y reconciliar el archivo de compras"
        },
        {
         "id": "n9",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "fin",
         "n": "Compra recibida y reconciliada"
        }
@@ -13844,10 +13844,10 @@ window.MANUAL_CONTENIDO = {
      "filas": [
       [
        "Concentración de la relación con la fábrica y la aprobación en una sola persona",
-       "Aunque el Analista de Compras prepara el archivo y coloca la orden aprobada, la aprobación de la compra, la aprobación del flete y la relación principal con la fábrica recaen en un solo responsable, sin respaldo formal si falta.",
+       "Aunque el Coordinador de Compras (Casio) prepara el archivo y coloca la orden aprobada, la aprobación de la compra, la aprobación del flete y la relación principal con la fábrica recaen en un solo responsable, sin respaldo formal si falta.",
        "Alta",
        "Alto",
-       "Completar la incorporación del Gerente de Marca Casio a la relación con la fábrica y al armado de la compra, y documentar el método para que no dependa de una sola persona."
+       "Completar la incorporación del Gerente Corporativo de Marca Casio a la relación con la fábrica y al armado de la compra, y documentar el método para que no dependa de una sola persona."
       ],
       [
        "Dependencia de la calidad de datos y calibración del apoyo de IA en el archivo de compras",
@@ -13865,21 +13865,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de ciclo de la compra mensual",
        "Fecha de colocación de la orden − fecha de recepción de la oferta",
        "Mensual",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "Referencia de seguimiento"
       ],
       [
        "Cierre del archivo de compras dentro del mes",
        "Archivos cerrados antes de la fecha de pedido ÷ meses del período",
        "Mensual",
-       "Analista de Compras",
+       "Coordinador de Compras (Casio)",
        "100%"
       ],
       [
        "Apego al sugerido del modelo",
        "Líneas pedidas que coinciden con el sugerido ÷ líneas pedidas",
        "Mensual",
-       "Analista de Compras",
+       "Coordinador de Compras (Casio)",
        "Referencia — mide cuánto aporta el modelo, no cuánto se le obedece"
       ],
       [
@@ -13906,21 +13906,21 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Comité Comercial / Director de Compras",
+     "dueno": "Comité Comercial / Director Corporativo de Compras",
      "participantes": [
-      "Comité Comercial / Director de Compras — dueño del proceso; decide qué pedir y cuánto, y confirma las condiciones finales antes de que se coloque la orden. Lo integran el Director Corporativo Comercial, el Gerente Comercial (País / Canal), el Gerente Regional Comercial / Retail y el Gerente Regional de Ventas (Cubitt). Es el mismo cuerpo que decide el plan de suministro en 6.1 y homologa proveedores en 6.2: un solo comité gobierna qué se compra, con quién y en qué condiciones.",
+      "Comité Comercial / Director Corporativo de Compras — dueño del proceso; decide qué pedir y cuánto, y confirma las condiciones finales antes de que se coloque la orden. Lo integran el Director Corporativo Comercial, el Gerente Comercial, el Gerente Corporativo Comercial y el Gerente de Unidad de Negocio de Ventas al Mayor. Es el mismo cuerpo que decide el plan de suministro en 6.1 y homologa proveedores en 6.2: un solo comité gobierna qué se compra, con quién y en qué condiciones.",
       "Director Corporativo Comercial — dimensiona la compra por país, selecciona fábrica y negocia condiciones con el apoyo de Sourcing, coloca la orden confirmada, instruye el anticipo y decide la modalidad aérea o marítima.",
-      "Gerente Regional Comercial / Retail — lleva el control de venta mensual, inventario y sugerido de pedido que alimenta la decisión del comité.",
-      "Gerente Comercial (País / Canal) — aporta el forecast de los canales y la venta esperada de sus clientes.",
-      "Coordinador(a) de Logística y Bodega (Venezuela) — incorporada recientemente al comité; aporta el requerimiento del país que concentra la mayor parte de la compra.",
-      "Encargado(a) de Sourcing (China) — busca proveedores nuevos y mantiene el control por fábrica de qué está en producción, qué viene en camino y el estado de los pagos.",
-      "Gerente de Contabilidad / Administración — recibe la instrucción de pago, verifica que la orden esté aprobada y el anticipo encaje en el ciclo de caja, y lo ejecuta contra 13.2. Es la entidad que paga; el proceso de compra no mueve dinero por su cuenta.",
+      "Gerente Corporativo Comercial — lleva el control de venta mensual, inventario y sugerido de pedido que alimenta la decisión del comité.",
+      "Gerente Comercial — aporta el forecast de los canales y la venta esperada de sus clientes.",
+      "Coordinador de Operaciones (Venezuela) — incorporada recientemente al comité; aporta el requerimiento del país que concentra la mayor parte de la compra.",
+      "Coordinador de Compras / Sourcing China — busca proveedores nuevos y mantiene el control por fábrica de qué está en producción, qué viene en camino y el estado de los pagos.",
+      "Gerente de Administración y Finanzas — recibe la instrucción de pago, verifica que la orden esté aprobada y el anticipo encaje en el ciclo de caja, y lo ejecuta contra 13.2. Es la entidad que paga; el proceso de compra no mueve dinero por su cuenta.",
       "Gerente de Operaciones y Logística — recibe la mercancía en el hub de Colón y requiere aviso anticipado del embarque."
      ]
     },
     "disparador": {
      "estado": "borrador",
-     "disparador": "Reunión mensual de compras del Comité Comercial / Director de Compras, alimentada por el control de venta mensual, inventario y sugerido de pedido que mantiene el Gerente Regional Comercial / Retail, y por el forecast que aportan los canales.",
+     "disparador": "Reunión mensual de compras del Comité Comercial / Director Corporativo de Compras, alimentada por el control de venta mensual, inventario y sugerido de pedido que mantiene el Gerente Corporativo Comercial, y por el forecast que aportan los canales.",
      "cadencia": "Mensual (cadencia recomendada de 1 mes para la revisión de compra Cubitt), complementada con sesiones extraordinarias por lanzamiento o cobertura crítica.",
      "output": "Orden de compra colocada con la fábrica en China, con el modo de envío decidido por producto.",
      "evidencia": [
@@ -13938,37 +13938,37 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Convoca la revisión periódica de compra de la marca propia."
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Aporta el control de venta mensual, inventario disponible y sugerido de cuánto debería pedirse por producto, apoyado en Power BI y archivos propios."
       },
       {
        "id": "a3",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Aporta el forecast de los tres canales —mayoreo, detal y comercio electrónico— y la venta esperada de sus clientes."
       },
       {
        "id": "a4",
        "rol": "Director Corporativo Comercial",
-       "texto": "Dimensiona la compra recogiendo de forma prioritaria, con el país que concentra la mayor parte de ella y a través de su Coordinador(a) de Logística y Bodega, un requerimiento explícito producto por producto. La necesidad del resto de países —que la compra también abastece— entra de forma indirecta, por el control de venta e inventario y por el forecast que los equipos de cada país aportan al canal, sin un requerimiento propio por país."
+       "texto": "Dimensiona la compra recogiendo de forma prioritaria, con el país que concentra la mayor parte de ella y a través de su Coordinador Corporativo de Planificación de Compras y Reabastecimiento, un requerimiento explícito producto por producto. La necesidad del resto de países —que la compra también abastece— entra de forma indirecta, por el control de venta e inventario y por el forecast que los equipos de cada país aportan al canal, sin un requerimiento propio por país."
       },
       {
        "id": "a5",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Decide qué pedir y cuánto, cruzando los tres insumos: el control de venta e inventario, el forecast de los canales y el dimensionamiento por país."
       },
       {
        "id": "a6",
        "rol": "Director Corporativo Comercial",
-       "texto": "Selecciona la fábrica —o busca una nueva con el Encargado(a) de Sourcing (China)—, negocia condiciones y revisa las muestras del lote."
+       "texto": "Selecciona la fábrica —o busca una nueva con el Coordinador de Compras / Sourcing China—, negocia condiciones y revisa las muestras del lote."
       },
       {
        "id": "a7",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Confirma las condiciones finales —fábrica, cantidades y términos— antes de que se coloque la orden. No vuelve a decidir qué pedir: revisa lo que cambió al negociar respecto de lo que se decidió al principio del ciclo."
       },
       {
@@ -13983,7 +13983,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8c",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Verifica que la orden esté aprobada por el comité y que el anticipo encaje en el ciclo de caja, y ejecuta el pago. La consecución de los fondos y el registro de la obligación con el proveedor son 13.2 y 13.1."
       },
       {
@@ -13993,7 +13993,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a10",
-       "rol": "Encargado(a) de Sourcing (China)",
+       "rol": "Coordinador de Compras / Sourcing China",
        "texto": "Mantiene el control por fábrica de qué está en producción, qué viene en camino, cuándo se estima que llegue y el estado de los pagos."
       },
       {
@@ -14004,24 +14004,24 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Comité Comercial / Director de Compras",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Comercial (País / Canal)",
+       "Comité Comercial / Director Corporativo de Compras",
+       "Gerente Corporativo Comercial",
+       "Gerente Comercial",
        "Director Corporativo Comercial",
-       "Encargado(a) de Sourcing (China)",
-       "Gerente de Contabilidad / Administración",
+       "Coordinador de Compras / Sourcing China",
+       "Gerente de Administración y Finanzas",
        "Gerente de Operaciones y Logística"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "inicio",
         "n": "Se convoca la revisión periódica de compra"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Aportar venta, inventario y sugerido de pedido",
         "sistemas": [
@@ -14031,13 +14031,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Aportar el forecast de los tres canales"
        },
        {
         "id": "n3",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Decidir qué pedir y cuánto"
        },
@@ -14049,13 +14049,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "decision",
         "n": "¿Quedó decidido qué pedir de este producto?"
        },
        {
         "id": "n5alt",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "fin",
         "n": "Queda para una reunión posterior — sigue sin pedido"
        },
@@ -14067,19 +14067,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Encargado(a) de Sourcing (China)",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "tarea",
         "n": "Buscar proveedor nuevo si hace falta"
        },
        {
         "id": "n8",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Confirmar las condiciones finales antes de la orden"
        },
        {
         "id": "n9",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "decision",
         "n": "¿Se confirma proceder?"
        },
@@ -14103,7 +14103,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10c",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Verificar y ejecutar el pago del anticipo"
        },
@@ -14115,7 +14115,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Encargado(a) de Sourcing (China)",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "tarea",
         "n": "Controlar producción, tránsito y pagos por fábrica",
         "sistemas": [
@@ -14297,14 +14297,14 @@ window.MANUAL_CONTENIDO = {
        "Productos revisados por reunión de comité",
        "Productos revisados ÷ productos previstos en la agenda de la reunión",
        "Por reunión",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "100% — ningún producto arrastrado dos ciclos"
       ],
       [
        "Quiebres de stock atribuibles a revisión tardía",
        "Productos con quiebre cuyo pedido se decidió después del punto de reposición ÷ total de quiebres",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo Comercial",
        "A la baja"
       ],
       [
@@ -14331,13 +14331,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Contabilidad / Administración",
+     "dueno": "Gerente de Administración y Finanzas",
      "participantes": [
       "Área solicitante del país — detecta y solicita la necesidad, y después confirma que el bien llegó o el servicio se cumplió. Cada departamento tiene identificado quién firma por él.",
-      "Asistente Administrativo(a) / Servicios Generales — canaliza la solicitud, cotiza con proveedores locales y registra la orden en el sistema del país. Es quien ejecuta el proceso en el día a día.",
-      "Gerente de Contabilidad / Administración — aprueba la compra dentro del umbral del país y responde por el gasto local del período.",
-      "Comité Comercial / Director de Compras — autoriza la compra cuando supera el umbral del país, o cuando implica cambiar de proveedor en un concepto recurrente.",
-      "Coordinador(a) de Logística y Bodega — consolida las compras locales de los países para que el gasto tenga visibilidad regional y no quede solo en el sistema de cada uno."
+      "Coordinador de Compras (Compras Internas) — canaliza la solicitud, cotiza con proveedores locales y registra la orden en el sistema del país. Es quien ejecuta el proceso en el día a día.",
+      "Gerente de Administración y Finanzas — aprueba la compra dentro del umbral del país y responde por el gasto local del período.",
+      "Comité Comercial / Director Corporativo de Compras — autoriza la compra cuando supera el umbral del país, o cuando implica cambiar de proveedor en un concepto recurrente.",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — consolida las compras locales de los países para que el gasto tenga visibilidad regional y no quede solo en el sistema de cada uno."
      ],
      "evidencia": [
       "E-34",
@@ -14373,27 +14373,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador de Compras (Compras Internas)",
        "texto": "Canaliza la solicitud, identifica los proveedores locales disponibles y pide cotización, verificando que el proveedor siga activo y sostenga el precio."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Aprueba la compra cuando no necesita subir al hub —proveedor ya habitual para ese concepto y monto dentro del umbral del país— y responde por ella ante el consolidado del período."
       },
       {
        "id": "a4",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Autoriza la compra cuando escala al hub, por cualquiera de dos vías: porque implica cambiar de proveedor en un concepto recurrente —lo único que hoy escala de hecho, según la evidencia— o porque el monto supera el umbral del país, que es un control propuesto y cuyo importe queda por fijar."
       },
       {
        "id": "a5",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador de Compras (Compras Internas)",
        "texto": "Coloca la orden con el proveedor elegido una vez aprobada, confirmando precio, plazo de entrega y condiciones de pago. Es el paso que compromete al grupo frente al proveedor, y por eso va después de la aprobación y nunca antes."
       },
       {
        "id": "a6",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador de Compras (Compras Internas)",
        "texto": "Registra la orden en el sistema administrativo del país, con el concepto que permita clasificarla después y con el proveedor identificado para el ciclo de pago."
       },
       {
@@ -14408,23 +14408,23 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8b",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Autoriza y tramita el pago una vez recibida la conformidad del área solicitante, y no antes. Es la diferencia con el circuito actual, donde se paga para poder retirar el bien y la conformidad llega después, cuando ya no puede condicionar nada. La ejecución del pago y la consecución de los fondos son 13.2, y el registro de la obligación con el proveedor, 13.1."
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Consolida la compra local en la visibilidad regional del gasto, para que el grupo pueda ver qué se compra fuera del circuito central y dónde se repite."
       }
      ],
      "diagrama": {
       "carriles": [
        "Área solicitante del país",
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Gerente de Contabilidad / Administración",
-       "Comité Comercial / Director de Compras",
+       "Coordinador de Compras (Compras Internas)",
+       "Gerente de Administración y Finanzas",
+       "Comité Comercial / Director Corporativo de Compras",
        "Proveedor local",
-       "Coordinador(a) de Logística y Bodega"
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento"
       ],
       "nodos": [
        {
@@ -14435,37 +14435,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n1",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador de Compras (Compras Internas)",
         "tipo": "tarea",
         "n": "Canalizar la solicitud y cotizar proveedores"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "decision",
         "n": "¿Requiere autorización del hub?"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Aprobar dentro del umbral del país"
        },
        {
         "id": "n4",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Autorizar la compra desde el hub"
        },
        {
         "id": "n5",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador de Compras (Compras Internas)",
         "tipo": "tarea",
         "n": "Colocar la orden con el proveedor"
        },
        {
         "id": "n6",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador de Compras (Compras Internas)",
         "tipo": "tarea",
         "n": "Registrar la orden en el sistema del país",
         "sistemas": [
@@ -14486,19 +14486,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8b",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Autorizar el pago contra la conformidad"
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Consolidar en la visibilidad regional"
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "fin",
         "n": "Compra registrada y conforme"
        }
@@ -14623,35 +14623,35 @@ window.MANUAL_CONTENIDO = {
        "Gasto en compra local por país y período",
        "Monto de compras locales del país en el período, con moneda y tasa fechada",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Referencia de seguimiento"
       ],
       [
        "Compras que superaron el umbral",
        "Compras escaladas al hub ÷ compras locales del período",
        "Mensual",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "Referencia — si tiende a cero, el umbral está alto"
       ],
       [
        "Recurrencia por concepto",
        "Conceptos comprados localmente en más de dos ciclos seguidos ÷ conceptos del período",
        "Trimestral",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "A la baja — la recurrencia delata una falla del circuito central"
       ],
       [
        "Cobertura del consolidado regional",
        "Compras locales que llegan al consolidado ÷ compras locales registradas",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "100%"
       ],
       [
        "Tiempo desde la detección hasta la aprobación",
        "Fecha de aprobación − fecha de detección de la necesidad",
        "Por compra",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Referencia — mide si el control entorpece la urgencia"
       ]
      ]
@@ -14664,11 +14664,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Logística y Bodega (país)",
+     "dueno": "Coordinador de Operaciones",
      "participantes": [
-      "Coordinador(a) de Logística y Bodega (país) — lleva el ciclo completo del país: revisa inventario y tránsito, arma el pedido con el archivo de reposición, sigue el embarque y recibe. Es dueño real del proceso, no solo ejecutor.",
-      "Comité Comercial / Director de Compras — revisa el pedido del país y asigna las cantidades finales contra la disponibilidad del hub. Es la misma figura que compone la compra de la marca representada (6.3) y confirma la de la marca propia (6.4).",
-      "Gerente Comercial (País / Canal) — en el hub, recibe las cantidades confirmadas y solicita la preparación del pedido. La reposición del país se tramita por la puerta comercial de la central, como un pedido de mayoreo.",
+      "Coordinador de Operaciones — lleva el ciclo completo del país: revisa inventario y tránsito, arma el pedido con el archivo de reposición, sigue el embarque y recibe. Es dueño real del proceso, no solo ejecutor.",
+      "Comité Comercial / Director Corporativo de Compras — revisa el pedido del país y asigna las cantidades finales contra la disponibilidad del hub. Es la misma figura que compone la compra de la marca representada (6.3) y confirma la de la marca propia (6.4).",
+      "Gerente Comercial — en el hub, recibe las cantidades confirmadas y solicita la preparación del pedido. La reposición del país se tramita por la puerta comercial de la central, como un pedido de mayoreo.",
       "Gerente de Operaciones y Logística — responde por todo el movimiento en Zona Libre: prepara y cubica el pedido en la bodega del hub, contrata el flete, saca la carga y la liquida en aduana. Su procedimiento se describe en el macro 7; aquí se nombra para que el ciclo no tenga un hueco entre el hub y el país."
      ],
      "evidencia": [
@@ -14699,22 +14699,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Logística y Bodega (país)",
+       "rol": "Coordinador de Operaciones",
        "texto": "Al inicio de cada mes revisa el inventario disponible en el país, la mercancía en tránsito y lo que hay disponible en el hub de Zona Libre."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Logística y Bodega (país)",
+       "rol": "Coordinador de Operaciones",
        "texto": "Arma el pedido con un archivo de reposición formulado que propone cuánto pedir por producto para sostener la cobertura objetivo del país —tres a cuatro meses en los alejados del hub, uno a mes y medio en Panamá—, por separado para cada marca. Revisa la propuesta antes de mandarla en vez de seguirla sin más: la venta histórica sobre la que calcula está deformada por los períodos en que no hubo mercancía."
       },
       {
        "id": "a3",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Revisa el pedido contra la disponibilidad del hub y asigna las cantidades finales, recortando lo que dejaría desabastecidos a los demás países. El país pide, pero no siempre recibe lo que pidió."
       },
       {
        "id": "a4",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Recibe las cantidades ya confirmadas y solicita la preparación del pedido a la bodega del hub. La reposición entra por la puerta comercial de la central y no directamente por la bodega, porque se tramita como un pedido de mayoreo: el país es, a efectos operativos, un cliente del hub."
       },
       {
@@ -14729,38 +14729,38 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Logística y Bodega (país)",
+       "rol": "Coordinador de Operaciones",
        "texto": "Da seguimiento al tránsito y a la nacionalización preguntando al responsable del embarque cuándo salió y cuándo llega: no hay seguimiento automático que avise."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Logística y Bodega (país)",
+       "rol": "Coordinador de Operaciones",
        "texto": "Recibe la mercancía en el país y la confirma contra lo asignado, dejando registro de faltantes y discrepancias para el reclamo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Logística y Bodega (país)",
-       "Comité Comercial / Director de Compras",
-       "Gerente Comercial (País / Canal)",
+       "Coordinador de Operaciones",
+       "Comité Comercial / Director Corporativo de Compras",
+       "Gerente Comercial",
        "Gerente de Operaciones y Logística"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Logística y Bodega (país)",
+        "carril": "Coordinador de Operaciones",
         "tipo": "inicio",
         "n": "Inicio de mes: arranca la reposición"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega (país)",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Revisar inventario del país, tránsito y hub"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Logística y Bodega (país)",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Armar el pedido con el archivo formulado",
         "sistemas": [
@@ -14770,13 +14770,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Asignar las cantidades finales"
        },
        {
         "id": "n4",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Solicitar la preparación del pedido al hub"
        },
@@ -14794,19 +14794,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Logística y Bodega (país)",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Seguir el tránsito y la nacionalización"
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Logística y Bodega (país)",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Recibir y confirmar contra lo asignado"
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Logística y Bodega (país)",
+        "carril": "Coordinador de Operaciones",
         "tipo": "fin",
         "n": "Cobertura del país restablecida"
        }
@@ -14917,35 +14917,35 @@ window.MANUAL_CONTENIDO = {
        "Cobertura de inventario del país",
        "Inventario disponible + tránsito ÷ venta mensual promedio",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega (país)",
+       "Coordinador de Operaciones",
        "Entre 3 y 4 meses"
       ],
       [
        "Proporción asignada sobre lo pedido",
        "Unidades asignadas ÷ unidades pedidas por el país",
        "Mensual",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "A la alza — mide cuánto del pedido sobrevive al reparto"
       ],
       [
        "Unidades que quedaron fuera por cúbico",
        "Unidades asignadas y no embarcadas ÷ unidades asignadas",
        "Por embarque",
-       "Coordinador(a) de Logística y Bodega (hub)",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "A la baja"
       ],
       [
        "Ciclo total del pedido",
        "Fecha de recepción en el país − fecha de armado del pedido",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega (país)",
+       "Coordinador de Operaciones",
        "Entre 1 y 1,5 meses"
       ],
       [
        "Discrepancias detectadas en recepción",
        "Líneas con faltante o diferencia ÷ líneas recibidas",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega (país)",
+       "Coordinador de Operaciones",
        "A la baja"
       ]
      ]
@@ -14958,14 +14958,14 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Logística y Bodega",
+     "dueno": "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
      "participantes": [
-      "Coordinador(a) de Logística y Bodega — calcula el sugerido semanal por tienda, lo revisa y arma el traslado. Lleva la reposición de punto de venta de más de un país.",
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — calcula el sugerido semanal por tienda, lo revisa y arma el traslado. Lleva la reposición de punto de venta de más de un país.",
       "Analista de Logística — prepara el traslado en el almacén y depura del documento lo que no está físicamente, para que la tienda lo sepa al recibir.",
-      "Supervisor(a) de Bodega / Despacho — programa y ejecuta el despacho interno del traslado al punto de venta, con transporte propio o courier.",
+      "Supervisor de Bodega — programa y ejecuta el despacho interno del traslado al punto de venta, con transporte propio o courier.",
       "Gerente de Tienda — recibe la mercancía, la chequea contra el traslado, la valida y reporta los faltantes.",
       "Gerente de Operaciones y Logística — responde por el inventario del almacén y busca los faltantes que la tienda reporta.",
-      "Analista de Sistemas / Datos — desarrolla el modelo que busca automatizar el cálculo de la reposición de tiendas; a la fecha de las entrevistas estaba en curso y cubría solo un país."
+      "Analista de Tecnología y Sistemas — desarrolla el modelo que busca automatizar el cálculo de la reposición de tiendas; a la fecha de las entrevistas estaba en curso y cubría solo un país."
      ],
      "evidencia": [
       "E-40",
@@ -14993,17 +14993,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Ejecuta el cálculo semanal de reposición por tienda: parte de la venta promedio semanal, clasifica cada producto por rotación en A, B o C, y propone cuánto reponer para sostener la cobertura objetivo de su clase —del orden de tres a cuatro semanas—. El archivo lleva además reglas propias de cada punto, como no enviar ciertas líneas a un outlet."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Revisa el sugerido a mano antes de convertirlo en pedido: descarta lo que no tiene venta, corrige lo que el sistema da por existente y no está, y marca los productos cuya existencia no cubre dos semanas de venta —en el archivo se resaltan en amarillo—. No sigue la fórmula sin más."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Arma el traslado de cada tienda con las cantidades ya revisadas y lo pasa al almacén para su preparación."
       },
       {
@@ -15013,7 +15013,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Programa y ejecuta el despacho interno del traslado al punto de venta, con transporte propio o con courier según el caso y la distancia. Es el tramo más difícil del circuito: entre tiendas del mismo centro comercial se resuelve a veces pidiéndoles que se lleven la mercancía entre ellas."
       },
       {
@@ -15029,22 +15029,22 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Logística y Bodega",
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "Analista de Logística",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "Gerente de Tienda",
        "Gerente de Operaciones y Logística"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "inicio",
         "n": "Corte semanal de reposición"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Calcular el sugerido por tienda",
         "sistemas": [
@@ -15054,13 +15054,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Revisar y corregir el sugerido"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Armar el traslado por tienda"
        },
@@ -15072,7 +15072,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4b",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Despachar el traslado al punto de venta"
        },
@@ -15218,7 +15218,7 @@ window.MANUAL_CONTENIDO = {
        "Productos por debajo de dos semanas de cobertura",
        "SKU por debajo de dos semanas al cierre del ciclo ÷ SKU activos de la tienda",
        "Semanal",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "A la baja"
       ],
       [
@@ -15246,7 +15246,7 @@ window.MANUAL_CONTENIDO = {
        "Cobertura promedio por clase de rotación",
        "Cobertura media de los SKU de cada clase A, B y C",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "Dentro del objetivo de cada clase"
       ]
      ]
@@ -15260,13 +15260,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Comité Comercial / Director de Compras",
+     "dueno": "Comité Comercial / Director Corporativo de Compras",
      "participantes": [
-      "Comité Comercial / Director de Compras — convoca la revisión, contrasta el cumplimiento de la política y propone los ajustes; después publica lo aprobado a los países.",
+      "Comité Comercial / Director Corporativo de Compras — convoca la revisión, contrasta el cumplimiento de la política y propone los ajustes; después publica lo aprobado a los países.",
       "Junta Directiva — aprueba la política, la matriz de aprobación y el margen preaprobado de promociones.",
-      "Coordinador(a) de Logística y Bodega — aporta el dato de ejecución del período: qué se pidió, qué se recibió, con qué cobertura se cerró y qué quedó fuera.",
-      "Gerente de Contabilidad / Administración — aporta el dato económico: gasto por marca y país, desviación contra lo previsto y margen con el que se cerraron las promociones aplicadas.",
-      "Gerente de Contabilidad / Administración — revisa el cumplimiento de la política cuando se practica una auditoría interna, con independencia del ciclo de revisión."
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — aporta el dato de ejecución del período: qué se pidió, qué se recibió, con qué cobertura se cerró y qué quedó fuera.",
+      "Gerente de Administración y Finanzas — aporta el dato económico: gasto por marca y país, desviación contra lo previsto y margen con el que se cerraron las promociones aplicadas.",
+      "Gerente de Administración y Finanzas — revisa el cumplimiento de la política cuando se practica una auditoría interna, con independencia del ciclo de revisión."
      ],
      "evidencia": [
       "E-05",
@@ -15298,22 +15298,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Convoca la revisión periódica del gobierno de compras y fija qué se pone sobre la mesa: cumplimiento de la política, umbrales de la matriz, margen de promociones e indicadores del período."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Aporta el dato de ejecución del período: qué se pidió y qué se recibió por marca y país, con qué cobertura se cerró, qué quedó fuera del reparto y qué tuvo que resolverse con compra local."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Aporta el dato económico: gasto de compra por marca y país, desviación frente a lo previsto y margen con el que se cerraron las promociones aplicadas en el período."
       },
       {
        "id": "a4",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Contrasta lo ejecutado con lo que la política y la matriz dicen, identifica dónde se decidió fuera de regla —o sin ninguna— y propone los ajustes: umbrales, margen preaprobado, indicadores y estructura del área."
       },
       {
@@ -15323,39 +15323,39 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Publica a los países la política y la matriz vigentes y el tablero de indicadores del período, para que cada proceso operativo sepa con qué reglas trabaja."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Comité Comercial / Director de Compras",
-       "Coordinador(a) de Logística y Bodega",
-       "Gerente de Contabilidad / Administración",
+       "Comité Comercial / Director Corporativo de Compras",
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento",
+       "Gerente de Administración y Finanzas",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "inicio",
         "n": "Se convoca la revisión del gobierno"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Aportar el dato de ejecución del período"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Aportar el dato económico del período"
        },
        {
         "id": "n3",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Revisar cumplimiento y proponer ajustes"
        },
@@ -15373,13 +15373,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Publicar la política y el tablero"
        },
        {
         "id": "n6",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "fin",
         "n": "Gobierno de compras vigente"
        }
@@ -15488,35 +15488,35 @@ window.MANUAL_CONTENIDO = {
        "Política y matriz vigentes y publicadas",
        "Existe versión aprobada en el período y está accesible a los países (sí / no)",
        "Por ciclo",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "Sí, desde el primer ciclo"
       ],
       [
        "Decisiones tomadas fuera de la matriz",
        "Compras aprobadas fuera del umbral o sin la firma que corresponde ÷ compras del período",
        "Por ciclo",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "A la baja — incluye las de la propia dirección"
       ],
       [
        "Promociones resueltas sin consulta",
        "Promociones cerradas por encima del margen preaprobado ÷ promociones del período",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "A la alza — mide si el margen liberó la decisión"
       ],
       [
        "Indicadores del tablero efectivamente alimentados",
        "Indicadores con dato del período ÷ indicadores definidos",
        "Por ciclo",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "100% — un indicador sin dato es un indicador que sobra"
       ],
       [
        "Riesgos del macroproceso revisados en el ciclo",
        "Riesgos declarados por los procesos que se revisan ÷ riesgos declarados",
        "Por ciclo",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "100%"
       ]
      ]
@@ -15532,9 +15532,9 @@ window.MANUAL_CONTENIDO = {
      "dueno": "Gerente de Operaciones y Logística",
      "participantes": [
       "Gerente de Operaciones y Logística — determina la naturaleza de la incidencia y abre el canal de reclamo que corresponda; es quien decide si la responsabilidad es del transporte, de la aduana, del proveedor o propia.",
-      "Coordinador(a) de Logística y Bodega — detecta y reporta la incidencia en la recepción, con la evidencia del estado en que llegó la mercancía.",
-      "Comité Comercial / Director de Compras — lleva el reclamo cuando la responsabilidad es del proveedor de la mercancía, porque es quien mantiene la relación con la fábrica o con la casa matriz de la marca.",
-      "Gerente de Contabilidad / Administración — registra la recuperación obtenida o, cuando no la hay, la pérdida asumida."
+      "Coordinador Corporativo de Planificación de Compras y Reabastecimiento — detecta y reporta la incidencia en la recepción, con la evidencia del estado en que llegó la mercancía.",
+      "Comité Comercial / Director Corporativo de Compras — lleva el reclamo cuando la responsabilidad es del proveedor de la mercancía, porque es quien mantiene la relación con la fábrica o con la casa matriz de la marca.",
+      "Gerente de Administración y Finanzas — registra la recuperación obtenida o, cuando no la hay, la pérdida asumida."
      ],
      "evidencia": [
       "E-03",
@@ -15563,7 +15563,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "texto": "Reporta la incidencia detectada al recibir —faltante, sobrante, mercancía dañada o mojada— con la evidencia del estado en que llegó y la referencia del embarque."
       },
       {
@@ -15578,7 +15578,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Comité Comercial / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Cuando la responsabilidad es del proveedor de la mercancía, abre y lleva el reclamo con la fábrica o la casa matriz de la marca, y acuerda la reposición, la nota de crédito o la devolución física del lote."
       },
       {
@@ -15588,27 +15588,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Registra el resultado del caso: la recuperación obtenida en dinero o en mercancía, o la pérdida asumida cuando no se recupera nada."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Logística y Bodega",
+       "Coord. Corp. de Planificación de Compras y Reabastecimiento",
        "Gerente de Operaciones y Logística",
-       "Comité Comercial / Director de Compras",
-       "Gerente de Contabilidad / Administración"
+       "Comité Comercial / Director Corporativo de Compras",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "inicio",
         "n": "Incidencia en la recepción"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coord. Corp. de Planificación de Compras y Reabastecimiento",
         "tipo": "tarea",
         "n": "Reportar la incidencia con evidencia"
        },
@@ -15632,7 +15632,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Comité Comercial / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Reclamar al proveedor de la mercancía"
        },
@@ -15644,13 +15644,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Registrar la recuperación o la pérdida"
        },
        {
         "id": "n8",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Incidencia cerrada"
        }
@@ -15775,7 +15775,7 @@ window.MANUAL_CONTENIDO = {
        "Recuperación obtenida sobre lo reclamado",
        "Monto recuperado ÷ monto reclamado, con moneda y tasa fechada",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "A la alza"
       ],
       [
@@ -15789,14 +15789,14 @@ window.MANUAL_CONTENIDO = {
        "Incidencias por proveedor y por transportista",
        "Incidencias del período agrupadas por origen",
        "Trimestral",
-       "Comité Comercial / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "Referencia — alimenta la evaluación de proveedores"
       ],
       [
        "Incidencias de causa propia",
        "Incidencias atribuidas a error interno ÷ incidencias del período",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador Corporativo de Planificación de Compras y Reabastecimiento",
        "A la baja"
       ]
      ]
