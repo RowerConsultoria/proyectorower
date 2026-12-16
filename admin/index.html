@@ -641,6 +641,12 @@ function rutaInicial(){
 }
 
 function currentRoute(){ return (location.hash.replace('#','').split('/')[0]) || (rutaInicial() || 'entrevistas'); }
+function currentSubroute(){
+  const partes = location.hash.replace('#','').split('/');
+  if(partes.length < 2) return '';
+  try { return decodeURIComponent(partes.slice(1).join('/')).trim(); }
+  catch(e){ return partes.slice(1).join('/').trim(); }
+}
 
 function router(){
   const r = currentRoute();
@@ -852,6 +858,12 @@ async function recargarEntrevistas(){
     return;
   }
   setConn('ok','Conectado · Supabase'); cache = data || []; pintarKpisEntrevistas(); paint();
+  const sub = currentSubroute();
+  if(sub && currentRoute()==='entrevistas'){
+    const clave = sub.toLowerCase();
+    const hit = cache.find(r=> String(r.id).toLowerCase()===clave || String(r.codigo||'').trim().toLowerCase()===clave);
+    if(hit) abrirModalEntrevista(hit.id);
+  }
 }
 
 function pintarKpisEntrevistas(){
@@ -997,6 +1009,9 @@ function cerrarModalEntrevista(){
   $('#entModalFondo')?.classList.remove('on');
   document.body.style.overflow = '';
   entEditId = null;
+  if(currentRoute()==='entrevistas' && currentSubroute()){
+    try { history.replaceState(null, '', '#entrevistas'); } catch(e){}
+  }
 }
 
 /* ---------- Importar crudo y autocompletar con IA ---------- */

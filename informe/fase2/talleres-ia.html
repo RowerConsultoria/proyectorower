@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Talleres Caja de Herramientas IA — Respaldo de formación | Proyecto Rower</title>
+<script src="../../supabase/sesion.js" data-proteger data-permiso="ver.informe"></script>
+<!-- Tema: sincronizado con el manual de Fase 2 (rower.tema), claro por defecto. -->
+<script>(function(){var m='claro';try{m=localStorage.getItem('rower.tema')==='oscuro'?'oscuro':'claro';}catch(e){}
+document.documentElement.setAttribute('data-theme',m==='oscuro'?'dark':'light');})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+:root{
+  --bg:#F4F6F9; --surface:#FFFFFF; --surface-2:#EEF2F7; --ink:#14213A; --ink-2:#4A566A; --ink-3:#6B7586;
+  --line:#D8DEE7; --navy:#1F3864; --navy-ink:#FFFFFF; --flow:#2E75B6; --flow-soft:rgba(46,117,182,.09);
+  --ok:#1F7A4D; --ok-soft:rgba(31,122,77,.10);
+  --aviso:#A86400; --aviso-soft:rgba(178,106,0,.10);
+  --f-display:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --f-body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0E141E; --surface:#161E2B; --surface-2:#1C2636; --ink:#E7ECF3; --ink-2:#A7B1C0; --ink-3:#8590A1;
+  --line:#2A3547; --navy:#3C5E9C; --navy-ink:#FFFFFF; --flow:#5EA6EC; --flow-soft:rgba(94,166,236,.12);
+  --ok:#4ED08E; --ok-soft:rgba(78,208,142,.12);
+  --aviso:#E0A046; --aviso-soft:rgba(224,160,70,.12);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0E141E; --surface:#161E2B; --surface-2:#1C2636; --ink:#E7ECF3; --ink-2:#A7B1C0; --ink-3:#8590A1;
+  --line:#2A3547; --navy:#3C5E9C; --navy-ink:#FFFFFF; --flow:#5EA6EC; --flow-soft:rgba(94,166,236,.12);
+  --ok:#4ED08E; --ok-soft:rgba(78,208,142,.12);
+  --aviso:#E0A046; --aviso-soft:rgba(224,160,70,.12);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
+a{color:var(--flow)}
+:focus-visible{outline:2px solid var(--flow);outline-offset:2px}
+
+.envoltura{max-width:1180px;margin:0 auto;padding-inline:24px;padding-block:28px 72px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px}
+.indice{position:sticky;top:20px;align-self:start;font-size:14px}
+.indice b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
+.indice a{display:block;color:var(--ink-2);text-decoration:none;padding:5px 0 5px 10px;border-left:2px solid var(--line)}
+.indice a:hover{color:var(--ink);border-left-color:var(--flow)}
+.indice .sep{margin:16px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+.btn-tema{
+  margin-top:16px;display:inline-flex;align-items:center;gap:6px;padding:6px 11px;
+  font:inherit;font-size:13px;font-weight:600;color:var(--ink-2);
+  background:var(--surface);border:1px solid var(--line);border-radius:8px;cursor:pointer;
+}
+.btn-tema:hover{color:var(--ink);border-color:var(--flow)}
+
+.doc{min-width:0;max-width:86ch}
+.barra-sup{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ceja{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.volver{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;text-wrap:balance;color:var(--ink)}
+h1{font-size:clamp(28px,3.2vw,38px);line-height:1.12;margin:10px 0 8px}
+.subtitulo{font-size:17px;color:var(--ink-2);margin:0 0 20px}
+h2{font-size:24px;line-height:1.2;margin:44px 0 12px;scroll-margin-top:18px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:19px;line-height:1.25;margin:0 0 8px}
+p{margin:0 0 12px;color:var(--ink-2)}
+p b,li b,td b{color:var(--ink)}
+ul{margin:0 0 12px;padding-left:20px;color:var(--ink-2)}
+li{margin:4px 0}
+
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 26px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi .etq{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.kpi .val{font-family:var(--f-display);font-size:26px;font-weight:600;color:var(--ink);line-height:1.15;margin:4px 0 2px}
+.kpi .pie{font-size:13px;color:var(--ink-2)}
+
+.tabla-wrap{overflow-x:auto;margin:16px 0 22px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:640px}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);background:var(--surface-2)}
+tbody tr:last-child td{border-bottom:0}
+
+.badge{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.b-ok{background:var(--ok-soft);color:var(--ok)}
+.b-flow{background:var(--flow-soft);color:var(--flow)}
+.b-aviso{background:var(--aviso-soft);color:var(--aviso)}
+
+.ficha{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:20px 22px;margin:16px 0 20px;scroll-margin-top:18px;
+}
+.ficha-cab{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.ficha-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;font-size:13.5px;color:var(--ink-2)}
+.ficha-meta span{background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:2px 9px}
+.ficha-pie{
+  margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;
+}
+.enlace-doc{
+  display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;
+  background:var(--flow-soft);color:var(--flow);border:1px solid rgba(46,117,182,.25);
+  text-decoration:none;font-weight:600;font-size:13.5px;
+}
+.enlace-doc:hover{background:var(--flow);color:#FFFFFF}
+
+.bloque-sub{
+  margin:14px 0;padding:14px 16px;background:var(--surface-2);border-radius:8px;border-left:3px solid var(--flow);
+}
+.bloque-sub h4{margin:0 0 6px;font-size:15.5px;font-weight:700;color:var(--ink)}
+.bloque-sub ul{margin-bottom:0}
+
+.clave{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--flow);border-radius:10px;padding:14px 18px;margin:16px 0}
+.clave p:last-child{margin:0}
+.nota-acceso{background:var(--aviso-soft);border:1px solid rgba(178,106,0,.28);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--ink-2);margin:14px 0}
+.nota-acceso b{color:var(--ink)}
+
+.pie-doc{margin-top:42px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-3);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .envoltura{grid-template-columns:minmax(0,1fr);padding-inline:16px;gap:18px}
+  .indice{position:static}
+}
+@media print{
+  body{background:#FFFFFF;color:#14213A;font-size:13px}
+  .envoltura{display:block;max-width:100%;padding:0}
+  .indice,.btn-tema{display:none!important}
+  .ficha{break-inside:avoid;border-color:#CCCCCC}
+}
+</style>
+</head>
+<body>
+<div class="envoltura">
+<nav class="indice" aria-label="Contenido">
+  <b>Contenido</b>
+  <a href="#resumen">Resumen y cronograma</a>
+  <a href="#panama">Talleres en Panamá</a>
+  <a href="#caracas">Talleres en Venezuela</a>
+  <a href="#trazabilidad">Respaldos y trazabilidad</a>
+  <div class="sep">
+    <b>Accesos directos</b>
+    <a href="informe-fase2.html#/">Manual Fase 2</a>
+    <a href="../fase3/descripciones-cargo.html#/reclasificacion">Talento Fase 3</a>
+    <a href="../../index.html">Portal del proyecto</a>
+  </div>
+  <button type="button" class="btn-tema" id="btnTema">Cambiar tema</button>
+</nav>
+
+<main class="doc">
+<div class="barra-sup">
+  <div class="ceja"><a class="volver" href="../../index.html">← Portal del Proyecto Rower</a> · Fases 2 y 3</div>
+  <span class="badge b-flow">Respaldo documental · Corte 14-dic-2026</span>
+</div>
+
+<h1>Talleres «Caja de Herramientas IA»</h1>
+<p class="subtitulo">Registro consolidado de fechas, sedes, alcance y contenido de los talleres presenciales facilitados por <b>Gabriel Montiel</b> (UCAB Consultores) para Grupo Kenex en <b>Panamá</b> y <b>Caracas (Venezuela)</b>.</p>
+
+<section id="resumen">
+  <div class="kpis">
+    <div class="kpi">
+      <div class="etq">Talleres del ciclo</div>
+      <div class="val">4</div>
+      <div class="pie">2 en Panamá · 2 en Venezuela</div>
+    </div>
+    <div class="kpi">
+      <div class="etq">Sesiones transcritas</div>
+      <div class="val">465 min</div>
+      <div class="pie">SC-09, SC-08, SC-12 y SC-11</div>
+    </div>
+    <div class="kpi">
+      <div class="etq">Facilitador</div>
+      <div class="val">G. Montiel</div>
+      <div class="pie">Especialista IA · UCAB Consultores</div>
+    </div>
+    <div class="kpi">
+      <div class="etq">Compromisos</div>
+      <div class="val">Fases 2 y 3</div>
+      <div class="pie">Liderazgo y tren gerencial</div>
+    </div>
+  </div>
+
+  <p>Este documento consolida la evidencia verificable de los compromisos <b>«Taller Caja de Herramientas IA para Liderazgo»</b> (Fase 2) y <b>«Taller Caja de Herramientas IA para Managers»</b> (Fase 3), vinculando el cronograma ejecutado con las transcripciones íntegras y síntesis indexadas en el repositorio del proyecto.</p>
+
+  <div class="tabla-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Sede</th>
+          <th>Período</th>
+          <th>Taller / sesión</th>
+          <th>Duración</th>
+          <th>Respaldo en repositorio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Panamá</b></td>
+          <td>Septiembre 2026</td>
+          <td><b>Taller 1 · Junta Directiva y Gerencia</b><br>Uso práctico de Claude Cowork, artefactos ejecutivos, prompting, conectores y automatización.</td>
+          <td>115 min</td>
+          <td><span class="badge b-ok">Registrado</span><br><a href="#taller-sc09">Ver ficha · SC-09</a></td>
+        </tr>
+        <tr>
+          <td><b>Panamá</b></td>
+          <td>Septiembre 2026</td>
+          <td><b>Taller 2 · IA Aplicada y Arquitectura de Datos</b><br>Revisión técnica de desarrollos internos y lineamientos de arquitectura unificada y gobierno.</td>
+          <td>110 min</td>
+          <td><span class="badge b-ok">Registrado</span><br><a href="#taller-sc08">Ver ficha · SC-08</a></td>
+        </tr>
+        <tr>
+          <td><b>Caracas (Venezuela)</b></td>
+          <td>Octubre 2026</td>
+          <td><b>Taller 1 · Capacitación Presencial Gerencias y Equipos</b><br>Bloque 1 (fundamentos, modelos, configuración y Proyectos) y Bloque 2 (origen del dato, artefactos modulares, conectores/MCP y tareas programadas).</td>
+          <td>240 min<br>(117 + 123)</td>
+          <td><span class="badge b-ok">Registrado</span><br><a href="#taller-caracas-1">Ver ficha · SC-12 y SC-11</a></td>
+        </tr>
+        <tr>
+          <td><b>Caracas (Venezuela)</b></td>
+          <td>Diciembre 2026</td>
+          <td><b>Taller 2 · Sesión de cierre y profundización en Venezuela</b><br>Sesión de 3 horas desde Venezuela con alcance delimitado junto al cliente para consolidar la adopción práctica.</td>
+          <td>180 min<br>(3 horas)</td>
+          <td><span class="badge b-aviso">Cierre dic-2026</span><br><a href="#taller-caracas-2">Ver ficha</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<h2 id="panama">1. Talleres facilitados en Panamá · Septiembre 2026</h2>
+<p>Durante la visita presencial a Panamá en <b>septiembre de 2026</b> se ejecutaron dos talleres prácticos conducidos por <b>Gabriel Montiel</b>, estructurados en una sesión dirigida a la Junta Directiva y gerencias de primera línea y una sesión técnica orientada a los equipos que ya construían soluciones digitales e iniciativas de datos.</p>
+
+<article class="ficha" id="taller-sc09">
+  <div class="ficha-cab">
+    <div>
+      <h3>Taller 1 · Caja de Herramientas IA para Junta Directiva y Gerencia (Panamá)</h3>
+      <div class="ficha-meta">
+        <span><b>Fecha:</b> Septiembre 2026</span>
+        <span><b>Sede:</b> Panamá (presencial + remoto por Zoom)</span>
+        <span><b>Facilitador:</b> Gabriel Montiel</span>
+        <span><b>Duración registrada:</b> 115 minutos</span>
+      </div>
+    </div>
+    <span class="badge b-ok">Respaldo: SC-09</span>
+  </div>
+  <p><b>Enfoque y audiencia:</b> Jornada práctica dirigida a la Junta Directiva y al tren gerencial de Grupo Kenex en Panamá, enfocada en pasar del uso genérico de chat al trabajo operativo con datos reales de la empresa bajo criterios de control y verificación humana.</p>
+  <p><b>Contenido desarrollado:</b></p>
+  <ul>
+    <li><b>Entorno de trabajo local (Claude Cowork vs. Chat):</b> diferenciación entre consultas conversacionales genéricas y el trabajo directo sobre carpetas locales de la computadora (<i>Project or Folder</i>) manteniendo orden documental por área.</li>
+    <li><b>Selección de modelos y gestión de esfuerzo:</b> criterios para operar con <b>Opus</b> en esfuerzo medio o alto según el volumen y complejidad analítica del archivo, administrando ventanas de uso de 5 horas y consumo de tokens.</li>
+    <li><b>Flujo práctico sobre archivos reales del negocio:</b> verificación de lectura del archivo Excel → síntesis ejecutiva del contexto → construcción de <b>artefactos</b> (tableros navegables tipo aplicación web con menú lateral modular para ventas por mes, marcas, vendedores, costos financieros, ingresos/egresos y comparativos 2022–2026).</li>
+    <li><b>Metodología de prompting ejecutivo:</b> entrega exhaustiva de contexto, instrucción de validación mediante preguntas previas antes de ejecutar («pregúntame»), autocrítica e iteración controlada, lectura del razonamiento y configuración de instrucciones permanentes de perfil.</li>
+    <li><b>Conectores y rutinas programadas:</b> recorrido por el catálogo de integraciones (conexión práctica con Gmail y consideraciones de permisos corporativos) y funcionamiento de tareas programadas recurrentes.</li>
+  </ul>
+  <div class="ficha-pie">
+    <span><b>Registro en el repositorio:</b> <code>SC-09</code> — <i>Viaje a Panamá Formación Taller IA a la Junta y a la Gerencia</i></span>
+    <a class="enlace-doc" href="../../admin/#entrevistas/SC-09">Abrir transcripción SC-09 en el panel →</a>
+  </div>
+</article>
+
+<article class="ficha" id="taller-sc08">
+  <div class="ficha-cab">
+    <div>
+      <h3>Taller 2 · Taller Técnico de IA Aplicada y Arquitectura de Datos (Panamá)</h3>
+      <div class="ficha-meta">
+        <span><b>Fecha:</b> Septiembre 2026</span>
+        <span><b>Sede:</b> Panamá (presencial + remoto por Zoom)</span>
+        <span><b>Facilitador:</b> Gabriel Montiel</span>
+        <span><b>Duración registrada:</b> 110 minutos</span>
+      </div>
+    </div>
+    <span class="badge b-ok">Respaldo: SC-08</span>
+  </div>
+  <p><b>Enfoque y audiencia:</b> Sesión técnica en profundidad con líderes y constructores internos de las áreas Comercial, Marketing, Ventas, Servicio Técnico/Postventa y Tecnología, orientada a diagnosticar las herramientas ya desarrolladas con IA y alinearlas bajo una arquitectura corporativa común.</p>
+  <p><b>Contenido desarrollado:</b></p>
+  <ul>
+    <li><b>Inventario y revisión en vivo de iniciativas internas:</b> análisis técnico de la construcción, alojamiento y conexiones de datos de cinco soluciones reales desarrolladas por el equipo —<i>Dashboard inteligente de ventas</i> conectado a Odoo de cuatro países con actualización programada; <i>Dashboard de Marketing</i> conectado por API a Shopify, Meta, Google Ads, Analytics y Metricool; <i>Punto de venta B2B</i> con enlaces y listas de precios por cliente; <i>asistente conversacional de producto</i> (Cubitt) y aplicativo de seguimiento de garantías integrado a Lark.</li>
+    <li><b>Diagnóstico de riesgos operativos y de seguridad:</b> identificación de cuentas personales de GitHub, dispersión de plataformas de despliegue y bases de datos (Render, Fly.io, Netlify, Vercel, Supabase), carga manual de listas y exposición de API keys o credenciales sin gobierno central.</li>
+    <li><b>Lineamientos de arquitectura unificada y gobierno:</b> estandarización hacia un repositorio GitHub corporativo con control de cambios (<i>merge</i>), base de datos y backend centralizados en Supabase, entorno de desarrollo reproducible (terminal con Claude Code y Visual Studio Code), desacople controlado respecto a Odoo y criterios de seguridad y gobierno del dato.</li>
+  </ul>
+  <div class="ficha-pie">
+    <span><b>Registro en el repositorio:</b> <code>SC-08</code> — <i>Viaje a Panamá formación taller de IA y arquitectura de datos</i></span>
+    <a class="enlace-doc" href="../../admin/#entrevistas/SC-08">Abrir transcripción SC-08 en el panel →</a>
+  </div>
+</article>
+
+<h2 id="caracas">2. Talleres facilitados en Venezuela · Octubre y Diciembre 2026</h2>
+<p>En Venezuela (Caracas) el ciclo de formación presencial facilitado por <b>Gabriel Montiel</b> comprende dos talleres: una jornada presencial integral con gerencias y equipos clave (<b>octubre de 2026</b>, documentada en el repositorio en dos bloques continuos, <code>SC-12</code> y <code>SC-11</code>) y una segunda sesión de cierre y profundización de 3 horas en <b>diciembre de 2026</b>.</p>
+
+<article class="ficha" id="taller-caracas-1">
+  <div class="ficha-cab">
+    <div>
+      <h3>Taller 1 · Capacitación Presencial Caja de Herramientas IA (Caracas)</h3>
+      <div class="ficha-meta">
+        <span><b>Fecha:</b> Octubre 2026</span>
+        <span><b>Sede:</b> Caracas, Venezuela (presencial)</span>
+        <span><b>Facilitador:</b> Gabriel Montiel</span>
+        <span><b>Duración registrada:</b> 240 minutos (2 bloques)</span>
+      </div>
+    </div>
+    <span class="badge b-ok">Respaldo: SC-12 y SC-11</span>
+  </div>
+  <p><b>Enfoque y audiencia:</b> Formación práctica con equipos y responsables de <b>Contabilidad, Cuentas por Cobrar y por Pagar, PMO, Ventas Retail, Ventas al Mayor, Compras y Logística, Almacén y Tesorería</b>, trabajando en vivo sobre archivos reales de operación (ventas, inventario, conciliaciones, reportes multi-país y gestión de tiendas).</p>
+
+  <div class="bloque-sub">
+    <h4>Bloque 1 · Fundamentos, modelos, configuración de cuenta y Proyectos (<code>SC-12</code> · 117 min)</h4>
+    <ul>
+      <li><b>Modos de operación y resguardo de la data:</b> contraste práctico entre <b>Chat</b>, <b>Cowork</b> y <b>Code</b>, adoptando Cowork como entorno estándar para operar con archivos locales en el equipo de la empresa.</li>
+      <li><b>Criterios de modelos y esfuerzo:</b> diferenciación entre <b>Haiku</b>, <b>Sonnet</b> y <b>Opus</b> y niveles de esfuerzo (<i>Low, Medium, High</i>) para tareas de análisis financiero, contable, logístico y comercial, optimizando ventanas de uso de 5 horas.</li>
+      <li><b>Personalización y memoria de cuenta:</b> configuración de instrucciones permanentes de perfil, memoria entre chats, importación de contexto previo, habilitación de artefactos y parámetros avanzados de Cowork y Code (incluyendo flujos con subagentes).</li>
+      <li><b>Proyectos como «tubos de memoria» y prompting:</b> separación de contextos por ámbito operativo para evitar contaminación de memoria, validación previa de lectura de archivos, trabajo sobre copias y uso de notas de voz y cierre de prompts con «Pregúntame».</li>
+    </ul>
+  </div>
+
+  <div class="bloque-sub">
+    <h4>Bloque 2 · Origen del dato, artefactos modulares, conectores/MCP y automatización (<code>SC-11</code> · 123 min)</h4>
+    <ul>
+      <li><b>Principio rector «¿Dónde nace la data?»:</b> mapeo de fuentes reales de negocio (Odoo, EBS, hojas de Excel, extractos bancarios, nómina y chats operativos de tiendas en Lark o WhatsApp para clasificar incidencias con respaldo cuantitativo).</li>
+      <li><b>Diseño de artefactos modulares:</b> construcción de tableros con módulos independientes (quiebres, rotación, top vendidos), filtros, agrupaciones, vistas en tarjetas/tablas/tendencias, análisis automático en formato semáforo y segmentación de permisos y enlaces por perfil de usuario.</li>
+      <li><b>Conectores nativos y protocolos MCP:</b> conexión guiada de <b>Gmail, Google Calendar, Google Drive y Shopify</b>, junto con el método para crear conectores <b>MCP</b> personalizados hacia herramientas corporativas o locales (Lark y plataformas con API como Cashea/Cachea).</li>
+      <li><b>Automatización con tareas programadas atómicas:</b> diseño de rutinas simples (una acción por tarea) con horarios diarios —por ejemplo, consulta diaria de tasas oficiales del BCV y actualización periódica de reportes desde carpetas estandarizadas— y criterios de paso de <b>Cowork</b> a <b>Code</b>, cerrando con un ejercicio de torre de control regional multipaís.</li>
+    </ul>
+  </div>
+
+  <div class="ficha-pie">
+    <span><b>Registros en el repositorio:</b> <code>SC-12</code> (Bloque 1) y <code>SC-11</code> (Bloque 2)</span>
+    <span>
+      <a class="enlace-doc" href="../../admin/#entrevistas/SC-12">Abrir SC-12 (Bloque 1) →</a>
+      <a class="enlace-doc" href="../../admin/#entrevistas/SC-11">Abrir SC-11 (Bloque 2) →</a>
+    </span>
+  </div>
+</article>
+
+<article class="ficha" id="taller-caracas-2">
+  <div class="ficha-cab">
+    <div>
+      <h3>Taller 2 · Sesión de Cierre y Profundización Aplicada (Venezuela)</h3>
+      <div class="ficha-meta">
+        <span><b>Fecha:</b> Diciembre 2026</span>
+        <span><b>Sede:</b> Caracas, Venezuela (presencial / híbrida)</span>
+        <span><b>Facilitador:</b> Gabriel Montiel</span>
+        <span><b>Duración prevista:</b> 3 horas</span>
+      </div>
+    </div>
+    <span class="badge b-aviso">Ciclo dic-2026</span>
+  </div>
+  <p><b>Alcance:</b> Cuarta jornada del programa (segunda sesión en Venezuela), de 3 horas de duración, concebida para consolidar la adopción de la caja de herramientas de IA con gerencias y equipos priorizados según el alcance acordado con Grupo Kenex al cierre del proyecto.</p>
+  <p><b>Respaldo documental:</b> Una vez concluida y procesada la sesión de diciembre de 2026, su transcripción y síntesis se indexarán en el módulo de sesiones del repositorio junto a <code>SC-08</code>, <code>SC-09</code>, <code>SC-11</code> y <code>SC-12</code>.</p>
+</article>
+
+<h2 id="trazabilidad">3. Respaldos complementarios y acceso al corpus completo</h2>
+<p>Además de las cuatro transcripciones íntegras de los talleres, el repositorio conserva dos registros de gestión y seguimiento que documentan la planificación y el impacto inmediato de las jornadas:</p>
+<ul>
+  <li><b><code>00</code> — Sesión de planificación de la agenda de formación (Carmela Iribarren, Araní González y Clemencia Abad):</b> define el esquema de cuatro talleres prácticos de 3 horas (dos en Panamá y dos en Venezuela), los criterios de agrupación por confidencialidad de la información y la agenda metodológica en tres bloques. <a href="../../admin/#entrevistas/00">Ver registro 00</a>.</li>
+  <li><b><code>SC-10</code> — Sesión de seguimiento con Presidencia y PMO (15 de septiembre de 2026):</b> documenta el balance posterior al viaje a Panamá, la recepción positiva de los participantes ante los talleres prácticos de IA, los primeros ejercicios de automatización aplicados en el trabajo diario y los lineamientos para la asignación y gobierno de licencias. <a href="../../admin/#entrevistas/SC-10">Ver registro SC-10</a>.</li>
+</ul>
+
+<div class="nota-acceso">
+  <b>Nota sobre permisos de acceso:</b> Esta ficha consolidada está disponible para todos los usuarios autorizados a consultar los informes del proyecto (permiso <code>ver.informe</code>, incluido el rol <b>Junta</b>). Los enlaces directos a las transcripciones íntegras (<code>SC-09</code>, <code>SC-08</code>, <code>SC-12</code>, <code>SC-11</code>, <code>00</code> y <code>SC-10</code>) abren cada registro en el módulo <b>Entrevistas transcritas</b> del panel administrativo y requieren el permiso <code>admin.entrevistas</code>.
+</div>
+
+<div class="clave">
+  <p><b>Vinculación con el resto del portal:</b> Los lineamientos técnicos abordados en los talleres se articulan con la <a href="informe-fase2.html#/arquitectura/politica">Política de Adopción de IA</a>, el <a href="informe-fase2.html#/arquitectura/perfil">Perfil de Gobierno de IA y red de constructores</a> y los <a href="informe-fase2.html#/arquitectura/prototipos">Prototipos y casos de uso</a> de Fase 2, así como con las habilidades de IA incorporadas en las <a href="../fase3/descripciones-cargo.html#/descripciones">Descripciones de cargo</a> de Fase 3.</p>
+</div>
+
+<footer class="pie-doc">
+  <span>Proyecto Rower · UCAB Consultores para Grupo Kenex</span>
+  <span>Corte documental · 14 de diciembre de 2026</span>
+</footer>
+</main>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('btnTema');
+  if(!btn) return;
+  function actualizar(){
+    var osc = document.documentElement.getAttribute('data-theme') === 'dark';
+    btn.textContent = osc ? 'Tema claro' : 'Tema oscuro';
+  }
+  actualizar();
+  btn.addEventListener('click', function(){
+    var osc = document.documentElement.getAttribute('data-theme') === 'dark';
+    var nuevo = osc ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', nuevo);
+    try { localStorage.setItem('rower.tema', nuevo === 'dark' ? 'oscuro' : 'claro'); } catch(e){}
+    actualizar();
+  });
+})();
+</script>
+</body>
+</html>
