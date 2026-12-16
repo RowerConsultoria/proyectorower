@@ -2003,15 +2003,15 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Cubre el flujo desde el arribo del contenedor al hub o al país destino hasta que la mercancía queda disponible en el WMS/ERP con su costo cargado. Incluye descarga, paletización, ubicación en almacén, validación de la orden de compra contra lo recibido, confirmación de preventas y aplicación de costes en destino con el flete.",
-      "dueno": "Coordinador(a) de Logística y Bodega",
+      "dueno": "Coordinador de Operaciones",
       "participantes": [
-       "Gerente de Operaciones y Logística y Logística",
-       "Supervisor(a) de Bodega / Despacho",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Coordinador(a) de Logística y Bodega",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Coordinador(a) Contable (registro del flete)",
-       "Coordinador(a) de Logística y Bodega (validación de OC y preventas)"
+       "Gerente de Operaciones y Logística",
+       "Supervisor de Bodega",
+       "Ayudante de Almacén",
+       "Coordinador de Operaciones",
+       "Ayudante de Almacén",
+       "Coordinador de Administración y Finanzas (Contabilidad) (registro del flete)",
+       "Coordinador de Operaciones (validación de OC y preventas)"
       ],
       "cadencia": "Por evento (arribo de contenedor marítimo o carga aérea); observada: Casio mensual, Cubitt frecuente semanal/aérea",
       "disparador": "Arribo físico del contenedor o carga aérea al almacén (hub Kenex PA para import primaria; bodega VE/CO/CR para import secundaria o directa)",
@@ -2045,12 +2045,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ejecución de conteos físicos programados (cíclicos por SKU y semestrales/anuales tipo World-to-Work), auditoría de referencias con diferencias mayores a umbral, revisión de movimientos de inventario para identificar causa de la diferencia, ajustes contables coordinados con Contabilidad y reporte a la junta directiva.",
-      "dueno": "Coordinador(a) de Logística y Bodega (ejecución); Analista de Logística (auditoría y consolidación regional)",
+      "dueno": "Coordinador de Operaciones (ejecución); Analista de Logística (auditoría y consolidación regional)",
       "participantes": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Coordinador(a) Contable (registro de ajustes)",
-       "Gerente de Operaciones y Logística y Logística (validación semestral)",
+       "Supervisor de Bodega",
+       "Ayudante de Almacén",
+       "Coordinador de Administración y Finanzas (Contabilidad) (registro de ajustes)",
+       "Gerente de Operaciones y Logística (validación semestral)",
        "Junta Directiva (reporte de resultados)"
       ],
       "cadencia": "Continua (conteos cíclicos por SKU diarios/semanales); semestral (inventario tipo World-to-Work meta 99.9%)",
@@ -2085,12 +2085,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Del recibo del pedido en el WMS (liberado por Facturación o por gestión de reposición) hasta que la mercancía queda embalada, etiquetada y en zona de despacho lista para tránsito. Incluye ola de picking con pistolas láser sobre WMS, packing con control de calidad, resolución de discrepancias y embalaje final.",
-      "dueno": "Coordinador(a) de Logística y Bodega",
+      "dueno": "Coordinador de Operaciones",
       "participantes": [
-       "Supervisor(a) de Bodega / Despacho (asigna olas de picking)",
-       "Auxiliar / Ayudante de Bodega y Tráfico (picker)",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Auxiliar / Ayudante de Bodega y Tráfico"
+       "Supervisor de Bodega (asigna olas de picking)",
+       "Ayudante de Almacén (picker)",
+       "Ayudante de Almacén",
+       "Ayudante de Almacén"
       ],
       "cadencia": "Continua diaria; picos por evento; SLA en VE: pedido normal 48 horas, urgentes línea dedicada",
       "disparador": "Recibo del pedido en el WMS como 'liberado y aprobado comercialmente'; aviso directo del supervisor para pedidos urgentes",
@@ -2124,12 +2124,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Recepción por parte del asistente administrativo de logística del pedido pistoleado y verificado por almacén, cotejo contra el pedido original (cantidades, colores, códigos), verificación de que el cliente no esté en backorder o con retenciones, emisión de la factura de venta en el ERP y entrega física/digital del pedido al Supervisor de Despacho/Tránsito. No incluye causación contable ni conciliación de CxC.",
-      "dueno": "Auxiliar / Ayudante de Bodega y Tráfico",
+      "dueno": "Ayudante de Almacén",
       "participantes": [
-       "Supervisor(a) de Bodega / Despacho (entrega pedido pistoleado)",
-       "Gerente Comercial (País / Canal) (validación previa de condiciones comerciales)",
-       "Supervisor(a) de Bodega / Despacho (recepción del pedido facturado)",
-       "Coordinador(a) Contable (causación posterior)"
+       "Supervisor de Bodega (entrega pedido pistoleado)",
+       "Gerente Comercial (validación previa de condiciones comerciales)",
+       "Supervisor de Bodega (recepción del pedido facturado)",
+       "Coordinador de Administración y Finanzas (Contabilidad) (causación posterior)"
       ],
       "cadencia": "Continua diaria",
       "disparador": "Recepción del pedido pistoleado y embalado desde el área de packing/embalaje",
@@ -2163,13 +2163,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Coordinación y ejecución de la entrega física de la mercancía al destinatario final (cliente al mayor, tienda propia, sucursal de otro país, cliente retail). Cubre las tres vertientes: flota propia, courier tercero (MRW, Tealca, DHL, SPRE) y cliente retira. Incluye asignación de rutas, guías, seguimiento por Lark, notificación a vendedor y cliente, y gestión operativa de la flota.",
-      "dueno": "Supervisor(a) de Bodega / Despacho",
+      "dueno": "Supervisor de Bodega",
       "participantes": [
-       "Coordinador(a) de Logística y Bodega",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
+       "Coordinador de Operaciones",
        "Chofer(es) de Flota Propia",
-       "Coordinador(a) de Logística y Bodega (permisología rutas foráneas)",
-       "Gerente Comercial (País / Canal) (notificación de entrega)",
+       "Coordinador de Operaciones (permisología rutas foráneas)",
+       "Gerente Comercial (notificación de entrega)",
        "Servicios Generales (apoyo puntual)"
       ],
       "cadencia": "Continua diaria; SLA observado: pedidos normales 48 horas, urgentes prioridad inmediata",
@@ -2204,14 +2204,14 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Coordinación end-to-end de la importación de mercancía desde el proveedor origen hasta la disponibilidad en el almacén del país destino. Incluye seguimiento del BL y arribo naviera/aérea, gestión aduanal (freight forwarder, agente aduanal), tramitación de permisología país-específica (Sencamer, Panatel, etc.), pago de impuestos aduanales coordinado con Tesorería y traspaso al proceso de recepción física (7.1). Frontera aguas arriba con Compras (OC ya confirmada) y aguas abajo con 7.1 (mercancía lista para descarga).",
-      "dueno": "Coordinador(a) de Logística y Bodega",
+      "dueno": "Coordinador de Operaciones",
       "participantes": [
-       "Gerente de Operaciones y Logística y Logística",
-       "Coordinador(a) de Tesorería / Cobranzas / Cobranzas (pago de impuestos aduanales)",
+       "Gerente de Operaciones y Logística",
+       "Coordinador de Administración y Finanzas (Tesorería) (pago de impuestos aduanales)",
        "Apoyo administrativo/Recepción",
        "freight forwarder externo",
        "agente aduanal externo",
-       "Coordinador(a) de Logística y Bodega (información de compra)"
+       "Coordinador de Operaciones (información de compra)"
       ],
       "cadencia": "Continua (seguimiento de tránsitos activos); por evento (cada arribo)",
       "disparador": "Emisión de OC internacional con salida programada del proveedor; recepción de BL/documentos de embarque",
@@ -2245,9 +2245,9 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Recepción del producto devuelto por garantía o no conformidad del cliente, ubicación en bodega de garantías (bodega 37 en VE), coordinación con Servicio Técnico para determinación (reparación para Casio, reemplazo directo para Cubitt), ejecución del traslado del reemplazo o retorno de la unidad reparada al cliente, y disposición final de mercancía no recuperable (bodega 38 en VE, para desecho o baja contable). Frontera con Servicio Técnico: la determinación técnica y reparación son de SVC; la gestión física en bodega es de Logística.",
-      "dueno": "Coordinador(a) de Logística y Bodega; personal dedicado (Cristian y Abraham en VE; equipo Cubitt en PA)",
+      "dueno": "Coordinador de Operaciones; personal dedicado (Cristian y Abraham en VE; equipo Cubitt en PA)",
       "participantes": [
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "Subgerente de Servicio Técnico (frontera de determinación técnica)",
        "Relojero Casio (Gilbert en VE)",
        "Servicio al Cliente (comunicación con el cliente)"
@@ -2284,13 +2284,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Ejecución de movimientos de mercancía entre bodegas del mismo país o entre áreas de la organización, cuando no corresponden a un pedido de venta ni a una reposición inter-compañía. Incluye traslados a Marketing (con salida a costo), a Servicio Técnico (repuestos y reemplazos), entre tiendas de la misma plaza por urgencia, de tienda a bodega central por retorno, y entre bodegas de la matriz por reorganización.",
-      "dueno": "Auxiliar / Ayudante de Bodega y Tráfico",
+      "dueno": "Ayudante de Almacén",
       "participantes": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Coordinador(a) de Marca (país) (solicitante frecuente)",
+       "Supervisor de Bodega",
+       "Coordinador de Mercadeo (solicitante frecuente)",
        "Subgerente de Servicio Técnico (solicitante frecuente)",
        "Supervisor de Ventas (solicitante para urgencias)",
-       "Gerente de Operaciones y Logística y Logística (aprobación para traslados entre tiendas)"
+       "Gerente de Operaciones y Logística (aprobación para traslados entre tiendas)"
       ],
       "cadencia": "Continua diaria",
       "disparador": "Solicitud de traslado formal (por Lark o sistema) desde el área requirente",
@@ -2324,13 +2324,13 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Capa transversal que integra definición y monitoreo de KPIs logísticos (OTIF, fill rate, inventory accuracy, cycle time, dock-to-stock, costo logístico), dashboards ejecutivos, política logística y matriz de responsabilidades regional, unificación de procesos y sistemas entre países (VE, PA, CO, CR, US), coordinación con Ventas y Compras para reducir ruido en las interfaces, gestión de riesgos de la cadena de suministro y planes de mejora continua. Se documenta con diagrama de gobernanza en lugar de BPMN operativo.",
-      "dueno": "Gerente de Operaciones y Logística y Logística",
+      "dueno": "Gerente de Operaciones y Logística",
       "participantes": [
        "Junta Directiva (reporte y aprobación)",
-       "Gerente Regional Comercial / Retail",
-       "Planificador Financiero",
-       "Coordinador(a) de Logística y Bodega",
-       "Analista de Sistemas / Datos"
+       "Gerente Corporativo Comercial",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Coordinador de Operaciones",
+       "Analista de Tecnología y Sistemas"
       ],
       "cadencia": "Continua; revisión trimestral de política y KPIs con la junta",
       "disparador": "Aplicación permanente; revisión programada trimestral; alertas de KPI fuera de rango",
@@ -2391,12 +2391,12 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Construcción del forecast de ventas por vendedor, cliente, marca y país sobre base del año anterior con % de crecimiento pedido por dirección; validación por Dirección Comercial Regional; bajada de cuotas mensuales, trimestrales y anuales; ajuste trimestral por cumplimiento y calendarización comercial (campañas Q, temporadas, lanzamientos). NO cubre planificación de compra ni allocation de inventario (eso corresponde a 6.1 S&OP).",
-      "dueno": "Gerente Regional Comercial / Retail (Cubitt) / Brand Manager Casio Wholesale (a contratar); consolida Gerente Regional Comercial / Retail",
+      "dueno": "Gerente Corporativo Comercial (Cubitt) / Brand Manager Casio Wholesale (a contratar); consolida Gerente Corporativo Comercial",
       "participantes": [
        "Gerente(s) de Ventas Mayor por país",
        "vendedores por cartera",
-       "Country Manager (aprueba metas globales)",
-       "Coordinador(a) de Logística y Bodega (insumo de disponibilidad)"
+       "Gerente País (aprueba metas globales)",
+       "Coordinador de Operaciones (insumo de disponibilidad)"
       ],
       "cadencia": "Anual con revisión trimestral obligatoria; ajuste ad-hoc por cumplimiento material",
       "disparador": "Cierre del año fiscal e inicio del Q siguiente; llegada de datos de sellout consolidado del período anterior",
@@ -2430,13 +2430,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Clasificación de clientes en tipologías (A/B/C/D por volumen y frecuencia; y por canal: tienda pequeña, gran superficie, cadena, franquicia Casio, corporativo, redistribuidor, e-tailer); definición y mantenimiento de listas de precios (MA bolívares, MB dólares, MI PVP + descuentos por cliente y precios directos negociados a costo); matriz de descuentos y crédito; política de aprobación por monto y tipo de decisión; política de comisiones (techos, tramos por descuento aplicado, atadura a recaudación). NO cubre la aprobación transaccional del pedido (8.5) ni el cálculo mensual de comisiones (8.14).",
-      "dueno": "Gerente Regional Comercial / Retail; con Country Manager como aprobador de política de comisiones y descuentos estratégicos",
+      "dueno": "Gerente Corporativo Comercial; con Gerente País como aprobador de política de comisiones y descuentos estratégicos",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo Comercial",
+       "Gerente Corporativo Comercial",
        "Gerente Regional de Marketing",
-       "Country Manager",
-       "Planificador Financiero",
+       "Gerente País",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Contabilidad",
        "Marketing (acuerdos comerciales de canal)"
       ],
@@ -2472,10 +2472,10 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Envío parametrizado (deber ser semanal, lunes) a cada cliente de su lista de disponibilidad con SKU, imagen, precio según su lista, inventario disponible, tránsito confirmado y columna de orden para que el cliente devuelva su pedido. Aplica principalmente a clientes recurrentes de Cubitt y Casio con cartera activa; excluye consignación pura (trabaja por sellout) y venta inorgánica de alto volumen (flujo propio, 8.10).",
-      "dueno": "Gerente Comercial (País / Canal) (con soporte del Brand Manager para diseño de la plantilla y curaduría del portafolio ofrecido)",
+      "dueno": "Gerente Comercial (con soporte del Brand Manager para diseño de la plantilla y curaduría del portafolio ofrecido)",
       "participantes": [
-       "Analista/Ejecutivo(a) Comercial (envían y siguen su cartera)",
-       "Coordinador(a) de Logística y Bodega (visibilidad de tránsito)",
+       "Ejecutivo Comercial (envían y siguen su cartera)",
+       "Coordinador de Operaciones (visibilidad de tránsito)",
        "Marketing (piezas de comunicación cuando hay campaña asociada)"
       ],
       "cadencia": "Semanal (deber ser: lunes); refuerzo a los 15 días si el cliente no ha respondido",
@@ -2510,10 +2510,10 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Recepción del pedido del cliente (respuesta a lista de disponibilidad, sugerido del vendedor sobre inventario del cliente, o pedido levantado en visita); montaje en plantilla Excel; carga masiva a Odoo generando presupuesto (estado que no reserva inventario); conversión inmediata a orden de venta (reserva inventario). Cubre pedido del canal wholesale regular; consignación se documenta como variante (nota de entrega en vez de factura); grandes superficies y cadenas pueden venir con sellout del cliente. NO cubre venta corporativa (8.9), inorgánica (8.10) ni línea blanca (8.11).",
-      "dueno": "Analista/Ejecutivo(a) Comercial; supervisado por Gerente Comercial (País / Canal)",
+      "dueno": "Ejecutivo Comercial; supervisado por Gerente Comercial",
       "participantes": [
        "Cliente",
-       "Coordinador(a) de Logística y Bodega (visibilidad de tránsito para responder brechas)",
+       "Coordinador de Operaciones (visibilidad de tránsito para responder brechas)",
        "Odoo (sistema transaccional)"
       ],
       "cadencia": "Continua (a demanda); pedidos pequeños semanales o 2-3 veces/semana; pedidos de cadenas mensuales",
@@ -2548,9 +2548,9 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Revisión y autorización del pedido antes de enviarlo a preparación en bodega. Doble aprobación en Odoo: trabajar el pedido y facturar. Criterios: margen contra lista aplicable, allocation por SKU (evitar que un solo cliente agote los top-sellers), riesgo de crédito (indicador sobre historial de pagos, deuda vigente), condición contado/crédito. Vista máster en Odoo permite decisión en 30 segundos. Pedidos de contado en PA pueden saltar aprobación. Los internacionales de Casio pasan por Roberto o Dir Comercial Regional; los de Cubitt regional por Dir Comercial Wholesale/Regional; los locales por Gerente de Mayor país.",
-      "dueno": "Gerente Regional Comercial / Retail y Gerente Regional Comercial / Retail a nivel regional; Gerente Comercial (País / Canal) a nivel local",
+      "dueno": "Gerente Corporativo Comercial y Gerente Corporativo Comercial a nivel regional; Gerente Comercial a nivel local",
       "participantes": [
-       "Analista/Ejecutivo(a) Comercial (responde por deuda del cliente)",
+       "Ejecutivo Comercial (responde por deuda del cliente)",
        "Odoo (vista máster con indicadores)"
       ],
       "cadencia": "Continua; parte del trabajo diario del aprobador",
@@ -2585,10 +2585,10 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Cuando un pedido excede la disponibilidad, el remanente queda como presupuesto marcado como preventa contra un tránsito confirmado; el vendedor reserva mercancía del tránsito y comunica fecha estimada. Segunda pata (hoy sin cerrar, brecha crítica): captura y trazabilidad de la demanda no cumplida cuando el tránsito no llega o llega parcialmente, para retroalimentar a 6.1 S&OP sobre el gap real entre demanda y venta ejecutada.",
-      "dueno": "Gerente Regional Comercial / Retail (lo marca como prioridad número uno)",
+      "dueno": "Gerente Corporativo Comercial (lo marca como prioridad número uno)",
       "participantes": [
-       "Analista/Ejecutivo(a) Comercial (marca la preventa y comunica al cliente)",
-       "Coordinador(a) de Logística y Bodega (visibilidad de tránsito y confirma fechas)",
+       "Ejecutivo Comercial (marca la preventa y comunica al cliente)",
+       "Coordinador de Operaciones (visibilidad de tránsito y confirma fechas)",
        "Odoo (estados presupuesto/preventa/orden de venta)"
       ],
       "cadencia": "Continua; cierre de ciclo por tránsito (típicamente mensual para Casio; irregular para Cubitt)",
@@ -2623,13 +2623,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Atención dedicada de clientes de alto volumen o alto reconocimiento: grandes superficies (Falabella, Éxito, Locatel, Panamericana en CO; Naida, Canguro en VE; Panafoto en PA; distribuidores electrónica top por país en Centroamérica), cadenas con múltiples tiendas donde hay que seleccionar en cuáles estar y con qué portafolio, y clústeres A y B. Incluye acuerdos comerciales anuales, planificación de campañas por canal con calendario propio, mueble propio y visual dentro de la tienda del cliente, promotoría en punto de venta, capacitación técnica, monitoreo de inventario del cliente y semanas de cobertura, apoyo con material POP y activaciones específicas. Consignación cuando aplica. NO cubre pedido puntual (8.4), campañas masivas inorgánicas (8.10) ni corporativo (8.9).",
-      "dueno": "Coordinador(a) Comercial; Gerente Regional Comercial / Retail para cuentas top regionales de Cubitt",
+      "dueno": "Coordinador Comercial; Gerente Corporativo Comercial para cuentas top regionales de Cubitt",
       "participantes": [
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "Marketing (piezas de campaña 15 días antes, materiales POP)",
        "Visual (muebles, exhibición)",
        "Promotoría (asesores en punto de venta)",
-       "Coordinador(a) de Logística y Bodega (allocation)",
+       "Coordinador de Operaciones (allocation)",
        "Logística (despacho certificado con transportadora aprobada por la cadena)"
       ],
       "cadencia": "Reuniones y seguimiento semanal por cadena; acuerdos comerciales anuales con revisión trimestral; visitas de KAM al comprador según agenda",
@@ -2667,7 +2667,7 @@ window.MANUAL_FASE2 = {
       "dueno": "Coordinador(a) de Ventas Mayor país con línea a Casio (en VE hoy lo atiende Coordinador Ventas)",
       "participantes": [
        "Franquiciado (dueño de la tienda)",
-       "Gerente Corporativo(a) de Mercadeo (a contratar)",
+       "Director de Mercadeo (a contratar)",
        "Marketing y Visual (materiales)",
        "Legal (contrato)",
        "Casio (aprobación de presupuestos de apoyo)"
@@ -2704,12 +2704,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Venta a empresas que compran para consumo propio (regalos a empleados, incentivos, dotaciones) o para dispersar entre sus propios clientes con marca propia o co-branding (Farmatodo con termos grabados, Reebok, Polar, La Baza, Drija, concesionarios de carros que regalan producto con la compra, constructoras que regalan al comprar apartamento). Incluye cotización especial (a costo con margen negociado, no aplica lista MA/MB/MI), grabado y customización del producto, coordinación con múltiples gerentes de marketing patrocinantes cuando hay co-branding, aprobación de arte, plazos de producción especial. Correo estándar de primer contacto (tu empresa califica como distribuidor corporativo, 25% descuento).",
-      "dueno": "Analista/Ejecutivo(a) Comercial",
+      "dueno": "Ejecutivo Comercial",
       "participantes": [
        "Cliente corporativo",
        "Marketing (arte, aprobación co-branding, coordinación con marcas patrocinantes)",
        "Producción (customización, grabado, empaque especial)",
-       "Coordinador(a) de Logística y Bodega (si el volumen requiere pedido específico a China)",
+       "Coordinador de Operaciones (si el volumen requiere pedido específico a China)",
        "Contabilidad (facturación con condiciones especiales)"
       ],
       "cadencia": "A demanda (venta transaccional); ciclos anuales con clientes recurrentes",
@@ -2744,10 +2744,10 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Campañas de alto volumen y corta duración donde se pone el producto en manos de una masa amplia a precio agresivo, típicamente vía cadena de retail masivo con mecánica de \"por la compra de X dólares llévate producto Cubitt a mitad de precio\" u ofertas de descuento del 40% pactadas con cliente. Ejemplo diciembre 2025: 85K unidades comprometidas, 70K vendidas en mes y medio. Requiere reserva de inventario específica, negociación puntual con la cadena, coordinación con logística para el volumen concentrado, y sale del ciclo comercial regular. Distinta a la venta orgánica (siembra con forecast a 12 meses) y a la corporativa (consumo propio).",
-      "dueno": "Gerente Regional Comercial / Retail directamente; no delegable a nivel país",
+      "dueno": "Gerente Corporativo Comercial directamente; no delegable a nivel país",
       "participantes": [
        "Cliente cadena o supermercado",
-       "Coordinador(a) de Logística y Bodega (reserva del volumen específico, colchón de 3 meses aparte de venta comprometida)",
+       "Coordinador de Operaciones (reserva del volumen específico, colchón de 3 meses aparte de venta comprometida)",
        "Logística (concentración del despacho)",
        "Marketing (comunicación conjunta con la cadena si aplica)",
        "Junta directiva (aprobación por monto)"
@@ -2784,7 +2784,7 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Cliente (Reebok, La Baza, Drija) solicita fabricación de audífono, headphone, termo o bocina con su propia marca; se le diseña y muestra el producto, se aprueba la muestra, firma proforma, se produce, se le vende y despacha. Flujo completo desde brief comercial hasta entrega, con involucramiento intensivo del área de desarrollo de producto por el lado de sourcing. Facturación año pasado aproximadamente 2M USD (siete cifras). Es un negocio de costado que se trae al portafolio.",
-      "dueno": "Gerente Regional Comercial / Retail como generador y cerrador; Gerente Corporativo(a) de Desarrollo y Calidad de Productos como responsable del componente de desarrollo de producto y sourcing en China",
+      "dueno": "Gerente Corporativo Comercial como generador y cerrador; Gerente Corporativo de Desarrollo y Calidad de Productos como responsable del componente de desarrollo de producto y sourcing en China",
       "participantes": [
        "Cliente marca-blanca",
        "Desarrollo de producto (diseño, muestra)",
@@ -2825,13 +2825,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Identificación de leads (referidos, tocar puertas, LinkedIn, plataforma web con seguimiento en PA); calificación y análisis del prospecto (visitas a puntos de venta, redes sociales, número de tiendas, categorización — paso 1 de la escalera Cubitt: análisis, approach, venta, expansión, volumen); creación del código de cliente en Odoo; firma de documento de crédito legal (creado como respaldo para demandas por mora); asignación a vendedor; primer pedido y arranque en 5 puntos top con capacitación + incentivos + garantías + exhibición; luego expansión a las tiendas restantes. Cubre cliente nuevo y reactivación de cliente dormido.",
-      "dueno": "Analista/Ejecutivo(a) Comercial; supervisado por Gerente Comercial (País / Canal)",
+      "dueno": "Ejecutivo Comercial; supervisado por Gerente Comercial",
       "participantes": [
        "Prospecto",
        "Contabilidad y Legal (documento de crédito, evaluación de riesgo)",
        "Marketing (materiales de presentación)",
        "Visual (propuesta inicial de exhibición)",
-       "Gerente Comercial (País / Canal) (aprobación de condiciones iniciales)"
+       "Gerente Comercial (aprobación de condiciones iniciales)"
       ],
       "cadencia": "Continua pero secundaria en la carga del vendedor senior; vendedores junior sí lo hacen",
       "disparador": "Lead identificado; oportunidad detectada por Dir Comercial Wholesale o por vendedor en calle; cliente dormido a reactivar",
@@ -2865,14 +2865,14 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Solicitud de muebles de exhibición, material POP, habladores, vallas, activaciones y mesas de experiencia por parte del vendedor o KAM; evaluación de la solicitud contra plan de compras del cliente o ROI proyectado (activación no aprobada si no hay respaldo comercial); producción del mueble o material; entrega y montaje en el punto de venta; seguimiento del rendimiento post-instalación. Cliente antiguo con muebles viejos puede recibir renovación bajo criterios distintos.",
-      "dueno": "Gerente Regional Comercial / Retail o KAM del cliente (según monto); con Visual Merchandising como ejecutor",
+      "dueno": "Gerente Corporativo Comercial o KAM del cliente (según monto); con Visual Merchandising como ejecutor",
       "participantes": [
        "Cliente/canal",
        "Visual regional",
        "Marketing (arte, campañas asociadas)",
-       "Coordinador(a) de Logística y Bodega (producción de muebles)",
+       "Coordinador de Operaciones (producción de muebles)",
        "Finanzas (aprobación por monto según matriz 8.2)",
-       "Analista/Ejecutivo(a) Comercial (levanta solicitud y aporta plan de venta)"
+       "Ejecutivo Comercial (levanta solicitud y aporta plan de venta)"
       ],
       "cadencia": "Continua a demanda; picos alrededor de lanzamientos y aperturas de tienda del cliente",
       "disparador": "Solicitud del vendedor o KAM; apertura de nueva tienda del cliente; lanzamiento de producto que requiere exhibición dedicada; deterioro de mueble existente",
@@ -2906,9 +2906,9 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Cierre mensual de facturación por vendedor; aplicación de tabla vigente de comisiones (tramos por descuento aplicado, tope por techo); filtro de recaudación efectiva (solo se paga comisión sobre lo cobrado, no sobre lo facturado); consolidación por vendedor; envío a CEO para aprobación; activación de Tesorería/Nómina para el pago. Aplica a fuerza de venta mayor de todos los países.",
-      "dueno": "Gerente Comercial (País / Canal) (calcula y consolida); Country Manager (aprueba); Tesorería/Nómina (paga)",
+      "dueno": "Gerente Comercial (calcula y consolida); Gerente País (aprueba); Tesorería/Nómina (paga)",
       "participantes": [
-       "Analista/Ejecutivo(a) Comercial (recibe el pago)",
+       "Ejecutivo Comercial (recibe el pago)",
        "Contabilidad/CxC (confirma qué facturas están efectivamente cobradas para aplicar el filtro de recaudación)",
        "Odoo (fuente de facturación y cobranza)"
       ],
@@ -2944,7 +2944,7 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Seguimiento de la cuenta por cobrar de cada cliente por parte del vendedor asignado; envío de recordatorios; recepción de comprobantes de pago del cliente (retenciones, transferencias, pago móvil, dólares en efectivo, bolívares indexados en VE, link de pago en PA); carga de los soportes de pago en Odoo por vendedor; conciliación de factura contra los múltiples instrumentos y monedas; aplicación de indexación cuando corresponde. En PA existe herramienta LARK que envía Excel al cliente y llega a CxC. Cuenta con apoyo puntual para documentación y procesamiento contable. Departamento de CxC formal está en construcción.",
-      "dueno": "Analista/Ejecutivo(a) Comercial; supervisado por Gerente Comercial (País / Canal) con revisión semanal (lunes) uno a uno de la deuda por cliente",
+      "dueno": "Ejecutivo Comercial; supervisado por Gerente Comercial con revisión semanal (lunes) uno a uno de la deuda por cliente",
       "participantes": [
        "Cliente (paga)",
        "CxC/Contabilidad (recibe, concilia formalmente, aplica en Odoo)",
@@ -2983,9 +2983,9 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Vendedor monta la solicitud de devolución en LARK indicando cliente, factura, SKU, motivo, cantidad; Gerente Ventas Mayor país aprueba (verifica motivo, condiciones, impacto); Bodega recibe físicamente el producto y confirma en el sistema con observaciones; Contabilidad genera la nota de crédito, la aplica al cliente y si aplica devuelve dinero. Flujo bien definido en LARK. NO cubre garantías de producto (servicio técnico, macroproceso propio) ni logística inversa de reposición (7.7).",
-      "dueno": "Gerente Comercial (País / Canal) como aprobador; Contabilidad como ejecutor final",
+      "dueno": "Gerente Comercial como aprobador; Contabilidad como ejecutor final",
       "participantes": [
-       "Analista/Ejecutivo(a) Comercial (levanta)",
+       "Ejecutivo Comercial (levanta)",
        "Cliente (regresa el producto o solicita la devolución)",
        "Bodega (recibe físico)",
        "Contabilidad (nota de crédito)"
@@ -3022,9 +3022,9 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Extracción de data transaccional (Odoo, EBS, Excel diarios); procesamiento en dashboard externo (creado con Cloud, alojado en On Render, fuera de Lark y Odoo pero cruzado con su data); visualización por marca, cliente, país, vendedor, familia de productos, ritmo mes, proyección cierre, meta anual, meta a fecha, real, avance vs plan, YTD anterior, % avance, semáforo verde/amarillo/rojo. Vendedores top elaboran reportería en Cloud para su cartera. Reunión semanal por vendedor con Gerente; reunión semanal por Gerente con Dir Comercial Regional; reporte al comité directivo. Reporte semanal a Dir Comercial Regional por parte de Gerente país (resultado, proyección mensual/trimestral, faltantes, temas administrativos-operativos-logísticos, negociaciones), con copia a CEO y Dir Marca Propia.",
-      "dueno": "Gerente Regional Comercial / Retail como generador y consumidor principal del dashboard regional; Gerente Comercial (País / Canal) para reportería local",
+      "dueno": "Gerente Corporativo Comercial como generador y consumidor principal del dashboard regional; Gerente Comercial para reportería local",
       "participantes": [
-       "Analista/Ejecutivo(a) Comercial (aportan reportes propios)",
+       "Ejecutivo Comercial (aportan reportes propios)",
        "Odoo/EBS (fuentes)",
        "Cloud (procesamiento)",
        "Dir Comercial Wholesale y equipo (consumidores)",
@@ -3089,12 +3089,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Construcción del forecast anual de ventas retail para países propios, franquicias y socios; presentación mensual a junta; reajuste ante desviaciones; bajada individualizada de metas por tienda con corrección al alza o baja por contexto local.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente de Unidad de Negocio de Retail",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (por país)",
-       "Analista de Sistemas / Datos",
-       "Planificador Financiero"
+       "Gerente de Unidad de Negocio de Retail",
+       "Gerente de Ventas (por país)",
+       "Analista de Tecnología y Sistemas",
+       "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "cadencia": "Anual (montaje noviembre) con revisión trimestral y presentación mensual; ajustes puntuales por evento",
       "disparador": "Cierre del ciclo anual para el nuevo año; evento disruptivo (calamidad país) que dispara reajuste intermedio",
@@ -3128,11 +3128,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Diseño y operación del dashboard LATAM que consolida KPIs de todos los países (VPT, UPT, conversión, ticket promedio, cobertura de inventario, headcount por talla y género) a partir de queries desde los ERP de cada país y del diligenciamiento manual del cierre por gerente. Habilita decisiones ágiles basadas en data.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente de Unidad de Negocio de Retail",
       "participantes": [
-       "Analista de Sistemas / Datos",
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (por país)",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Ventas (por país)",
+       "Gerente de Tienda",
        "Supervisor de Ventas (PA)",
        "Líder de Punto de Venta / Impulsadores (VE)"
       ],
@@ -3168,13 +3168,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ciclo semanal donde la analista central genera sugerido de reposición por tienda a partir de inventarios y ventas; el supervisor local revisa aplicando ojo clínico por capacidad física del kiosco y patrones de venta; el pedido se aprueba y despacha desde bodega principal al punto de venta con carga posterior al inventario. Incluye proceso piloto PA de despacho directo desde Colón sin bodega intermedia.",
-      "dueno": "Supervisor de Ventas (PA); Gerente Comercial (País / Canal) al Detal (País) (País) (País) (VE)",
+      "dueno": "Supervisor de Ventas (PA); Gerente de Ventas (VE)",
       "participantes": [
        "Analista de Logística (Regional)",
-       "Gerente de Operaciones y Logística y Logística",
-       "Gerente Regional Comercial / Retail (aprueba pedidos)",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
-       "Auxiliar / Ayudante de Bodega y Tráfico"
+       "Gerente de Operaciones y Logística",
+       "Gerente de Unidad de Negocio de Retail (aprueba pedidos)",
+       "Gerente de Tienda",
+       "Ayudante de Almacén"
       ],
       "cadencia": "Semanal (montaje lunes, entrega miércoles-jueves) con pedidos extraordinarios puntuales",
       "disparador": "Sugerido semanal de reposición; venta especial o pedido corporativo que dispara reposición extraordinaria",
@@ -3208,11 +3208,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Movimiento de mercancía entre puntos de venta del mismo país para atender ventas urgentes, cerrar quiebres puntuales o rebalancear stock. En PA lo ejecuta centralizadamente el supervisor; en VE se delegó recientemente a gerentes dentro del mismo centro comercial. Restricciones: Margarita requiere trámite CENIA por impuesto de salida.",
-      "dueno": "Supervisor de Ventas (PA); Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas (VE) para intra-mall, Gerente Comercial (País / Canal) al Detal (País) (VE) para casos interior",
+      "dueno": "Supervisor de Ventas (PA); Gerente de Tienda (VE) para intra-mall, Gerente de Ventas (VE) para casos interior",
       "participantes": [
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas (origen y destino)",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Auxiliar / Ayudante de Bodega y Tráfico"
+       "Gerente de Tienda (origen y destino)",
+       "Ayudante de Almacén",
+       "Ayudante de Almacén"
       ],
       "cadencia": "Por demanda (semanal en volumen, diaria en ocurrencia puntual)",
       "disparador": "Solicitud del gerente por venta urgente o cliente que exige modelo/color no disponible; detección de sobrestock a rebalancear",
@@ -3246,12 +3246,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Actividad nocturna del cierre en cada tienda: cuadre físico de caja (efectivo, tarjetas, transferencias, dólares \"cachea\"), reporte condensado por línea de producto enviado por correo a Ventas al Detal y diligenciamiento manual del cuadro estandarizado en Drive con venta/unidades/transacciones. Diligenciamiento intencionalmente no automatizado para que el gerente \"sienta el número\".",
-      "dueno": "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
+      "dueno": "Gerente de Tienda",
       "participantes": [
-       "Encargado(a) de Tienda",
-       "Asesor(a) de Ventas - Tienda",
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (revisa consolidado)",
-       "Gerente Regional Comercial / Retail (consume dashboard)"
+       "Subgerente de Tienda",
+       "Asesor de Ventas",
+       "Gerente de Ventas (revisa consolidado)",
+       "Gerente de Unidad de Negocio de Retail (consume dashboard)"
       ],
       "cadencia": "Diaria (al cierre de operaciones del punto de venta)",
       "disparador": "Cierre de operaciones diarias de la tienda",
@@ -3285,13 +3285,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Rutina diaria del punto de venta: apertura (verificación de sistema, tasa actualizada, exhibiciones), atención al cliente con protocolo de servicio (Cubis Cubitt / Universidad Cubi PA), cumplimiento de uniforme y carnet, exhibición por líneas Casio (G-Shock, Edifice, BBG, deportiva, metálica, cuero, calculadoras, teclados) o Cubitt agrupada por familia, limpieza de vitrinas y etiquetas, normativa de uso de celular, cierre y aseguramiento físico.",
-      "dueno": "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
+      "dueno": "Gerente de Tienda",
       "participantes": [
-       "Encargado(a) de Tienda",
-       "Asesor(a) de Ventas - Tienda",
-       "Asesor(a) de Ventas - Tienda",
+       "Subgerente de Tienda",
+       "Asesor de Ventas",
+       "Asesor de Ventas",
        "Personal de Seguridad (donde aplica)",
-       "Coordinador(a) de Recursos Humanos"
+       "Coordinador de Recursos Humanos"
       ],
       "cadencia": "Diaria (apertura y cierre) con actividades continuas durante horario comercial",
       "disparador": "Apertura de horario comercial del centro comercial",
@@ -3324,12 +3324,12 @@ window.MANUAL_FASE2 = {
      "n": "Supervisión y visitas periódicas a tiendas",
      "madurez": "as-is",
      "mapa": {
-      "alcance": "Recorrido regular del supervisor a cada punto de venta para verificar exhibición, uniforme, cumplimiento de normativa, sistemas y cámaras, resolución de incidencias en piso y acompañamiento al gerente. En PA un único supervisor cubre las 11 tiendas semanalmente. En VE 3 supervisores rotan interior más la Gerente de Ventas al Detal.",
-      "dueno": "Supervisor de Ventas (PA); Gerente Comercial (País / Canal) al Detal (País) (País) (VE) coordina equipo de supervisores",
+      "alcance": "Recorrido regular del supervisor a cada punto de venta para verificar exhibición, uniforme, cumplimiento de normativa, sistemas y cámaras, resolución de incidencias en piso y acompañamiento al gerente. En PA un único supervisor cubre las 11 tiendas semanalmente. En VE 3 supervisores rotan interior más la Gerente de Ventas.",
+      "dueno": "Supervisor de Ventas (PA); Gerente de Ventas (VE) coordina equipo de supervisores",
       "participantes": [
        "Supervisor de Ventas (VE)",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
-       "Gerente Regional Comercial / Retail (visitas de acompañamiento cuando viaja al país)"
+       "Gerente de Tienda",
+       "Gerente de Unidad de Negocio de Retail (visitas de acompañamiento cuando viaja al país)"
       ],
       "cadencia": "Semanal (cada tienda urbana); mensual o por viaje planificado al interior",
       "disparador": "Programación semanal; incidencia en piso reportada por gerente; visita periódica al interior",
@@ -3363,21 +3363,21 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Ciclo end-to-end desde identificación del local (con apoyo del supervisor por contactos en administradoras de malls), ACP financiero regional (proyección ventas/gastos/márgenes/payback bajo regla de 3 años), diseño de layout con arquitecto externo, gestión de permisos (alcaldía, bomberos, patente, publicidad), plantilla por turno respetando ley, contratación de POS y merchant, adecuación IT y cámaras, instalación de visual merchandising, hasta inauguración. Orquestado como proyecto formal por la PMO.",
-      "dueno": "Gerente de Proyectos (PMO) para el proyecto; Gerente Regional Comercial / Retail para ACP y decisión de negocio",
+      "dueno": "Gerente de Proyectos para el proyecto; Gerente de Unidad de Negocio de Retail para ACP y decisión de negocio",
       "participantes": [
-       "Gerente de Proyectos (PMO)",
        "Gerente de Proyectos",
-       "Gerente Regional Comercial / Retail",
-       "Planificador Financiero",
-       "Gerente Regional Comercial / Retail",
+       "Gerente de Proyectos",
+       "Gerente de Unidad de Negocio de Retail",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Gerente de Unidad de Negocio de Retail",
        "Supervisor de Ventas (PA)",
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (VE)",
-       "Gerente de Visual Merchandising",
-       "Coordinador(a) de Visual Merchandising (país)",
+       "Gerente de Ventas (VE)",
+       "Gerente Corporativo de Visual Merchandising",
+       "Coordinador de Mercadeo (VM)",
        "Arquitecto (proveedor externo)",
        "Gerente de Recursos Humanos",
-       "Coordinador(a) de Tesorería / Cobranzas / Cobranzas",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
+       "Coordinador de Sistemas",
        "Gerente de Marketing"
       ],
       "cadencia": "Por proyecto (hasta 8 aperturas paralelas en pico; trimestral en cadencia normal)",
@@ -3412,13 +3412,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Adecuación planificada de puntos de venta existentes: cambio de iluminación blanca/azul a cálida, cambio de paneles, incorporación de mobiliario boutique Casio, intervención de piso o vitrinas dañadas, alineación con nuevo estándar visual regional. Se agrupan intervenciones múltiples para no intervenir dos veces la misma sala. Proveedor de aperturas suele ejecutar remodelaciones.",
-      "dueno": "Gerente Regional Comercial / Retail (define estándar y prioriza cola)",
+      "dueno": "Gerente de Unidad de Negocio de Retail (define estándar y prioriza cola)",
       "participantes": [
-       "Gerente de Visual Merchandising",
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (por país)",
+       "Gerente Corporativo de Visual Merchandising",
+       "Gerente de Ventas (por país)",
        "Supervisor de Ventas",
        "Arquitecto/Proveedor de Remodelación",
-       "Gerente de Proyectos (PMO)"
+       "Gerente de Proyectos"
       ],
       "cadencia": "Por proyecto (agrupada en cola cuando el material está disponible)",
       "disparador": "Envejecimiento de imagen; disponibilidad de material del proveedor; alineación con nuevo concepto; daño estructural o de mobiliario",
@@ -3452,14 +3452,14 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Diseño y operación del modelo de franquicia Cubitt: contrato estandarizado (primer caso Nicaragua próximo a abrir; aplicado a Dominicana y Honduras), definición del fee, protocolo de reportería obligatoria de la franquicia, auditoría de cumplimiento, transferencia de herramientas de gestión y acompañamiento continuo. Distinto de franquicias Casio (8.8) porque Cubitt lo está creando el grupo desde cero.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente de Unidad de Negocio de Retail",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional Comercial / Retail (mantiene compra y negociación bajo estándares regionales)",
-       "Gerente de Visual Merchandising",
-       "Coordinador(a) de Recursos Humanos",
+       "Gerente de Unidad de Negocio de Retail",
+       "Gerente de Unidad de Negocio de Retail (mantiene compra y negociación bajo estándares regionales)",
+       "Gerente Corporativo de Visual Merchandising",
+       "Coordinador de Recursos Humanos",
        "Legal Corporativo",
-       "Planificador Financiero"
+       "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "cadencia": "Por evento (firma nueva franquicia); mensual (reportería y consolidación en Torre); anual (auditoría integral)",
       "disparador": "Interés de franquiciado potencial en nuevo mercado; renovación o modificación de contrato existente",
@@ -3493,13 +3493,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Coordinación operativa con unidades retail que no son propiedad plena ni franquicia estándar: Costa Rica (socios 50/50), Guatemala (partner operador con fee), Ecuador (Atensa), Boutique aeropuerto PA. Acceso a queries por partner para consumir información sin acceder a sus sistemas, monitoreo de P&L por tienda-partner para renegociar cuando entra en rojo, y traslado de estándares regionales (metas, follow up, comisiones, visual).",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente de Unidad de Negocio de Retail",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional Comercial / Retail",
-       "Planificador Financiero",
-       "Analista de Sistemas / Datos",
-       "Gerente de Visual Merchandising"
+       "Gerente de Unidad de Negocio de Retail",
+       "Gerente de Unidad de Negocio de Retail",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Corporativo de Visual Merchandising"
       ],
       "cadencia": "Mensual (revisión P&L por tienda-partner); trimestral (revisión de acuerdos comerciales)",
       "disparador": "Cierre mensual de P&L; señal negativa en KPIs de tienda-partner que dispara renegociación; oportunidad de expansión con nuevo partner",
@@ -3533,11 +3533,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Verificación periódica del estándar operativo, visual y de mantenimiento. Hoy como acta de visita en papel que el Gerente Regional Retail deja cuando viaja a un país. En desarrollo (to-be) aplicación de autoauditoría donde el gerente sube fotos, marca mantenimiento pendiente y remodelaciones necesarias, y la app notifica cuando una tienda excede intervalo. Diseño operativo separado de la Torre de Control comercial.",
-      "dueno": "Gerente Regional Comercial / Retail",
+      "dueno": "Gerente de Unidad de Negocio de Retail",
       "participantes": [
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (por país)",
+       "Gerente de Ventas (por país)",
        "Supervisor de Ventas",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas (autoauditoría)"
+       "Gerente de Tienda (autoauditoría)"
       ],
       "cadencia": "Mensual (autoauditoría del gerente); por viaje regional (auditoría externa)",
       "disparador": "Programación mensual; visita del Gerente Regional Retail; alerta de la aplicación por intervalo excedido",
@@ -3571,13 +3571,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Recepción del reclamo en tienda, decisión inmediata de cambio versus derivación a taller según criticidad y disponibilidad, ejecución diferenciada por marca: Casio con relojero de tienda (cambios menores) o relojera central (reparaciones mayores) más envío de número de serie a analista corporativo que reporta a Casio Japón para nota de crédito; Cubitt vía flujo Lark creado por Servicio Técnico PA con recepción y ajuste mensual en bodega. En VE existe sistema paralelo Cisco. Incluye recepción de garantías de clientes que compraron en tiendas de terceros que revenden la marca.",
-      "dueno": "Gerente de Postventa (por país)",
+      "dueno": "Gerente de Servicio al Cliente",
       "participantes": [
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas (recepción del reclamo)",
-       "Técnico(a) de Servicio / Relojero(a) (reparaciones menores Casio)",
-       "Técnico(a) de Servicio / Relojero(a)",
-       "Técnico(a) de Servicio / Relojero(a)",
-       "Especialista de Producto / Proyecto (reporte a Casio Japón)",
+       "Gerente de Tienda (recepción del reclamo)",
+       "Analista de Servicio Técnico (reparaciones menores Casio)",
+       "Analista de Servicio Técnico",
+       "Analista de Servicio Técnico",
+       "Especialista de Producto y Proyectos (reporte a Casio Japón)",
        "Cliente"
       ],
       "cadencia": "Diaria (recepción en tienda); mensual (consolidación y revisión en bodega central Cubitt)",
@@ -3612,12 +3612,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Conteos parciales semanales por 2-3 líneas de producto que el gerente ejecuta con tablet en WMS y el supervisor valida contra existencia de sistema, con ajustes al día siguiente. Inventario general anual bajo la misma herramienta. En VE hoy es más manual, aunque PA ha compartido la práctica de WMS/tablet como benchmark. Especial cuidado en fechas fuertes: inventario antes y después. Cultura asigna responsabilidad económica al personal por faltantes.",
-      "dueno": "Supervisor de Ventas (PA); Supervisor(a) de Bodega / Despacho (VE)",
+      "dueno": "Supervisor de Ventas (PA); Supervisor de Bodega (VE)",
       "participantes": [
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
-       "Encargado(a) de Tienda",
-       "Asesor(a) de Ventas - Tienda",
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (VE)",
+       "Gerente de Tienda",
+       "Subgerente de Tienda",
+       "Asesor de Ventas",
+       "Gerente de Ventas (VE)",
        "Analista de Logística"
       ],
       "cadencia": "Semanal (2-3 líneas por tienda); anual (general consolidado); adicional antes y después de fecha comercial fuerte",
@@ -3652,12 +3652,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Gestión del efectivo generado por venta diaria. En PA la mayoría deposita directo en banco del propio centro comercial; una tienda sin banco cercano opera con mensajero de contabilidad. En VE el transporte del grupo (lunes-miércoles-viernes) recoge efectivo, documentos y facturas y los entrega a tesorería. Interior VE por valija MRW o Zoom con documentación; efectivo se deposita localmente. Incluye gestión de transferencias con retardo bancario y plan B ante falla de merchant (dos POS de bancos distintos por tienda en PA).",
-      "dueno": "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas (custodia y depósito diario); Coordinador(a) de Tesorería / Cobranzas / Cobranzas (recepción y conciliación); Personal de Contabilidad (verificación)",
+      "dueno": "Gerente de Tienda (custodia y depósito diario); Coordinador de Administración y Finanzas (Tesorería) (recepción y conciliación); Personal de Contabilidad (verificación)",
       "participantes": [
-       "Asesor(a) de Ventas - Tienda",
-       "Encargado(a) de Tienda",
+       "Asesor de Ventas",
+       "Subgerente de Tienda",
        "Auxiliar Contable (PA)",
-       "Auxiliar / Ayudante de Bodega y Tráfico (VE)",
+       "Ayudante de Almacén (VE)",
        "Oficial de Cuenta del Banco"
       ],
       "cadencia": "Diaria (depósito por tienda); lunes-miércoles-viernes (transporte VE); por valija en interior según acumulación",
@@ -3692,15 +3692,15 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ejecución en primera línea del ciclo de personal de tienda: aprobación de plantillas por turno y horario respetando ley (una persona no puede trabajar 12h), cobertura de faltantes con movimientos entre tiendas, aprobación de permisos y vacaciones, primera instancia disciplinaria, gestión de dotación con headcount por talla y género, inducción y refrescamiento de normativa, coordinación de capacitación de producto y protocolo de servicio. RRHH cierra el circuito para nómina formal.",
-      "dueno": "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (VE); Supervisor de Ventas (PA)",
+      "dueno": "Gerente de Ventas (VE); Supervisor de Ventas (PA)",
       "participantes": [
        "Supervisor de Ventas (VE)",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
-       "Encargado(a) de Tienda",
-       "Gerente Regional Comercial / Retail (política regional dotación y protocolo)",
-       "Coordinador(a) de Recursos Humanos (regional)",
+       "Gerente de Tienda",
+       "Subgerente de Tienda",
+       "Gerente de Unidad de Negocio de Retail (política regional dotación y protocolo)",
+       "Coordinador de Recursos Humanos (regional)",
        "Gerente de Recursos Humanos (por país)",
-       "Analista de Recursos Humanos / Nómina"
+       "Analista de Recursos Humanos"
       ],
       "cadencia": "Semanal (plantillas y coberturas); mensual (permisos, evaluaciones); por evento (disciplina, inducción, refrescamiento)",
       "disparador": "Ausencia o rotación de personal; incidencia disciplinaria detectada; nueva contratación; llegada de dotación o cambio de uniforme; nuevo producto que exige capacitación",
@@ -3734,13 +3734,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Cálculo, pago y evolución del esquema de compensación variable del personal de tienda (gerentes de país, gerentes de tienda, asesores). Hoy opera por país con esquemas heredados. El Gerente Regional Retail está lanzando para el próximo semestre (fin 2026) un esquema homologado regional único más incentivos discretos para gerentes de país y asesores atados a KPIs (conversión, UPT, VPT).",
-      "dueno": "Gerente Regional Comercial / Retail (diseño del esquema homologado); Gerente de Recursos Humanos (cálculo y pago mensual)",
+      "dueno": "Gerente de Unidad de Negocio de Retail (diseño del esquema homologado); Gerente de Recursos Humanos (cálculo y pago mensual)",
       "participantes": [
-       "Gerente Regional Comercial / Retail (aprueba esquema)",
-       "Planificador Financiero (revisa impacto en costos)",
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (por país)",
-       "Analista de Recursos Humanos / Nómina",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas"
+       "Gerente de Unidad de Negocio de Retail (aprueba esquema)",
+       "Coordinador Corporativo de Planificación y Control Financiero (revisa impacto en costos)",
+       "Gerente de Ventas (por país)",
+       "Analista de Recursos Humanos",
+       "Gerente de Tienda"
       ],
       "cadencia": "Mensual (cálculo y pago); anual o semestral (revisión de esquema)",
       "disparador": "Cierre mensual de venta y KPIs por tienda y asesor; lanzamiento de nuevo esquema homologado",
@@ -3774,11 +3774,11 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Gestión de infraestructura física: cuotas de mantenimiento del centro comercial y extraordinarias, permisos con administración del mall y respuesta a órdenes de chequeo, cámaras (con IT y monitoreo externo diario en VE), POS con oficial de cuenta del banco, alarmas contra incendios, permisos de alcaldía y bomberos vigentes, ajustes de vitrinas o piso dañado, resolución de incidencias urgentes. El supervisor de tienda opera como puente entre la tienda y otros departamentos.",
-      "dueno": "Supervisor de Ventas (PA); Gerente Comercial (País / Canal) al Detal (País) (País) (País) (VE)",
+      "dueno": "Supervisor de Ventas (PA); Gerente de Ventas (VE)",
       "participantes": [
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
-       "Coordinador(a) de Sistemas",
-       "Coordinador(a) de Tesorería / Cobranzas / Cobranzas (POS y banca)",
+       "Gerente de Tienda",
+       "Coordinador de Sistemas",
+       "Coordinador de Administración y Finanzas (Tesorería) (POS y banca)",
        "Contabilidad (cuotas del centro comercial)",
        "Proveedores externos de mantenimiento",
        "Administración del Centro Comercial"
@@ -3842,13 +3842,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Construcción del forecast anual y trimestral por canal digital (sitios propios, marketplaces LATAM, marketplaces USA, WhatsApp, venta en vivo), asignación de presupuesto de pauta por canal (coordinada con Marketing regional), definición de metas grupales de venta y de tiempo de respuesta de chats, y comunicación de metas al equipo de e-commerce por país. Hoy opera informalmente sin reportería estructurada al cierre de mes; una acción anual la baja el Director Comercial Regional con un incremento del 10% sobre el año previo, sin desglose por línea de negocio dentro del e-commerce.",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país); Gerente de E-commerce / Ventas Web (rol en formación regional según Natasha Betancourt)",
+      "dueno": "Gerente de E-Commerce; Gerente de E-Commerce (rol en formación regional según Natasha Betancourt)",
       "participantes": [
-       "Gerente Regional Comercial / Retail",
-       "Planificador Financiero",
-       "Gerente Corporativo(a) de Mercadeo (planificación de pauta digital)",
-       "Supervisor(a) de Operaciones E-commerce (Colombia)",
-       "Analista de Sistemas / Datos"
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Director de Mercadeo (planificación de pauta digital)",
+       "Supervisor de Operaciones (Colombia)",
+       "Analista de Tecnología y Sistemas"
       ],
       "cadencia": "Anual (montaje con corte fiscal); revisión trimestral por canal; presentación mensual informal a Bernardo/Andrés",
       "disparador": "Cierre del ciclo anual para el nuevo año; alineación con forecast global de la corporación",
@@ -3882,13 +3882,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Desde la decisión estratégica de entrar a un marketplace nuevo (Kenex USA en 15 marketplaces distintos; en VE reciente entrada al Marketplace de Yummy próximo a lanzar) hasta la operación estable: postulación, aceptación, subida de todos los listings con requerimientos específicos por marketplace (cada uno pide campos distintos, no hay Excel único que sirva para todos), conexión de cuenta bancaria, integración con Shopify como agregador central, activación del canal de customer service específico, y pruebas de flujo end-to-end. Incluye la reactivación de cuentas suspendidas (Amazon reabierta el año pasado con apoyo de agencia especializada).",
-      "dueno": "Gerente de E-commerce / Ventas Web (USA — Isabella); Gerente de E-commerce / Ventas Web (por país que acomete la expansión)",
+      "dueno": "Gerente de E-Commerce (USA — Isabella); Gerente de E-Commerce (por país que acomete la expansión)",
       "participantes": [
-       "Gerente Comercial (País / Canal) (Marca Propia para Cubitt USA",
+       "Gerente Comercial (Marca Propia para Cubitt USA",
        "Comercial Regional para LATAM)",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "Agencia externa especializada (Amazon growth agency contratada por Kenex USA)",
-       "Analista de Contenido (E-commerce y Growth) (Cintia en Colombia",
+       "Analista de Contenido y Diseño (E-commerce) (Cintia en Colombia",
        "equivalentes por país)"
       ],
       "cadencia": "Por evento (nueva plataforma identificada); revisión periódica de marketplaces subactivos para reactivación",
@@ -3923,12 +3923,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Operación diaria de las webs propias de Cubitt y Casio por país (Cubitt VE, Casio VE, Cubitt Deltadir CO, Cubitt Kenex USA, y equivalentes en otros países): actualización de inventario y precios, publicación de productos nuevos (Cintia en Colombia carga masiva a todas las webs desde Odoo), cambio de banners y contenido visual coordinado con Marketing, activación de nuevos métodos de pago (Cubitt VE agregó Cachea como método de pago en la web hace un mes; también pago móvil, tarjetas débito/crédito Banco Plaza), integración con MRW y Zoom para generación automática de guía, monitoreo de disponibilidad, precios y reglas de envío. Incluye la migración pendiente de todos estos métodos a las webs de Casio.",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país); Gerente de E-commerce / Ventas Web (en formación)",
+      "dueno": "Gerente de E-Commerce; Gerente de E-Commerce (en formación)",
       "participantes": [
-       "Analista de Contenido (E-commerce y Growth) (Cintia global en Colombia)",
-       "Supervisor(a) de Operaciones E-commerce (Colombia — Tatiana)",
+       "Analista de Contenido y Diseño (E-commerce) (Cintia global en Colombia)",
+       "Supervisor de Operaciones (Colombia — Tatiana)",
        "Marketing (banners, campañas visuales)",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "Gerente de Proyectos (PMO — para integraciones nuevas)"
       ],
       "cadencia": "Continua (actualización diaria); por evento (lanzamiento de producto nuevo, cambio de banner de campaña, activación de nuevo método de pago)",
@@ -3963,11 +3963,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Operación diaria del canal de venta por marketplace LATAM: monitoreo de pedidos entrantes en el CRM Mercateli (agregador de canales), extracción de la data de pedidos desde el marketplace y cruce con Odoo (los pedidos de Cachea entran a Odoo incluidos los cancelados, por lo que hay un Analista de Pedidos dedicado —Jaker en VE— que hace el cruce manual antes de enviar a preparación), participación en promociones estructurales del marketplace (Cachea 0%, Prime Day de Cachea, cosecha), gestión del canal Cachea Link para venta por WhatsApp con integración de pago Cachea, monitoreo de tiempos de respuesta como KPI del marketplace, gestión de la promesa de entrega. En VE llega hasta 120-130 pedidos por día de Cachea; en pico diciembre hasta 350 por día.",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país)",
+      "dueno": "Gerente de E-Commerce",
       "participantes": [
-       "Asesor(a) de Ventas Web (Jaker VE)",
-       "Asesor(a) de Ventas Web (chats Cachea)",
-       "Supervisor(a) de Operaciones E-commerce (Colombia — Tatiana)",
+       "Asesor de Ventas (Jaker VE)",
+       "Asesor de Ventas (chats Cachea)",
+       "Supervisor de Operaciones (Colombia — Tatiana)",
        "Diseñador(a) / Analista de Contenido",
        "Marketing (participación en promociones estructurales del marketplace)"
       ],
@@ -4003,11 +4003,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Operación diaria de los 15 marketplaces USA que opera Kenex USA con Cubitt como única marca (Casio no se vende en USA): impresión y envío diario de órdenes al warehouse Miami que no tiene acceso a Amazon, respuesta a customer service de Amazon (centralizada en Isabella, más de 7 años haciéndolo personalmente), envío de inventario a Amazon FBA varias veces por semana (con apoyo de agencia especializada nueva desde hace 2 meses), gestión del inventario por marketplace (poner en cero cuando se agota un producto para evitar sobreventa), operación paralela por la compañía hermana TEC 770 exclusiva para Amazon, uso de Sellerboard como herramienta analítica.",
-      "dueno": "Gerente de E-commerce / Ventas Web (Isabella Roizental)",
+      "dueno": "Gerente de E-Commerce (Isabella Roizental)",
       "participantes": [
        "Gerente Regional de Marketing (Alejandro Roizental)",
        "Agencia externa Amazon Growth (nueva, desde 2 meses)",
-       "Asistente de E-commerce / Almacén Web (2 personas)",
+       "Asistente Comercial (E-commerce) (2 personas)",
        "Customer Service USA remoto (1 persona)",
        "Personal Administrativo remoto (Andrés Mendoza VE, Víctor Tobar VE)",
        "Contadora externa (Camila Roizental)"
@@ -4044,13 +4044,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Recepción del cliente por WhatsApp Business o DM redirigido desde redes sociales, atención por un asesor de ventas digitales usando Mercateli como CRM, cotización con las listas de precios, monteo del pedido directamente en Odoo (no en la web para no perder la venta redirigiendo), cierre y coordinación de pago vía pago móvil o transferencia. En abril 2026 en VE, la venta por WhatsApp superó a la web de Cubitt (USD 37K vs USD 30K); en VE hay 6 asesores dedicados a chat. Incluye la operación específica del canal Cachea Link (WhatsApp con integración de pago Cachea).",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país)",
+      "dueno": "Gerente de E-Commerce",
       "participantes": [
-       "Asesor(a) de Ventas Web (equipo dedicado — 6 en VE)",
-       "Coordinador(a) de Soporte / Servicio al Cliente",
-       "Asesor(a) de Ventas Web (montaje en Odoo)",
+       "Asesor de Ventas (equipo dedicado — 6 en VE)",
+       "Coordinador de Servicio al Cliente",
+       "Asesor de Ventas (montaje en Odoo)",
        "Marketing (redirección desde redes sociales)",
-       "Coordinador(a) de Tesorería / Cobranzas / Cobranzas (validación de pago móvil/transferencia)"
+       "Coordinador de Administración y Finanzas (Tesorería) (validación de pago móvil/transferencia)"
       ],
       "cadencia": "Continua (todo el horario operativo)",
       "disparador": "Cliente escribe a WhatsApp Business, DM de red social redirigido, o link Cachea de WhatsApp",
@@ -4084,12 +4084,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Ingreso del pedido en Odoo (venido de Shopify, marketplace LATAM, marketplace USA vía TEC 770, WhatsApp o cliente presencial que retira), asignación del origen del pedido (Jesmir mantiene traceabilidad por canal), asignación del método de envío (delivery propio, MRW, Zoom, retiro en oficina de Cachea, retiro en tienda), envío del comando de preparación al WMS del almacén web (aplicación en tablet), asignación al preparador. El asesor de ventas dispara la preparación cuando el pago está validado.",
-      "dueno": "Asesor(a) de Ventas Web (Jaker VE — dedicado a montaje de todas las órdenes)",
+      "dueno": "Asesor de Ventas (Jaker VE — dedicado a montaje de todas las órdenes)",
       "participantes": [
-       "Asesor(a) de Ventas Web",
-       "Gerente de E-commerce / Ventas Web (supervisa)",
-       "Supervisor(a) de Bodega / Despacho (Ricardo Martínez VE)",
-       "Asistente de E-commerce / Almacén Web"
+       "Asesor de Ventas",
+       "Gerente de E-Commerce (supervisa)",
+       "Supervisor de Bodega (Ricardo Martínez VE)",
+       "Asistente Comercial (E-commerce)"
       ],
       "cadencia": "Continua (por pedido)",
       "disparador": "Confirmación de pago validado del cliente; en Cachea, confirmación del pago dentro del marketplace",
@@ -4123,12 +4123,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Validación de cada pago recibido por el canal web: los asesores mandan el número de pedido al grupo Lark \"Confirmaciones\", el Gerente de Ventas Web (VE — Jesmir hoy) o Verónica (analista de pagos VE en construcción) entra al portal del banco y verifica referencia contra referencia y monto, y responde por Lark con fecha/referencia/monto. Instrumentos habilitados en Cubitt VE web: pago móvil, transferencia, tarjeta débito/crédito Banco Plaza, Cachea 0% (a 14 días). Instrumentos habilitados en Kenex USA: PayPal, tarjeta de crédito, Klarna. En USA la conciliación mensual de cada marketplace la ejecuta hoy el Analista Administrativo remoto. La actividad de validación en VE se reconoce explícitamente por Jesmir como \"actividad que debería estar en Contabilidad\" pero quedó en Ventas Web por rapidez.",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país — situación transitoria hasta migrar a Contabilidad/Tesorería)",
+      "dueno": "Gerente de E-Commerce (por país — situación transitoria hasta migrar a Contabilidad/Tesorería)",
       "participantes": [
-       "Asesor(a) de Ventas Web (envía notificación)",
-       "Analista de Cuentas por Cobrar (Verónica VE — figura en construcción)",
+       "Asesor de Ventas (envía notificación)",
+       "Analista de Administración y Finanzas (CxC) (Verónica VE — figura en construcción)",
        "Contabilidad (destino natural de la actividad)",
-       "Coordinador(a) de Tesorería / Cobranzas / Cobranzas"
+       "Coordinador de Administración y Finanzas (Tesorería)"
       ],
       "cadencia": "Continua (por pago recibido)",
       "disparador": "Pago recibido notificado por el asesor; conciliación mensual de marketplace en USA",
@@ -4162,11 +4162,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ejecución física de la preparación del pedido en el almacén web (separado del almacén principal): el preparador ve la orden en la tablet WMS, busca el producto físicamente en el almacén, arma el paquete, imprime la etiqueta o guía según el canal (guía Cachea generada por Cachea; guía MRW/Zoom generada por integración desde la web; guía manual con datos del cliente para venta WhatsApp), pega la guía al paquete, escanea el código de la caja hasta la agencia (Cachea desde mayo 2026 exige que cada caja se ingrese al sistema con pistola), y envía foto de la etiqueta a un grupo Lark para que Facturación libere la factura. Distinto del almacén principal por la presencia de códigos por pedido, la exigencia de la pistola para Cachea, y la operación como \"tienda\" con inventario propio.",
-      "dueno": "Supervisor(a) de Bodega / Despacho (Ricardo Martínez VE); Auxiliar / Ayudante de Bodega y Tráfico (Miami en USA)",
+      "dueno": "Supervisor de Bodega (Ricardo Martínez VE); Ayudante de Almacén (Miami en USA)",
       "participantes": [
-       "Auxiliar / Ayudante de Bodega y Tráfico (Leonardo VE)",
-       "Asistente de E-commerce / Almacén Web",
-       "Gerente de E-commerce / Ventas Web (supervisa capacidad y organización del almacén web)"
+       "Ayudante de Almacén (Leonardo VE)",
+       "Asistente Comercial (E-commerce)",
+       "Gerente de E-Commerce (supervisa capacidad y organización del almacén web)"
       ],
       "cadencia": "Continua (por pedido)",
       "disparador": "Pedido en la tablet WMS listo para preparar",
@@ -4200,12 +4200,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Emisión de la factura del pedido web una vez que el almacén termina la preparación y envía la foto de la etiqueta al grupo Lark. En VE hoy se hace física (Alexandra en VE opera la impresora fiscal), lo que genera cuello de botella porque las cajas quedan abiertas esperando la factura antes de cerrar. Migración pendiente a facturación digital anunciada para eliminar el cuello. Cada caja de Cachea requiere adicionalmente una guía impresa que el Analista de Pedidos Web (Jaker) enlaza con la factura antes de entregarla al almacén.",
-      "dueno": "Analista de Facturación (Alexandra VE)",
+      "dueno": "Analista de Administración y Finanzas (Facturación) (Alexandra VE)",
       "participantes": [
-       "Asistente de E-commerce / Almacén Web (recibe la factura)",
-       "Asesor(a) de Ventas Web (enlaza factura + guía en el caso de Cachea)",
-       "Gerente de E-commerce / Ventas Web (monitoreo del cuello de botella)",
-       "Coordinador(a) de Sistemas (migración a facturación digital)"
+       "Asistente Comercial (E-commerce) (recibe la factura)",
+       "Asesor de Ventas (enlaza factura + guía en el caso de Cachea)",
+       "Gerente de E-Commerce (monitoreo del cuello de botella)",
+       "Coordinador de Sistemas (migración a facturación digital)"
       ],
       "cadencia": "Continua (por pedido preparado)",
       "disparador": "Foto de la etiqueta enviada al grupo Lark por el preparador",
@@ -4239,13 +4239,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Salida del pedido web hacia el cliente por una de tres modalidades: (a) delivery propio con motorizados de Cachea que retiran en el punto de operación (activados o desactivados según capacidad — hoy desactivados en VE por falta de espacio); (b) retiro por el cliente en el punto de operación (Cachea Retiro en Oficina, cliente que compró por WhatsApp y viene personalmente); (c) courier nacional MRW o Zoom con colecta martes, jueves y viernes en VE; en Kenex USA todo por FBA de Amazon o por warehouse Miami con couriers USA. Incluye la gestión de reclamos con MRW por pérdidas o daños en tránsito.",
-      "dueno": "Supervisor(a) de Bodega / Despacho (Ricardo Martínez VE); Supervisor(a) de Operaciones E-commerce (Colombia); Gerente de E-commerce / Ventas Web (Isabella)",
+      "dueno": "Supervisor de Bodega (Ricardo Martínez VE); Supervisor de Operaciones (Colombia); Gerente de E-Commerce (Isabella)",
       "participantes": [
-       "Auxiliar / Ayudante de Bodega y Tráfico",
+       "Ayudante de Almacén",
        "Motorizado externo (Cachea Delivery)",
        "MRW / Zoom (couriers nacionales)",
        "Agencia de Cachea (retiro en oficina)",
-       "Asistente de E-commerce / Almacén Web"
+       "Asistente Comercial (E-commerce)"
       ],
       "cadencia": "Continua (delivery y retiro); calendarizada (colecta MRW/Zoom martes/jueves/viernes en VE)",
       "disparador": "Pedido facturado y físicamente listo; llegada del motorizado; día de colecta programado; llegada del cliente al punto de operación",
@@ -4279,12 +4279,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Gestión del stock del almacén web como unidad independiente del almacén principal: sincronización de inventarios entre todos los canales digitales (Shopify + marketplaces) para evitar sobreventa, cruce diario del inventario del almacén web con el del almacén principal en Odoo, generación proactiva de \"pedido sugerido\" hacia el almacén principal (Jesmir en VE se adelanta a las promociones y a los quiebres de stock especialmente en producto estrella como Hydro Bottle negro), aceptación de traslados desde el almacén principal cuando llega mercancía de contenedor, inventarios mensuales para detectar y corregir discrepancias, gestión de casos especiales (pedido corporativo grande no previsto que se solicita traslado urgente arriba). Recibe reposición desde el almacén principal (VE) o desde bodega Colón/Panamá según el país. En USA el almacén Miami se abastece desde China directo con reserva de emergencia desde Panamá.",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país)",
+      "dueno": "Gerente de E-Commerce",
       "participantes": [
-       "Supervisor(a) de Bodega / Despacho (Ricardo VE)",
+       "Supervisor de Bodega (Ricardo VE)",
        "Analista de Logística (Jimena — recibe el sugerido)",
-       "Gerente de Operaciones y Logística y Logística (Vladimir VE)",
-       "Asistente de E-commerce / Almacén Web"
+       "Gerente de Operaciones y Logística (Vladimir VE)",
+       "Asistente Comercial (E-commerce)"
       ],
       "cadencia": "Diaria (cruce de inventarios); semanal (sugerido a Jimena); mensual (inventario de ajuste); por evento (adelanto a promoción, pedido corporativo grande, llegada de contenedor)",
       "disparador": "Cruce diario que detecta niveles bajos; promoción anunciada que exige adelanto; venta corporativa que agota una referencia",
@@ -4318,12 +4318,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Atención al cliente por WhatsApp Business, Mercateli, DM de redes sociales derivados, chat de Cachea. Preventa: información de producto, disponibilidad, cotización, ayuda para completar la compra. Postventa: seguimiento del pedido (\"¿ya salió?\", \"¿cuándo llega?\"), reclamos por daño en tránsito, escalamiento a Servicio Técnico cuando el reclamo es de garantía. Uso intensivo de macros por parte de los asesores; uso creciente de IA (Gemini con licencia paga) para redactar respuestas complejas. En VE llegan ~6.000 chats mensuales de Cubitt y ~2.000 de Casio (mientras que en otros países del grupo apenas ~900). El KPI hoy medido es \"primera respuesta\" y \"tiempo promedio\" con meta grupal (no individual). La atención de garantías se deriva a Servicio Técnico postventa (Patrick PA, Yusa VE) que es macroproceso propio.",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país); Coordinador(a) de Soporte / Servicio al Cliente (Colombia — Gaby en Deltadir)",
+      "dueno": "Gerente de E-Commerce; Coordinador de Servicio al Cliente (Colombia — Gaby en Deltadir)",
       "participantes": [
-       "Asesor(a) de Ventas Web",
-       "Gerente de Postventa (corporativo) (recibe derivaciones)",
+       "Asesor de Ventas",
+       "Gerente de Unidad de Negocio de Postventa (recibe derivaciones)",
        "Marketing (derivación de DM de redes sociales)",
-       "Analista de Sistemas / Datos (uso de Gemini)"
+       "Analista de Tecnología y Sistemas (uso de Gemini)"
       ],
       "cadencia": "Continua (todo el horario operativo, extendido en temporada alta)",
       "disparador": "Cliente escribe por cualquier canal digital; reclamo derivado desde red social por Marketing",
@@ -4357,13 +4357,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Gestión del ciclo completo cuando un pedido web debe volver: cliente insatisfecho por daño en tránsito (reclamo con courier + reemplazo o nota de crédito), cambio de color/talla sin defecto (política que Cubitt VE acepta con condicionalidad), devolución de compra por retracto en marketplaces USA (miles por mes en Amazon según Isabella y Bernardo, hoy sin sistema formal — en migración a Odoo con tracker de código de barras que distinga nuevo/usado/dañado), reingreso al inventario del almacén web con marcado de estado, decisión de rehabilitar/reponer/desechar/reportar a fábrica. Se solapa con Servicio Técnico cuando la devolución es por garantía técnica y no por retracto.",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país)",
+      "dueno": "Gerente de E-Commerce",
       "participantes": [
-       "Supervisor(a) de Bodega / Despacho (recepción física)",
-       "Auxiliar / Ayudante de Bodega y Tráfico (reingreso al inventario)",
-       "Gerente de Postventa (corporativo) (si el retorno es por garantía)",
+       "Supervisor de Bodega (recepción física)",
+       "Ayudante de Almacén (reingreso al inventario)",
+       "Gerente de Unidad de Negocio de Postventa (si el retorno es por garantía)",
        "Contabilidad (nota de crédito)",
-       "Coordinador(a) de Sistemas (implementación del tracker en Odoo — proyecto Kenex USA)"
+       "Coordinador de Sistemas (implementación del tracker en Odoo — proyecto Kenex USA)"
       ],
       "cadencia": "Continua (por evento de devolución); mensual (consolidación y análisis de devoluciones masivas en USA)",
       "disparador": "Cliente reporta problema con el pedido; retorno de courier por dirección errada o rechazado; ventana de retracto de marketplace USA (Amazon)",
@@ -4397,14 +4397,14 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Planificación anticipada de picos comerciales (Black Friday-diciembre, Prime Day USA, Cachea Prime Day, cosecha marzo en VE): proyección de volumen esperado (Jesmir hoy lo hace con IA — Gemini — cruzando venta histórica, cantidad de chats promedio, tiempo por chat y % de crecimiento estacional para dimensionar exactamente cuántas personas adicionales necesita), contratación de personal temporal para chat y almacén, adecuación del espacio del almacén web, adelanto de reposición de mercancía estrella, coordinación con Marketing para campañas de pauta y con Vladimir/Jimena para asegurar inventario en profundidad. En diciembre 2025 VE cerró 5.000 órdenes/mes; proyección 2026 es 7-8.000/mes. Aporta buenas prácticas a otros países (Bernardo felicitó a VE por no colapsar).",
-      "dueno": "Gerente de E-commerce / Ventas Web (por país)",
+      "dueno": "Gerente de E-Commerce",
       "participantes": [
-       "Analista de Sistemas / Datos (Jesmir con Gemini)",
-       "Supervisor(a) de Bodega / Despacho",
-       "Coordinador(a) de Recursos Humanos (contratación temporal)",
+       "Analista de Tecnología y Sistemas (Jesmir con Gemini)",
+       "Supervisor de Bodega",
+       "Coordinador de Recursos Humanos (contratación temporal)",
        "Analista de Logística (Jimena — inventario adelantado)",
        "Gerente Regional de Marketing (pauta digital de campañas)",
-       "Planificador Financiero (aprobación de contratación temporal)"
+       "Coordinador Corporativo de Planificación y Control Financiero (aprobación de contratación temporal)"
       ],
       "cadencia": "Por evento (aproximadamente 4 picos al año); revisión anual del modelo",
       "disparador": "Proximidad de temporada alta (agosto-septiembre para diciembre; enero-febrero para cosecha); campaña estructural del marketplace anunciada",
@@ -4438,13 +4438,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Diseño, generación y comunicación de la reportería del canal web: hoy limitada a un reporte básico de Odoo por origen que Jesmir muestra informalmente a Andrés Roizental al cierre de mes, sin niveles de servicio, sin comparativos, sin visualización estructurada. En USA reunión mensual formal Isabella+Alejandro+Bernardo+Jaime+Analista Administrativo con P&L de Kenex USA sobre QuickBooks (a migrar a Odoo). En Colombia dashboard Clara con Plot para pauta digital, social, email y e-commerce. Debe evolucionar a reportería mensual estructurada con KPIs por canal (venta $, unidades, tickets, tiempo de respuesta, tasa de conversión, tasa de devolución, costo de despacho por pedido), integrada a la Torre de Control regional (que hoy es de Retail — ver N1 9.2 del mapa) o como Torre de Control paralela específica de digital.",
-      "dueno": "Gerente de E-commerce / Ventas Web (rol en formación); Gerente de E-commerce / Ventas Web (por país)",
+      "dueno": "Gerente de E-Commerce (rol en formación); Gerente de E-Commerce",
       "participantes": [
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
        "Gerente Regional de Marketing (dashboards de pauta)",
-       "Planificador Financiero",
-       "Supervisor(a) de Operaciones E-commerce (Colombia)",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Supervisor de Operaciones (Colombia)",
        "Asistente Administrativo(a) / Servicios Generales"
       ],
       "cadencia": "Semanal (chats y tiempo de respuesta); mensual (venta, unidades, tickets, comparativos, presentación a junta)",
@@ -4506,13 +4506,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Recepción, clasificación y enrutamiento de todo contacto entrante del cliente final (WhatsApp Business, correo, DM de redes, chat web, atención presencial en oficina y en el centro de experiencia) a través de la plataforma de omnicanalidad, con bifurcación entre ruta comercial y ruta de soporte, asignación al agente del país y seguimiento hasta el cierre del contacto bajo SLA de respuesta.",
-      "dueno": "Gerente de Postventa (corporativo)",
+      "dueno": "Gerente de Unidad de Negocio de Postventa",
       "participantes": [
        "Subgerente de Servicio Técnico",
-       "Asesor(a) de Servicio al Cliente (por país)",
-       "Coordinador(a) de Soporte / Servicio al Cliente (Colombia)",
-       "Gerente de E-commerce / Ventas Web (por país) para la ruta comercial",
-       "Gerente de Postventa (por país)"
+       "Analista de Servicio al Cliente (por país)",
+       "Coordinador de Servicio al Cliente (Colombia)",
+       "Gerente de E-Commerce para la ruta comercial",
+       "Gerente de Servicio al Cliente"
       ],
       "cadencia": "Continua (todo el horario operativo; extendida en temporada alta)",
       "disparador": "Contacto entrante del cliente por cualquiera de los canales habilitados",
@@ -4546,13 +4546,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Desde la recepción del producto reclamado (oficina, tienda o envío) hasta la entrega del reemplazo al cliente: verificación de elegibilidad contra la carta de garantía, diagnóstico inicial, traslado en el ERP hacia la bodega de desecho, validación cruzada de bodega o del gerente de servicio del país, entrega del producto nuevo y carga del reporte de garantía en la tabla compartida.",
-      "dueno": "Gerente de Postventa (corporativo)",
+      "dueno": "Gerente de Unidad de Negocio de Postventa",
       "participantes": [
        "Subgerente de Servicio Técnico",
-       "Asesor(a) de Servicio al Cliente (por país)",
-       "Supervisor(a) de Bodega / Despacho (valida el traslado)",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas (recepción en punto de venta)",
-       "Gerente de Postventa (por país) como auditor en la vía tienda"
+       "Analista de Servicio al Cliente (por país)",
+       "Supervisor de Bodega (valida el traslado)",
+       "Gerente de Tienda (recepción en punto de venta)",
+       "Gerente de Servicio al Cliente como auditor en la vía tienda"
       ],
       "cadencia": "Continua diaria (25 a 30 casos por día solo en Panamá); auditoría de cierre mensual",
       "disparador": "Cliente presenta un producto con falla dentro del período de garantía de un año",
@@ -4588,10 +4588,10 @@ window.MANUAL_FASE2 = {
       "alcance": "Clasificación del caso como falla de hardware o de software; para software, carga en la tabla compartida con la fábrica, ciclo de corrección de siete días, prueba y devolución al cliente sin reemplazo; consolidación de defectos recurrentes por producto, serial y lote y reporte a la fábrica para cobertura de garantía o retiro de lote.",
       "dueno": "Subgerente de Servicio Técnico",
       "participantes": [
-       "Gerente de Postventa (corporativo)",
-       "Especialista de Producto / Proyecto (interlocución con fábricas)",
-       "Gerente de Postventa (corporativo) (decisión final sobre el producto)",
-       "Asesor(a) de Servicio al Cliente",
+       "Gerente de Unidad de Negocio de Postventa",
+       "Especialista de Producto y Proyectos (interlocución con fábricas)",
+       "Gerente de Unidad de Negocio de Postventa (decisión final sobre el producto)",
+       "Analista de Servicio al Cliente",
        "fábrica (actor externo)"
       ],
       "cadencia": "Continua por caso; ciclo de siete días para corrección de software; consolidación mensual hacia fábrica",
@@ -4626,13 +4626,13 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Ciclo del producto reparable de la marca representada: recepción y apertura de la orden de servicio, valoración técnica, presupuesto y cobro al cliente cuando está fuera de garantía, reparación por el relojero, cierre de la orden y devolución al cliente o a la tienda de origen.",
-      "dueno": "Gerente de Postventa (por país)",
+      "dueno": "Gerente de Servicio Técnico",
       "participantes": [
-       "Técnico(a) de Servicio / Relojero(a)",
-       "Técnico(a) de Servicio / Relojero(a)",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas (recepción y devolución)",
-       "Asesor(a) de Servicio al Cliente (canal de accesorios y repuestos)",
-       "Coordinador(a) de Logística y Bodega (ruta de recolección entre tiendas)"
+       "Analista de Servicio Técnico",
+       "Analista de Servicio Técnico",
+       "Gerente de Tienda (recepción y devolución)",
+       "Analista de Servicio al Cliente (canal de accesorios y repuestos)",
+       "Coordinador de Operaciones (ruta de recolección entre tiendas)"
       ],
       "cadencia": "Continua diaria; concentración de recepción los lunes por la ruta nacional de tiendas (del orden de 700 órdenes por mes en Venezuela)",
       "disparador": "Cliente entrega un producto reparable en tienda, en el taller o por envío nacional",
@@ -4666,9 +4666,9 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Determinación de la necesidad de repuestos y accesorios para el servicio postventa, consolidación y filtro de los pedidos de los países, validación de razonabilidad y destino, colocación del pedido ante la casa matriz de la marca representada o ante la fábrica de marca propia, y definición del tope de precio de venta del repuesto.",
-      "dueno": "Gerente de Postventa (por país), con alcance regional para la marca representada",
+      "dueno": "Gerente de Servicio Técnico, con alcance regional para la marca representada",
       "participantes": [
-       "Country Manager (aprueba pedidos por encima del umbral)",
+       "Gerente País (aprueba pedidos por encima del umbral)",
        "Subgerente de Servicio Técnico",
        "Gerente Regional de Marketing (gestión de repuestos ante fábrica de marca propia)",
        "Gerente de Postventa de otros países (solicitantes)"
@@ -4705,12 +4705,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Atención de garantías de clientes ubicados en países donde el grupo no tiene operación ni socio (compra en tránsito aeroportuario, mercados atendidos por un agente): envío de stock de reposición al agente del país, coordinación del despacho internacional del reemplazo, y registro y control del costo logístico asociado.",
-      "dueno": "Gerente de Postventa (corporativo)",
+      "dueno": "Gerente de Unidad de Negocio de Postventa",
       "participantes": [
        "Subgerente de Servicio Técnico",
-       "agente de servicio del país (externo o freelance)",
-       "Coordinador(a) de Logística y Bodega",
-       "Analista de Cuentas por Cobrar (facturación del courier)"
+       "Agente de servicio del país (externo)",
+       "Coordinador de Operaciones",
+       "Analista de Administración y Finanzas (CxC) (facturación del courier)"
       ],
       "cadencia": "Por evento; reposición de stock al agente cada dos o tres meses",
       "disparador": "Reclamo de garantía de un cliente en un mercado sin operación propia, o nivel bajo de stock de servicio en el agente del país",
@@ -4744,13 +4744,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Tratamiento de los casos que exceden la resolución del agente: clasificación por nivel de escalamiento, intervención del coordinador o del gerente, revisión del historial del cliente y del producto, y acuerdo de una solución excepcional (cambio de generación, reembolso, compensación) con el cliente.",
-      "dueno": "Gerente de Postventa (corporativo)",
+      "dueno": "Gerente de Unidad de Negocio de Postventa",
       "participantes": [
        "Subgerente de Servicio Técnico",
-       "Gerente de Postventa (por país)",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas",
-       "Asesor(a) de Servicio al Cliente",
-       "Gerente de Postventa (corporativo) para excepciones de alto impacto"
+       "Gerente de Servicio al Cliente",
+       "Gerente de Tienda",
+       "Analista de Servicio al Cliente",
+       "Gerente de Unidad de Negocio de Postventa para excepciones de alto impacto"
       ],
       "cadencia": "Por evento",
       "disparador": "Caso marcado como crítico por el agente, la tienda o el gerente del país (reincidencia del producto, cliente molesto, reclamo público)",
@@ -4784,11 +4784,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ciclo del reembolso al cliente cuando no procede el reemplazo (falta de stock, reincidencia o decisión del cliente): levantamiento de la solicitud en el flujo de aprobación, validación por Contabilidad, ejecución del pago y confirmación al cliente dentro del SLA acordado.",
-      "dueno": "Gerente de Postventa (corporativo) (levanta la solicitud y responde por el SLA)",
+      "dueno": "Gerente de Unidad de Negocio de Postventa (levanta la solicitud y responde por el SLA)",
       "participantes": [
-       "Analista de Cuentas por Cobrar (ejecución del pago)",
-       "Gerente de Contabilidad / Administración (aprobación)",
-       "Asesor(a) de Servicio al Cliente (comunicación al cliente)"
+       "Analista de Administración y Finanzas (CxC) (ejecución del pago)",
+       "Gerente de Administración y Finanzas (aprobación)",
+       "Analista de Servicio al Cliente (comunicación al cliente)"
       ],
       "cadencia": "Por evento",
       "disparador": "Decisión de reembolsar acordada con el cliente en un caso de postventa",
@@ -4824,9 +4824,9 @@ window.MANUAL_FASE2 = {
       "alcance": "Acumulación del producto reemplazado en la bodega de desecho, segunda revisión para recuperación de unidades y partes, extracción mensual de los traslados del ERP y conciliación contra los reportes de garantía y el inventario físico de bodega, y entrega a la empresa certificada de reciclaje.",
       "dueno": "Subgerente de Servicio Técnico",
       "participantes": [
-       "Gerente de Postventa (corporativo) (aprueba el cierre mensual)",
-       "Supervisor(a) de Bodega / Despacho",
-       "Gerente de Postventa (por país)",
+       "Gerente de Unidad de Negocio de Postventa (aprueba el cierre mensual)",
+       "Supervisor de Bodega",
+       "Gerente de Servicio Técnico",
        "empresa de reciclaje certificada (actor externo)"
       ],
       "cadencia": "Mensual (extracción y conciliación en los días 28 a 29)",
@@ -4861,13 +4861,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Definición y mantenimiento de la carta de garantía, los protocolos de atención, los estándares de servicio y el catálogo de manuales del wiki; homologación del modelo entre países propios, socios y distribuidores; inducción de los nuevos agentes al estándar; y sostenimiento de la agenda de mejora del macroproceso.",
-      "dueno": "Gerente de Postventa (corporativo)",
+      "dueno": "Gerente de Unidad de Negocio de Postventa",
       "participantes": [
        "Subgerente de Servicio Técnico",
-       "Gerente de Postventa (por país)",
-       "Gerente de E-commerce / Ventas Web (por país)",
+       "Gerente de Servicio al Cliente",
+       "Gerente de E-Commerce",
        "Gerente Regional de Marketing",
-       "Gerente de Proyectos (PMO) para iniciativas transversales"
+       "Gerente de Proyectos para iniciativas transversales"
       ],
       "cadencia": "Continua; revisión por evento (nuevo mercado, nuevo producto, cambio de plataforma o de política)",
       "disparador": "Apertura de operación en un nuevo mercado, cambio de política de garantía o brecha detectada en la homologación entre países",
@@ -4901,11 +4901,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Definición y seguimiento de los indicadores del macroproceso (SLA de respuesta al cliente y a la fábrica, índice y porcentaje de garantías sobre sell-out, satisfacción y reputación digital), operación de los tableros de garantías y del centro de mando de omnicanalidad, y emisión del reporte mensual a la Junta Directiva.",
-      "dueno": "Gerente de Postventa (corporativo)",
+      "dueno": "Gerente de Unidad de Negocio de Postventa",
       "participantes": [
        "Subgerente de Servicio Técnico",
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail (provisión del sell-out)",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Corporativo Comercial (provisión del sell-out)",
        "Gerente Regional de Marketing",
        "Junta Directiva (destinataria del reporte)"
       ],

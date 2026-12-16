@@ -15812,14 +15812,14 @@ window.MANUAL_CONTENIDO = {
     "alcance": "Cubre los nueve procesos del macroproceso: recepción de importación y costeo en destino, control de inventarios, preparación de pedidos, facturación logística, despacho y última milla, tráfico e importaciones, logística inversa, traslados internos y la capa de gobierno con sus indicadores. Aplica al hub de Zona Libre de Colón y a las bodegas de país. No cubre la decisión de compra ni la reposición entre países, que son del macroproceso de Compras y Abastecimiento; ni el diagnóstico y la reparación técnica, que son de Postventa; ni la venta en sí, en cualquiera de sus canales.",
     "audiencia": [
      "Gerente de Operaciones y Logística",
-     "Coordinador(a) de Logística y Bodega",
-     "Supervisor(a) de Bodega / Despacho",
-     "Líder de Administración / Importaciones",
+     "Coordinador de Operaciones",
+     "Supervisor de Bodega",
+     "Coordinador de Importaciones",
      "Analista de Logística",
-     "Analista de Facturación",
-     "Gerente Comercial (País / Canal)",
-     "Gerente de Contabilidad / Administración",
-     "Coordinador(a) Contable",
+     "Analista de Administración y Finanzas (Facturación)",
+     "Gerente Comercial",
+     "Gerente de Administración y Finanzas",
+     "Coordinador de Administración y Finanzas (Contabilidad)",
      "Junta Directiva"
     ]
    },
@@ -15834,22 +15834,22 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Táctico / operación",
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador de Operaciones",
       "Conduce el día a día: programa recepciones y ciclos de conteo, libera disponibilidad, autoriza traslados y responde por la exactitud de la preparación."
      ],
      [
       "Táctico / importación",
-      "Líder de Administración / Importaciones",
+      "Coordinador de Importaciones",
       "Sigue el embarque desde que la compra se coloca, coordina agente aduanal y operador de carga, y emite el aviso anticipado al almacén."
      ],
      [
       "Operativo / almacén",
-      "Supervisor(a) de Bodega / Despacho",
+      "Supervisor de Bodega",
       "Dirige descarga, verificación, embalaje y salida; responde por la programación de rutas y el retorno documental."
      ],
      [
       "Operativo / administrativo",
-      "Analista de Facturación",
+      "Analista de Administración y Finanzas (Facturación)",
       "Coteja el pedido preparado contra el original, comprueba el estado del cliente y emite la factura que habilita la salida."
      ],
      [
@@ -15971,28 +15971,28 @@ window.MANUAL_CONTENIDO = {
       "Los planes de mejora y la política logística escalan a la Junta."
      ],
      [
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador de Operaciones",
       "Hub y país",
       "Conduce el día a día: programa las recepciones y los ciclos de conteo, libera disponibilidad, autoriza traslados y responde por la exactitud de la preparación.",
       "Liberación de disponibilidad por tramo; autorización de traslados internos sin aprobación adicional.",
       "Diferencias de inventario por encima del umbral y cargas no previstas escalan a la gerencia."
      ],
      [
-      "Líder de Administración / Importaciones",
+      "Coordinador de Importaciones",
       "Hub y país",
       "Sigue el embarque desde que la compra se coloca, coordina al agente aduanal y al operador de carga, tramita la permisología y emite el aviso anticipado al almacén.",
       "Elección del agente y del operador dentro de los acuerdos vigentes.",
       "El pago de tributos depende de Tesorería; la demora con costo de almacenaje escala a la gerencia."
      ],
      [
-      "Supervisor(a) de Bodega / Despacho",
+      "Supervisor de Bodega",
       "Hub y país",
       "Dirige la descarga, la verificación y el embalaje, y responde por la salida: programación de rutas, control de puerta y retorno documental.",
       "Autorización de re-preparación o ajuste en un pedido retenido por diferencia.",
       "Las incidencias de sobrante y faltante escalan a la gerencia."
      ],
      [
-      "Analista de Facturación",
+      "Analista de Administración y Finanzas (Facturación)",
       "País",
       "Coteja el pedido preparado contra el original, comprueba el estado del cliente y emite la factura que habilita la salida.",
       "Retención del pedido cuando la condición del cliente no lo permite.",
@@ -16018,7 +16018,7 @@ window.MANUAL_CONTENIDO = {
       "Revisión trimestral de desempeño logístico",
       "Revisar el tablero de indicadores, analizar los desvíos hasta su causa, separar los que nacen en una interfaz y aprobar planes de mejora con responsable y fecha.",
       "Trimestral",
-      "Gerente de Operaciones y Logística · Analista de Logística · Coordinador(a) de Logística y Bodega · Gerente Regional Comercial / Retail · Gerente de Contabilidad / Administración · Junta Directiva",
+      "Gerente de Operaciones y Logística · Analista de Logística · Coordinador de Operaciones · Gerente Corporativo Comercial · Gerente de Administración y Finanzas · Junta Directiva",
       "Planes de mejora aprobados y priorizados",
       "Tablero de indicadores del macroproceso y medición por operación",
       "No existe hoy: la definición del cuadro de indicadores estaba empezando con la Junta al momento del levantamiento. Es la instancia que propone el proceso 7.9."
@@ -16182,66 +16182,66 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "7.1 Recepción de mercancía importada y costeo en destino",
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador de Operaciones",
       "Gerente de Operaciones y Logística",
-      "Líder de Administración / Importaciones · Supervisor(a) de Bodega / Despacho · Coordinador(a) Contable",
-      "Gerente Comercial (País / Canal)"
+      "Coordinador de Importaciones · Supervisor de Bodega · Coordinador de Administración y Finanzas (Contabilidad)",
+      "Gerente Comercial"
      ],
      [
       "7.2 Gestión y control de inventarios",
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador de Operaciones",
       "Gerente de Operaciones y Logística",
-      "Auxiliar / Ayudante de Bodega y Tráfico · Coordinador(a) Contable · Analista de Logística",
+      "Ayudante de Almacén · Coordinador de Administración y Finanzas (Contabilidad) · Analista de Logística",
       "Junta Directiva"
      ],
      [
       "7.3 Preparación de pedidos",
-      "Supervisor(a) de Bodega / Despacho",
-      "Coordinador(a) de Logística y Bodega",
-      "Auxiliar / Ayudante de Bodega y Tráfico · Analista de Sistemas / Datos",
-      "Gerente Comercial (País / Canal)"
+      "Supervisor de Bodega",
+      "Coordinador de Operaciones",
+      "Ayudante de Almacén · Analista de Tecnología y Sistemas",
+      "Gerente Comercial"
      ],
      [
       "7.4 Facturación logística y transferencia a despacho",
-      "Analista de Facturación",
-      "Gerente Comercial (País / Canal)",
-      "Supervisor(a) de Bodega / Despacho · Coordinador(a) Contable",
-      "Coordinador(a) de Logística y Bodega"
+      "Analista de Administración y Finanzas (Facturación)",
+      "Gerente Comercial",
+      "Supervisor de Bodega · Coordinador de Administración y Finanzas (Contabilidad)",
+      "Coordinador de Operaciones"
      ],
      [
       "7.5 Despacho y última milla",
-      "Supervisor(a) de Bodega / Despacho",
-      "Coordinador(a) de Logística y Bodega",
-      "Conductor de flota propia · Personal de seguridad · Analista de Facturación",
-      "Gerente Comercial (País / Canal)"
+      "Supervisor de Bodega",
+      "Coordinador de Operaciones",
+      "Chofer · Personal de seguridad · Analista de Administración y Finanzas (Facturación)",
+      "Gerente Comercial"
      ],
      [
       "7.6 Tráfico e importaciones",
-      "Líder de Administración / Importaciones",
+      "Coordinador de Importaciones",
       "Gerente de Operaciones y Logística",
-      "Auxiliar / Ayudante de Bodega y Tráfico · Coordinador(a) de Tesorería / Cobranzas",
-      "Coordinador(a) de Logística y Bodega"
+      "Ayudante de Almacén · Coordinador de Administración y Finanzas (Tesorería)",
+      "Coordinador de Operaciones"
      ],
      [
       "7.7 Gestión de logística inversa",
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador de Operaciones",
       "Subgerente de Servicio Técnico",
-      "Auxiliar / Ayudante de Bodega y Tráfico · Técnico(a) de Servicio / Relojero(a) · Coordinador(a) Contable",
-      "Coordinador(a) de Soporte / Servicio al Cliente"
+      "Ayudante de Almacén · Analista de Servicio Técnico · Coordinador de Administración y Finanzas (Contabilidad)",
+      "Coordinador de Servicio al Cliente"
      ],
      [
       "7.8 Traslados internos entre bodegas y áreas",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente de Ventas al Detal (País)",
-      "Auxiliar / Ayudante de Bodega y Tráfico · Supervisor(a) de Bodega / Despacho · Coordinador(a) Contable",
+      "Coordinador de Operaciones",
+      "Gerente de Ventas",
+      "Ayudante de Almacén · Supervisor de Bodega · Coordinador de Administración y Finanzas (Contabilidad)",
       "Coordinador(a) de Marca · Subgerente de Servicio Técnico"
      ],
      [
       "7.9 Gobierno logístico, indicadores y excelencia operativa",
       "Gerente de Operaciones y Logística",
       "Junta Directiva",
-      "Analista de Logística · Analista de Sistemas / Datos · Coordinador(a) de Logística y Bodega",
-      "Gerente Regional Comercial / Retail · Gerente de Contabilidad / Administración"
+      "Analista de Logística · Analista de Tecnología y Sistemas · Coordinador de Operaciones",
+      "Gerente Corporativo Comercial · Gerente de Administración y Finanzas"
      ]
     ],
     "catalogo_sistemas": [
@@ -16249,37 +16249,37 @@ window.MANUAL_CONTENIDO = {
       "Sistema de gestión de almacén (WMS)",
       "Ubicaciones, olas de recolección, auditoría por escaneo, estatus de mercancía y movimientos de traslado",
       "7.1 · 7.2 · 7.3 · 7.7 · 7.8",
-      "Coordinador(a) de Logística y Bodega"
+      "Coordinador de Operaciones"
      ],
      [
       "ERP",
       "Orden de compra, inventario valorado, facturación, costeo en destino y ajustes",
       "7.1 · 7.2 · 7.4 · 7.7 · 7.8",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Enlace entre el sistema de almacén y el ERP",
       "Traspaso del cierre de recepción a la carga de inventario — activo pero no incorporado al proceso",
       "7.1",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Terminales de radiofrecuencia",
       "Escaneo de ubicación y producto en recolección y auditoría de empaque",
       "7.2 · 7.3",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Portales de las agencias de envío",
       "Solicitud de recolecta, generación y seguimiento de guías",
       "7.5",
-      "Supervisor(a) de Bodega / Despacho"
+      "Supervisor de Bodega"
      ],
      [
       "Lark",
       "Documentación de embarque, seguimiento de entregas y solicitudes de traslado",
       "7.5 · 7.6 · 7.8",
-      "Coordinador(a) de Logística y Bodega"
+      "Coordinador de Operaciones"
      ]
     ],
     "interfaces_detalle": [
@@ -16381,15 +16381,15 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Logística y Bodega",
+     "dueno": "Coordinador de Operaciones",
      "participantes": [
-      "Coordinador(a) de Logística y Bodega — dueño del proceso: programa la recepción, la conduce, libera cada tramo verificado y cierra el embarque. **Es un cambio deliberado respecto de hoy**, donde la recepción la dirige la gerencia de operaciones: la conducción del día a día baja a una coordinación dedicada para que la gerencia conserve el escalamiento y las incidencias. Lo sostiene la evidencia: quien hoy lleva la gerencia responde además por pick, pack, despacho y envío.",
+      "Coordinador de Operaciones — dueño del proceso: programa la recepción, la conduce, libera cada tramo verificado y cierra el embarque. **Es un cambio deliberado respecto de hoy**, donde la recepción la dirige la gerencia de operaciones: la conducción del día a día baja a una coordinación dedicada para que la gerencia conserve el escalamiento y las incidencias. Lo sostiene la evidencia: quien hoy lleva la gerencia responde además por pick, pack, despacho y envío.",
       "Gerente de Operaciones y Logística — decide cuando entra una carga no prevista que desplaza compromisos, y resuelve las incidencias de sobrante y faltante.",
       "Gerente de Operaciones y Logística — valida la orden de compra, confirma las preventas, carga el costo provisional y ejecuta el costeo definitivo.",
-      "Líder de Administración / Importaciones — emite el aviso de arribo con la documentación del embarque y la cotización del flete.",
-      "Supervisor(a) de Bodega / Despacho — dirige la descarga y la paletización, y verifica cada tramo contra el documento de embarque.",
-      "Auxiliar / Ayudante de Bodega y Tráfico — descarga, paletiza y ubica la mercancía en el anaquel.",
-      "Coordinador(a) Contable — registra la factura del flete, que convierte el costo provisional en definitivo."
+      "Coordinador de Importaciones — emite el aviso de arribo con la documentación del embarque y la cotización del flete.",
+      "Supervisor de Bodega — dirige la descarga y la paletización, y verifica cada tramo contra el documento de embarque.",
+      "Ayudante de Almacén — descarga, paletiza y ubica la mercancía en el anaquel.",
+      "Coordinador de Administración y Finanzas (Contabilidad) — registra la factura del flete, que convierte el costo provisional en definitivo."
      ],
      "evidencia": [
       "E-03",
@@ -16424,12 +16424,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Líder de Administración / Importaciones",
+       "rol": "Coordinador de Importaciones",
        "texto": "Manda el aviso anticipado de embarque con la documentación y la cotización del flete ya negociada. El aviso no es solo una fecha: trae el contenido esperado línea a línea, de modo que el sistema de almacén pueda preparar lo que va a recibir y la recepción consista en verificar contra lo esperado, no en contar contra un papel."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Programa la recepción y comprueba si la carga estaba prevista para esa semana."
       },
       {
@@ -16439,17 +16439,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Dirige la descarga y ordena la paletización en tramos identificados, de modo que cada tramo pueda verificarse por separado."
       },
       {
        "id": "a5",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Ubica cada tramo en su posición de anaquel y registra la ubicación en el sistema de almacén."
       },
       {
        "id": "a6",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Verifica el tramo contra el documento de embarque según se va ubicando, sin esperar al final de la descarga, y comprueba si cuadra."
       },
       {
@@ -16459,7 +16459,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Libera la disponibilidad del tramo verificado, y cierra el embarque cuando el último tramo queda liberado. El cierre sirve de cuadre, ya no de condición para vender."
       },
       {
@@ -16474,7 +16474,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a11",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Registra la factura del flete cuando el proveedor la emite."
       },
       {
@@ -16485,23 +16485,23 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Líder de Administración / Importaciones",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Importaciones",
+       "Coordinador de Operaciones",
        "Gerente de Operaciones y Logística",
-       "Supervisor(a) de Bodega / Despacho",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Coordinador(a) Contable"
+       "Supervisor de Bodega",
+       "Ayudante de Almacén",
+       "Coordinador de Administración y Finanzas (Contabilidad)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Líder de Administración / Importaciones",
+        "carril": "Coordinador de Importaciones",
         "tipo": "inicio",
         "n": "Aviso anticipado con contenido y flete"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Programar la recepción",
         "sistemas": [
@@ -16510,7 +16510,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "decision",
         "n": "¿Está en la programación?"
        },
@@ -16522,13 +16522,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Descargar y paletizar por tramos"
        },
        {
         "id": "n5",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Ubicar el tramo en anaquel",
         "sistemas": [
@@ -16537,7 +16537,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "decision",
         "n": "¿El tramo cuadra?"
        },
@@ -16549,7 +16549,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Liberar el tramo y cerrar el embarque",
         "sistemas": [
@@ -16576,7 +16576,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Registrar la factura del flete",
         "sistemas": [
@@ -16718,28 +16718,28 @@ window.MANUAL_CONTENIDO = {
        "Antelación del aviso de arribo",
        "Fecha de arribo efectivo − fecha del aviso recibido por el almacén",
        "Por embarque",
-       "Líder de Administración / Importaciones",
+       "Coordinador de Importaciones",
        "Mínimo 5 días hábiles para carga marítima"
       ],
       [
        "Tiempo hasta la primera liberación",
        "Fecha y hora del primer tramo liberado − fecha y hora de arribo",
        "Por embarque",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "A fijar por tipo de carga tras medir los primeros ciclos"
       ],
       [
        "Tramos liberados por embarque",
        "Tramos liberados ÷ embarques recibidos",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Más de 1 — un solo tramo indica retorno a la liberación total"
       ],
       [
        "Exactitud de la recepción",
        "Referencias sin diferencia ÷ referencias del embarque",
        "Por embarque",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "99 %"
       ],
       [
@@ -16759,12 +16759,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Logística y Bodega",
+     "dueno": "Coordinador de Operaciones",
      "participantes": [
-      "Coordinador(a) de Logística y Bodega — dueño del proceso: programa los conteos según la clase de cada referencia, los ejecuta con la cuadrilla y aplica la tolerancia que corresponde.",
-      "Auxiliar / Ayudante de Bodega y Tráfico — ejecuta el conteo físico sin ver la cifra del sistema; el recuento lo hace siempre un operador distinto del primero.",
+      "Coordinador de Operaciones — dueño del proceso: programa los conteos según la clase de cada referencia, los ejecuta con la cuadrilla y aplica la tolerancia que corresponde.",
+      "Ayudante de Almacén — ejecuta el conteo físico sin ver la cifra del sistema; el recuento lo hace siempre un operador distinto del primero.",
       "Gerente de Operaciones y Logística — investiga el histórico de movimientos de las diferencias que persisten y autoriza el ajuste cuando supera el umbral de firma.",
-      "Coordinador(a) Contable — registra el ajuste en la contabilidad con su soporte.",
+      "Coordinador de Administración y Finanzas (Contabilidad) — registra el ajuste en la contabilidad con su soporte.",
       "Analista de Logística — consolida la exactitud por clase y operación y prepara el reporte para la junta."
      ],
      "evidencia": [
@@ -16798,22 +16798,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Programa el conteo del ciclo tomando las referencias que tocan según su clase —las A con mucha más frecuencia que las C— y bloquea el movimiento de esas ubicaciones mientras dura el conteo."
       },
       {
        "id": "a2",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Cuenta sin ver la cifra del sistema: el terminal le indica la ubicación y la referencia, pero no cuántas unidades debería haber. Registra lo que encuentra, y es el sistema el que compara después."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Compara lo contado con el sistema y aplica la tolerancia de la clase: cero diferencia admitida en las referencias A, banda porcentual en B y C. Por debajo de la tolerancia, la referencia se da por cuadrada."
       },
       {
        "id": "a4",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Recuenta las referencias fuera de tolerancia, también sin ver la cifra del sistema ni la del primer conteo. Lo hace un operario distinto del que contó primero, para que la segunda cifra sea independiente y no una confirmación."
       },
       {
@@ -16828,7 +16828,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Registra el ajuste en la contabilidad con el soporte de la investigación."
       },
       {
@@ -16839,16 +16839,16 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Logística y Bodega",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
+       "Coordinador de Operaciones",
+       "Ayudante de Almacén",
        "Gerente de Operaciones y Logística",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "Analista de Logística"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "inicio",
         "n": "Programar el ciclo según la clase",
         "sistemas": [
@@ -16857,7 +16857,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n1",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Contar sin ver la cifra del sistema",
         "sistemas": [
@@ -16866,13 +16866,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "decision",
         "n": "¿Dentro de la tolerancia de su clase?"
        },
        {
         "id": "n3",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Recontar con otro operario"
        },
@@ -16896,7 +16896,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Registrar el ajuste con soporte",
         "sistemas": [
@@ -17010,14 +17010,14 @@ window.MANUAL_CONTENIDO = {
        "Exactitud de inventario",
        "Referencias dentro de tolerancia ÷ referencias contadas",
        "Por ciclo",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "95–98 % general; más del 99 % en referencias de clase A"
       ],
       [
        "Cumplimiento del ciclo de conteo",
        "Referencias contadas ÷ referencias programadas para el ciclo",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "100 %"
       ],
       [
@@ -17038,7 +17038,7 @@ window.MANUAL_CONTENIDO = {
        "Recuentos por ciclo",
        "Referencias que exigieron recuento ÷ referencias contadas",
        "Por ciclo",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Tendencia a la baja — mide la calidad del primer conteo"
       ]
      ]
@@ -17051,19 +17051,19 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Logística y Bodega",
+     "dueno": "Coordinador de Operaciones",
      "participantes": [
-      "Coordinador(a) de Logística y Bodega — dueño del proceso: responde por la exactitud y el tiempo de preparación y por la disponibilidad operativa de los equipos de lectura.",
-      "Supervisor(a) de Bodega / Despacho — monitorea la cola de pedidos, asigna las olas de recolección por prioridad o zona, y autoriza el re-picking o el ajuste cuando un pedido queda retenido por diferencia.",
-      "Auxiliar / Ayudante de Bodega y Tráfico — ejecuta la recolección, la auditoría por escaneo en la estación de empaque y el embalaje, pesaje y etiquetado del bulto.",
-      "Analista de Sistemas / Datos — mantiene la configuración de ubicaciones y la conectividad de los terminales de radiofrecuencia, de los que depende todo el proceso."
+      "Coordinador de Operaciones — dueño del proceso: responde por la exactitud y el tiempo de preparación y por la disponibilidad operativa de los equipos de lectura.",
+      "Supervisor de Bodega — monitorea la cola de pedidos, asigna las olas de recolección por prioridad o zona, y autoriza el re-picking o el ajuste cuando un pedido queda retenido por diferencia.",
+      "Ayudante de Almacén — ejecuta la recolección, la auditoría por escaneo en la estación de empaque y el embalaje, pesaje y etiquetado del bulto.",
+      "Analista de Tecnología y Sistemas — mantiene la configuración de ubicaciones y la conectividad de los terminales de radiofrecuencia, de los que depende todo el proceso."
      ],
      "evidencia": [
       "Lark: Procedimientos de Almacén y Despacho V1.0 (VE), mayo 2026",
       "E-34",
       "E-03"
      ],
-     "notas": "El procedimiento formal de Venezuela distingue tres perfiles operativos —picker, packer y embalador— que la V4 agrupa bajo «Auxiliar / Ayudante de Bodega y Tráfico». Se conserva la denominación del patrón y se indica en cada actividad cuál de los tres papeles ejecuta."
+     "notas": "El procedimiento formal de Venezuela distingue tres perfiles operativos —picker, packer y embalador— que la V4 agrupa bajo «Ayudante de Almacén». Se conserva la denominación del patrón y se indica en cada actividad cuál de los tres papeles ejecuta."
     },
     "disparador": {
      "estado": "borrador",
@@ -17086,69 +17086,69 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Monitorea la cola de pedidos liberados y genera la ola de recolección, asignándola al terminal del operador disponible según prioridad y zona."
       },
       {
        "id": "a2",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Recorre la ruta que el sistema optimiza por pasillo, estantería y nivel; escanea primero el código de la ubicación y después el del producto, y confirma la cantidad recolectada."
       },
       {
        "id": "a3",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Comprueba si la ubicación tiene la cantidad esperada."
       },
       {
        "id": "a4",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Resuelve el faltante de ubicación: reasigna desde otra ubicación o retiene la línea, y deja registrada la discrepancia para que la recoja el ciclo de conteo."
       },
       {
        "id": "a5",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Traslada lo recolectado a la estación de empaque y cierra la ola en el terminal, con lo que el pedido entra en cola de auditoría."
       },
       {
        "id": "a6",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "En la estación de empaque, revisa visualmente cada producto —empaque sin roturas ni abolladuras, sellos de fábrica intactos— y separa lo dañado para que se reponga."
       },
       {
        "id": "a7",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Audita el pedido escaneando cada unidad una a una contra la lista en pantalla. El sistema bloquea el avance si el artículo no pertenece al pedido y alerta si la cantidad excede lo solicitado; lo sobrante va a la caja de discrepancias."
       },
       {
        "id": "a8",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Audita los pedidos retenidos por diferencia y autoriza el re-picking o el ajuste."
       },
       {
        "id": "a9",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Cierra el packing con el pedido cuadrado, lo que habilita su facturación y lo dirige a la mesa de embalaje."
       },
       {
        "id": "a10",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Embala según el canal de salida: paletizado y envuelto para flota propia; doble cinta y precinto de garantía para agencia de envíos, por la manipulación de terceros. No se despachan cajas con costura expuesta o debilidad estructural."
       },
       {
        "id": "a11",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Pesa y mide cada bulto, imprime y pega la etiqueta con pedido, cliente, dirección, canal y numeración correlativa del bulto, y lo ubica en la bahía de su ruta o agencia."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Auxiliar / Ayudante de Bodega y Tráfico"
+       "Supervisor de Bodega",
+       "Ayudante de Almacén"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "inicio",
         "n": "Generar la ola de recolección",
         "sistemas": [
@@ -17157,7 +17157,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n1",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Recolectar escaneando ubicación y producto",
         "sistemas": [
@@ -17166,19 +17166,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "decision",
         "n": "¿Hay cantidad en la ubicación?"
        },
        {
         "id": "n3",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Reasignar ubicación y registrar la discrepancia"
        },
        {
         "id": "n4",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Cerrar la ola y pasar a empaque",
         "sistemas": [
@@ -17187,7 +17187,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Revisar calidad y auditar por escaneo",
         "sistemas": [
@@ -17196,25 +17196,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "decision",
         "n": "¿El pedido queda cuadrado?"
        },
        {
         "id": "n7",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Autorizar re-picking o ajuste"
        },
        {
         "id": "n8",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Embalar según el canal de salida"
        },
        {
         "id": "n9",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "fin",
         "n": "Bulto pesado, etiquetado y en su bahía"
        }
@@ -17316,28 +17316,28 @@ window.MANUAL_CONTENIDO = {
        "Exactitud de preparación",
        "Pedidos cuadrados en la primera auditoría ÷ pedidos preparados",
        "Semanal",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "99 %"
       ],
       [
        "Cumplimiento del plazo de preparación",
        "Pedidos preparados dentro de 48 h ÷ pedidos normales recibidos",
        "Semanal",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "95 %"
       ],
       [
        "Tiempo de ciclo de preparación",
        "Hora de bulto en bahía − hora de entrada del pedido al almacén",
        "Por pedido",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "A fijar tras medir los primeros ciclos"
       ],
       [
        "Peso de los pedidos urgentes",
        "Pedidos urgentes ÷ pedidos preparados",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Menos del 15 %"
       ]
      ]
@@ -17350,12 +17350,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista de Facturación",
+     "dueno": "Analista de Administración y Finanzas (Facturación)",
      "participantes": [
-      "Analista de Facturación — dueño del proceso: coteja el pedido auditado contra el original, comprueba el estado del cliente, emite la factura y entrega el pedido documentado a despacho.",
-      "Supervisor(a) de Bodega / Despacho — entrega el pedido auditado y embalado, y recibe después el pedido facturado con su documentación.",
-      "Gerente Comercial (País / Canal) — resuelve el pedido retenido por condición comercial: crédito vencido, retención o negociación abierta.",
-      "Coordinador(a) Contable — recibe la factura emitida para su causación posterior."
+      "Analista de Administración y Finanzas (Facturación) — dueño del proceso: coteja el pedido auditado contra el original, comprueba el estado del cliente, emite la factura y entrega el pedido documentado a despacho.",
+      "Supervisor de Bodega — entrega el pedido auditado y embalado, y recibe después el pedido facturado con su documentación.",
+      "Gerente Comercial — resuelve el pedido retenido por condición comercial: crédito vencido, retención o negociación abierta.",
+      "Coordinador de Administración y Finanzas (Contabilidad) — recibe la factura emitida para su causación posterior."
      ],
      "evidencia": [
       "E-34",
@@ -17388,80 +17388,80 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Entrega el pedido auditado y embalado con su comprobante de packing."
       },
       {
        "id": "a2",
-       "rol": "Analista de Facturación",
+       "rol": "Analista de Administración y Finanzas (Facturación)",
        "texto": "Coteja el pedido contra el original: cantidades, referencias, colores y códigos, para detectar cualquier sustitución hecha durante la preparación."
       },
       {
        "id": "a3",
-       "rol": "Analista de Facturación",
+       "rol": "Analista de Administración y Finanzas (Facturación)",
        "texto": "Comprueba el estado del cliente antes de facturar: que no tenga retención ni crédito vencido que impida la salida."
       },
       {
        "id": "a4",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Resuelve el pedido retenido: libera bajo su responsabilidad, lo ajusta o lo devuelve a la espera. La decisión queda registrada con su motivo."
       },
       {
        "id": "a5",
-       "rol": "Analista de Facturación",
+       "rol": "Analista de Administración y Finanzas (Facturación)",
        "texto": "Emite la factura de venta en el sistema y arma la documentación que acompaña al pedido, incluida la guía y la permisología cuando la ruta la exija."
       },
       {
        "id": "a6",
-       "rol": "Analista de Facturación",
+       "rol": "Analista de Administración y Finanzas (Facturación)",
        "texto": "Traspasa el pedido facturado a despacho, dejando constancia de la entrega."
       },
       {
        "id": "a7",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Recibe el pedido con su documentación y lo incorpora a la programación de salida."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Recibe la factura emitida para su causación."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Analista de Facturación",
-       "Gerente Comercial (País / Canal)",
-       "Coordinador(a) Contable"
+       "Supervisor de Bodega",
+       "Analista de Administración y Finanzas (Facturación)",
+       "Gerente Comercial",
+       "Coordinador de Administración y Finanzas (Contabilidad)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "inicio",
         "n": "Entregar el pedido auditado"
        },
        {
         "id": "n1",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "tarea",
         "n": "Cotejar contra el pedido original"
        },
        {
         "id": "n2",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "decision",
         "n": "¿El cliente puede recibir?"
        },
        {
         "id": "n3",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Resolver la retención con motivo"
        },
        {
         "id": "n4",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "tarea",
         "n": "Emitir factura y armar documentación",
         "sistemas": [
@@ -17470,19 +17470,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "tarea",
         "n": "Traspasar el pedido a despacho"
        },
        {
         "id": "n6",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "fin",
         "n": "Pedido en la programación de salida"
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "fin",
         "n": "Factura recibida para causación",
         "sistemas": [
@@ -17573,28 +17573,28 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de facturación",
        "Hora de emisión de la factura − hora de recepción del pedido auditado",
        "Por pedido",
-       "Analista de Facturación",
+       "Analista de Administración y Finanzas (Facturación)",
        "Menos de 2 horas"
       ],
       [
        "Pedidos retenidos por condición del cliente",
        "Pedidos retenidos ÷ pedidos recibidos para facturar",
        "Semanal",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "Seguimiento; sin meta fijada"
       ],
       [
        "Liberaciones con motivo registrado",
        "Liberaciones con autor y motivo ÷ liberaciones totales",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100 %"
       ],
       [
        "Diferencias detectadas en el cotejo",
        "Pedidos con diferencia contra el original ÷ pedidos facturados",
        "Mensual",
-       "Analista de Facturación",
+       "Analista de Administración y Finanzas (Facturación)",
        "Menos del 1 %"
       ]
      ]
@@ -17607,14 +17607,14 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Supervisor(a) de Bodega / Despacho",
+     "dueno": "Supervisor de Bodega",
      "participantes": [
-      "Supervisor(a) de Bodega / Despacho — dueño del proceso: consolida los pedidos facturados, programa las rutas, gestiona las guías con las agencias, valida la carga junto al conductor y cierra el ciclo cuando vuelven los documentos firmados.",
-      "Coordinador(a) de Logística y Bodega — asigna la flota y el personal a cada ruta según volumen y peso, y gestiona la permisología de las rutas foráneas.",
-      "Conductor de flota propia — custodia la mercancía y los documentos en tránsito, entrega con inspección conjunta y retorna los documentos firmados. ⚠️ Cargo sin equivalencia en el patrón V4.",
+      "Supervisor de Bodega — dueño del proceso: consolida los pedidos facturados, programa las rutas, gestiona las guías con las agencias, valida la carga junto al conductor y cierra el ciclo cuando vuelven los documentos firmados.",
+      "Coordinador de Operaciones — asigna la flota y el personal a cada ruta según volumen y peso, y gestiona la permisología de las rutas foráneas.",
+      "Chofer — custodia la mercancía y los documentos en tránsito, entrega con inspección conjunta y retorna los documentos firmados. ⚠️ Cargo sin equivalencia en el patrón V4.",
       "Personal de seguridad — coteja precintos, placas, identidad del conductor y carga contra la documentación antes de autorizar la salida. ⚠️ Cargo sin equivalencia en el patrón V4.",
-      "Analista de Facturación — entrega la documentación legal del pedido y registra los datos que exige la agencia de envíos.",
-      "Gerente Comercial (País / Canal) — recibe la notificación de entrega para informar a su cliente.",
+      "Analista de Administración y Finanzas (Facturación) — entrega la documentación legal del pedido y registra los datos que exige la agencia de envíos.",
+      "Gerente Comercial — recibe la notificación de entrega para informar a su cliente.",
       "Agencias de envío (externo) — ZOOM, MRW, Tealca, Domesa y similares, bajo modalidad de casillero, agencia destino o puerta a puerta."
      ],
      "evidencia": [
@@ -17647,22 +17647,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Consolida diariamente los pedidos facturados y los agrupa por zona geográfica para armar las rutas."
       },
       {
        "id": "a2",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Determina la vía de salida de cada pedido: flota propia, agencia de envíos o retiro del cliente."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Asigna a cada ruta el vehículo acorde al volumen y peso, con su conductor y ayudante, y tramita la permisología cuando la ruta es foránea."
       },
       {
        "id": "a4",
-       "rol": "Conductor de flota propia",
+       "rol": "Chofer",
        "texto": "Cuenta la carga junto al supervisor antes de estibar e inspecciona el estado de las cajas: es el punto donde la responsabilidad sobre la mercancía cambia de manos."
       },
       {
@@ -17672,65 +17672,65 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Conductor de flota propia",
+       "rol": "Chofer",
        "texto": "Entrega en destino con inspección conjunta: descarga, revisión del estado y conteo con el receptor autorizado, que firma con nombre, identificación, fecha, hora y sello. Cualquier inconformidad se asienta en el documento y se comunica al supervisor."
       },
       {
        "id": "a7",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Gestiona la salida por agencia: solicita la recolecta en la plataforma del courier o entrega en sus instalaciones, valida con el transportista la cantidad de bultos y obtiene su firma como constancia."
       },
       {
        "id": "a8",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Atiende el retiro directo del cliente: valida la documentación y la identificación, comprueba que el pedido esté liberado, y realiza la inspección conjunta y la entrega contra firma."
       },
       {
        "id": "a9",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Registra el número de guía de cada envío por agencia y le hace seguimiento hasta la entrega."
       },
       {
        "id": "a10",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Recibe al cierre de la ruta los documentos firmados, valida que no falte firma ni sello y cierra la orden en el sistema."
       },
       {
        "id": "a11",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Recibe la notificación de entrega y la traslada a su cliente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Coordinador(a) de Logística y Bodega",
-       "Conductor de flota propia",
+       "Supervisor de Bodega",
+       "Coordinador de Operaciones",
+       "Chofer",
        "Personal de seguridad",
-       "Gerente Comercial (País / Canal)"
+       "Gerente Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "inicio",
         "n": "Consolidar pedidos facturados del día"
        },
        {
         "id": "n1",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "decision",
         "n": "¿Por qué vía sale el pedido?"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Asignar vehículo, personal y permisos"
        },
        {
         "id": "n3",
-        "carril": "Conductor de flota propia",
+        "carril": "Chofer",
         "tipo": "tarea",
         "n": "Contar la carga con el supervisor y estibar"
        },
@@ -17742,25 +17742,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Conductor de flota propia",
+        "carril": "Chofer",
         "tipo": "tarea",
         "n": "Entregar con inspección conjunta y firma"
        },
        {
         "id": "n6",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Entregar a la agencia y registrar la guía"
        },
        {
         "id": "n7",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Atender el retiro directo del cliente"
        },
        {
         "id": "n8",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Validar documentos firmados y cerrar la orden",
         "sistemas": [
@@ -17769,7 +17769,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "fin",
         "n": "Vendedor notificado de la entrega"
        }
@@ -17870,28 +17870,28 @@ window.MANUAL_CONTENIDO = {
        "Entregas a tiempo",
        "Entregas dentro del plazo comprometido ÷ entregas realizadas",
        "Semanal",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "95 % en 48 horas para pedido normal"
       ],
       [
        "Entregas con prueba de entrega completa",
        "Documentos retornados con firma y sello ÷ entregas de flota propia",
        "Semanal",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "100 %"
       ],
       [
        "Incidencias en destino",
        "Entregas con inconformidad asentada ÷ entregas realizadas",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Menos del 2 %"
       ],
       [
        "Envíos por agencia sin confirmación",
        "Guías sin confirmación de entrega a los 7 días ÷ guías emitidas",
        "Semanal",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "Menos del 3 %"
       ]
      ]
@@ -17904,11 +17904,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Líder de Administración / Importaciones",
+     "dueno": "Coordinador de Importaciones",
      "participantes": [
-      "Líder de Administración / Importaciones — dueño del proceso: sigue el embarque, coordina al agente aduanal y al operador de carga, tramita la permisología y emite el aviso de arribo con la documentación y la cotización del flete.",
-      "Auxiliar / Ayudante de Bodega y Tráfico — apoya la tramitación documental y el seguimiento de los embarques activos.",
-      "Coordinador(a) de Tesorería / Cobranzas — paga los impuestos y tasas aduanales en el plazo que exige la liberación.",
+      "Coordinador de Importaciones — dueño del proceso: sigue el embarque, coordina al agente aduanal y al operador de carga, tramita la permisología y emite el aviso de arribo con la documentación y la cotización del flete.",
+      "Ayudante de Almacén — apoya la tramitación documental y el seguimiento de los embarques activos.",
+      "Coordinador de Administración y Finanzas (Tesorería) — paga los impuestos y tasas aduanales en el plazo que exige la liberación.",
       "Gerente de Operaciones y Logística — recibe la previsión de arribos para programar la capacidad del almacén.",
       "Agente aduanal (externo) — presenta la declaración, atiende el aforo y libera la carga.",
       "Operador de carga (externo) — transporta el embarque y reporta su posición y fecha estimada de llegada."
@@ -17944,7 +17944,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Líder de Administración / Importaciones",
+       "rol": "Coordinador de Importaciones",
        "texto": "Registra el embarque en seguimiento en cuanto la compra se coloca, con proveedor, contenido línea a línea, modo de envío y fecha estimada. Ese registro es el que se convierte después en el aviso anticipado que recibe el almacén."
       },
       {
@@ -17954,22 +17954,22 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Líder de Administración / Importaciones",
+       "rol": "Coordinador de Importaciones",
        "texto": "Revisa que los documentos cuadren entre sí —conocimiento de embarque, factura del proveedor y detalle de mercancía— antes de pasarlos al agente aduanal."
       },
       {
        "id": "a4",
-       "rol": "Líder de Administración / Importaciones",
+       "rol": "Coordinador de Importaciones",
        "texto": "Comprueba si la mercancía exige permiso sectorial previo en el país de destino."
       },
       {
        "id": "a5",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Tramita el permiso ante el organismo que corresponda, apoyándose en la certificación del producto que envía el origen."
       },
       {
        "id": "a6",
-       "rol": "Líder de Administración / Importaciones",
+       "rol": "Coordinador de Importaciones",
        "texto": "Entrega el expediente al agente aduanal con los códigos arancelarios, cantidades y valores."
       },
       {
@@ -17979,17 +17979,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Paga los impuestos y tasas aduanales dentro del plazo de liberación."
       },
       {
        "id": "a9",
-       "rol": "Líder de Administración / Importaciones",
+       "rol": "Coordinador de Importaciones",
        "texto": "Confirma la liberación de la carga y coordina su traslado al almacén de destino."
       },
       {
        "id": "a10",
-       "rol": "Líder de Administración / Importaciones",
+       "rol": "Coordinador de Importaciones",
        "texto": "Emite al almacén el aviso anticipado de embarque —contenido esperado línea a línea, documentación y cotización del flete—, con el que arranca la recepción."
       },
       {
@@ -18000,17 +18000,17 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Líder de Administración / Importaciones",
+       "Coordinador de Importaciones",
        "Operador de carga (externo)",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
+       "Ayudante de Almacén",
        "Agente aduanal (externo)",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Gerente de Operaciones y Logística"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Líder de Administración / Importaciones",
+        "carril": "Coordinador de Importaciones",
         "tipo": "inicio",
         "n": "Registrar el embarque al colocarse la compra"
        },
@@ -18022,25 +18022,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Líder de Administración / Importaciones",
+        "carril": "Coordinador de Importaciones",
         "tipo": "tarea",
         "n": "Revisar que los documentos cuadren"
        },
        {
         "id": "n3",
-        "carril": "Líder de Administración / Importaciones",
+        "carril": "Coordinador de Importaciones",
         "tipo": "decision",
         "n": "¿Exige permiso previo?"
        },
        {
         "id": "n4",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Tramitar el permiso sectorial"
        },
        {
         "id": "n5",
-        "carril": "Líder de Administración / Importaciones",
+        "carril": "Coordinador de Importaciones",
         "tipo": "tarea",
         "n": "Entregar el expediente al agente"
        },
@@ -18052,13 +18052,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Pagar impuestos y tasas"
        },
        {
         "id": "n8",
-        "carril": "Líder de Administración / Importaciones",
+        "carril": "Coordinador de Importaciones",
         "tipo": "tarea",
         "n": "Confirmar liberación y trasladar al almacén"
        },
@@ -18070,7 +18070,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Líder de Administración / Importaciones",
+        "carril": "Coordinador de Importaciones",
         "tipo": "fin",
         "n": "Aviso de arribo emitido al almacén"
        }
@@ -18174,35 +18174,35 @@ window.MANUAL_CONTENIDO = {
        "Embarques en seguimiento desde la compra",
        "Embarques registrados al colocar la compra ÷ embarques recibidos",
        "Mensual",
-       "Líder de Administración / Importaciones",
+       "Coordinador de Importaciones",
        "100 %"
       ],
       [
        "Antelación del aviso de arribo",
        "Fecha de arribo − fecha del aviso al almacén",
        "Por embarque",
-       "Líder de Administración / Importaciones",
+       "Coordinador de Importaciones",
        "Mínimo 5 días hábiles en carga marítima"
       ],
       [
        "Tiempo de nacionalización",
        "Fecha de liberación − fecha de llegada a puerto",
        "Por embarque",
-       "Líder de Administración / Importaciones",
+       "Coordinador de Importaciones",
        "A fijar por país tras medir los primeros ciclos"
       ],
       [
        "Costo de almacenaje por demora",
        "Gasto de almacenaje en puerto atribuible a demora de trámite",
        "Mensual",
-       "Líder de Administración / Importaciones",
+       "Coordinador de Importaciones",
        "Tendencia a la baja; sin meta fijada"
       ],
       [
        "Exactitud del aviso anticipado",
        "Líneas del aviso que coinciden con lo recibido ÷ líneas del aviso",
        "Por embarque",
-       "Líder de Administración / Importaciones",
+       "Coordinador de Importaciones",
        "99,5 %"
       ]
      ]
@@ -18215,14 +18215,14 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Logística y Bodega",
+     "dueno": "Coordinador de Operaciones",
      "participantes": [
-      "Coordinador(a) de Logística y Bodega — dueño del proceso: responde por la custodia y el movimiento de la mercancía devuelta y por la separación entre lo que puede volver a circular y lo que no.",
-      "Auxiliar / Ayudante de Bodega y Tráfico — recibe el producto devuelto, lo ubica en la bodega de garantías y ejecuta los traslados del reemplazo.",
+      "Coordinador de Operaciones — dueño del proceso: responde por la custodia y el movimiento de la mercancía devuelta y por la separación entre lo que puede volver a circular y lo que no.",
+      "Ayudante de Almacén — recibe el producto devuelto, lo ubica en la bodega de garantías y ejecuta los traslados del reemplazo.",
       "Subgerente de Servicio Técnico — determina si procede reparación, reemplazo o rechazo, y devuelve la unidad reparada para su entrega.",
-      "Técnico(a) de Servicio / Relojero(a) — repara las unidades de la marca representada con las piezas que el fabricante suministra.",
-      "Coordinador(a) de Soporte / Servicio al Cliente — informa al cliente el estado de su caso y coordina la entrega del desenlace.",
-      "Coordinador(a) Contable — registra la baja contable de la mercancía no recuperable."
+      "Analista de Servicio Técnico — repara las unidades de la marca representada con las piezas que el fabricante suministra.",
+      "Coordinador de Servicio al Cliente — informa al cliente el estado de su caso y coordina la entrega del desenlace.",
+      "Coordinador de Administración y Finanzas (Contabilidad) — registra la baja contable de la mercancía no recuperable."
      ],
      "evidencia": [
       "E-34",
@@ -18253,12 +18253,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Recibe el producto devuelto, lo asocia a su caso y lo ubica en la bodega de garantías, separada del inventario vendible."
       },
       {
        "id": "a1c",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Devuelve al inventario vendible la unidad determinada como íntegra, con su control de calidad y su movimiento registrado."
       },
       {
@@ -18268,53 +18268,53 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Técnico(a) de Servicio / Relojero(a)",
+       "rol": "Analista de Servicio Técnico",
        "texto": "Repara la unidad cuando la marca tiene reparación y hay pieza disponible, y la devuelve para su entrega."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Atiende la solicitud de reemplazo con cargo a la bodega de garantías y autoriza el traslado de la unidad de sustitución."
       },
       {
        "id": "a5",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Ejecuta el traslado de la unidad de reemplazo y la deja a disposición para su entrega al cliente."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Soporte / Servicio al Cliente",
+       "rol": "Coordinador de Servicio al Cliente",
        "texto": "Informa al cliente el desenlace y coordina la entrega del reemplazo o de la unidad reparada."
       },
       {
        "id": "a7",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Traslada la unidad no recuperable a la bodega de desecho, que es de entrada y no de salida: nada de lo que entra vuelve a circular."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Consolida periódicamente lo acumulado en desecho y lo presenta para su baja, en lugar de dejarlo crecer sin cierre."
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Registra la baja contable de la mercancía desechada con su soporte."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Auxiliar / Ayudante de Bodega y Tráfico",
+       "Ayudante de Almacén",
        "Subgerente de Servicio Técnico",
-       "Técnico(a) de Servicio / Relojero(a)",
-       "Coordinador(a) de Logística y Bodega",
-       "Coordinador(a) de Soporte / Servicio al Cliente",
-       "Coordinador(a) Contable"
+       "Analista de Servicio Técnico",
+       "Coordinador de Operaciones",
+       "Coordinador de Servicio al Cliente",
+       "Coordinador de Administración y Finanzas (Contabilidad)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "inicio",
         "n": "Recibir y ubicar en bodega de garantías",
         "sistemas": [
@@ -18329,19 +18329,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Técnico(a) de Servicio / Relojero(a)",
+        "carril": "Analista de Servicio Técnico",
         "tipo": "tarea",
         "n": "Reparar y devolver la unidad"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Autorizar el traslado del reemplazo"
        },
        {
         "id": "n4",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Trasladar la unidad de reemplazo",
         "sistemas": [
@@ -18350,13 +18350,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Soporte / Servicio al Cliente",
+        "carril": "Coordinador de Servicio al Cliente",
         "tipo": "fin",
         "n": "Cliente resuelto y entrega coordinada"
        },
        {
         "id": "n6",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Trasladar a bodega de desecho",
         "sistemas": [
@@ -18365,13 +18365,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Consolidar el desecho del periodo"
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "fin",
         "n": "Baja contable registrada",
         "sistemas": [
@@ -18380,7 +18380,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "fin",
         "n": "Devuelta al inventario vendible",
         "sistemas": [
@@ -18488,35 +18488,35 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de resolución del caso",
        "Fecha de entrega del desenlace − fecha de recepción del producto",
        "Por caso",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "A fijar por marca tras medir los primeros ciclos"
       ],
       [
        "Casos en espera de reemplazo",
        "Casos determinados sin reemplazo entregado al cierre del día",
        "Diario",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Tendencia a cero"
       ],
       [
        "Unidades en desecho sin baja",
        "Unidades acumuladas en bodega de desecho sin baja contable",
        "Mensual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "Cero al cierre del periodo de baja"
       ],
       [
        "Trazabilidad del caso",
        "Casos con registro desde el punto de recepción ÷ casos recibidos",
        "Mensual",
-       "Coordinador(a) de Soporte / Servicio al Cliente",
+       "Coordinador de Servicio al Cliente",
        "100 %"
       ],
       [
        "Tasa de recuperación de valor",
        "Valor de las unidades devueltas al inventario vendible ÷ valor de las unidades devueltas",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "A fijar tras medir los primeros ciclos; hoy la vía no existe"
       ]
      ]
@@ -18529,15 +18529,15 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Logística y Bodega",
+     "dueno": "Coordinador de Operaciones",
      "participantes": [
-      "Coordinador(a) de Logística y Bodega — dueño del proceso: recibe la solicitud, comprueba que tenga aprobación cuando le corresponde y autoriza el movimiento.",
-      "Auxiliar / Ayudante de Bodega y Tráfico — ejecuta el traslado físico y lo registra.",
-      "Supervisor(a) de Bodega / Despacho — entrega la mercancía al área destino contra constancia.",
-      "Coordinador(a) de Marca (país) — solicitante frecuente para material promocional y entregas a terceros.",
+      "Coordinador de Operaciones — dueño del proceso: recibe la solicitud, comprueba que tenga aprobación cuando le corresponde y autoriza el movimiento.",
+      "Ayudante de Almacén — ejecuta el traslado físico y lo registra.",
+      "Supervisor de Bodega — entrega la mercancía al área destino contra constancia.",
+      "Coordinador de Mercadeo — solicitante frecuente para material promocional y entregas a terceros.",
       "Subgerente de Servicio Técnico — solicitante frecuente para unidades de reemplazo y repuestos.",
-      "Gerente de Ventas al Detal (País) — aprueba los traslados entre tiendas de la misma plaza.",
-      "Coordinador(a) Contable — registra la salida a costo de la mercancía que se consume y no vuelve al inventario vendible."
+      "Gerente de Ventas — aprueba los traslados entre tiendas de la misma plaza.",
+      "Coordinador de Administración y Finanzas (Contabilidad) — registra la salida a costo de la mercancía que se consume y no vuelve al inventario vendible."
      ],
      "evidencia": [
       "E-34",
@@ -18567,87 +18567,87 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Marca (país)",
+       "rol": "Coordinador de Mercadeo",
        "texto": "Registra la solicitud de traslado indicando destino, motivo y si la mercancía se consume o retorna."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Comprueba si el traslado requiere aprobación previa por su destino o su valor."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Aprueba los traslados entre tiendas de la misma plaza, que mueven inventario entre puntos con responsables distintos."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Autoriza el movimiento y lo asigna a la cuadrilla, indicando la bodega de origen y la de destino."
       },
       {
        "id": "a5",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Ejecuta el traslado físico y registra el movimiento entre ubicaciones en el sistema."
       },
       {
        "id": "a6",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Entrega la mercancía al área destino contra constancia de quien la recibe."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Determina si la mercancía se consume —material promocional entregado, unidad usada como reemplazo— o si retorna al inventario vendible."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Registra la salida a costo de la mercancía consumida, con la periodicidad acordada, de modo que deje de figurar como existencia."
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Da seguimiento a los traslados con retorno previsto que no han vuelto y los reclama al área destino."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Marca (país)",
-       "Coordinador(a) de Logística y Bodega",
-       "Gerente de Ventas al Detal (País)",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Supervisor(a) de Bodega / Despacho",
-       "Coordinador(a) Contable"
+       "Coordinador de Mercadeo",
+       "Coordinador de Operaciones",
+       "Gerente de Ventas",
+       "Ayudante de Almacén",
+       "Supervisor de Bodega",
+       "Coordinador de Administración y Finanzas (Contabilidad)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Marca (país)",
+        "carril": "Coordinador de Mercadeo",
         "tipo": "inicio",
         "n": "Registrar la solicitud de traslado"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "decision",
         "n": "¿Requiere aprobación previa?"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Aprobar el traslado entre tiendas"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Autorizar y asignar el movimiento"
        },
        {
         "id": "n4",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Ejecutar y registrar el traslado",
         "sistemas": [
@@ -18656,19 +18656,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Entregar contra constancia"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "decision",
         "n": "¿La mercancía se consume?"
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "fin",
         "n": "Salida a costo registrada",
         "sistemas": [
@@ -18677,7 +18677,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "fin",
         "n": "Retorno pendiente en seguimiento"
        }
@@ -18770,28 +18770,28 @@ window.MANUAL_CONTENIDO = {
        "Traslados con solicitud previa",
        "Traslados con solicitud registrada antes de ejecutarse ÷ traslados ejecutados",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Más del 90 %"
       ],
       [
        "Valor pendiente de salida a costo",
        "Valor de la mercancía consumida y aún registrada como existencia",
        "Mensual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "Cero al cierre del periodo"
       ],
       [
        "Retornos vencidos",
        "Traslados con retorno previsto vencido ÷ traslados con retorno",
        "Semanal",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Menos del 5 %"
       ],
       [
        "Traslados con constancia de recepción",
        "Traslados con constancia en destino ÷ traslados entregados",
        "Mensual",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "100 %"
       ]
      ]
@@ -18808,10 +18808,10 @@ window.MANUAL_CONTENIDO = {
      "participantes": [
       "Gerente de Operaciones y Logística — dueño del proceso: propone el cuadro de indicadores, lo sostiene, presenta resultados a la junta y responde por los planes de mejora.",
       "Analista de Logística — consolida la medición de todas las operaciones y mantiene el tablero.",
-      "Analista de Sistemas / Datos — extrae el dato de los sistemas de almacén y del ERP y automatiza el tablero, de modo que la medición no dependa de hojas armadas a mano.",
-      "Coordinador(a) de Logística y Bodega — aporta la medición de su operación y ejecuta los planes de mejora que le corresponden.",
-      "Gerente Regional Comercial / Retail — participa en la revisión, porque buena parte de las brechas logísticas nacen en la interfaz con ventas.",
-      "Gerente de Contabilidad / Administración — aporta el costo logístico y valida el impacto económico de las brechas.",
+      "Analista de Tecnología y Sistemas — extrae el dato de los sistemas de almacén y del ERP y automatiza el tablero, de modo que la medición no dependa de hojas armadas a mano.",
+      "Coordinador de Operaciones — aporta la medición de su operación y ejecuta los planes de mejora que le corresponden.",
+      "Gerente Corporativo Comercial — participa en la revisión, porque buena parte de las brechas logísticas nacen en la interfaz con ventas.",
+      "Gerente de Administración y Finanzas — aporta el costo logístico y valida el impacto económico de las brechas.",
       "Junta Directiva — recibe el reporte, aprueba la política y prioriza las brechas. ⚠️ Instancia de gobierno, no cargo del patrón V4."
      ],
      "evidencia": [
@@ -18854,12 +18854,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Extrae el dato de los sistemas de almacén y del ERP y automatiza el tablero, de modo que la medición no dependa de consolidaciones manuales."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Aporta la medición de su operación con el mismo criterio de cálculo que las demás."
       },
       {
@@ -18874,12 +18874,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Revisa con operaciones las brechas de interfaz y acuerda el compromiso que corresponde a su lado."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Cuantifica el impacto económico de las brechas priorizadas para que la decisión se tome con su costo delante."
       },
       {
@@ -18902,11 +18902,11 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Gerente de Operaciones y Logística",
        "Junta Directiva",
-       "Analista de Sistemas / Datos",
-       "Coordinador(a) de Logística y Bodega",
+       "Analista de Tecnología y Sistemas",
+       "Coordinador de Operaciones",
        "Analista de Logística",
-       "Gerente Regional Comercial / Retail",
-       "Gerente de Contabilidad / Administración"
+       "Gerente Corporativo Comercial",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
@@ -18929,7 +18929,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Automatizar el tablero desde los sistemas",
         "sistemas": [
@@ -18939,7 +18939,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Aportar la medición de su operación"
        },
@@ -18957,13 +18957,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Acordar el compromiso de su lado"
        },
        {
         "id": "n8",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Cuantificar el impacto económico"
        },
@@ -19095,7 +19095,7 @@ window.MANUAL_CONTENIDO = {
        "Indicadores con dato automatizado",
        "Indicadores extraídos del sistema ÷ indicadores del tablero",
        "Trimestral",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "Más del 80 %"
       ],
       [
@@ -19124,13 +19124,13 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual reúne cómo se opera hoy —y cómo debería operarse de forma homologada— la venta al mayor de Grupo Kenex: la relación comercial con distribuidores, cadenas, grandes superficies, franquiciados, clientes corporativos y de marca privada, desde la planificación anual hasta el cobro y el servicio postventa comercial. Sirve como referencia única para que un país nuevo, un vendedor nuevo o quien asuma un rol de gerencia comercial pueda operar bajo el mismo criterio, sin depender de que \"alguien lo sepa de memoria\".",
     "alcance": "Desde la planificación comercial anual y la segmentación de clientes hasta la toma del pedido, su aprobación, la cobranza y las devoluciones comerciales — incluidas las líneas de negocio no orgánicas (venta corporativa, promociones de alto volumen, marca privada) y la gestión de cuentas clave y franquicias. No incluye la venta al detal en tienda propia (macro 9, Ventas Retail) ni el comercio electrónico (macro 10, Ventas Web), aunque los tres canales comparten catálogo, inventario y, en el caso de grandes cuentas, calendario de campañas. Tampoco incluye la compra internacional que provee el inventario (macro 6, Compras y Abastecimiento) ni la preparación y despacho físico del pedido (macro 7, Logística y Operaciones).",
     "audiencia": [
-     "Gerente Regional Comercial (Mayoreo)",
-     "Gerente Corporativo(a) de Mercadeo",
-     "Gerente Comercial (País / Canal)",
-     "Coordinador(a) Comercial",
-     "Analista/Ejecutivo(a) Comercial",
-     "Country Manager",
-     "Coordinador(a) de Logística y Bodega",
+     "Gerente de Unidad de Negocio de Ventas al Mayor",
+     "Director de Mercadeo",
+     "Gerente Comercial",
+     "Coordinador Comercial",
+     "Ejecutivo Comercial",
+     "Gerente País",
+     "Coordinador de Operaciones",
      "Junta / Comité Directivo (seguimiento de forecast, facturación y cobranza)"
     ]
    },
@@ -19140,17 +19140,17 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Estratégico / marca",
-      "Gerente Regional Comercial (Mayoreo) (transversal a Casio y Cubitt) · Gerente Corporativo(a) de Mercadeo (venta inorgánica y marca privada Cubitt)",
+      "Gerente de Unidad de Negocio de Ventas al Mayor (transversal a Casio y Cubitt) · Director de Mercadeo (venta inorgánica y marca privada Cubitt)",
       "Conduce la estrategia comercial regional, el forecast, la política de precios y comisiones."
      ],
      [
       "País / canal",
-      "Gerente Comercial (País / Canal)",
+      "Gerente Comercial",
       "Ejecuta la estrategia local: aprobación de pedidos, cobranza, comisiones y relación con cuentas clave del país."
      ],
      [
       "Cuenta / cliente",
-      "Analista/Ejecutivo(a) Comercial · Coordinador(a) Comercial (cuentas clave)",
+      "Ejecutivo Comercial · Coordinador Comercial (cuentas clave)",
       "Gestiona la cartera asignada: pedido, cobranza, devoluciones y seguimiento del punto de venta del cliente."
      ]
     ],
@@ -19260,39 +19260,39 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Gerente Regional Comercial (Mayoreo)",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
       "Regional — transversal a marcas",
       "Conduce la estrategia comercial, el forecast y la política de precios/comisiones; participa en el comité de estrategia de precios.",
       "Ajustes de forecast y de política dentro de lo aprobado; aprobación de pedidos internacionales de alto monto.",
       "Decisiones de inversión (apertura, remodelación) y campañas de gran cadena escalan a la Junta / Comité Directivo."
      ],
      [
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Regional — venta inorgánica y marca privada Cubitt",
       "Conduce las líneas de venta puntual de alto volumen y marca privada; comparte el comité de estrategia de precios.",
       "Decisiones de producto, sourcing y campaña dentro del presupuesto aprobado.",
       "Compromisos de volumen o presupuesto mayores escalan a la Junta."
      ],
      [
-      "Gerente Comercial (País / Canal)",
+      "Gerente Comercial",
       "País",
       "Aprueba pedidos locales, cobranza semanal por vendedor, comisiones del país, relación con cuentas clave locales.",
       "Aprobación de pedido dentro del criterio y monto local.",
       "Pedidos internacionales o de cuentas top regionales escalan a la Gerencia Regional Comercial / Retail."
      ],
      [
-      "Coordinador(a) Comercial",
+      "Coordinador Comercial",
       "Cuentas clave regionales",
       "Gestiona el acuerdo comercial anual, el calendario de campañas y el dashboard de inventario por cadena.",
       "Ajustes operativos del acuerdo vigente.",
-      "Renegociación del acuerdo o nuevas condiciones escalan al Gerente Regional Comercial (Mayoreo)."
+      "Renegociación del acuerdo o nuevas condiciones escalan al Gerente de Unidad de Negocio de Ventas al Mayor."
      ],
      [
-      "Analista/Ejecutivo(a) Comercial",
+      "Ejecutivo Comercial",
       "Cartera de clientes",
       "Ejecuta la toma del pedido, la cobranza diaria y la relación directa con el cliente asignado.",
       "Envío de disponibilidad, montaje de pedido dentro de lista vigente.",
-      "Aprobación del pedido y excepciones de crédito escalan al Gerente Comercial (País / Canal)."
+      "Aprobación del pedido y excepciones de crédito escalan al Gerente Comercial."
      ]
     ],
     "comites": [
@@ -19300,7 +19300,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de estrategia de precios y producto",
       "Definir estrategia de precio por mercado, portafolio y respuesta a competencia.",
       "Continua / por oportunidad",
-      "Gerente Regional Comercial (Mayoreo) · Gerente Corporativo(a) de Mercadeo · Planificador Financiero · Coordinador(a) Comercial",
+      "Gerente de Unidad de Negocio de Ventas al Mayor · Director de Mercadeo · Coordinador Corporativo de Planificación y Control Financiero · Coordinador Comercial",
       "Ajustes de precio, portafolio y lanzamiento por mercado",
       "Data de venta por cliente, benchmark de competencia",
       "Estrategia de precio vigente por mercado"
@@ -19309,7 +19309,7 @@ window.MANUAL_CONTENIDO = {
       "Reporte semanal de cobranza y venta (por país)",
       "Revisar deuda vigente por cliente y avance de venta contra meta.",
       "Semanal",
-      "Gerente Comercial (País / Canal) · Analista/Ejecutivo(a) Comercial",
+      "Gerente Comercial · Ejecutivo Comercial",
       "Ajustes de prioridad de cobranza y de pedido",
       "Reporte de cobranza y dashboard comercial",
       "Reporte semanal a la Gerencia Regional Comercial / Retail"
@@ -19318,7 +19318,7 @@ window.MANUAL_CONTENIDO = {
       "Comité directivo de campañas de alto volumen",
       "Aprobar campañas inorgánicas y acuerdos con cadenas que comprometen volumen o presupuesto mayor.",
       "Por evento (2-3 veces al año)",
-      "Gerente Corporativo(a) de Mercadeo · Gerente Regional Comercial (Mayoreo) · Junta / Comité Directivo",
+      "Director de Mercadeo · Gerente de Unidad de Negocio de Ventas al Mayor · Junta / Comité Directivo",
       "Aprobación de la campaña por monto",
       "Propuesta de la cadena, proyección de venta y margen",
       "Acuerdo firmado y campaña autorizada"
@@ -19518,121 +19518,121 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "8.1 Planificación comercial anual y trimestral",
-      "Gerente Comercial (País / Canal)",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Planificador Financiero · Coordinador(a) de Logística y Bodega",
+      "Gerente Comercial",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Coordinador Corporativo de Planificación y Control Financiero · Coordinador de Operaciones",
       "Junta / Comité Directivo"
      ],
      [
       "8.2 Segmentación de clientes y gobierno de política comercial",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Country Manager",
-      "Planificador Financiero · Gerente de Contabilidad / Administración",
-      "Gerente Corporativo(a) de Mercadeo"
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Gerente País",
+      "Coordinador Corporativo de Planificación y Control Financiero · Gerente de Administración y Finanzas",
+      "Director de Mercadeo"
      ],
      [
       "8.3 Envío de disponibilidad y oferta comercial recurrente",
-      "Analista/Ejecutivo(a) Comercial",
-      "Gerente Comercial (País / Canal)",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente Corporativo(a) de Mercadeo"
+      "Ejecutivo Comercial",
+      "Gerente Comercial",
+      "Coordinador de Operaciones",
+      "Director de Mercadeo"
      ],
      [
       "8.4 Toma y montaje del pedido en Odoo",
-      "Analista/Ejecutivo(a) Comercial",
-      "Gerente Comercial (País / Canal)",
-      "Coordinador(a) de Logística y Bodega",
+      "Ejecutivo Comercial",
+      "Gerente Comercial",
+      "Coordinador de Operaciones",
       "—"
      ],
      [
       "8.5 Aprobación comercial del pedido",
-      "Gerente Comercial (País / Canal)",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Analista/Ejecutivo(a) Comercial",
+      "Gerente Comercial",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Ejecutivo Comercial",
       "—"
      ],
      [
       "8.6 Gestión de preventa contra tránsito y demanda no cumplida",
-      "Analista/Ejecutivo(a) Comercial",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Coordinador(a) de Logística y Bodega",
-      "Coordinador(a) de Logística y Bodega (macro 6, S&OP)"
+      "Ejecutivo Comercial",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Coordinador de Operaciones",
+      "Coordinador de Operaciones (macro 6, S&OP)"
      ],
      [
       "8.7 Gestión de cuentas clave y grandes superficies (KAM)",
-      "Coordinador(a) Comercial",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Analista/Ejecutivo(a) Comercial · Coordinador(a) de Logística y Bodega",
-      "Gerente Corporativo(a) de Mercadeo"
+      "Coordinador Comercial",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Ejecutivo Comercial · Coordinador de Operaciones",
+      "Director de Mercadeo"
      ],
      [
       "8.8 Gestión de franquicias Casio",
-      "Gerente Comercial (País / Canal)",
-      "Gerente Corporativo(a) de Mercadeo",
-      "Legal Corporativo · Coordinador(a) de Visual Merchandising (país)",
+      "Gerente Comercial",
+      "Director de Mercadeo",
+      "Legal Corporativo · Coordinador de Mercadeo (VM)",
       "—"
      ],
      [
       "8.9 Gestión de venta corporativa",
-      "Analista/Ejecutivo(a) Comercial",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Gerente Corporativo(a) de Mercadeo · Gerente de Contabilidad / Administración",
+      "Ejecutivo Comercial",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Director de Mercadeo · Gerente de Administración y Finanzas",
       "—"
      ],
      [
       "8.10 Gestión de venta puntual de alto volumen y promociones tácticas",
-      "Gerente Regional Comercial (Mayoreo)",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
       "Junta / Comité Directivo",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente Corporativo(a) de Mercadeo"
+      "Coordinador de Operaciones",
+      "Director de Mercadeo"
      ],
      [
       "8.11 Gestión de línea blanca / marca privada",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Gerente Corporativo(a) de Mercadeo",
-      "Sourcing en China · Gerente de Contabilidad / Administración",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Director de Mercadeo",
+      "Coordinador de Compras / Sourcing China · Gerente de Administración y Finanzas",
       "—"
      ],
      [
       "8.12 Prospección y apertura de nuevo cliente",
-      "Analista/Ejecutivo(a) Comercial",
-      "Gerente Comercial (País / Canal)",
+      "Ejecutivo Comercial",
+      "Gerente Comercial",
       "Legal Corporativo",
       "—"
      ],
      [
       "8.13 Gestión de mobiliario, POP y activaciones en punto de venta",
-      "Analista/Ejecutivo(a) Comercial",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Coordinador(a) de Visual Merchandising (país) · Planificador Financiero",
+      "Ejecutivo Comercial",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Coordinador de Mercadeo (VM) · Coordinador Corporativo de Planificación y Control Financiero",
       "—"
      ],
      [
       "8.14 Cálculo, aprobación y pago de comisiones",
-      "Gerente Comercial (País / Canal)",
-      "Country Manager",
-      "Gerente de Contabilidad / Administración",
-      "Coordinador(a) de Tesorería / Cobranzas"
+      "Gerente Comercial",
+      "Gerente País",
+      "Gerente de Administración y Finanzas",
+      "Coordinador de Administración y Finanzas (Tesorería)"
      ],
      [
       "8.15 Cobranza comercial y conciliación multi-instrumento",
-      "Analista/Ejecutivo(a) Comercial",
-      "Gerente Comercial (País / Canal)",
-      "Coordinador(a) de Tesorería / Cobranzas",
+      "Ejecutivo Comercial",
+      "Gerente Comercial",
+      "Coordinador de Administración y Finanzas (Tesorería)",
       "—"
      ],
      [
       "8.16 Devoluciones y notas de crédito comerciales",
-      "Analista/Ejecutivo(a) Comercial",
-      "Gerente Comercial (País / Canal)",
-      "Coordinador(a) de Logística y Bodega · Gerente de Contabilidad / Administración",
+      "Ejecutivo Comercial",
+      "Gerente Comercial",
+      "Coordinador de Operaciones · Gerente de Administración y Finanzas",
       "—"
      ],
      [
       "8.17 Reportería comercial y toma de decisión basada en data",
-      "Analista de Sistemas / Datos",
-      "Gerente Regional Comercial (Mayoreo)",
-      "Gerente Comercial (País / Canal)",
+      "Analista de Tecnología y Sistemas",
+      "Gerente de Unidad de Negocio de Ventas al Mayor",
+      "Gerente Comercial",
       "Junta / Comité Directivo"
      ]
     ],
@@ -19641,25 +19641,25 @@ window.MANUAL_CONTENIDO = {
       "Odoo (ERP)",
       "Pedido, aprobación, facturación, cobranza, comisiones",
       "8.4 · 8.5 · 8.6 · 8.12 · 8.14 · 8.15",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Dashboard comercial (externo)",
       "Reportería por marca/cliente/país/vendedor",
       "8.7 · 8.17",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "LARK",
       "Devoluciones, disponibilidad en algunos países, cobranza",
       "8.3 · 8.15 · 8.16",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Hub Compras & Ventas (Lark Base)",
       "Registro de backorder/periódica/especial y seguimiento de contenedores en tránsito (Venezuela)",
       "8.6",
-      "Gerente Regional Comercial (Mayoreo)"
+      "Gerente de Unidad de Negocio de Ventas al Mayor"
      ],
      [
       "Documento de crédito legal",
@@ -19770,13 +19770,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Regional Comercial (Mayoreo)",
+     "dueno": "Gerente de Unidad de Negocio de Ventas al Mayor",
      "participantes": [
-      "Gerente Regional Comercial (Mayoreo) — fija la base y el crecimiento del ciclo, consolida el plan regional y lo revisa cada trimestre contra el cumplimiento real.",
-      "Gerente Comercial (País / Canal) — consolida el forecast de su mercado con su equipo de vendedores y baja después la cuota individual con el calendario comercial.",
-      "Country Manager — avala el forecast de su mercado antes de que suba a consolidación regional y responde por ese número. Aporta el contexto local que la región no ve: reglas del mercado, calendario propio y capacidad de la estructura del país.",
+      "Gerente de Unidad de Negocio de Ventas al Mayor — fija la base y el crecimiento del ciclo, consolida el plan regional y lo revisa cada trimestre contra el cumplimiento real.",
+      "Gerente Comercial — consolida el forecast de su mercado con su equipo de vendedores y baja después la cuota individual con el calendario comercial.",
+      "Gerente País — avala el forecast de su mercado antes de que suba a consolidación regional y responde por ese número. Aporta el contexto local que la región no ve: reglas del mercado, calendario propio y capacidad de la estructura del país.",
       "Comité Comercial — revisa y aprueba el plan comercial regional antes de que se convierta en cuota. Es el nivel donde se fijan las políticas de venta al mayor y a quien reporta la gerencia comercial regional.",
-      "Analista/Ejecutivo(a) Comercial — aporta el detalle de su cartera —movimiento de cada cliente, oportunidades abiertas, clientes nuevos del año— como insumo del forecast del país. No lo construye: lo alimenta."
+      "Ejecutivo Comercial — aporta el detalle de su cartera —movimiento de cada cliente, oportunidades abiertas, clientes nuevos del año— como insumo del forecast del país. No lo construye: lo alimenta."
      ],
      "evidencia": [
       "E-39",
@@ -19786,7 +19786,7 @@ window.MANUAL_CONTENIDO = {
       "E-14",
       "E-31"
      ],
-     "notas": "⚠️ Este proceso se rederivó desde la evidencia y se aparta de la ficha del mapa en tres puntos. (1) El mapa incorpora al «Coordinador(a) de Logística y Bodega» como insumo de disponibilidad: ninguna entrevista describe que la disponibilidad de inventario entre en la construcción del forecast, y lo que sí describen es lo contrario —el plan se arma y la falta de mercancía lo rompe después—. Es una fricción documentada, no una actividad, y como tal quedó en la matriz de riesgos. (2) El mapa atribuye la aprobación de metas al «Country Manager» y el armazón traía una validación presupuestaria de Finanzas: no consta ninguna de las dos. Lo que el corpus sí documenta es que no está claro hasta dónde llegan las decisiones que la gerencia comercial puede tomar, que también es un riesgo y no un paso. (3) Se incorpora el Comité Comercial y la Dirección Comercial como aprobadores del plan consolidado, porque sin ellos quien construye el plan es también quien lo aprueba —el mismo defecto que se corrigió en los procesos del macroproceso 6—. ⚠️ Sobre el nivel de la proyección: el corpus describe que hoy es cada vendedor quien coloca cuánto va a vender por marca y por cliente sobre la base que recibe. Se documenta en cambio como actividad de gerencia, porque el forecast del país es un compromiso de mercado —se consolida con el movimiento de la cartera, las aperturas del año y el calendario comercial— y no la suma de las expectativas individuales de quien después será medido contra ellas. El aporte del vendedor se conserva como insumo, no como paso. (4) El «Country Manager» vuelve al proceso, pero no con el papel que le daba el mapa. El mapa lo listaba como quien «aprueba metas globales» y eso no consta en ninguna entrevista: las metas globales las fija la línea comercial regional. Lo que sí consta es que responde por su mercado —la reportería comercial de un país sube a su Country Manager además de a la gerencia regional— y que aporta el contexto local que la región no ve, desde las reglas del mercado hasta la capacidad de la estructura del país. Por eso queda como aval del forecast de su país antes de la consolidación, no como aprobador del plan del grupo. ⚠️ Ni «Director Comercial» ni «Comité Comercial» figuran en el patrón de cargos V4: ese patrón solo alcanza el nivel de gerencia y no tiene capa de dirección ni órganos colegiados, igual que ocurre con la dirección de compras en 6.2, 6.3 y 6.4.",
+     "notas": "⚠️ Este proceso se rederivó desde la evidencia y se aparta de la ficha del mapa en tres puntos. (1) El mapa incorpora al «Coordinador de Operaciones» como insumo de disponibilidad: ninguna entrevista describe que la disponibilidad de inventario entre en la construcción del forecast, y lo que sí describen es lo contrario —el plan se arma y la falta de mercancía lo rompe después—. Es una fricción documentada, no una actividad, y como tal quedó en la matriz de riesgos. (2) El mapa atribuye la aprobación de metas al «Gerente País» y el armazón traía una validación presupuestaria de Finanzas: no consta ninguna de las dos. Lo que el corpus sí documenta es que no está claro hasta dónde llegan las decisiones que la gerencia comercial puede tomar, que también es un riesgo y no un paso. (3) Se incorpora el Comité Comercial y la Dirección Comercial como aprobadores del plan consolidado, porque sin ellos quien construye el plan es también quien lo aprueba —el mismo defecto que se corrigió en los procesos del macroproceso 6—. ⚠️ Sobre el nivel de la proyección: el corpus describe que hoy es cada vendedor quien coloca cuánto va a vender por marca y por cliente sobre la base que recibe. Se documenta en cambio como actividad de gerencia, porque el forecast del país es un compromiso de mercado —se consolida con el movimiento de la cartera, las aperturas del año y el calendario comercial— y no la suma de las expectativas individuales de quien después será medido contra ellas. El aporte del vendedor se conserva como insumo, no como paso. (4) El «Gerente País» vuelve al proceso, pero no con el papel que le daba el mapa. El mapa lo listaba como quien «aprueba metas globales» y eso no consta en ninguna entrevista: las metas globales las fija la línea comercial regional. Lo que sí consta es que responde por su mercado —la reportería comercial de un país sube a su Gerente País además de a la gerencia regional— y que aporta el contexto local que la región no ve, desde las reglas del mercado hasta la capacidad de la estructura del país. Por eso queda como aval del forecast de su país antes de la consolidación, no como aprobador del plan del grupo. ⚠️ Ni «Director Comercial» ni «Comité Comercial» figuran en el patrón de cargos V4: ese patrón solo alcanza el nivel de gerencia y no tiene capa de dirección ni órganos colegiados, igual que ocurre con la dirección de compras en 6.2, 6.3 y 6.4.",
      "sin_evidencia": "⚠️ La figura de Country Manager no está en todos los mercados: en el patrón de cargos V4 aparece en uno solo, y en los demás la cabeza del país es la gerencia comercial de país o la gerencia de tiendas, según el peso de cada canal. El paso de aval existe igual en todos —alguien responde por el número del mercado—, pero el cargo que lo ejecuta cambia, y eso hay que resolverlo al fijar la estructura. El Comité Comercial es en parte hallazgo y en parte propuesta. Existe en la casa un comité de estrategia —integrado por la dirección comercial, la dirección de marca propia, la gerencia comercial regional y la gerencia de proyectos— que sesiona sobre lo que aquí se decide, y existe la práctica de reunir a todos los canales para llegar a un dato único de demanda. Lo que NO consta es su cadencia sobre el plan comercial: esa reunión de consenso se ha hecho dos veces y la tercera se saltó por falta de tiempo, justo el ciclo en que la planificación salió incompleta. Lo que se propone no es crear el órgano, es fijarle el punto obligatorio en el ciclo. No consta un segundo método que contraste el forecast: el nivel de reto de la meta depende del criterio de quien la revisa. Tampoco consta un criterio único de colchón de ajuste entre países, ni una cadencia regional adoptada: la revisión trimestral existe en algunos mercados y en otros sigue vigente la proyección anual heredada."
     },
     "disparador": {
@@ -19814,27 +19814,27 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Define la base y el crecimiento del ciclo: toma del sistema la venta del año anterior por vendedor y por cliente, y fija el porcentaje de subida con el que cada mercado debe trabajar. Es lo que se envía a cada país al arrancar el año."
       },
       {
        "id": "a2",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Construye el forecast de su mercado por marca y por cliente: parte de la base recibida, recoge de cada vendedor el detalle de su cartera —movimiento de los clientes que ya compran, oportunidades abiertas y clientes nuevos del año— y lo contrasta contra el seguimiento de venta que el sistema alimenta en continuo."
       },
       {
        "id": "a3",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Avala el forecast de su mercado antes de que suba a consolidación regional: lo contrasta contra el contexto local —reglas del mercado, calendario propio, capacidad de la estructura del país— y queda como responsable del número que su país compromete."
       },
       {
        "id": "a4",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Mide la brecha antes de consolidar nada: compara el objetivo que bajó al arrancar el ciclo contra la suma de los forecast que los países avalaron, y la abre por país y por marca. Esa diferencia —cuánto falta o cuánto sobra, y de dónde viene— es lo que el comité tiene que decidir; sin ella, la aprobación es una firma sobre un número ya cuadrado."
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Consolida el plan comercial regional con cuotas mensuales, trimestrales y anuales, y deja constancia de cómo se cerró la brecha: qué se pidió de más a cada mercado, qué se aceptó por debajo del objetivo y con qué razón."
       },
       {
@@ -19844,37 +19844,37 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Recibe la devolución y rehace el plan: cuando el ajuste pedido cabe en lo que los países ya avalaron, reconsolida; cuando no cabe, reabre el ciclo a los mercados afectados, y entonces el forecast vuelve a construirse y a avalarse. Lo que se devuelve es el plan regional, así que lo recibe quien lo armó, no el país que ya había cerrado su parte."
       },
       {
        "id": "a8",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Baja la cuota individual a cada vendedor —mensual, trimestral y anual— junto con el calendario comercial de campañas del canal."
       },
       {
        "id": "a9",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Ajusta el plan cada trimestre según el cumplimiento real contra la meta, con el seguimiento que el sistema entrega en continuo. El ajuste dentro del año es lo normal, no la excepción."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial (Mayoreo)",
-       "Gerente Comercial (País / Canal)",
-       "Country Manager",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
+       "Gerente Comercial",
+       "Gerente País",
        "Comité Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "inicio",
         "n": "Cierre del ciclo comercial"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Definir la base y el crecimiento del ciclo",
         "sistemas": [
@@ -19883,7 +19883,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Construir el forecast del país por marca y cliente",
         "sistemas": [
@@ -19893,19 +19893,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Avalar el forecast del mercado"
        },
        {
         "id": "n4",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Medir la brecha contra el objetivo del ciclo"
        },
        {
         "id": "n5",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Consolidar el plan comercial regional"
        },
@@ -19917,19 +19917,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6alt",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Rehacer el plan con el ajuste pedido"
        },
        {
         "id": "n7",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Bajar cuota individual con calendario comercial"
        },
        {
         "id": "n8",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Ajustar el plan cada trimestre por cumplimiento",
         "sistemas": [
@@ -19939,7 +19939,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "fin",
         "n": "Plan comercial vigente y comunicado"
        }
@@ -20063,14 +20063,14 @@ window.MANUAL_CONTENIDO = {
        "Precisión del forecast",
        "Venta real ÷ venta pronosticada, por vendedor y por país, con moneda y tasa fechada",
        "Trimestral",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "±15%"
       ],
       [
        "Países con revisión trimestral adoptada",
        "Países en cadencia trimestral ÷ total de países",
        "Trimestral",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "100%"
       ],
       [
@@ -20084,7 +20084,7 @@ window.MANUAL_CONTENIDO = {
        "Cuotas comunicadas antes del inicio del período",
        "Vendedores notificados a tiempo ÷ total de vendedores",
        "Trimestral",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ]
      ]
@@ -20098,11 +20098,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Regional Comercial (Mayoreo)",
+     "dueno": "Gerente de Unidad de Negocio de Ventas al Mayor",
      "participantes": [
-      "Gerente Regional Comercial (Mayoreo) — propone y mantiene la política comercial del canal: segmentación, listas, matriz de descuento y crédito, y esquema de comisiones. Es donde hoy se llevan las propuestas de cambio de alcance regional.",
-      "Gerente Comercial (País / Canal) — aporta el comportamiento de su mercado y propone los ajustes que su plaza necesita; después aplica la política y responde por las excepciones que pide.",
-      "Gerente de Contabilidad / Administración — contrasta el efecto de las listas y de la matriz de descuento sobre el margen, y fija las condiciones de crédito con las que se puede vender a plazo.",
+      "Gerente de Unidad de Negocio de Ventas al Mayor — propone y mantiene la política comercial del canal: segmentación, listas, matriz de descuento y crédito, y esquema de comisiones. Es donde hoy se llevan las propuestas de cambio de alcance regional.",
+      "Gerente Comercial — aporta el comportamiento de su mercado y propone los ajustes que su plaza necesita; después aplica la política y responde por las excepciones que pide.",
+      "Gerente de Administración y Finanzas — contrasta el efecto de las listas y de la matriz de descuento sobre el margen, y fija las condiciones de crédito con las que se puede vender a plazo.",
       "Comité Comercial — aprueba la política del ciclo. Compromete margen del grupo, así que la decisión no puede quedar en quien la propone ni en un solo mercado."
      ],
      "evidencia": [
@@ -20139,27 +20139,27 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Revisa la segmentación vigente con el comportamiento real del ciclo que cierra: reclasifica a los clientes por capacidad de compra y de inversión, y revisa los canales que la tipología debe cubrir —punto de venta pequeño, gran superficie, cadena, corredor informal, corporativo, redistribuidor y comercio electrónico—."
       },
       {
        "id": "a2",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Propone los ajustes que su mercado necesita: qué lista aplica a cada forma de pago, qué descuentos van atados a qué clientes, y qué condiciones de crédito pide su plaza. Es quien conoce el precio al que compite y el que después tendrá que aplicar la regla."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Contrasta las listas y la matriz de descuento propuestas contra el margen que dejan, y fija las condiciones con las que se puede vender a crédito: a quién, hasta cuánto, a qué plazo y con qué respaldo documental."
       },
       {
        "id": "a4",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Arma la matriz de aprobación: hasta qué descuento decide el vendedor, hasta cuál el gerente del país, y a partir de qué punto sube. Es el paso que convierte el criterio en regla, porque hoy la excepción se resuelve conversándola con el nivel directivo."
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Propone el esquema de comisiones del ciclo, con el tramo que corresponde a cada nivel de descuento aplicado y la condición de recaudo. Lo propone en regional, y no cada país por su cuenta, porque hoy cada mercado paga con una regla distinta y esa es la brecha que este paso viene a cerrar."
       },
       {
@@ -20169,38 +20169,38 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Rehace la pieza devuelta con el ajuste pedido y la vuelve a presentar. Lo que se devuelve es la política regional, así que la rehace quien la armó."
       },
       {
        "id": "a8",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Publica la política aprobada donde tiene que estar para surtir efecto: cargada en el sistema con el que se cotiza, comunicada a la fuerza de ventas con la matriz de aprobación a la vista, y la lista de precios enviada a cada cliente. Mientras la lista no llega sola y a fecha fija, el vendedor cotiza de memoria y la política es papel."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial (Mayoreo)",
-       "Gerente Comercial (País / Canal)",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
+       "Gerente Comercial",
+       "Gerente de Administración y Finanzas",
        "Comité Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "inicio",
         "n": "Cierre de la planificación comercial"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Revisar la segmentación de clientes"
        },
        {
         "id": "n2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Proponer listas, descuento y crédito del mercado",
         "sistemas": [
@@ -20210,19 +20210,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Contrastar margen y fijar condiciones de crédito"
        },
        {
         "id": "n4",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Armar la matriz de aprobación por nivel"
        },
        {
         "id": "n5",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Proponer el esquema de comisiones del ciclo"
        },
@@ -20234,13 +20234,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6alt",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Rehacer la pieza devuelta y re-presentar"
        },
        {
         "id": "n7",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Publicar, cargar en sistema y comunicar",
         "sistemas": [
@@ -20249,7 +20249,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "fin",
         "n": "Política comercial vigente y aplicada"
        }
@@ -20375,35 +20375,35 @@ window.MANUAL_CONTENIDO = {
        "Ventas dentro de la matriz de aprobación",
        "Pedidos cerrados dentro del nivel de descuento autorizado ÷ pedidos del período",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "A la alza"
       ],
       [
        "Excepciones de precio con motivo y autorización registrados",
        "Excepciones con registro completo ÷ excepciones concedidas",
        "Mensual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "100%"
       ],
       [
        "Países con esquema de comisiones homologado",
        "Países en el esquema regional ÷ total de países",
        "Anual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "100%"
       ],
       [
        "Margen real contra el margen previsto por la política",
        "Margen obtenido ÷ margen que la lista y el descuento previeron, con moneda y tasa fechada",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "±5%"
       ],
       [
        "Crédito concedido con respaldo documental",
        "Ventas a plazo con respaldo firmado ÷ ventas a plazo del período",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ]
      ]
@@ -20417,10 +20417,10 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Comercial (País / Canal)",
+     "dueno": "Gerente Comercial",
      "participantes": [
-      "Gerente Comercial (País / Canal) — responde por que el envío salga a fecha fija en su mercado y decide qué portafolio y qué prioridad comercial lleva la semana.",
-      "Analista/Ejecutivo(a) Comercial — genera la disponibilidad de los clientes de su cartera, se la envía, los acompaña durante la semana resolviendo dudas de precio y de existencia, y recoge la orden devuelta. Es quien ejecuta el ciclo de punta a punta."
+      "Gerente Comercial — responde por que el envío salga a fecha fija en su mercado y decide qué portafolio y qué prioridad comercial lleva la semana.",
+      "Ejecutivo Comercial — genera la disponibilidad de los clientes de su cartera, se la envía, los acompaña durante la semana resolviendo dudas de precio y de existencia, y recoge la orden devuelta. Es quien ejecuta el ciclo de punta a punta."
      ],
      "evidencia": [
       "E-05",
@@ -20451,56 +20451,56 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Fija qué lleva el envío de la semana: el portafolio que se ofrece a cada tipología de cliente y la prioridad comercial del período —lo que hay que mover, lo que está por llegar y lo que se lanza—. Sin esa decisión el envío ofrece todo lo que hay, que no es lo mismo que lo que conviene vender."
       },
       {
        "id": "a2",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Genera desde el sistema la disponibilidad de cada cliente de su cartera: SKU, imagen del producto, el precio de la lista que le corresponde, la existencia, el tránsito confirmado y la columna donde el cliente escribirá su orden."
       },
       {
        "id": "a3",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Envía la disponibilidad a cada cliente de su cartera el día fijado, por el canal que ese cliente usa. Hoy es un acto manual y de ahí viene la irregularidad: la automatización en curso hará que salga sola a la hora acordada, sin cambiar de responsable."
       },
       {
        "id": "a4",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Acompaña a los clientes de su cartera durante la semana: confirma que la disponibilidad llegó y resuelve las dudas de precio, de existencia y de fecha. ⚠️ Debe decirle al cliente que lo enviado no le reserva nada: la mercancía se aparta solo cuando su pedido se convierte en orden de venta, y hasta entonces se le está ofreciendo lo mismo a los demás."
       },
       {
        "id": "a5",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Recibe el archivo con la orden del cliente y lo pasa al montaje del pedido (proceso 8.4)."
       },
       {
        "id": "a6",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Registra la no compra y su motivo cuando el cliente no devuelve orden: sin precio competitivo, sin la referencia que buscaba, ya abastecido o sin respuesta. Es lo que convierte el envío en dato del ciclo siguiente en vez de en un correo perdido."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Comercial (País / Canal)",
-       "Analista/Ejecutivo(a) Comercial"
+       "Gerente Comercial",
+       "Ejecutivo Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "inicio",
         "n": "Arranque de la semana comercial"
        },
        {
         "id": "n1",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Definir portafolio y prioridad de la semana"
        },
        {
         "id": "n2",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Generar la disponibilidad de la cartera",
         "sistemas": [
@@ -20510,37 +20510,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Enviar la disponibilidad a cada cliente"
        },
        {
         "id": "n4",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Acompañar al cliente y resolver dudas"
        },
        {
         "id": "n5",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿El cliente devuelve su orden?"
        },
        {
         "id": "n5alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Registrar la no compra y su motivo"
        },
        {
         "id": "n6",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Recibir la orden y pasarla al montaje (8.4)"
        },
        {
         "id": "n7",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "fin",
         "n": "Ciclo semanal cerrado"
        }
@@ -20653,35 +20653,35 @@ window.MANUAL_CONTENIDO = {
        "Clientes recurrentes con envío automatizado",
        "Clientes con envío programado ÷ clientes recurrentes con cartera activa",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ],
       [
        "Envíos emitidos en el día fijado",
        "Envíos emitidos a tiempo ÷ envíos de la semana",
        "Semanal",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ],
       [
        "Tasa de respuesta al envío",
        "Clientes que devuelven orden ÷ clientes que reciben el envío",
        "Semanal",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "A la alza"
       ],
       [
        "Valor ofrecido que no se convirtió en pedido",
        "Monto de lo ofrecido y no pedido, con moneda y tasa fechada",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "Referencia — alimenta el forecast de 8.1"
       ],
       [
        "No compras con motivo registrado",
        "No compras con causa registrada ÷ no compras del período",
        "Semanal",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "100%"
       ]
      ]
@@ -20695,12 +20695,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista/Ejecutivo(a) Comercial",
+     "dueno": "Ejecutivo Comercial",
      "participantes": [
-      "Analista/Ejecutivo(a) Comercial — monta el pedido, lo carga, lo convierte en orden de venta y decide qué se hace con lo que no se pudo cubrir.",
+      "Ejecutivo Comercial — monta el pedido, lo carga, lo convierte en orden de venta y decide qué se hace con lo que no se pudo cubrir.",
       "Cliente — devuelve su orden sobre la disponibilidad que recibió, o la pide por mensajería, correo o en la visita del vendedor.",
-      "Coordinador(a) de Logística y Bodega — confirma si el tránsito comprometido cubre el remanente y con qué fecha, que es lo que decide si la demanda se conserva o se pierde.",
-      "Gerente Comercial (País / Canal) — supervisa el montaje de su equipo; la aprobación del pedido es un acto distinto y va en el proceso 8.5."
+      "Coordinador de Operaciones — confirma si el tránsito comprometido cubre el remanente y con qué fecha, que es lo que decide si la demanda se conserva o se pierde.",
+      "Gerente Comercial — supervisa el montaje de su equipo; la aprobación del pedido es un acto distinto y va en el proceso 8.5."
      ],
      "evidencia": [
       "E-05",
@@ -20736,40 +20736,40 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Carga la orden en el sistema, que la genera como presupuesto. ⚠️ El presupuesto no reserva inventario: se puede montar cualquier monto sin afectar la existencia, y mientras el pedido siga en ese estado la mercancía se le sigue ofreciendo a los demás clientes. En los mercados donde el vendedor monta directamente en el sistema, recepción y carga ocurren en la misma sesión."
       },
       {
        "id": "a3",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Corrige y vuelve a cargar cuando la validación rechaza el archivo: referencia mal escrita, cliente no dado de alta en el maestro, o formato alterado por el cliente al llenarlo."
       },
       {
        "id": "a4",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Convierte el presupuesto en orden de venta, que es el acto que aparta la mercancía. La conversión debe ser inmediata: cada minuto que el pedido pasa en presupuesto es tiempo en que lo pedido sigue disponible para otro."
       },
       {
        "id": "a5",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Cuando la existencia no cubre todo lo pedido, el sistema reserva lo que hay y ofrece generar un presupuesto nuevo con el remanente. Aceptarlo es lo que conserva el rastro de lo que el cliente quiso comprar y no se le pudo dar."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Confirma si el tránsito ya comprometido cubre el remanente y con qué fecha estimada de arribo. Es el dato que decide el destino de esa demanda."
       },
       {
        "id": "a7",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Decide el destino del remanente: si el tránsito lo cubre, lo convierte en preventa y lo confirma al cliente con fecha (proceso 8.6); si no va a llegar, lo cierra. ⚠️ Cerrarlo sin registrar el motivo es lo que hace perder la visibilidad de la demanda no atendida, que es el dato que después falta al planificar la compra."
       }
      ],
      "diagrama": {
       "carriles": [
        "Cliente",
-       "Analista/Ejecutivo(a) Comercial",
-       "Coordinador(a) de Logística y Bodega"
+       "Ejecutivo Comercial",
+       "Coordinador de Operaciones"
       ],
       "nodos": [
        {
@@ -20780,7 +20780,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n1",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Cargar la orden como presupuesto",
         "sistemas": [
@@ -20789,19 +20789,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿La carga valida?"
        },
        {
         "id": "n2alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Corregir y volver a cargar"
        },
        {
         "id": "n3",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Convertir a orden de venta y reservar",
         "sistemas": [
@@ -20810,13 +20810,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿La existencia cubre todo?"
        },
        {
         "id": "n5",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Generar presupuesto con el remanente",
         "sistemas": [
@@ -20825,19 +20825,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Confirmar si el tránsito cubre el remanente"
        },
        {
         "id": "n7",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Derivar a preventa o cerrar con motivo"
        },
        {
         "id": "n8",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "fin",
         "n": "Orden de venta lista para aprobación (8.5)"
        }
@@ -20960,42 +20960,42 @@ window.MANUAL_CONTENIDO = {
        "Tiempo entre la orden del cliente y la orden de venta creada",
        "Fecha y hora de la orden de venta − recepción del pedido",
        "Por pedido",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "Dentro del mismo día hábil"
       ],
       [
        "Tiempo del pedido en estado presupuesto",
        "Conversión a orden de venta − creación del presupuesto",
        "Por pedido",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "A la baja"
       ],
       [
        "Pedidos cargados sin error en el primer intento",
        "Cargas aceptadas a la primera ÷ cargas del período",
        "Mensual",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "A la alza"
       ],
       [
        "Remanente conservado con destino registrado",
        "Remanentes derivados a preventa o cerrados con motivo ÷ remanentes generados",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ],
       [
        "Demanda no atendida del período",
        "Monto y unidades de lo pedido y no cubierto, por referencia y por cliente, con moneda y tasa fechada",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "Referencia — insumo de 8.1 y de la planificación de compra"
       ],
       [
        "Diferencia entre lo reservado y lo despachado",
        "Unidades despachadas ÷ unidades reservadas en la orden de venta",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "100%"
       ]
      ]
@@ -21009,11 +21009,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Comercial (País / Canal)",
+     "dueno": "Gerente Comercial",
      "participantes": [
-      "Gerente Comercial (País / Canal) — revisa márgenes, segmento de precio, condición crediticia y estado de cartera, otorga las dos autorizaciones y define la prioridad de despacho.",
-      "Analista/Ejecutivo(a) Comercial — solicita la aprobación con las condiciones del pedido y sus instrucciones especiales; si se devuelve, lo ajusta con el cliente o gestiona la cobranza pendiente. A partir de la aprobación no vuelve a intervenir en el ciclo.",
-      "Gerente Regional Comercial (Mayoreo) — decide los pedidos que exceden el umbral local: los internacionales y los de cuenta regional."
+      "Gerente Comercial — revisa márgenes, segmento de precio, condición crediticia y estado de cartera, otorga las dos autorizaciones y define la prioridad de despacho.",
+      "Ejecutivo Comercial — solicita la aprobación con las condiciones del pedido y sus instrucciones especiales; si se devuelve, lo ajusta con el cliente o gestiona la cobranza pendiente. A partir de la aprobación no vuelve a intervenir en el ciclo.",
+      "Gerente de Unidad de Negocio de Ventas al Mayor — decide los pedidos que exceden el umbral local: los internacionales y los de cuenta regional."
      ],
      "evidencia": [
       "E-05",
@@ -21044,51 +21044,51 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Solicita la aprobación del pedido ya cargado, con la modalidad de pago, el descuento asignado según la política vigente y las instrucciones especiales del cliente. A partir de este punto no vuelve a intervenir físicamente en el ciclo: no sube a almacén, no imprime guías y no entrega pedidos."
       },
       {
        "id": "a2",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Revisa el pedido sobre cuatro criterios: el margen al que se está vendiendo contra la lista que corresponde, el descuento aplicado, el estado de la cartera del cliente —deuda vigente y comportamiento de pago—, y el reparto por referencia, para que un solo cliente no se lleve las referencias más vendidas, que no se pueden reponer a voluntad porque dependen de la asignación que da la marca."
       },
       {
        "id": "a3",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Decide los pedidos que exceden el umbral local —los internacionales y los de cuenta regional—, con los mismos criterios y con la vista de toda la región, que es donde se ve si una referencia se está concentrando en un mercado."
       },
       {
        "id": "a4",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Recibe el pedido devuelto con su motivo y lo resuelve: ajusta cantidades o condiciones con el cliente cuando el problema es de margen o de reparto, o gestiona la cobranza pendiente cuando la cartera no está al día. El pedido retenido por cartera vencida no avanza hasta que se regulariza."
       },
       {
        "id": "a5",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Otorga las dos autorizaciones: la de trabajar, que habilita la preparación en almacén, y la de facturar, que habilita la facturación y el despacho. Con ellas el pedido pasa solo a almacén, sin que el vendedor tenga que moverse de su puesto."
       },
       {
        "id": "a6",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Clasifica el pedido por urgencia —urgente con despacho en 24 horas, regular en 48 horas, o caso especial con su detalle—, con criterios comunes a ventas, almacén y tráfico. Es lo que permite que cada área sepa qué atender primero sin que nadie suba a presionar por su pedido."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente Comercial (País / Canal)",
-       "Gerente Regional Comercial (Mayoreo)"
+       "Ejecutivo Comercial",
+       "Gerente Comercial",
+       "Gerente de Unidad de Negocio de Ventas al Mayor"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "inicio",
         "n": "Orden de venta creada (8.4)"
        },
        {
         "id": "n1",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Solicitar aprobación con sus condiciones",
         "sistemas": [
@@ -21097,13 +21097,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿La venta es a crédito?"
        },
        {
         "id": "n3",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Revisar margen, descuento, cartera y reparto",
         "sistemas": [
@@ -21112,31 +21112,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "decision",
         "n": "¿Supera el umbral local?"
        },
        {
         "id": "n4alt",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Decidir el pedido escalado"
        },
        {
         "id": "n5",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "decision",
         "n": "¿Se aprueba el pedido?"
        },
        {
         "id": "n5alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Ajustar con el cliente o gestionar la cobranza"
        },
        {
         "id": "n6",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Autorizar para trabajar y para facturar",
         "sistemas": [
@@ -21145,13 +21145,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Clasificar por urgencia: 24 h, 48 h o especial"
        },
        {
         "id": "n8",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "fin",
         "n": "Pedido aprobado — pasa a preparación"
        }
@@ -21284,42 +21284,42 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de aprobación del pedido",
        "Hora de la autorización − hora de la solicitud",
        "Por pedido",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "Dentro del mismo día hábil"
       ],
       [
        "Pedidos aprobados en el primer intento",
        "Pedidos autorizados sin devolución ÷ pedidos presentados",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "A la alza"
       ],
       [
        "Pedidos devueltos con motivo registrado",
        "Devoluciones con motivo ÷ devoluciones del período",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ],
       [
        "Pedidos escalados a la gerencia regional",
        "Pedidos escalados ÷ pedidos aprobados del período",
        "Mensual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "A la baja — mide si el umbral está bien puesto"
       ],
       [
        "Pedidos retenidos por cartera vencida",
        "Pedidos retenidos ÷ pedidos presentados",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "A la baja"
       ],
       [
        "Cumplimiento del compromiso de urgencia",
        "Pedidos despachados dentro de su plazo ÷ pedidos clasificados",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "A la alza"
       ]
      ]
@@ -21333,12 +21333,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Regional Comercial (Mayoreo)",
+     "dueno": "Gerente de Unidad de Negocio de Ventas al Mayor",
      "participantes": [
-      "Analista/Ejecutivo(a) Comercial — marca la preventa contra el contenedor, compromete la fecha con el cliente, registra el faltante como solicitud de compra y cierra la preventa cuando la mercancía llega.",
-      "Coordinador(a) de Logística y Bodega — mantiene y consulta el seguimiento del tránsito: en qué etapa va cada contenedor, qué referencias trae y con qué fecha estimada de disponibilidad.",
-      "Comité de Compras / Director de Compras — trabaja sobre el consolidado de solicitudes para planificar el reabastecimiento. Es el destinatario del dato: sin él, este proceso registra y nadie lo usa.",
-      "Gerente Regional Comercial (Mayoreo) — responde por que la demanda no atendida quede trazada en todos los mercados y llegue a la compra."
+      "Ejecutivo Comercial — marca la preventa contra el contenedor, compromete la fecha con el cliente, registra el faltante como solicitud de compra y cierra la preventa cuando la mercancía llega.",
+      "Coordinador de Operaciones — mantiene y consulta el seguimiento del tránsito: en qué etapa va cada contenedor, qué referencias trae y con qué fecha estimada de disponibilidad.",
+      "Comité Comercial / Director Corporativo de Compras — trabaja sobre el consolidado de solicitudes para planificar el reabastecimiento. Es el destinatario del dato: sin él, este proceso registra y nadie lo usa.",
+      "Gerente de Unidad de Negocio de Ventas al Mayor — responde por que la demanda no atendida quede trazada en todos los mercados y llegue a la compra."
      ],
      "evidencia": [
       "E-05",
@@ -21366,51 +21366,51 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Consulta el seguimiento del tránsito para el remanente que quedó sin cubrir: si hay un contenedor que traiga esa referencia, en qué etapa va —solicitado, embarcado, en camino, en nacionalización, en espera de recepción o finalizado— y con qué fecha estimada de disponibilidad."
       },
       {
        "id": "a2",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Marca el remanente como preventa contra ese contenedor y le compromete al cliente la fecha que el tránsito sostiene. La preventa es una reserva sobre mercancía que todavía no está: se compromete la fecha del contenedor, no una promesa propia."
       },
       {
        "id": "a3",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Registra el faltante como solicitud de compra contra el cliente concreto cuando no hay tránsito que lo cubra. Es el registro que impide que la venta perdida desaparezca, y va contra el cliente para poder seguirle el rastro y no contarla dos veces."
       },
       {
        "id": "a4",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Al finalizar el contenedor, convierte la preventa en orden de venta, la pasa a preparación y le avisa al cliente que su mercancía ya está. Es el acto que cierra el compromiso: sin él la preventa envejece en el sistema y el cliente se entera por su cuenta o no se entera."
       },
       {
        "id": "a5",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Registra como solicitud de compra lo que el contenedor no alcanzó a cubrir, cuando llega incompleto o con menos de lo esperado. ⚠️ Es el punto donde hoy se pierde el dato: si la preventa se cierra sin registrar el faltante, no queda constancia de cuánto se pidió de verdad, solo de cuánto se vendió."
       },
       {
        "id": "a6",
-       "rol": "Comité de Compras / Director de Compras",
+       "rol": "Comité Comercial / Director Corporativo de Compras",
        "texto": "Trabaja sobre el consolidado de solicitudes por referencia y por canal para planificar el reabastecimiento. Sin este dato la compra se dimensiona contra la venta ejecutada, que es siempre menor que la demanda real, y el faltante se repite el ciclo siguiente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Logística y Bodega",
-       "Analista/Ejecutivo(a) Comercial",
-       "Comité de Compras / Director de Compras"
+       "Coordinador de Operaciones",
+       "Ejecutivo Comercial",
+       "Comité Comercial / Director Corporativo de Compras"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "inicio",
         "n": "Remanente sin cubrir (8.4)"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Consultar el tránsito y su etapa",
         "sistemas": [
@@ -21419,13 +21419,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "decision",
         "n": "¿Hay tránsito que lo cubra?"
        },
        {
         "id": "n2alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Registrar el faltante contra el cliente",
         "sistemas": [
@@ -21434,7 +21434,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Marcar preventa y comprometer la fecha",
         "sistemas": [
@@ -21443,13 +21443,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿El contenedor cubrió la preventa?"
        },
        {
         "id": "n4alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Registrar lo no cubierto como faltante",
         "sistemas": [
@@ -21458,7 +21458,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Convertir la preventa en venta y avisar al cliente",
         "sistemas": [
@@ -21467,7 +21467,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Comité de Compras / Director de Compras",
+        "carril": "Comité Comercial / Director Corporativo de Compras",
         "tipo": "tarea",
         "n": "Planificar el reabastecimiento con el consolidado",
         "sistemas": [
@@ -21476,7 +21476,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "fin",
         "n": "Demanda atendida o trazada para la compra"
        }
@@ -21598,42 +21598,42 @@ window.MANUAL_CONTENIDO = {
        "Demanda no atendida del período",
        "Unidades y monto pedidos y no servidos, por referencia y por cliente, con moneda y tasa fechada",
        "Mensual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Referencia — insumo obligatorio de la planificación de compra"
       ],
       [
        "Remanentes con destino registrado",
        "Remanentes convertidos en preventa o registrados como faltante ÷ remanentes generados",
        "Mensual",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "100%"
       ],
       [
        "Preventas cubiertas por el contenedor comprometido",
        "Preventas servidas completas ÷ preventas comprometidas",
        "Por ciclo de tránsito",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "A la alza"
       ],
       [
        "Cumplimiento de la fecha comprometida al cliente",
        "Preventas servidas en la fecha dada ÷ preventas comprometidas",
        "Por ciclo de tránsito",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "A la alza"
       ],
       [
        "Mercados con el registro de demanda no atendida operando",
        "Mercados con la herramienta en uso ÷ total de mercados",
        "Trimestral",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "100%"
       ],
       [
        "Demanda no atendida que llega a la compra",
        "Referencias con faltante registrado que entran en el plan de compra ÷ referencias con faltante",
        "Por ciclo de compra",
-       "Comité de Compras / Director de Compras",
+       "Comité Comercial / Director Corporativo de Compras",
        "100%"
       ]
      ]
@@ -21647,13 +21647,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista/Ejecutivo(a) Comercial",
+     "dueno": "Ejecutivo Comercial",
      "participantes": [
-      "Analista/Ejecutivo(a) Comercial — es el ejecutivo de cuenta y lleva el ciclo completo: tipifica la cartera, prepara y negocia el acuerdo, despliega el plan en los puntos del cliente, sigue su venta y su cobertura, y actúa sobre ellas.",
+      "Ejecutivo Comercial — es el ejecutivo de cuenta y lleva el ciclo completo: tipifica la cartera, prepara y negocia el acuerdo, despliega el plan en los puntos del cliente, sigue su venta y su cobertura, y actúa sobre ellas.",
       "Cliente — cuenta clave — acuerda las condiciones y el calendario por su lado, y comparte la data de venta e inventario de sus puntos. Es una contraparte, no un destinatario: sin su data el seguimiento no existe.",
-      "Gerente Comercial (País / Canal) — aprueba el acuerdo antes de firmarlo, porque compromete margen, apoyos y mercancía de asignación limitada por fuera del pedido corriente, y lo revisa cada trimestre contra el desempeño real.",
+      "Gerente Comercial — aprueba el acuerdo antes de firmarlo, porque compromete margen, apoyos y mercancía de asignación limitada por fuera del pedido corriente, y lo revisa cada trimestre contra el desempeño real.",
       "Líder de Punto de Venta / Impulsadores — función de apoyo que el ejecutivo de cuenta convoca: ejecuta la promotoría en los puntos donde el plan la ubica.",
-      "Coordinador(a) de Visual Merchandising (país) — función de apoyo: provee el mobiliario propio y la exhibición comprometidos en el acuerdo, con el estándar de marca vigente."
+      "Coordinador de Mercadeo (VM) — función de apoyo: provee el mobiliario propio y la exhibición comprometidos en el acuerdo, con el estándar de marca vigente."
      ],
      "evidencia": [
       "E-14",
@@ -21685,17 +21685,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Tipifica la cartera de cuentas y fija el nivel de atención de cada una: las de tipo A con la frecuencia más alta, las B más espaciadas, y las de tipo C agrupadas —cada una compra poco y una o dos veces al año, pero juntas pesan en la venta—. La ruta se ajusta a la capacidad real de atención del equipo, no al número de cuentas en la lista."
       },
       {
        "id": "a2",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Prepara la propuesta de cada cuenta con su propia historia: qué vendió el año anterior punto por punto, qué portafolio le funciona, dónde tuvo quiebres y qué apoyos recibió. Es lo que permite negociar con la cuenta sobre su desempeño y no sobre una plantilla igual para todas."
       },
       {
        "id": "a3",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Negocia el acuerdo comercial del año y el calendario del canal mes a mes: qué entra en cada mes, con qué producto y con qué apoyo. El producto se elige por lo que le sirve a esa cuenta en esa temporada, no por lo que hay que sacar del almacén."
       },
       {
@@ -21705,57 +21705,57 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Aprueba el acuerdo antes de firmarlo, o lo devuelve con el ajuste que corresponda. Compromete margen, apoyos y mercancía de asignación limitada por fuera del pedido corriente, así que la decisión no puede quedar en quien negocia."
       },
       {
        "id": "a6",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Renegocia con la cuenta las condiciones que la aprobación devolvió, y vuelve a presentar el acuerdo."
       },
       {
        "id": "a7",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Despliega el plan acordado en los puntos de la cuenta: activa la campaña del mes con un mes de anticipación, pide a visual merchandising el mobiliario y la exhibición comprometidos, y ubica la promotoría donde está el inventario y no donde resulta más cómodo. Una promotora en un punto sin existencia es costo sin venta."
       },
       {
        "id": "a8",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Sigue semanalmente cada punto de la cuenta con la data que el cliente entrega: venta de las últimas cuatro semanas, existencia por producto y semanas de cobertura, punto por punto."
       },
       {
        "id": "a9",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Actúa sobre lo que el seguimiento muestra, que es lo que distingue una cuenta gestionada de una cuenta observada: repone lo que está por debajo de la cobertura objetivo, propone mover producto entre puntos de la misma cuenta cuando uno lo tiene detenido y otro lo agotó, y empuja la venta cruzada del portafolio que falta en ese punto."
       },
       {
        "id": "a10",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Revisa el acuerdo cada trimestre contra el desempeño real —venta ejecutada frente a la comprometida, apoyos entregados, campañas cumplidas— y ajusta con la cuenta lo que corresponda."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "Cliente — cuenta clave",
-       "Gerente Comercial (País / Canal)"
+       "Gerente Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "inicio",
         "n": "Arranque del ciclo de la cuenta"
        },
        {
         "id": "n1",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Tipificar la cartera y fijar el nivel de atención"
        },
        {
         "id": "n2",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Preparar la propuesta con la data de la cuenta",
         "sistemas": [
@@ -21764,7 +21764,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Negociar el acuerdo y el calendario del canal"
        },
@@ -21776,25 +21776,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "decision",
         "n": "¿Aprueba el acuerdo?"
        },
        {
         "id": "n5alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Renegociar y volver a presentar"
        },
        {
         "id": "n6",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Desplegar el plan: campaña, exhibición y promotoría"
        },
        {
         "id": "n7",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Seguir venta, inventario y cobertura por punto",
         "sistemas": [
@@ -21803,25 +21803,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿La cobertura está en objetivo?"
        },
        {
         "id": "n8alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Reponer, mover entre puntos o cruzar portafolio"
        },
        {
         "id": "n9",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Revisar el acuerdo cada trimestre"
        },
        {
         "id": "n10",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "fin",
         "n": "Cuenta gestionada con acuerdo vigente"
        }
@@ -21963,49 +21963,49 @@ window.MANUAL_CONTENIDO = {
        "Puntos por debajo de la cobertura objetivo",
        "Puntos con cobertura bajo el objetivo ÷ puntos de la cuenta",
        "Semanal",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "A la baja"
       ],
       [
        "Semanas de cobertura por cuenta clave",
        "Existencia del punto ÷ venta promedio semanal de las últimas cuatro semanas",
        "Semanal",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "Dentro del objetivo acordado"
       ],
       [
        "Cumplimiento del calendario acordado con la cuenta",
        "Campañas ejecutadas en su mes ÷ campañas del calendario",
        "Trimestral",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "100%"
       ],
       [
        "Cuentas con data de venta entregada y al día",
        "Cuentas que entregan su data en la frecuencia acordada ÷ cuentas clave",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ],
       [
        "Nivel de atención cumplido por tipología",
        "Contactos realizados ÷ contactos previstos por tipología",
        "Mensual",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "100%"
       ],
       [
        "Venta por punto con promotoría frente a punto sin promotoría",
        "Venta promedio de puntos con promotoría ÷ venta promedio de puntos sin ella, con moneda y tasa fechada",
        "Trimestral",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "Referencia — dimensiona la inversión en promotoría"
       ],
       [
        "Cumplimiento del acuerdo comercial",
        "Venta ejecutada ÷ venta comprometida en el acuerdo, con moneda y tasa fechada",
        "Trimestral",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "A la alza"
       ]
      ]
@@ -22019,13 +22019,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) Comercial",
+     "dueno": "Coordinador Comercial",
      "participantes": [
-      "Coordinador(a) Comercial — capta y evalúa al prospecto, entrega el paquete de activación, forma al personal del punto, sube a la marca la necesidad de apoyo y sostiene después el ciclo de atención.",
-      "Gerente Comercial (País / Canal) — decide si el prospecto califica, negocia y firma el contrato con su royalty, y reevalúa al vencimiento si se renueva.",
+      "Coordinador Comercial — capta y evalúa al prospecto, entrega el paquete de activación, forma al personal del punto, sube a la marca la necesidad de apoyo y sostiene después el ciclo de atención.",
+      "Gerente Comercial — decide si el prospecto califica, negocia y firma el contrato con su royalty, y reevalúa al vencimiento si se renueva.",
       "Franquiciado — es el dueño del punto: acondiciona el local al estándar de la marca, invierte en el surtido inicial y se obliga por contrato a reportar su venta.",
       "Marca representada — fija los criterios que un punto debe cumplir para llevar su imagen y resuelve el presupuesto de apoyo a la apertura.",
-      "Coordinador(a) de Visual Merchandising (país) — monta la imagen del punto con el estándar de Diseño y Estrategia de Marca y el material que compone el paquete de activación."
+      "Coordinador de Mercadeo (VM) — monta la imagen del punto con el estándar de Diseño y Estrategia de Marca y el material que compone el paquete de activación."
      ],
      "evidencia": [
       "E-35"
@@ -22051,27 +22051,27 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) Comercial",
+       "rol": "Coordinador Comercial",
        "texto": "Capta el prospecto de franquicia y abre su expediente: un comerciante interesado, un punto de la red anterior que se quiera reactivar, o una plaza que convenga cubrir."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) Comercial",
+       "rol": "Coordinador Comercial",
        "texto": "Evalúa al prospecto contra los criterios de la marca: ubicación y tránsito del local, superficie y posibilidad de llevarlo al estándar de imagen, capacidad de inversión y de compra mínima sostenida, experiencia en el rubro, y situación legal y financiera del solicitante."
       },
       {
        "id": "a3",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Decide si el prospecto califica. Una franquicia lleva la imagen de la marca y la representa ante el público: el filtro de entrada es lo que evita que la red vuelva a poblarse de puntos que no la sostienen."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) Comercial",
+       "rol": "Coordinador Comercial",
        "texto": "Devuelve el prospecto que no califica con el motivo por escrito, y lo deja en seguimiento con fecha de revisión cuando el motivo es subsanable —una ubicación que puede cambiar, una capacidad de compra que puede crecer—, en vez de descartarlo sin más."
       },
       {
        "id": "a5",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Negocia y firma el contrato de franquicia: royalty, compra mínima, plazo, estándar de imagen exigible, derecho del grupo a la data de venta del punto y compromiso de apoyo en materiales. ⚠️ Es el paso que hoy no existe, y del que depende todo lo demás: sin contrato no hay condiciones que imponer, ni derecho a la data, ni base para donar material."
       },
       {
@@ -22081,7 +22081,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) Comercial",
+       "rol": "Coordinador Comercial",
        "texto": "Entrega el paquete de activación: marquesina e imagen exterior, mobiliario y material de punto de venta, el surtido inicial con la lista de precios que le corresponde, y la formación del personal en producto y estándar de marca. Un franquiciado vende la marca sin pertenecer a la empresa: lo que sabe del producto es lo que se le haya enseñado."
       },
       {
@@ -22091,55 +22091,55 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) Comercial",
+       "rol": "Coordinador Comercial",
        "texto": "Da la franquicia por activada y arranca su ciclo de atención: visita periódica, recepción de la venta del punto, reposición del surtido y mantenimiento de la imagen. Es el estado en el que la franquicia vive hasta el vencimiento."
       },
       {
        "id": "a10",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Al vencimiento, reevalúa la franquicia contra lo que el contrato comprometió —venta alcanzada, compra mínima sostenida, royalty al día y cumplimiento del estándar de imagen— y decide si se renueva. Renovar por inercia es como se llegó a una red de puntos que ya no representaban a la marca."
       },
       {
        "id": "a11",
-       "rol": "Coordinador(a) Comercial",
+       "rol": "Coordinador Comercial",
        "texto": "Cierra el punto cuando no se renueva: recupera la marquesina y el material de imagen, liquida el surtido pendiente y deja constancia del motivo del cierre, para que la baja sea una decisión registrada y no una desaparición."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) Comercial",
-       "Gerente Comercial (País / Canal)",
+       "Coordinador Comercial",
+       "Gerente Comercial",
        "Franquiciado",
        "Marca representada"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) Comercial",
+        "carril": "Coordinador Comercial",
         "tipo": "inicio",
         "n": "Prospecto de franquicia"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) Comercial",
+        "carril": "Coordinador Comercial",
         "tipo": "tarea",
         "n": "Evaluar al prospecto contra los criterios"
        },
        {
         "id": "n2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "decision",
         "n": "¿Califica?"
        },
        {
         "id": "n2alt",
-        "carril": "Coordinador(a) Comercial",
+        "carril": "Coordinador Comercial",
         "tipo": "tarea",
         "n": "Devolver con motivo y dejar en seguimiento"
        },
        {
         "id": "n3",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Negociar y firmar el contrato con royalty"
        },
@@ -22151,7 +22151,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) Comercial",
+        "carril": "Coordinador Comercial",
         "tipo": "tarea",
         "n": "Entregar el paquete de activación y formar"
        },
@@ -22163,31 +22163,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) Comercial",
+        "carril": "Coordinador Comercial",
         "tipo": "tarea",
         "n": "Activar y sostener el ciclo de atención"
        },
        {
         "id": "n8",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "decision",
         "n": "¿Se renueva?"
        },
        {
         "id": "n8alt",
-        "carril": "Coordinador(a) Comercial",
+        "carril": "Coordinador Comercial",
         "tipo": "tarea",
         "n": "Cerrar el punto y recuperar la imagen"
        },
        {
         "id": "n9",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "fin",
         "n": "Franquicia renovada"
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) Comercial",
+        "carril": "Coordinador Comercial",
         "tipo": "fin",
         "n": "Prospecto no activado o punto cerrado"
        }
@@ -22344,63 +22344,63 @@ window.MANUAL_CONTENIDO = {
        "Prospectos evaluados contra criterios escritos",
        "Prospectos con evaluación registrada ÷ prospectos recibidos",
        "Trimestral",
-       "Coordinador(a) Comercial",
+       "Coordinador Comercial",
        "100%"
       ],
       [
        "Tiempo de activación de una franquicia",
        "Fecha de apertura − fecha de firma del contrato",
        "Por activación",
-       "Coordinador(a) Comercial",
+       "Coordinador Comercial",
        "Dentro del plazo que se fije"
       ],
       [
        "Franquicias activas con contrato vigente",
        "Franquicias con contrato firmado y al día ÷ franquicias activas",
        "Trimestral",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ],
       [
        "Franquicias que reportan su venta",
        "Franquicias que entregan su venta en la frecuencia acordada ÷ franquicias activas",
        "Mensual",
-       "Coordinador(a) Comercial",
+       "Coordinador Comercial",
        "100%"
       ],
       [
        "Puntos con imagen de marca al estándar vigente",
        "Franquicias con visual al día ÷ franquicias activas",
        "Semestral",
-       "Coordinador(a) de Visual Merchandising (país)",
+       "Coordinador de Mercadeo (VM)",
        "100%"
       ],
       [
        "Presupuesto de apoyo aprobado sobre el solicitado",
        "Monto aprobado por la marca ÷ monto solicitado, con moneda y tasa fechada",
        "Por ciclo de presupuestos",
-       "Coordinador(a) Comercial",
+       "Coordinador Comercial",
        "A la alza"
       ],
       [
        "Franquicias activadas en el período",
        "Puntos incorporados a la red con contrato firmado y paquete entregado",
        "Anual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "Según la meta de activación que se fije"
       ],
       [
        "Renovaciones decididas con evaluación documentada",
        "Renovaciones o cierres con evaluación registrada ÷ contratos vencidos",
        "Anual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ],
       [
        "Royalty facturado sobre el devengado",
        "Royalty facturado ÷ royalty devengado según contrato, con moneda y tasa fechada",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ]
      ]
@@ -22422,22 +22422,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Recibe el contacto del cliente corporativo, por primer contacto o por cuenta recurrente."
       },
       {
        "id": "a2",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Elabora la cotización fuera de las listas corrientes: la venta corporativa se cotiza sobre el precio de referencia al público con el descuento que se negocie, porque el comprador no revende sino que consume o regala el producto."
       },
       {
        "id": "a3",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Aprueba la cotización antes de que salga al cliente. Un precio fuera de lista es una excepción a la política comercial y compromete margen: pasa por la misma autoridad que aprueba cualquier otra excepción, y escala a la gerencia regional cuando supera el umbral del país."
       },
       {
        "id": "a4",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Prepara el arte del producto personalizado con el manual de marca y lo lleva a aprobación de cada marca patrocinante. ⚠️ Aquí no aprobamos nosotros: cuando el pedido lleva varias marcas invitadas, cada una aprueba su color, su forma y su aplicación por separado. Es lo que alarga y complica esta venta, y es la parte del plazo que no controlamos."
       },
       {
@@ -22447,52 +22447,52 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Factura la venta con las condiciones corporativas acordadas."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente Comercial (País / Canal)",
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "Ejecutivo Comercial",
+       "Gerente Comercial",
+       "Gerente Corporativo de Diseño y Creatividad",
        "Proveedor de personalización",
-       "Gerente de Contabilidad / Administración"
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "inicio",
         "n": "Contacto de cliente corporativo (nuevo o recurrente)"
        },
        {
         "id": "n1",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Elaborar la cotización"
        },
        {
         "id": "n2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "decision",
         "n": "¿Aprueba el precio?"
        },
        {
         "id": "n2alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Reajustar la cotización con el cliente"
        },
        {
         "id": "n3",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "decision",
         "n": "¿Lleva marcas invitadas?"
        },
        {
         "id": "n3alt",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Llevar el arte a cada marca patrocinante"
        },
@@ -22504,13 +22504,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Facturar con condiciones corporativas"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Venta corporativa entregada y facturada"
        }
@@ -22603,21 +22603,21 @@ window.MANUAL_CONTENIDO = {
        "Margen promedio de la venta corporativa",
        "Margen aplicado ÷ margen mínimo de referencia",
        "Mensual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "≥ margen mínimo de referencia"
       ],
       [
        "Tiempo de entrega de producto customizado",
        "Fecha de entrega − fecha de aprobación de arte",
        "Por pedido",
-       "Producción",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Según plazo de referencia por tipo"
       ],
       [
        "Clientes corporativos recurrentes",
        "Clientes con más de un ciclo de compra ÷ total de clientes corporativos",
        "Anual",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "Referencia de seguimiento"
       ]
      ]
@@ -22639,17 +22639,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Identifica y dimensiona la oportunidad de volumen con una cadena o supermercado para una temporada fuerte: unidades, precio, mecánica de la promoción y ventana de ejecución. La venta de alto volumen la mete la línea comercial sobre su lectura del mercado; marketing la comunica después, no la origina."
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Negocia directamente el acuerdo con la cadena — no delegable a nivel país."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Reserva el volumen específico comprometido, más un colchón adicional para clientes preferentes."
       },
       {
@@ -22659,43 +22659,43 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente de Cuentas Clave y Trade",
+       "rol": "Gerente de Unidad de Negocio de Activación y Contenido",
        "texto": "Coordina con la cadena la comunicación de la promoción: la pieza —que produce Diseño y Estrategia de Marca—, el material en el punto —que monta visual merchandising— y la mecánica que verá el comprador. Entra cuando la campaña ya está aprobada, porque lo que comunica es un acuerdo cerrado, no una intención."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Coordina la concentración del despacho para el volumen comprometido y su entrega en la ventana acordada con la cadena."
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Sigue la salida real de la campaña contra lo comprometido y la cierra: cuánto se facturó, cuánto se vendió al público y qué quedó en el punto. Es el dato que dice si la siguiente campaña se dimensiona igual."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial (Mayoreo)",
-       "Coordinador(a) de Logística y Bodega",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
+       "Coordinador de Operaciones",
        "Comité Comercial",
-       "Gerente de Cuentas Clave y Trade"
+       "Gerente de Unidad de Negocio de Activación y Contenido"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "inicio",
         "n": "Oportunidad de volumen"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Dimensionar y negociar la campaña"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Reservar el volumen y el colchón preferente"
        },
@@ -22707,31 +22707,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3alt",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Renegociar volumen y condiciones"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Cuentas Clave y Trade",
+        "carril": "Gerente de Unidad de Negocio de Activación y Contenido",
         "tipo": "tarea",
         "n": "Coordinar la comunicación con la cadena"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Coordinar el despacho concentrado"
        },
        {
         "id": "n6",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Seguir la salida real y cerrar la campaña"
        },
        {
         "id": "n7",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "fin",
         "n": "Campaña ejecutada y reportada"
        }
@@ -22818,21 +22818,21 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento del volumen comprometido",
        "Unidades vendidas ÷ unidades comprometidas con la cadena",
        "Por campaña",
-       "Gerente de Cuentas Clave y Trade",
+       "Gerente de Unidad de Negocio de Activación y Contenido",
        "≥80%"
       ],
       [
        "Campañas de alto volumen ejecutadas en el año",
        "Conteo de campañas",
        "Anual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "2-3 al año (referencia histórica)"
       ],
       [
        "Tiempo entre cierre del acuerdo y despacho",
        "Fecha de despacho − fecha de firma del acuerdo",
        "Por campaña",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Referencia de seguimiento"
       ]
      ]
@@ -22854,94 +22854,94 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Recibe el interés del cliente en fabricar un producto (audífono, termo, bocina) con su propia marca."
       },
       {
        "id": "a2",
-       "rol": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "texto": "Diseña con desarrollo de producto la línea de marca privada y acompaña la muestra inicial."
       },
       {
        "id": "a3",
-       "rol": "Sourcing en China",
+       "rol": "Coordinador de Compras / Sourcing China",
        "texto": "Gestiona con el proveedor chino la producción de la muestra aprobada."
       },
       {
        "id": "a4",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Cierra la proforma firmada con el cliente una vez aprobada la muestra."
       },
       {
        "id": "a5",
-       "rol": "Sourcing en China",
+       "rol": "Coordinador de Compras / Sourcing China",
        "texto": "Libera la producción del pedido con el proveedor chino."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Factura la entrega del pedido con las condiciones acordadas en la proforma."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial (Mayoreo)",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
-       "Sourcing en China",
-       "Gerente de Contabilidad / Administración"
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "Coordinador de Compras / Sourcing China",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "inicio",
-        "n": "Cliente interesado en marca privada (handshake o red de contactos)"
+        "n": "Cliente interesado en marca privada"
        },
        {
         "id": "n1",
-        "carril": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Coordinar diseño y muestra con desarrollo de producto"
        },
        {
         "id": "n2",
-        "carril": "Sourcing en China",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "tarea",
         "n": "Gestionar producción de la muestra con el proveedor"
        },
        {
         "id": "n3",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "decision",
         "n": "¿Cliente aprueba la muestra?"
        },
        {
         "id": "n3alt",
-        "carril": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Ajustar diseño y reintentar la muestra"
        },
        {
         "id": "n4",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Cerrar proforma firmada con el cliente"
        },
        {
         "id": "n5",
-        "carril": "Sourcing en China",
+        "carril": "Coordinador de Compras / Sourcing China",
         "tipo": "tarea",
         "n": "Liberar producción del pedido"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Facturar la entrega según proforma"
        },
        {
         "id": "n7",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Pedido de marca privada entregado y facturado"
        }
@@ -23028,21 +23028,21 @@ window.MANUAL_CONTENIDO = {
        "Facturación de la línea de marca privada",
        "Monto facturado en el período",
        "Anual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Referencia de seguimiento (crecimiento)"
       ],
       [
        "Tiempo de ciclo proforma → entrega",
        "Fecha de entrega − fecha de firma de proforma",
        "Por proyecto",
-       "Sourcing en China",
+       "Coordinador de Compras / Sourcing China",
        "Según origen de producción (2-6 meses)"
       ],
       [
        "Proyectos de marca privada con muestra aprobada en el primer intento",
        "Aprobados al primer intento ÷ total de proyectos",
        "Anual",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Referencia de seguimiento"
       ]
      ]
@@ -23064,85 +23064,85 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Identifica el lead (referido, prospección de calle, redes) o el cliente dormido a reactivar."
       },
       {
        "id": "a2",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Califica al prospecto: visita al punto de venta, número de tiendas, categorización inicial."
       },
       {
        "id": "a3",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Presenta la propuesta comercial en la visita: el portafolio que le encaja por tipología y por el público de su punto, las condiciones de precio de la lista que le correspondería, el apoyo de exhibición y los términos de la primera compra."
       },
       {
        "id": "a4",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Deja en seguimiento al prospecto que no cierra, con el motivo por el que no avanzó —precio, plazo de pago, portafolio o simplemente el momento— y una fecha de recontacto. Un prospecto que dice que no, no es un prospecto perdido: es uno al que hay que volver con un argumento distinto, y sin el motivo registrado se vuelve a empezar de cero."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Evalúa el riesgo del cliente nuevo y le hace firmar el documento de crédito, que respalda al grupo si el cliente deja de pagar. El documento nació de una propuesta del propio canal mayorista, construida con contabilidad tras un caso de morosidad."
       },
       {
        "id": "a6",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Crea el código de cliente en Odoo con la lista de precios y condición de crédito asignada, arrancando siempre con el descuento más bajo del rango vigente y ajustándolo después según el volumen real de compra."
       },
       {
        "id": "a7",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Cierra el primer pedido en los puntos top del cliente, con capacitación, incentivos y exhibición inicial."
       },
       {
        "id": "a8",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Define el plan de expansión hacia el resto de las tiendas del cliente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente de Contabilidad / Administración",
-       "Gerente Comercial (País / Canal)"
+       "Ejecutivo Comercial",
+       "Gerente de Administración y Finanzas",
+       "Gerente Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "inicio",
         "n": "Lead identificado o cliente dormido a reactivar"
        },
        {
         "id": "n1",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Calificar al prospecto (visita, categorización)"
        },
        {
         "id": "n2",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Presentar la propuesta comercial en la visita"
        },
        {
         "id": "n3",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿Acepta la propuesta?"
        },
        {
         "id": "n3alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Registrar el motivo y fijar recontacto"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Evaluar riesgo y firmar el crédito",
         "sistemas": [
@@ -23151,7 +23151,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Crear el código de cliente",
         "sistemas": [
@@ -23160,25 +23160,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Cerrar el primer pedido en sus puntos top"
        },
        {
         "id": "n7",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Definir el plan de expansión al resto"
        },
        {
         "id": "n8",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "fin",
         "n": "Cliente activo con plan de expansión"
        },
        {
         "id": "n9",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "fin",
         "n": "Prospecto en seguimiento"
        }
@@ -23269,21 +23269,21 @@ window.MANUAL_CONTENIDO = {
        "Clientes nuevos creados en el período",
        "Conteo de códigos de cliente creados en Odoo",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "Meta por vendedor junior"
       ],
       [
        "Tiempo de activación del cliente nuevo",
        "Fecha del primer pedido − fecha de creación del código",
        "Por cliente",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "Referencia de seguimiento"
       ],
       [
        "Clientes dormidos reactivados",
        "Clientes reactivados ÷ clientes dormidos identificados",
        "Trimestral",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "Referencia de seguimiento"
       ]
      ]
@@ -23306,123 +23306,123 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Levanta la solicitud de mueble, material POP o activación, con el plan de venta que la respalda."
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Evalúa la solicitud contra el plan de compras del cliente o el retorno proyectado."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Contrasta la inversión contra el retorno que el plan de venta proyecta y aprueba o devuelve según la matriz de aprobación vigente (proceso 8.2)."
       },
       {
        "id": "a4",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Reajusta la propuesta con el cliente cuando el retorno no da: sube el compromiso de compra, reduce el alcance del mobiliario, cambia el material por una alternativa más barata o reparte el costo con el punto. Una solicitud que no cuadra a la primera es una negociación abierta, no una oportunidad perdida."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Vuelve a evaluar la propuesta reajustada con los números nuevos. Solo si tampoco así se sostiene, la solicitud se cierra — y se cierra con el motivo escrito, para que el vendedor sepa qué tendría que cambiar la próxima vez."
       },
       {
        "id": "a5b",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Valida el diseño aprobado contra el estándar de marca que fija Diseño y Estrategia de Marca —materiales, medidas, artes y coherencia con lo que ya está montado en la región— antes de mandarlo a producir. Una pieza que se sostiene en números puede no sostenerse en marca, y rehacerla después cuesta lo mismo que hacerla."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Gestiona la producción del mueble o material aprobado con la política de compra de la organización y coordina la entrega y el montaje en el punto de venta, como servicio a Ventas al Mayor con el plazo acordado."
       },
       {
        "id": "a7",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Da seguimiento al rendimiento del punto tras la instalación, para saber si la inversión devolvió lo que el plan de venta prometía."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente Regional Comercial (Mayoreo)",
-       "Gerente de Contabilidad / Administración",
-       "Gerente de Visual Merchandising",
-       "Coordinador(a) de Visual Merchandising (país)"
+       "Ejecutivo Comercial",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
+       "Gerente de Administración y Finanzas",
+       "Gerente Corporativo de Visual Merchandising",
+       "Coordinador de Mercadeo (VM)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "inicio",
         "n": "Solicitud de mueble, POP o activación del vendedor o KAM"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Evaluar contra plan de compras o retorno proyectado"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "decision",
         "n": "¿El retorno justifica la inversión?"
        },
        {
         "id": "n2alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Reajustar la propuesta con el cliente"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "decision",
         "n": "¿Aprueba lo reajustado?"
        },
        {
         "id": "n3alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Cerrar la solicitud con su motivo"
        },
        {
         "id": "n3b",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Validar el diseño contra el estándar de marca"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Producir el mueble o el material"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Entregar y montar en el punto de venta"
        },
        {
         "id": "n6",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Seguir el rendimiento tras la instalación"
        },
        {
         "id": "n7",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "fin",
         "n": "Activación instalada y con seguimiento"
        },
        {
         "id": "n8",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "fin",
         "n": "Solicitud cerrada con motivo"
        }
@@ -23523,21 +23523,21 @@ window.MANUAL_CONTENIDO = {
        "Solicitudes aprobadas con business case documentado",
        "Con business case ÷ total de solicitudes aprobadas",
        "Trimestral",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "100%"
       ],
       [
        "Tiempo de aprobación de la solicitud",
        "Fecha de aprobación − fecha de solicitud",
        "Por solicitud",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Diferenciado por circuito (corto/largo)"
       ],
       [
        "Sellout post-instalación vs. proyectado",
        "Venta real ÷ venta proyectada en el business case",
        "Trimestral",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "≥80% de lo proyectado"
       ]
      ]
@@ -23559,53 +23559,53 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Confirma qué facturas del mes están efectivamente cobradas, para aplicar el filtro de recaudación."
       },
       {
        "id": "a2",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Aplica la tabla vigente de comisiones —tramos por descuento aplicado, tope por techo— sobre lo cobrado."
       },
       {
        "id": "a3",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Consolida el reporte de comisiones por vendedor del país."
       },
       {
        "id": "a4",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Aprueba las condiciones y el monto total a pagar del reporte de comisiones."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Ejecuta el pago de comisiones una vez aprobado el reporte."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Contabilidad / Administración",
-       "Gerente Comercial (País / Canal)",
-       "Country Manager",
-       "Coordinador(a) de Tesorería / Cobranzas"
+       "Gerente de Administración y Finanzas",
+       "Gerente Comercial",
+       "Gerente País",
+       "Coordinador de Administración y Finanzas (Tesorería)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "inicio",
         "n": "Cierre contable del mes"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Confirmar facturas efectivamente cobradas del mes"
        },
        {
         "id": "n2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Aplicar tabla vigente de comisiones sobre lo cobrado",
         "sistemas": [
@@ -23614,31 +23614,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Consolidar reporte de comisiones por vendedor"
        },
        {
         "id": "n4",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "decision",
         "n": "¿Reporte de comisiones aprobado?"
        },
        {
         "id": "n4alt",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Insistir o corregir el reporte para su aprobación"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Ejecutar el pago de comisiones"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "fin",
         "n": "Comisiones pagadas del mes"
        }
@@ -23721,21 +23721,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de aprobación del reporte de comisiones",
        "Fecha de aprobación − fecha de envío del reporte",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "≤5 días hábiles"
       ],
       [
        "Comisión pagada sobre lo cobrado (no sobre lo facturado)",
        "Verificación del filtro de recaudación aplicado correctamente",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ],
       [
        "Costo de comisión ÷ facturación cobrada",
        "Proporción del costo comercial sobre la facturación cobrada",
        "Mensual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Referencia de seguimiento por país"
       ]
      ]
@@ -23757,58 +23757,58 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Da seguimiento a la deuda vigente de su cartera y envía recordatorios al cliente."
       },
       {
        "id": "a2",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Recibe el comprobante de pago del cliente en cualquiera de sus instrumentos y monedas."
       },
       {
        "id": "a3",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Carga el soporte de pago en Odoo, informando a Contabilidad los datos necesarios para descargar la factura."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Concilia formalmente la factura contra el pago recibido y aplica la indexación cuando corresponde."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Confirma el ingreso del pago en tesorería."
       },
       {
        "id": "a6",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Revisa la cobranza todos los lunes, uno a uno con cada vendedor, y puede suspender el crédito de un cliente por mal comportamiento de pago."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente de Contabilidad / Administración",
-       "Coordinador(a) de Tesorería / Cobranzas",
-       "Gerente Comercial (País / Canal)"
+       "Ejecutivo Comercial",
+       "Gerente de Administración y Finanzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
+       "Gerente Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "inicio",
         "n": "Vencimiento de factura o recepción de pago del cliente"
        },
        {
         "id": "n1",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Recibir comprobante de pago (instrumento y moneda)"
        },
        {
         "id": "n2",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Cargar soporte de pago e informar a Contabilidad",
         "sistemas": [
@@ -23817,25 +23817,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Conciliar factura contra pago y aplicar indexación"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Confirmar ingreso del pago en tesorería"
        },
        {
         "id": "n5",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Revisar semanalmente la deuda vigente con cada vendedor"
        },
        {
         "id": "n6",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "fin",
         "n": "Factura descargada correctamente, deuda actualizada"
        }
@@ -23908,21 +23908,21 @@ window.MANUAL_CONTENIDO = {
        "Excepciones contables de cobranza pendientes",
        "Conteo de excepciones sin conciliar",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Tendencia a la baja"
       ],
       [
        "Tiempo de conciliación del pago",
        "Fecha de conciliación − fecha de carga del soporte",
        "Por pago",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "≤5 días hábiles"
       ],
       [
        "Deuda vigente por cliente revisada semanalmente",
        "Clientes revisados ÷ total de cartera con deuda vigente",
        "Semanal",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ]
      ]
@@ -23944,42 +23944,42 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Monta la solicitud de devolución en LARK: cliente, factura, SKU, motivo y cantidad."
       },
       {
        "id": "a2",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Aprueba la solicitud verificando motivo, condiciones e impacto."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Recibe físicamente el producto y confirma en el sistema con observaciones — en Venezuela, siempre por un canal único (envío por Zoom a un casillero designado, con el flete asumido por Rower)."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Genera la nota de crédito, la aplica al cliente y devuelve el dinero si corresponde."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente Comercial (País / Canal)",
-       "Coordinador(a) de Logística y Bodega",
-       "Gerente de Contabilidad / Administración"
+       "Ejecutivo Comercial",
+       "Gerente Comercial",
+       "Coordinador de Operaciones",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "inicio",
-        "n": "Solicitud del cliente por producto defectuoso o error de despacho"
+        "n": "Solicitud por defecto o error de despacho"
        },
        {
         "id": "n1",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Montar solicitud de devolución en LARK",
         "sistemas": [
@@ -23988,31 +23988,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "decision",
         "n": "¿Devolución aprobada?"
        },
        {
         "id": "n2alt",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Comunicar al cliente que la devolución no procede"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
-        "n": "Recibir el producto (canal único por país, p. ej. Zoom en Venezuela) y confirmar con observaciones"
+        "n": "Recibir producto por canal único y confirmar observaciones"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Generar y aplicar la nota de crédito"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Devolución cerrada con nota de crédito aplicada"
        }
@@ -24091,21 +24091,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de cierre de la devolución",
        "Fecha de nota de crédito − fecha de solicitud en LARK",
        "Por caso",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "≤5 días hábiles"
       ],
       [
        "Devoluciones sobre el total de pedidos del período",
        "Devoluciones ÷ total de pedidos",
        "Mensual",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "Referencia de seguimiento (volumen bajo esperado)"
       ],
       [
        "Devoluciones con producto recibido directo en bodega",
        "Recibidas directo ÷ total de devoluciones",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "100% tras el ajuste del flujo"
       ]
      ]
@@ -24128,47 +24128,47 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Extrae diariamente la data transaccional de facturación y cobranza desde Odoo."
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Procesa la data en el dashboard comercial externo, actualizando el semáforo de cumplimiento por marca/cliente/país/vendedor."
       },
       {
        "id": "a3",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Revisa semanalmente con su gerente el avance de su cartera contra la meta."
       },
       {
        "id": "a4",
-       "rol": "Gerente Comercial (País / Canal)",
+       "rol": "Gerente Comercial",
        "texto": "Envía el reporte semanal a la Gerencia Regional Comercial / Retail con resultado, proyección y temas pendientes."
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional Comercial (Mayoreo)",
+       "rol": "Gerente de Unidad de Negocio de Ventas al Mayor",
        "texto": "Presenta la lectura ejecutiva a la Junta / Comité Directivo con el estado regional."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente Comercial (País / Canal)",
-       "Gerente Regional Comercial (Mayoreo)"
+       "Analista de Tecnología y Sistemas",
+       "Ejecutivo Comercial",
+       "Gerente Comercial",
+       "Gerente de Unidad de Negocio de Ventas al Mayor"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
-        "n": "Cierre del día — actualización automática de la data"
+        "n": "Cierre del día y carga automática de datos"
        },
        {
         "id": "n1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Extraer data transaccional desde Odoo",
         "sistemas": [
@@ -24177,7 +24177,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Procesar y publicar el dashboard comercial",
         "sistemas": [
@@ -24186,25 +24186,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Revisar avance semanal de la cartera con el gerente"
        },
        {
         "id": "n4",
-        "carril": "Gerente Comercial (País / Canal)",
+        "carril": "Gerente Comercial",
         "tipo": "tarea",
         "n": "Enviar reporte semanal a la Gerencia Regional"
        },
        {
         "id": "n5",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "tarea",
         "n": "Presentar lectura ejecutiva a la Junta"
        },
        {
         "id": "n6",
-        "carril": "Gerente Regional Comercial (Mayoreo)",
+        "carril": "Gerente de Unidad de Negocio de Ventas al Mayor",
         "tipo": "fin",
         "n": "Dashboard vigente y decisiones de ajuste comunicadas"
        }
@@ -24277,21 +24277,21 @@ window.MANUAL_CONTENIDO = {
        "Actualización diaria del dashboard sin incidencia",
        "Días con actualización correcta ÷ total de días del período",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "≥95%"
       ],
       [
        "Reportes semanales entregados a tiempo",
        "Reportes a tiempo ÷ total de países",
        "Semanal",
-       "Gerente Comercial (País / Canal)",
+       "Gerente Comercial",
        "100%"
       ],
       [
        "Cumplimiento regional contra meta (semáforo verde)",
        "Países/marcas en verde ÷ total",
        "Mensual",
-       "Gerente Regional Comercial (Mayoreo)",
+       "Gerente de Unidad de Negocio de Ventas al Mayor",
        "Referencia de seguimiento"
       ]
      ]
@@ -24306,8 +24306,8 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual reúne cómo se opera hoy —y cómo debería operarse de forma homologada— la venta al detal de Grupo Kenex: las tiendas y kioscos propios de Casio y Cubitt en la región. Sirve como referencia única para que un país nuevo, una tienda nueva o una persona nueva en el cargo puedan operar bajo el mismo estándar, sin depender de que alguien \"lo sepa de memoria\".",
     "alcance": "Desde la planificación comercial y el pronóstico por tienda hasta el cierre de caja, el control de inventario y la garantía en el punto de venta. No incluye la venta mayorista (macro 8, Ventas Mayor) ni el canal de comercio electrónico (macro 10, Ventas Web), aunque los tres canales comparten catálogo e inventario y coordinan campañas y disponibilidad de producto.",
     "audiencia": [
-     "Gerente Regional de Retail (LATAM)",
-     "Gerente de Ventas al Detal por país",
+     "Gerente de Unidad de Negocio de Retail",
+     "Gerente de Ventas por país",
      "Supervisores de tienda (Casio, Cubitt, Inventario)",
      "Gerente de Tienda y Subgerente",
      "Gerencia de Operaciones y Logística",
@@ -24321,12 +24321,12 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Regional",
-      "Gerente Regional de Retail (LATAM)",
+      "Gerente de Unidad de Negocio de Retail",
       "Homologa la estrategia entre países, aprueba el forecast regional y consolida indicadores en la torre de control."
      ],
      [
       "País",
-      "Gerente de Ventas al Detal (país)",
+      "Gerente de Ventas",
       "Ejecuta la estrategia local, aprueba pedidos de reposición sobre el umbral del país y decide transferencias entre tiendas."
      ],
      [
@@ -24441,35 +24441,35 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Gerente Regional de Retail (LATAM)",
+      "Gerente de Unidad de Negocio de Retail",
       "Regional",
       "Homologa estrategia, forecast y esquemas de comisión entre países; desarrolla la torre de control.",
       "Ajustes de forecast regional dentro de lo aprobado; incorporación de franquicias bajo el esquema homologado.",
       "Presupuesto y expansión (nuevas tiendas) escalan a la Junta / Comité Directivo."
      ],
      [
-      "Gerente de Ventas al Detal (país)",
+      "Gerente de Ventas",
       "País",
       "Ejecuta la estrategia local; aprueba reposición sobre el umbral del país; decide transferencias entre tiendas.",
       "Ajustes al sugerido de reposición; transferencias entre tiendas del mismo país.",
       "Pedidos que exceden el umbral local escalan al Gerente Regional; incidencias de transporte escalan a Operaciones y Logística."
      ],
      [
-      "Supervisor de tienda (Casio / Cubitt / Inventario)",
+      "Supervisor de Operaciones (Retail)",
       "País — varios puntos",
       "Visitas, auditoría de instalaciones, capacitación, apoyo operativo en caja y atención.",
       "Llamados de atención verbales al personal de tienda; ajustes menores de inventario por diferencia de color.",
-      "Reincidencias de personal y faltantes injustificados escalan al Gerente de Ventas al Detal."
+      "Reincidencias de personal y faltantes injustificados escalan al Gerente de Ventas."
      ],
      [
       "Gerente de Tienda",
       "Punto de operación",
       "Ejecución diaria: caja, inventario, personal, garantías, cumplimiento del proceso de reposición.",
       "Aprobación de vacaciones sujeta a cobertura; primera instancia ante incidencias de personal.",
-      "Faltantes de personal, incidencias reincidentes y desviaciones de meta escalan al Supervisor o al Gerente de Ventas al Detal."
+      "Faltantes de personal, incidencias reincidentes y desviaciones de meta escalan al Supervisor o al Gerente de Ventas."
      ],
      [
-      "Gestión del Talento Humano / Mercadeo / Visual Merchandising / TI / Logística",
+      "Áreas de soporte (Recursos Humanos, Mercadeo, Visual Merchandising, TI y Logística)",
       "Transversal",
       "Co-responsables funcionales en aperturas, remodelaciones, dotación y campañas.",
       "Dentro de su función (p. ej. distribución de dotación una vez aprobado el headcount).",
@@ -24481,7 +24481,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión semanal de gerentes de tienda (por país)",
       "Alinear operación de la semana: promociones, pendientes, novedades de sistema o personal.",
       "Semanal (lunes)",
-      "Gerente de Ventas al Detal · Supervisores · Gerentes y Subgerentes de tienda",
+      "Gerente de Ventas · Supervisores · Gerentes y Subgerentes de tienda",
       "Ajustes operativos de la semana",
       "Reportes fotográficos y de KPI de cada tienda",
       "Acuerdos operativos y tareas pendientes de la semana"
@@ -24490,7 +24490,7 @@ window.MANUAL_CONTENIDO = {
       "Cierre ejecutivo mensual (regional)",
       "Revisar el negocio a nivel regional: ventas, inventario, P&L por tienda, forecast.",
       "Mensual",
-      "Gerente Regional de Retail · Junta / Comité Directivo (aprobador del presupuesto)",
+      "Gerente de Unidad de Negocio de Retail · Junta / Comité Directivo (aprobador del presupuesto)",
       "Ajustes de forecast y presupuesto; continuidad de proyectos de expansión",
       "Consolidado de ventas, inventario y P&L por tienda y país",
       "Reporte a la Junta y forecast ajustado para el resto del ciclo"
@@ -24499,7 +24499,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión de apertura o remodelación (por proyecto)",
       "Coordinar el montaje de una tienda nueva o la renovación de una existente.",
       "Semanal mientras dura el proyecto",
-      "Gerente de Ventas al Detal · Visual Merchandising · Mercadeo · Supervisión · Arquitecto (proveedor externo) · Administración",
+      "Gerente de Ventas · Visual Merchandising · Mercadeo · Supervisión · Arquitecto (proveedor externo) · Administración",
       "Aprobación del render final y del cronograma de montaje",
       "Presupuesto, plano del local, calendario de apertura",
       "Tienda lista para operar y acta de lecciones aprendidas (informal, no documentada hoy)"
@@ -24714,128 +24714,128 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "9.1 Planificación comercial y forecast",
-      "Gerente Regional de Retail",
+      "Gerente de Unidad de Negocio de Retail",
       "Junta / Comité Directivo",
-      "Planificador Financiero · Gerente de Ventas al Detal",
+      "Coordinador Corporativo de Planificación y Control Financiero · Gerente de Ventas",
       "Gerente de Tienda"
      ],
      [
       "9.2 Torre de control y KPI",
-      "Analista de Sistemas / Datos",
-      "Gerente Regional de Retail",
-      "Gerente de Ventas al Detal",
+      "Analista de Tecnología y Sistemas",
+      "Gerente de Unidad de Negocio de Retail",
+      "Gerente de Ventas",
       "Junta / Comité Directivo"
      ],
      [
       "9.3 Reposición de tiendas y kioscos",
-      "Coordinador(a) de Logística y Bodega",
-      "Gerente de Ventas al Detal (País)",
-      "Gerente de Ventas al Detal · Gerente de Tienda",
+      "Coordinador de Operaciones",
+      "Gerente de Ventas",
+      "Gerente de Ventas · Gerente de Tienda",
       "Gerente de Operaciones y Logística"
      ],
      [
       "9.4 Transferencias entre tiendas",
-      "Gerente de Ventas al Detal (País)",
-      "Gerente de Ventas al Detal (País)",
+      "Gerente de Ventas",
+      "Gerente de Ventas",
       "Gerente de Tienda",
-      "Auxiliar / Ayudante de Bodega y Tráfico"
+      "Ayudante de Almacén"
      ],
      [
       "9.5 Cierre de caja diario",
       "Gerente de Tienda",
-      "Gerente de Ventas al Detal (País)",
+      "Gerente de Ventas",
       "—",
-      "Gerente Regional de Retail"
+      "Gerente de Unidad de Negocio de Retail"
      ],
      [
       "9.6 Operación diaria de tienda",
       "Gerente de Tienda",
-      "Gerente de Ventas al Detal (País)",
-      "Gerente de Ventas al Detal (País)",
+      "Gerente de Ventas",
+      "Gerente de Ventas",
       "—"
      ],
      [
       "9.7 Supervisión y visitas a tienda",
-      "Gerente de Ventas al Detal (País)",
-      "Gerente de Ventas al Detal (País)",
+      "Gerente de Ventas",
+      "Gerente de Ventas",
       "Gerente de Tienda",
-      "Gerente Regional de Retail"
+      "Gerente de Unidad de Negocio de Retail"
      ],
      [
       "9.8 Apertura de tienda o kiosco",
-      "Gerente de Proyectos (PMO)",
-      "Gerente Regional de Retail",
-      "Planificador Financiero · Arquitecto",
+      "Gerente de Proyectos",
+      "Gerente de Unidad de Negocio de Retail",
+      "Coordinador Corporativo de Planificación y Control Financiero · Arquitecto",
       "Junta / Comité Directivo"
      ],
      [
       "9.9 Remodelación de tienda",
-      "Coordinador(a) de Visual Merchandising (país)",
-      "Gerente Regional de Retail",
+      "Coordinador de Mercadeo (VM)",
+      "Gerente de Unidad de Negocio de Retail",
       "Arquitecto / Proveedor de Remodelación",
-      "Gerente de Proyectos (PMO)"
+      "Gerente de Proyectos"
      ],
      [
       "9.10 Gestión de franquicias Cubitt",
-      "Gerente Regional de Retail",
+      "Gerente de Unidad de Negocio de Retail",
       "Junta / Comité Directivo",
       "Franquiciado",
-      "Gerente de Visual Merchandising"
+      "Gerente Corporativo de Visual Merchandising"
      ],
      [
       "9.11 Socios y partners regionales",
-      "Gerente Regional de Retail",
-      "Gerente Regional de Retail",
-      "Planificador Financiero · Analista de Sistemas / Datos",
+      "Gerente de Unidad de Negocio de Retail",
+      "Gerente de Unidad de Negocio de Retail",
+      "Coordinador Corporativo de Planificación y Control Financiero · Analista de Tecnología y Sistemas",
       "Junta / Comité Directivo"
      ],
      [
       "9.12 Auditoría y autoauditoría de tienda",
       "Gerente de Tienda",
-      "Gerente Regional de Retail",
-      "Gerente de Ventas al Detal (País)",
-      "Gerente de Ventas al Detal (País)"
+      "Gerente de Unidad de Negocio de Retail",
+      "Gerente de Ventas",
+      "Gerente de Ventas"
      ],
      [
       "9.13 Garantías y servicio postventa",
       "Gerente de Tienda",
-      "Gerente de Postventa (corporativo)",
-      "Técnico(a) de Servicio / Relojero(a) · Especialista de Producto",
+      "Gerente de Unidad de Negocio de Postventa",
+      "Analista de Servicio Técnico · Especialista de Producto",
       "Cliente"
      ],
      [
       "9.14 Inventarios selectivos y general",
       "Gerente de Tienda",
-      "Gerente de Ventas al Detal (País)",
-      "Supervisor(a) de Bodega / Despacho",
-      "Gerente de Ventas al Detal (País)"
+      "Gerente de Ventas",
+      "Supervisor de Bodega",
+      "Gerente de Ventas"
      ],
      [
       "9.15 Manejo de efectivo",
       "Gerente de Tienda",
-      "Coordinador(a) de Tesorería / Cobranzas",
-      "Auxiliar / Ayudante de Bodega y Tráfico",
+      "Coordinador de Administración y Finanzas (Tesorería)",
+      "Ayudante de Almacén",
       "—"
      ],
      [
       "9.16 Gestión operativa del personal",
       "Gerente de Tienda",
-      "Gerente de Ventas al Detal (País)",
-      "Coordinador(a) de Recursos Humanos",
-      "Gerente Regional de Retail"
+      "Gerente de Ventas",
+      "Coordinador de Recursos Humanos",
+      "Gerente de Unidad de Negocio de Retail"
      ],
      [
       "9.17 Comisiones e incentivos",
-      "Analista de Recursos Humanos / Nómina",
-      "Gerente Regional de Retail",
-      "Planificador Financiero · Gerente de Tienda",
+      "Analista de Recursos Humanos",
+      "Gerente de Unidad de Negocio de Retail",
+      "Coordinador Corporativo de Planificación y Control Financiero · Gerente de Tienda",
       "—"
      ],
      [
       "9.18 Mantenimiento e incidencias",
-      "Gerente de Ventas al Detal (País)",
-      "Gerente de Ventas al Detal (País)",
-      "Coordinador(a) de Sistemas · Contabilidad",
+      "Gerente de Ventas",
+      "Gerente de Ventas",
+      "Coordinador de Sistemas · Contabilidad",
       "Administración del Centro Comercial"
      ]
     ],
@@ -24844,13 +24844,13 @@ window.MANUAL_CONTENIDO = {
       "Odoo (ERP)",
       "Pedidos, traslados, facturación, cierre de caja, inventarios",
       "9.3 · 9.4 · 9.5 · 9.13 · 9.14",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Lark",
       "Comunicación de campo, garantías Cubitt, reportería",
       "9.3 · 9.6 · 9.13 · 9.18",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "WhatsApp",
@@ -24862,7 +24862,7 @@ window.MANUAL_CONTENIDO = {
       "Cuadro consolidado (Drive) / Torre de control (en desarrollo)",
       "KPI diario, forecast, consolidado regional",
       "9.1 · 9.2 · 9.5 · 9.11",
-      "Gerente Regional de Retail"
+      "Gerente de Unidad de Negocio de Retail"
      ],
      [
       "Follow Up",
@@ -24874,13 +24874,13 @@ window.MANUAL_CONTENIDO = {
       "WMS",
       "Preparación de pedidos; inventarios con tablet",
       "9.3 · 9.14",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Cisco",
       "Registro paralelo de garantías (Venezuela)",
       "9.13",
-      "Gerente de Postventa (corporativo)"
+      "Gerente de Unidad de Negocio de Postventa"
      ]
     ],
     "interfaces_detalle": [
@@ -24986,17 +24986,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Inicia el ciclo anual definiendo los supuestos regionales: crecimiento esperado, aperturas planeadas y contexto macro por país."
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Extrae y normaliza la venta histórica por tienda desde Odoo como base cuantitativa del pronóstico."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Propone el ajuste por contexto local —evento del país, apertura prevista, estacionalidad— sobre la base regional."
       },
       {
@@ -25006,7 +25006,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Consolida y mensualiza el forecast regional por tienda y por país para presentarlo a la Junta."
       },
       {
@@ -25016,34 +25016,34 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Comunica por Lark la meta individual mensualizada a cada gerente de tienda, y el Gerente Regional presenta el avance mensual contra el forecast en la reunión ejecutiva."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional de Retail",
-       "Analista de Sistemas / Datos",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Unidad de Negocio de Retail",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Ventas",
        "Gerente de Administración y Finanzas",
        "Comité Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "inicio",
         "n": "Inicia el ciclo anual de planificación"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Definir supuestos regionales del ciclo"
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Extraer y normalizar venta histórica por tienda",
         "sistemas": [
@@ -25052,7 +25052,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Proponer ajuste por contexto local",
         "sistemas": [
@@ -25067,7 +25067,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Consolidar y mensualizar forecast regional"
        },
@@ -25085,7 +25085,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Comunicar meta individual a cada tienda",
         "sistemas": [
@@ -25094,7 +25094,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Presentar avance mensual contra forecast",
         "sistemas": [
@@ -25103,7 +25103,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "fin",
         "n": "Forecast vigente y comunicado"
        }
@@ -25198,21 +25198,21 @@ window.MANUAL_CONTENIDO = {
        "Precisión del forecast",
        "Venta real ÷ venta pronosticada, por tienda y por mes",
        "Mensual",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "±10%"
       ],
       [
        "Tiendas con meta comunicada antes del inicio del mes",
        "Tiendas notificadas a tiempo ÷ total de tiendas",
        "Mensual",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "100%"
       ],
       [
        "Tiempo de aprobación del forecast por la Junta",
        "Fecha de aprobación − fecha de presentación",
        "Anual / por ciclo",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "≤ 2 semanas"
       ]
      ]
@@ -25240,41 +25240,41 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Verifica que todas las tiendas de su zona hayan cargado su fila antes del corte; si falta alguna, la persigue directamente por Lark o llamada."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Ejecuta consultas automáticas (queries) contra el ERP Odoo de cada país para traer venta, inventario y cobertura, sin depender de que todos usen el mismo sistema."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Consolida el diligenciamiento manual y las consultas automáticas en el tablero regional retail —la torre de control—, incluyendo franquicias y socios con acceso por query."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Revisa el tablero y define la acción correctiva para cada tienda que queda rezagada frente a su meta o su conversión."
       },
       {
        "id": "a5b",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Revisa el tablero contra la meta de cada país y valida las cifras antes de llevarlas a la lectura ejecutiva: lo que se presenta ya viene contrastado, no se contrasta en la reunión."
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Presenta la lectura ejecutiva regional una vez al mes a la Junta, con el estado de cada país, marca y proyecto de expansión."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Gerente de Ventas al Detal (País)",
-       "Analista de Sistemas / Datos",
-       "Gerente Regional de Retail"
+       "Gerente de Ventas",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Unidad de Negocio de Retail"
       ],
       "nodos": [
        {
@@ -25294,13 +25294,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Todas las tiendas cargaron su fila?"
        },
        {
         "id": "n2alt",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Perseguir carga faltante del punto",
         "sistemas": [
@@ -25309,7 +25309,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Ejecutar consultas automáticas a los ERP",
         "sistemas": [
@@ -25318,7 +25318,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Consolidar y publicar el tablero regional",
         "sistemas": [
@@ -25327,25 +25327,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Definir acción correctiva por tienda rezagada"
        },
        {
         "id": "n5b",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Revisar KPI contra meta y validar cifras"
        },
        {
         "id": "n6",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Presentar lectura ejecutiva regional"
        },
        {
         "id": "n7",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "fin",
         "n": "Tablero publicado y acciones abiertas"
        }
@@ -25436,21 +25436,21 @@ window.MANUAL_CONTENIDO = {
        "Tiendas con fila diaria cargada a tiempo",
        "Tiendas que cargaron antes del corte ÷ total de tiendas",
        "Diaria",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "100%"
       ],
       [
        "Tiempo entre cierre de caja y publicación del tablero",
        "Hora de publicación del tablero − hora de cierre de caja",
        "Diaria / semanal",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "≤ 24 horas"
       ],
       [
        "Cobertura de países y franquicias integrados a la torre",
        "Países/franquicias en la torre ÷ total de países/franquicias",
        "Mensual",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Creciente hasta 100%"
       ]
      ]
@@ -25472,13 +25472,13 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "En el corte semanal, la coordinación de logística genera el sugerido de reposición por tienda cruzando el inventario disponible y la venta reciente registrada en Odoo, y lo distribuye a cada punto de venta de la región para su revisión local."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Ventas al Detal (País)",
-       "texto": "El Gerente de Ventas al Detal ajusta el sugerido según la capacidad física del punto —tienda o kiosco— y el patrón de venta local, evitando enviar producto que el punto no puede exhibir o absorber en el ciclo (por ejemplo, un pedido puntual grande que no se repetirá)."
+       "rol": "Gerente de Ventas",
+       "texto": "El Gerente de Ventas ajusta el sugerido según la capacidad física del punto —tienda o kiosco— y el patrón de venta local, evitando enviar producto que el punto no puede exhibir o absorber en el ciclo (por ejemplo, un pedido puntual grande que no se repetirá)."
       },
       {
        "id": "a3",
@@ -25487,8 +25487,8 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Gerente de Ventas al Detal (País)",
-       "texto": "El Gerente de Ventas al Detal del país valida si el pedido consolidado excede el umbral de aprobación local: por debajo, el pedido sigue su curso regular; por encima, se eleva para aprobación en el nivel regional antes de que la bodega pueda tomarlo."
+       "rol": "Gerente de Ventas",
+       "texto": "El Gerente de Ventas del país valida si el pedido consolidado excede el umbral de aprobación local: por debajo, el pedido sigue su curso regular; por encima, se eleva para aprobación en el nivel regional antes de que la bodega pueda tomarlo."
       },
       {
        "id": "a5",
@@ -25497,7 +25497,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "El Auxiliar de Bodega y Tráfico prepara físicamente la mercancía por punto de venta y la despacha, generando la plantilla de traslado masiva en el sistema —WMS o dispositivo móvil— que respalda cada bulto entregado."
       },
       {
@@ -25508,22 +25508,22 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Logística y Bodega",
-       "Gerente de Ventas al Detal (País)",
+       "Coordinador de Operaciones",
+       "Gerente de Ventas",
        "Gerente de Tienda",
        "Gerente de Operaciones y Logística",
-       "Auxiliar / Ayudante de Bodega y Tráfico"
+       "Ayudante de Almacén"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "inicio",
         "n": "Corte semanal de reposición"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Generar sugerido semanal por tienda",
         "sistemas": [
@@ -25532,7 +25532,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Ajustar sugerido por capacidad y patrón local"
        },
@@ -25547,13 +25547,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Excede umbral de aprobación local?"
        },
        {
         "id": "n4alt",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Aprobar pedido en nivel regional"
        },
@@ -25568,7 +25568,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Preparar y despachar la mercancía",
         "sistemas": [
@@ -25642,7 +25642,7 @@ window.MANUAL_CONTENIDO = {
      "filas": [
       [
        "Dependencia de una persona única para el sugerido regional",
-       "El cálculo del sugerido de reposición de toda la región recae en una sola Coordinador(a) de Logística y Bodega, sin respaldo documentado.",
+       "El cálculo del sugerido de reposición de toda la región recae en una sola Coordinador de Operaciones, sin respaldo documentado.",
        "Alta",
        "Alto",
        "Documentar el criterio de cálculo del sugerido y entrenar una persona de respaldo."
@@ -25691,21 +25691,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de ciclo del pedido",
        "Fecha de mercancía disponible en el punto − fecha de corte del sugerido",
        "Semanal",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "≤ 5 días hábiles"
       ],
       [
        "Ajuste manual del sugerido",
        "Pedidos con cambio del Supervisor o Gerente de Tienda ÷ total de pedidos de la semana",
        "Semanal",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Tendencia descendente"
       ],
       [
        "Quiebres de stock en punto de venta",
        "SKU críticos sin disponibilidad en el punto ÷ SKU críticos del catálogo del punto",
        "Semanal",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "A validar con el equipo"
       ]
      ]
@@ -25715,7 +25715,7 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "texto": "Cubre el movimiento de mercancía entre tiendas del mismo país para cerrar una venta urgente o rebalancear stock, incluidas las restricciones aduanales locales que aplican a algunos destinos. No incluye la reposición periódica desde bodega central (proceso 9.3) ni el traslado internacional entre países, que pertenece a Logística y Operaciones (macro 7).",
-     "nota_estado": "En Venezuela, la autorización para este tipo de traslado se delegó recientemente a los gerentes de tienda cuando el movimiento es dentro del mismo centro comercial; fuera de esa red, la sigue aprobando la Gerente de Ventas al Detal."
+     "nota_estado": "En Venezuela, la autorización para este tipo de traslado se delegó recientemente a los gerentes de tienda cuando el movimiento es dentro del mismo centro comercial; fuera de esa red, la sigue aprobando la Gerente de Ventas."
     },
     "dueno": {
      "estado": "borrador"
@@ -25733,17 +25733,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Líder de Administración / Importaciones",
+       "rol": "Coordinador de Importaciones",
        "texto": "Si el traslado cruza una restricción aduanal regional —como el caso de Margarita, que exige trámite ante el ente aduanal por impuesto de salida— gestiona el permiso antes de mover la mercancía."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Autoriza el traslado y lo registra en Odoo; en Venezuela esta autorización está delegada al Gerente de Tienda cuando el movimiento es dentro del mismo centro comercial."
       },
       {
        "id": "a4",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Prepara la mercancía y la entrega físicamente al punto de venta destino, priorizando el transporte que ya circula esa ruta cuando es posible."
       },
       {
@@ -25755,9 +25755,9 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Gerente de Ventas al Detal (País)",
-       "Líder de Administración / Importaciones",
-       "Auxiliar / Ayudante de Bodega y Tráfico"
+       "Gerente de Ventas",
+       "Coordinador de Importaciones",
+       "Ayudante de Almacén"
       ],
       "nodos": [
        {
@@ -25777,19 +25777,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Requiere trámite aduanal?"
        },
        {
         "id": "n2alt",
-        "carril": "Líder de Administración / Importaciones",
+        "carril": "Coordinador de Importaciones",
         "tipo": "tarea",
         "n": "Tramitar el permiso de salida ante la aduana"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Autorizar y registrar el traslado",
         "sistemas": [
@@ -25798,7 +25798,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Preparar y entregar la mercancía al punto destino"
        },
@@ -25893,21 +25893,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo entre solicitud y disponibilidad en destino",
        "Hora de disponibilidad − hora de solicitud",
        "Por evento",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "≤ 24h dentro del mismo centro comercial"
       ],
       [
        "Traslados registrados en Odoo antes de la salida física",
        "Traslados registrados a tiempo ÷ total de traslados",
        "Semanal",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "100%"
       ],
       [
        "Transferencias por rebalanceo vs. por venta urgente",
        "Traslados por sobrestock ÷ total de traslados del mes",
        "Mensual",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "Referencia de gestión"
       ]
      ]
@@ -25944,19 +25944,19 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Revisa el consolidado de todas las tiendas y, si encuentra un monto o una cantidad de facturas que no calza, indaga la causa con Sistemas antes de aceptar el cierre."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Alimenta el cuadro histórico regional con el resultado del día, base del ticket promedio, la unidad por transacción y la comparación contra el mismo mes del año anterior."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Gerente de Ventas al Detal (País)"
+       "Gerente de Ventas"
       ],
       "nodos": [
        {
@@ -25991,19 +25991,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Se detecta no conformidad?"
        },
        {
         "id": "n4alt",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Revisar la causa con Sistemas antes de aceptar"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Alimentar el consolidado regional con el histórico del mes",
         "sistemas": [
@@ -26012,7 +26012,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "fin",
         "n": "Cierre cuadrado y disponible para la torre de control"
        }
@@ -26095,21 +26095,21 @@ window.MANUAL_CONTENIDO = {
        "Tiendas con cierre diligenciado el mismo día",
        "Tiendas que cerraron a tiempo ÷ total de tiendas",
        "Diaria",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "100%"
       ],
       [
        "Incidencias de cierre no cuadrado",
        "Cierres con diferencia sin explicar ÷ total de cierres del mes",
        "Mensual",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "Tendencia descendente"
       ],
       [
        "Tiempo de resolución de una anomalía de cierre",
        "Hora de resolución − hora de detección",
        "Por evento",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "≤ 24 horas"
       ]
      ]
@@ -26132,37 +26132,37 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Encargado(a) de Tienda",
+       "rol": "Subgerente de Tienda",
        "texto": "Al abrir, verifica que el sistema tenga la fecha y la tasa del día actualizadas y que la cartelera fiscal esté vigente y visible."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) de Ventas - Tienda",
+       "rol": "Asesor de Ventas",
        "texto": "Revisa que la exhibición esté agrupada por línea de producto según el estándar y que las vitrinas estén limpias y con el precio visible."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) de Ventas - Tienda",
+       "rol": "Asesor de Ventas",
        "texto": "Recibe al cliente bajo el protocolo de servicio de la marca —uniforme, carnet y la norma de uso del celular en sala— e identifica qué busca: para quién es, para qué uso y con qué presupuesto."
       },
       {
        "id": "a4",
-       "rol": "Asesor(a) de Ventas - Tienda",
+       "rol": "Asesor de Ventas",
        "texto": "Muestra el producto y asesora sobre él: funciones, diferencia entre modelos, garantía y cuidado. Es la parte del trabajo que distingue una tienda de marca de un mostrador, y la que exige que el asesor conozca la línea."
       },
       {
        "id": "a5",
-       "rol": "Asesor(a) de Ventas - Tienda",
+       "rol": "Asesor de Ventas",
        "texto": "Resuelve las objeciones y las preguntas del cliente —precio frente a otra marca, disponibilidad de otro color o talla, condiciones de la garantía— y propone la alternativa que encaje cuando el modelo que pide no está."
       },
       {
        "id": "a6",
-       "rol": "Asesor(a) de Ventas - Tienda",
+       "rol": "Asesor de Ventas",
        "texto": "Cierra la venta: cobra por el medio de pago que el cliente elija, emite la factura y entrega el producto con su empaque, su garantía y el comprobante. En la mayoría de los puntos no hay cajero: el mismo asesor que atiende es el que cobra y factura."
       },
       {
        "id": "a7",
-       "rol": "Asesor(a) de Ventas - Tienda",
+       "rol": "Asesor de Ventas",
        "texto": "Cuando el cliente no compra, registra el motivo —no estaba el modelo, no estaba la talla o el color, el precio, o solo miraba—. Es el único rastro de la demanda que la tienda no pudo atender, y el que dice qué reponer."
       },
       {
@@ -26178,62 +26178,62 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Encargado(a) de Tienda",
-       "Asesor(a) de Ventas - Tienda",
+       "Subgerente de Tienda",
+       "Asesor de Ventas",
        "Gerente de Tienda"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Encargado(a) de Tienda",
+        "carril": "Subgerente de Tienda",
         "tipo": "inicio",
         "n": "Apertura del horario comercial"
        },
        {
         "id": "n1",
-        "carril": "Encargado(a) de Tienda",
+        "carril": "Subgerente de Tienda",
         "tipo": "tarea",
         "n": "Verificar sistema, tasa del día y cartelera fiscal"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Ventas - Tienda",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Revisar exhibición, limpieza y precio visible"
        },
        {
         "id": "n3",
-        "carril": "Asesor(a) de Ventas - Tienda",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Recibir al cliente e identificar qué busca"
        },
        {
         "id": "n4",
-        "carril": "Asesor(a) de Ventas - Tienda",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Mostrar el producto y asesorar sobre él"
        },
        {
         "id": "n5",
-        "carril": "Asesor(a) de Ventas - Tienda",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Resolver objeciones y preguntas"
        },
        {
         "id": "n6",
-        "carril": "Asesor(a) de Ventas - Tienda",
+        "carril": "Asesor de Ventas",
         "tipo": "decision",
         "n": "¿Cierra la compra?"
        },
        {
         "id": "n6alt",
-        "carril": "Asesor(a) de Ventas - Tienda",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Registrar el motivo de la no compra"
        },
        {
         "id": "n7",
-        "carril": "Asesor(a) de Ventas - Tienda",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Cobrar, facturar y entregar el producto",
         "sistemas": [
@@ -26376,14 +26376,14 @@ window.MANUAL_CONTENIDO = {
        "Incidencias escaladas por tienda",
        "Incidencias escaladas en el mes por tienda",
        "Mensual",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "Referencia de gestión"
       ],
       [
        "Resultado de auditoría o visita de supervisión",
        "Hallazgos críticos por visita",
        "Mensual",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "Sin hallazgos críticos"
       ]
      ]
@@ -26405,27 +26405,27 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Programa la ruta semanal para cubrir todos los puntos de venta a su cargo, agrupando por cercanía geográfica para aprovechar el tiempo de traslado."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "En cada visita revisa exhibición, cumplimiento de uniforme y carnet, funcionamiento de sistemas y cámaras, y el estado general de la instalación."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Cuando detecta una desviación del estándar, la corrige en el momento si es sencilla, o la deja como observación formal al Gerente de Tienda si requiere seguimiento."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Acompaña al Gerente de Tienda en la resolución de lo pendiente, incluidas incidencias que el gerente escaló durante la semana."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Registra la visita —hoy como acta en papel en Venezuela, por Lark en Panamá— con los hallazgos y las responsabilidades asignadas."
       },
       {
@@ -26435,37 +26435,37 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Lleva los hallazgos relevantes a la reunión semanal de gerentes de tienda para que se conviertan en acuerdos operativos de la semana."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "Gerente de Tienda"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "inicio",
         "n": "Programación semanal de ruta de visitas"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Visitar el punto y revisar exhibición, uniforme y sistemas"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Se detecta una desviación del estándar?"
        },
        {
         "id": "n2alt",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Corregir en el momento o dejar observación"
        },
@@ -26477,7 +26477,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Registrar la visita (acta en papel o por Lark)",
         "sistemas": [
@@ -26486,13 +26486,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Llevar hallazgos a la reunión semanal de gerentes"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "fin",
         "n": "Punto verificado, con hallazgos y seguimiento asignado"
        }
@@ -26543,7 +26543,7 @@ window.MANUAL_CONTENIDO = {
        "El caso de Panamá (11 tiendas con un supervisor) deja sin cobertura de visita a toda la operación si esa persona falta.",
        "Media",
        "Alto",
-       "Formar un respaldo cruzado (otro supervisor o el Gerente de Ventas al Detal) para semanas de ausencia."
+       "Formar un respaldo cruzado (otro supervisor o el Gerente de Ventas) para semanas de ausencia."
       ],
       [
        "Registro en papel sin centralizar",
@@ -26575,21 +26575,21 @@ window.MANUAL_CONTENIDO = {
        "Puntos de venta visitados según cadencia programada",
        "Visitas realizadas ÷ visitas programadas",
        "Semanal",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "100%"
       ],
       [
        "Hallazgos recurrentes en 3 visitas consecutivas",
        "Hallazgos repetidos por tienda",
        "Mensual",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "Tendencia descendente"
       ],
       [
        "Tiempo entre el hallazgo y su cierre",
        "Fecha de cierre − fecha de hallazgo",
        "Por hallazgo",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "≤ 1 semana"
       ]
      ]
@@ -26611,32 +26611,32 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Recibe o detecta la oportunidad de local y decide si vale la pena estudiarla. Llega por varias vías —la propuesta de un centro comercial, la gerencia del país que ve una plaza desatendida, un corredor inmobiliario, o la propia estrategia de expansión de la marca— y la primera criba es de criterio comercial, no financiera: tránsito, perfil del público y presencia de la competencia."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Contabilidad / Administración / Asesoría Legal",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Elabora el ACP —análisis de conveniencia del proyecto— del local candidato: proyección de ventas, gastos de operación, inversión inicial, margen y período de recuperación."
       },
       {
        "id": "a3",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Revisa el ACP y decide. Si el negocio no se sostiene, el local se descarta aquí, antes de comprometer ningún gasto y antes de negociar nada."
       },
       {
        "id": "a4",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Negocia con el centro comercial o el propietario las condiciones del espacio: canon o precio de compra, plazo, metros y ubicación dentro del centro, aporte a remodelación y fecha de entrega del local. Es donde el ACP se confirma o se cae, porque hasta aquí el costo del espacio era un supuesto."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración / Asesoría Legal",
-       "texto": "Formaliza el contrato de arrendamiento o compraventa con las condiciones cerradas y lo incorpora al ACP como costo en firme."
+       "rol": "Gerente de Administración y Finanzas",
+       "texto": "Formaliza el contrato de arrendamiento o compraventa con las condiciones cerradas (con revisión del Consultor Jurídico) y lo incorpora al ACP como costo en firme."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Abre el proyecto de apertura en la PMO con su fecha objetivo, su presupuesto y sus responsables, y es quien lo gobierna de aquí al cierre. Sin apertura formal, el montaje avanza por empuje de cada área y nadie responde por la fecha."
       },
       {
@@ -26646,91 +26646,91 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Gestiona los permisos que exige el local —alcaldía, bomberos, patente municipal, publicidad de fachada— en paralelo al montaje físico, porque son los que fijan la fecha real de apertura."
       },
       {
        "id": "a9",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Dimensiona la plantilla por turno respetando el límite legal de horas, coordina con Recursos Humanos la selección del personal y su formación en producto y protocolo antes de abrir."
       },
       {
        "id": "a10",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Monta la tienda según el estándar de la marca: mobiliario, exhibición por línea, iluminación, señalética y materiales de marca, con el layout aprobado como referencia."
       },
       {
        "id": "a11",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Habilita la infraestructura del punto: punto de venta y su conexión al sistema, red y conectividad, cámaras y control de acceso. Es trabajo de sistemas, no de visual: lo que visual monta es la tienda, no la instalación técnica."
       },
       {
        "id": "a12",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Inspecciona el punto antes del lanzamiento y da el visto bueno: que la exhibición cumpla el estándar, que el surtido inicial esté completo y bien presentado, que el personal esté formado y que la infraestructura funcione. Es el último filtro antes de abrir al público."
       },
       {
        "id": "a13",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Ejecuta la inauguración y cierra el proyecto, dejando el ACP archivado como línea base para medir después el retorno real contra el proyectado."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional de Retail",
-       "Gerente de Contabilidad / Administración / Asesoría Legal",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Unidad de Negocio de Retail",
+       "Gerente de Administración y Finanzas",
+       "Gerente de Proyectos",
        "Arquitecto (proveedor externo)",
-       "Gerente de Ventas al Detal (País)",
-       "Coordinador(a) de Visual Merchandising (país)",
-       "Coordinador(a) de Sistemas"
+       "Gerente de Ventas",
+       "Coordinador de Mercadeo (VM)",
+       "Coordinador de Sistemas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "inicio",
         "n": "Oportunidad de local"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Valorar si la oportunidad merece estudio"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Contabilidad / Administración / Asesoría Legal",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Elaborar el ACP del local candidato"
        },
        {
         "id": "n3",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "decision",
         "n": "¿El ACP es viable?"
        },
        {
         "id": "n3alt",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "fin",
         "n": "Local descartado"
        },
        {
         "id": "n4",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Negociar el espacio con el centro comercial"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración / Asesoría Legal",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Formalizar el contrato del local"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Abrir el proyecto en la PMO"
        },
@@ -26742,49 +26742,49 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Seguir el cumplimiento de las permisologías"
        },
        {
         "id": "n9",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Dimensionar, contratar y formar la plantilla"
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Montar la tienda al estándar de marca"
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Habilitar punto de venta, red y cámaras"
        },
        {
         "id": "n12",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "decision",
         "n": "¿Listo para abrir?"
        },
        {
         "id": "n12alt",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Cerrar los pendientes del punto"
        },
        {
         "id": "n13",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Inaugurar y cerrar el proyecto"
        },
        {
         "id": "n14",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "fin",
         "n": "Tienda operativa, ACP como línea base"
        }
@@ -26905,21 +26905,21 @@ window.MANUAL_CONTENIDO = {
        "Payback real vs. proyectado en el ACP",
        "Payback real ÷ payback proyectado, a los 3 años",
        "Anual (al cumplirse el plazo)",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Dentro de ±15% del ACP"
       ],
       [
        "Tiempo de apertura desde aprobación hasta inauguración",
        "Fecha de inauguración − fecha de aprobación",
        "Por proyecto",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "Según cronograma aprobado"
       ],
       [
        "Permisos vigentes al día de la inauguración",
        "Permisos obtenidos ÷ permisos requeridos",
        "Por proyecto",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100%"
       ]
      ]
@@ -26941,7 +26941,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Registra la necesidad de renovación —imagen envejecida, mobiliario dañado o un estándar de marca nuevo— en el plan de renovaciones del año y la prioriza frente a las demás pendientes, agrupando en una sola intervención lo que haya que hacer en el mismo punto para no cerrarlo dos veces."
       },
       {
@@ -26951,27 +26951,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Fija el estándar al que tiene que llegar el punto según el concepto de tienda vigente (proceso 16.11): qué versión de la imagen de marca aplica, qué mobiliario y qué señalética corresponden, y qué se conserva de lo que ya hay."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Prepara la propuesta y el render de la intervención con el proveedor que ejecuta las aperturas, y la costea."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Valida el impacto en la operación del punto: en qué ventana se puede intervenir, cuántos días queda cerrado o a media capacidad, y qué venta se deja de hacer. Una renovación mal calendarizada cuesta más en venta perdida que en obra."
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Aprueba el presupuesto y la ventana de ejecución antes de que el proveedor arranque el trabajo físico."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Abre el proyecto de renovación con su alcance, su presupuesto y su fecha, y lo gobierna hasta el cierre. Sin apertura formal nadie responde por la fecha de reapertura, que es lo que la tienda necesita saber."
       },
       {
@@ -26981,35 +26981,35 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Recibe el punto renovado y confirma que quedó operativo: exhibición montada, surtido repuesto y personal en sitio para reabrir."
       },
       {
        "id": "a9",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Cierra el proyecto una vez verificado que el punto quedó conforme al estándar visual y funcional, con el costo final contra el presupuesto aprobado."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Comité Comercial",
-       "Gerente de Visual Merchandising",
-       "Coordinador(a) de Visual Merchandising (país)",
-       "Gerente de Ventas al Detal (País)",
-       "Gerente de Proyectos (PMO)",
+       "Gerente Corporativo de Visual Merchandising",
+       "Coordinador de Mercadeo (VM)",
+       "Gerente de Ventas",
+       "Gerente de Proyectos",
        "Arquitecto / Proveedor de Remodelación"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "inicio",
         "n": "Necesidad de renovación"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Registrar y priorizar en el plan de renovaciones"
        },
@@ -27021,37 +27021,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Fijar el estándar al que debe llegar el punto"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Preparar propuesta, render y costeo"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Validar la ventana y el impacto en la venta"
        },
        {
         "id": "n5",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "decision",
         "n": "¿Aprueba presupuesto y ventana?"
        },
        {
         "id": "n5alt",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Dejar en cola hasta material o presupuesto"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Abrir el proyecto de renovación"
        },
@@ -27063,19 +27063,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Recibir el punto y confirmar que reabre"
        },
        {
         "id": "n9",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Cerrar el proyecto con el costo final"
        },
        {
         "id": "n10",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "fin",
         "n": "Punto renovado al estándar vigente"
        }
@@ -27178,21 +27178,21 @@ window.MANUAL_CONTENIDO = {
        "Tiendas en cola vs. tiendas renovadas en el período",
        "Tiendas renovadas ÷ tiendas en cola",
        "Trimestral",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Cola decreciente o estable"
       ],
       [
        "Desviación de presupuesto ejecutado vs. aprobado",
        "Presupuesto ejecutado ÷ presupuesto aprobado",
        "Por proyecto",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "≤ 10%"
       ],
       [
        "Tiempo en cola antes de iniciar la intervención",
        "Fecha de inicio − fecha de ingreso a la cola",
        "Por tienda",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Referencia de gestión"
       ]
      ]
@@ -27214,32 +27214,32 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Evalúa la oportunidad del mercado y define el fee del contrato, homologado con los casos ya en curso para que el modelo sea comparable entre franquicias."
       },
       {
        "id": "a1b",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Decide si se avanza con ese franquiciado. Si el mercado, el operador o las condiciones no sostienen el modelo, la conversación se cierra antes de comprometer contrato ni estándar de marca."
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Cierra el contrato de franquicia sobre el modelo estandarizado que el grupo construye desde cero para la marca propia: fee, plazo, territorio, estándar de imagen exigible y obligación de reportar. ⚠️ El patrón de cargos no contempla ninguna función jurídica que redacte o haga cumplir este contrato; queda como riesgo de estructura."
       },
       {
        "id": "a3",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Define el protocolo de reportería obligatoria —qué entrega la franquicia, con qué frecuencia y en qué formato— para que su operación alimente el tablero regional como una tienda más."
       },
       {
        "id": "a4",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Transfiere las herramientas de gestión comercial: cuadro de metas, seguimiento de cumplimiento y esquema de comisiones, que son las que hacen que la franquicia opere con el mismo lenguaje que la operación propia."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Transfiere el estándar de imagen y exhibición de Diseño y Estrategia de Marca, y acompaña el montaje inicial del punto para que abra con la marca bien puesta. Es lo propio de visual en este proceso: la imagen, no las metas."
       },
       {
@@ -27249,67 +27249,67 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Verifica que la franquicia cumpla la reportería y el estándar acordado; si no, escala el incumplimiento y define un plan de corrección con plazo."
       },
       {
        "id": "a8",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Ejecuta la auditoría integral anual de cumplimiento del contrato y del estándar de marca, que es la que sostiene la renovación o la salida."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional de Retail",
-       "Gerente de Visual Merchandising",
+       "Gerente de Unidad de Negocio de Retail",
+       "Gerente Corporativo de Visual Merchandising",
        "Franquiciado"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "inicio",
         "n": "Interés de franquiciado en un mercado"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Evaluar la oportunidad y definir el fee"
        },
        {
         "id": "n1b",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "decision",
         "n": "¿Se aprueba al franquiciado?"
        },
        {
         "id": "n1alt",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "fin",
         "n": "No se avanza con el franquiciado"
        },
        {
         "id": "n2",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Cerrar el contrato de franquicia"
        },
        {
         "id": "n3",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Definir el protocolo de reportería"
        },
        {
         "id": "n4",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Transferir las herramientas de gestión"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Transferir el estándar de imagen y acompañar el montaje"
        },
@@ -27321,25 +27321,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "decision",
         "n": "¿Cumple lo acordado?"
        },
        {
         "id": "n7alt",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Escalar y fijar plan de corrección"
        },
        {
         "id": "n8",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Auditar el contrato y el estándar cada año"
        },
        {
         "id": "n9",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "fin",
         "n": "Franquicia operando y reportando"
        }
@@ -27444,21 +27444,21 @@ window.MANUAL_CONTENIDO = {
        "Franquicias reportando en formato compatible",
        "Franquicias con reportería compatible ÷ total de franquicias activas",
        "Mensual",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "100%"
       ],
       [
        "Cumplimiento del estándar en la auditoría anual",
        "Hallazgos críticos por auditoría",
        "Anual",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Sin hallazgos críticos"
       ],
       [
        "Tiempo desde interés hasta firma del contrato",
        "Fecha de firma − fecha de interés",
        "Por caso",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Referencia de gestión"
       ]
      ]
@@ -27485,17 +27485,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Consolida la información de cada punto operado por un socio y la deja comparable con la de la operación propia, sin lo cual el P&L de uno y otro no se pueden poner al lado."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Revisa el P&L de cada punto al cierre del mes contra el mismo estándar que se aplica a la tienda propia, para que un socio no se evalúe con una vara distinta."
       },
       {
        "id": "a4",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Cuando el punto cierra en rojo, abre la renegociación comercial con el socio —condiciones, aporte de cada parte, surtido o alcance— en vez de dejar que la pérdida se acumule mes a mes."
       },
       {
@@ -27510,23 +27510,23 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Traslada al socio los estándares de gestión comercial —metas, seguimiento y esquema de comisiones— para que el punto opere con el mismo lenguaje que la operación propia."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Audita la imagen y la exhibición del punto contra el estándar de Diseño y Estrategia de Marca, que es lo que el cliente ve y lo que no puede diferir entre una tienda propia y una operada por un socio."
       }
      ],
      "diagrama": {
       "carriles": [
        "Socio / Operador del punto",
-       "Analista de Sistemas / Datos",
-       "Gerente de Contabilidad / Administración",
-       "Gerente Regional de Retail",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Administración y Finanzas",
+       "Gerente de Unidad de Negocio de Retail",
        "Comité Directivo",
-       "Gerente de Visual Merchandising"
+       "Gerente Corporativo de Visual Merchandising"
       ],
       "nodos": [
        {
@@ -27543,25 +27543,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Consolidar y dejar comparable la información"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Revisar el P&L contra el estándar propio"
        },
        {
         "id": "n4",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "decision",
         "n": "¿El punto cierra en rojo?"
        },
        {
         "id": "n5",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Abrir la renegociación con el socio"
        },
@@ -27585,19 +27585,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Trasladar los estándares de gestión comercial"
        },
        {
         "id": "n9",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Auditar imagen y exhibición del punto"
        },
        {
         "id": "n10",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "fin",
         "n": "Punto revisado y con acciones abiertas"
        }
@@ -27702,21 +27702,21 @@ window.MANUAL_CONTENIDO = {
        "Tiendas-partner en rojo vs. total",
        "Tiendas-partner en rojo ÷ total de tiendas-partner",
        "Mensual",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Tendencia descendente"
       ],
       [
        "Tiempo entre alerta de P&L negativo y renegociación",
        "Fecha de apertura de renegociación − fecha de alerta",
        "Por caso",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "≤ 1 mes"
       ],
       [
        "Partners con estándar regional completo",
        "Partners con metas, follow up, comisiones y visual homologados ÷ total de partners",
        "Trimestral",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "Creciente hasta 100%"
       ]
      ]
@@ -27726,7 +27726,7 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "texto": "Cubre la verificación periódica del estándar operativo, visual y de mantenimiento de cada punto de venta, con **dos fuentes que se complementan y que el diseño conserva**: la autoauditoría digital del propio gerente de tienda, que da frecuencia porque no depende de que nadie viaje, y la auditoría en sitio del Gerente Regional, que aporta la mirada externa. El país consolida los hallazgos de ambas en una sola cola de intervención. No incluye la visita semanal de supervisión de rutina (proceso 9.7), que es más frecuente y de menor alcance que esta auditoría.",
-     "nota_estado": "La autoauditoría por aplicación todavía está en desarrollo; hoy el control real es el acta de visita en papel que deja el Gerente Regional de Retail al viajar al país."
+     "nota_estado": "La autoauditoría por aplicación todavía está en desarrollo; hoy el control real es el acta de visita en papel que deja el Gerente de Unidad de Negocio de Retail al viajar al país."
     },
     "dueno": {
      "estado": "borrador"
@@ -27744,30 +27744,30 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Deja acta de visita cuando viaja al país, con los hallazgos y las responsabilidades de seguimiento. No desaparece con la autoauditoría y no es su sustituto: es la mirada externa sobre lo que el propio punto no ve o no reporta."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Cuando la aplicación señale que una tienda excede el intervalo sin autoauditarse, alerta y programa la visita pendiente."
       },
       {
        "id": "a3b",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Visita el punto que quedó señalado y levanta en sitio lo que la autoauditoría no alcanza a mostrar: estado real del mobiliario, de la fachada y del almacén, y lo que el gerente de tienda no reportó."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Prioriza la cola de mantenimiento y remodelación con base en los hallazgos de ambas fuentes, alimentando los procesos 9.9 y 9.18."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Gerente Regional de Retail",
-       "Gerente de Ventas al Detal (País)"
+       "Gerente de Unidad de Negocio de Retail",
+       "Gerente de Ventas"
       ],
       "nodos": [
        {
@@ -27787,37 +27787,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Auditar el punto en visita al país"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿La tienda excede el intervalo sin auditar?"
        },
        {
         "id": "n3alt",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Alertar y programar la visita pendiente"
        },
        {
         "id": "n3b",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Visitar el punto y levantar en sitio"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Priorizar mantenimiento y remodelación según hallazgos"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "fin",
         "n": "Cola de intervención actualizada"
        }
@@ -27886,7 +27886,7 @@ window.MANUAL_CONTENIDO = {
        "Depende de cuándo viaja el Gerente Regional al país.",
        "Media",
        "Medio",
-       "Complementar con las visitas del Gerente de Ventas al Detal (proceso 9.7) como fuente adicional."
+       "Complementar con las visitas del Gerente de Ventas (proceso 9.7) como fuente adicional."
       ],
       [
        "Autoauditoría vs. auditoría externa sin distinción clara",
@@ -27904,21 +27904,21 @@ window.MANUAL_CONTENIDO = {
        "Tiendas con autoauditoría dentro del intervalo",
        "Tiendas al día ÷ total de tiendas (una vez en producción)",
        "Mensual",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "100%"
       ],
       [
        "Tiendas visitadas por el Gerente Regional en el período",
        "Tiendas visitadas ÷ total de la red",
        "Trimestral",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Cobertura completa"
       ],
       [
        "Hallazgos que pasan a cola de mantenimiento o remodelación",
        "Hallazgos convertidos en proyecto",
        "Mensual",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "Referencia de gestión"
       ]
      ]
@@ -27955,12 +27955,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Técnico(a) de Servicio / Relojero(a)",
+       "rol": "Analista de Servicio Técnico",
        "texto": "Repara o cambia el producto, y en Cubitt registra el caso en el flujo de Lark que administra Servicio Técnico, con ajuste mensual en la bodega central."
       },
       {
        "id": "a5",
-       "rol": "Especialista de Producto / Proyecto",
+       "rol": "Especialista de Producto y Proyectos",
        "texto": "Para Casio, reporta el número de serie del producto defectuoso a Casio Japón para tramitar la nota de crédito correspondiente."
       },
       {
@@ -27973,8 +27973,8 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Cliente",
        "Gerente de Tienda",
-       "Técnico(a) de Servicio / Relojero(a)",
-       "Especialista de Producto / Proyecto"
+       "Analista de Servicio Técnico",
+       "Especialista de Producto y Proyectos"
       ],
       "nodos": [
        {
@@ -28006,13 +28006,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Técnico(a) de Servicio / Relojero(a)",
+        "carril": "Analista de Servicio Técnico",
         "tipo": "tarea",
         "n": "Reparar o cambiar en tienda"
        },
        {
         "id": "n4",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Producto y Proyectos",
         "tipo": "tarea",
         "n": "Reportar número de serie a Casio Japón para nota de crédito"
        },
@@ -28117,14 +28117,14 @@ window.MANUAL_CONTENIDO = {
        "Garantías Casio con nota de crédito solicitada",
        "Notas de crédito solicitadas ÷ casos elegibles",
        "Mensual",
-       "Especialista de Producto / Proyecto",
+       "Especialista de Producto y Proyectos",
        "100%"
       ],
       [
        "Producto con mayor incidencia de garantía",
        "Reclamos por SKU",
        "Mensual",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Insumo para calidad y compras"
       ]
      ]
@@ -28152,25 +28152,25 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Descarga el conteo capturado y lo compara de inmediato contra la existencia que marca el sistema, generando una existencia al día que no afecta la venta en curso."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Si hay diferencia, la envía a la tienda para que el equipo la revise y ajuste al día siguiente."
       },
       {
        "id": "a4",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Aplica el ajuste final en el sistema una vez confirmada la diferencia, y en fechas comerciales fuertes coordina un conteo antes y otro después del evento."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Gerente de Ventas al Detal (País)",
-       "Supervisor(a) de Bodega / Despacho"
+       "Gerente de Ventas",
+       "Supervisor de Bodega"
       ],
       "nodos": [
        {
@@ -28190,7 +28190,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Descargar y comparar contra existencia de sistema",
         "sistemas": [
@@ -28199,25 +28199,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Hay diferencia entre conteo y sistema?"
        },
        {
         "id": "n3alt",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Enviar diferencia a la tienda para ajuste"
        },
        {
         "id": "n4",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Aplicar el ajuste final en el sistema"
        },
        {
         "id": "n5",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "fin",
         "n": "Inventario cuadrado y registrado"
        }
@@ -28296,21 +28296,21 @@ window.MANUAL_CONTENIDO = {
        "Cobertura del catálogo por conteo selectivo",
        "Líneas contadas en el ciclo ÷ líneas activas del catálogo",
        "Mensual",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "100% de las líneas activas"
       ],
       [
        "Diferencias injustificadas tras revisión (merma real)",
        "Faltantes confirmados ÷ total de diferencias detectadas",
        "Mensual",
-       "Gerente de Ventas al Detal",
+       "Gerente de Ventas",
        "Tendencia descendente"
       ],
       [
        "Tiempo entre el conteo y el ajuste en sistema",
        "Fecha de ajuste − fecha de conteo",
        "Por conteo",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "≤ 1 día"
       ]
      ]
@@ -28347,20 +28347,20 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Traslada los documentos del punto —facturas, comprobantes de depósito y garantías— aprovechando la ruta de mensajería que ya pasa por la tienda a entregar mercancía. Es lo que hoy se hace y es lo que esa ruta puede cubrir sin riesgo."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Concilia lo efectivamente depositado contra el cuadre de caja y los documentos recibidos, y persigue la diferencia cuando la hay."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Coordinador(a) de Tesorería / Cobranzas"
+       "Ayudante de Almacén",
+       "Coordinador de Administración y Finanzas (Tesorería)"
       ],
       "nodos": [
        {
@@ -28395,19 +28395,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Trasladar los documentos del punto"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Conciliar lo depositado contra el cuadre"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "fin",
         "n": "Efectivo depositado y conciliado"
        }
@@ -28497,14 +28497,14 @@ window.MANUAL_CONTENIDO = {
        "Tiempo entre cierre y conciliación en tesorería",
        "Fecha de conciliación − fecha de cierre",
        "Semanal",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Según frecuencia de transporte del país"
       ],
       [
        "Incidencias de descuadre depositado vs. declarado",
        "Descuadres detectados por mes",
        "Mensual",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Tendencia descendente"
       ]
      ]
@@ -28541,7 +28541,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Cuando la incidencia es reincidente y ya se agotaron los llamados informales, la escala a Talento Humano con el historial documentado."
       },
       {
@@ -28551,15 +28551,15 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Talento Humano",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Gestiona la dotación con el headcount por talla y género calculado a nivel regional, y coordina inducción y refrescamiento de normativa."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Gerente de Ventas al Detal (País)",
-       "Coordinador(a) de Talento Humano"
+       "Gerente de Ventas",
+       "Coordinador de Recursos Humanos"
       ],
       "nodos": [
        {
@@ -28588,13 +28588,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Incidencia disciplinaria reincidente?"
        },
        {
         "id": "n3alt",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Escalar a Talento Humano con el historial"
        },
@@ -28615,7 +28615,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Talento Humano",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "fin",
         "n": "Plantilla cubierta e incidencia cerrada"
        }
@@ -28715,14 +28715,14 @@ window.MANUAL_CONTENIDO = {
        "Incidencias disciplinarias escaladas a RRHH",
        "Incidencias escaladas por mes",
        "Mensual",
-       "Coordinador(a) de Talento Humano",
+       "Coordinador de Recursos Humanos",
        "Referencia de gestión"
       ],
       [
        "Dotación entregada con acta firmada",
        "Entregas con acta ÷ total de entregas",
        "Por entrega",
-       "Coordinador(a) de Talento Humano",
+       "Coordinador de Recursos Humanos",
        "100%"
       ]
      ]
@@ -28745,12 +28745,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional de Retail",
+       "rol": "Gerente de Unidad de Negocio de Retail",
        "texto": "Diseña y mantiene el esquema de comisiones de la región —tramos, pesos de venta y de conversión, y techos—, con validación del impacto en costos antes de lanzarlo o de modificarlo. Es **un solo esquema para toda la región**: el objetivo del proceso es que ningún país calcule con reglas propias."
       },
       {
        "id": "a2",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Al cierre mensual, calcula la comisión de cada asesor y gerente con ese esquema, sobre la venta y el KPI de conversión del tablero regional."
       },
       {
@@ -28760,44 +28760,44 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3b",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Valida el cálculo consolidado de su país antes de que entre a nómina: que las metas aplicadas sean las vigentes y que no haya tienda con una comisión fuera de rango. Es el último control antes de que el dinero se pague."
       },
       {
        "id": "a4",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Procesa el pago de comisiones e incentivos dentro de la nómina del mes."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "Gerente de Tienda",
-       "Gerente de Ventas al Detal (País)",
-       "Gerente Regional de Retail"
+       "Gerente de Ventas",
+       "Gerente de Unidad de Negocio de Retail"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "inicio",
         "n": "Cierre mensual de venta y KPI por tienda y asesor"
        },
        {
         "id": "nA",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "inicio",
         "n": "Revisión del esquema de comisiones"
        },
        {
         "id": "nB",
-        "carril": "Gerente Regional de Retail",
+        "carril": "Gerente de Unidad de Negocio de Retail",
         "tipo": "tarea",
         "n": "Diseñar y aprobar el esquema regional"
        },
        {
         "id": "n1",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Calcular la comisión con el esquema regional",
         "sistemas": [
@@ -28812,19 +28812,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2b",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Validar el consolidado del país"
        },
        {
         "id": "n4",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Procesar el pago en la nómina del mes"
        },
        {
         "id": "n5",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "fin",
         "n": "Comisiones e incentivos pagados"
        }
@@ -28869,7 +28869,7 @@ window.MANUAL_CONTENIDO = {
        "Genera percepción de inequidad entre asesores de distintos mercados.",
        "Media",
        "Medio",
-       "Mantener el cronograma de homologación como prioridad visible del Gerente Regional de Retail."
+       "Mantener el cronograma de homologación como prioridad visible del Gerente de Unidad de Negocio de Retail."
       ],
       [
        "KPI base todavía no consolidados al 100%",
@@ -28901,21 +28901,21 @@ window.MANUAL_CONTENIDO = {
        "Comisiones pagadas dentro del ciclo de nómina",
        "Pagos a tiempo ÷ total de pagos del mes",
        "Mensual",
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "100%"
       ],
       [
        "Países bajo el esquema homologado regional",
        "Países migrados ÷ total de países",
        "Mensual (desde el lanzamiento)",
-       "Gerente Regional de Retail",
+       "Gerente de Unidad de Negocio de Retail",
        "Creciente hasta 100%"
       ],
       [
        "Impacto del esquema homologado en el costo de comisiones",
        "Costo nuevo esquema ÷ costo esquema heredado, por país al migrar",
        "Por país al migrar",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Dentro del presupuesto aprobado"
       ]
      ]
@@ -28924,7 +28924,7 @@ window.MANUAL_CONTENIDO = {
    "9.18": {
     "proposito": {
      "estado": "borrador",
-     "texto": "Cubre la gestión de incidencias y trámites de infraestructura física del punto de venta —cuotas, permisos, cámaras, POS, daños— con el Gerente de Ventas al Detal como puente entre la tienda y el resto de los departamentos. No incluye la remodelación planificada (proceso 9.9), que es una intervención programada y no una respuesta a una incidencia."
+     "texto": "Cubre la gestión de incidencias y trámites de infraestructura física del punto de venta —cuotas, permisos, cámaras, POS, daños— con el Gerente de Ventas como puente entre la tienda y el resto de los departamentos. No incluye la remodelación planificada (proceso 9.9), que es una intervención programada y no una respuesta a una incidencia."
     },
     "dueno": {
      "estado": "borrador"
@@ -28947,36 +28947,36 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Cuando la incidencia deja el punto expuesto o impide operar —una puerta que no cierra de noche, una falla eléctrica—, la resuelve de inmediato con un proveedor calificado del país, sin esperar el circuito ordinario."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Para el resto, deriva según la naturaleza de la incidencia: lo técnico —cámaras, punto de venta, conectividad— a Sistemas; lo económico —cuota, permiso, multa o contrato con el centro comercial— a Administración. No es una alternativa entre áreas, es una clasificación: cada tipo tiene su destinatario."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Resuelve lo técnico del punto: repone o repara cámaras, punto de venta y conectividad, y deja constancia de la intervención."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Gestiona la obligación económica: valida la cuota o el permiso contra lo contratado, paga al proveedor y registra la factura."
       },
       {
        "id": "a7",
-       "rol": "Gerente de Ventas al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Cierra la incidencia cuando el punto queda resuelto y al día con el centro comercial. El cierre lo da quien responde por la operación de la tienda, no quien pagó la factura."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Gerente de Ventas al Detal (País)",
-       "Coordinador(a) de Sistemas",
-       "Gerente de Contabilidad / Administración"
+       "Gerente de Ventas",
+       "Coordinador de Sistemas",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
@@ -28993,43 +28993,43 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Compromete la seguridad o impide operar?"
        },
        {
         "id": "n2alt",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Resolver ya con proveedor calificado"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "decision",
         "n": "¿Es técnica o económica?"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Resolver cámaras, punto de venta o red"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Gestionar la cuota, el permiso y el pago"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Cerrar la incidencia del punto"
        },
        {
         "id": "n7",
-        "carril": "Gerente de Ventas al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "fin",
         "n": "Punto resuelto y al día"
        }
@@ -29087,7 +29087,7 @@ window.MANUAL_CONTENIDO = {
      "filas": [
       [
        "Gestión de infraestructura centralizada en una sola persona",
-       "El Gerente de Ventas al Detal es el único puente entre la tienda y el resto de los departamentos en su país.",
+       "El Gerente de Ventas es el único puente entre la tienda y el resto de los departamentos en su país.",
        "Alta",
        "Alto",
        "Documentar contactos de proveedores de confianza y criterio de urgencia para no depender de una sola persona."
@@ -29122,21 +29122,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de resolución de incidencia urgente",
        "Fecha de resolución − fecha de reporte",
        "Por caso",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "Mismo día"
       ],
       [
        "Cuotas y permisos del centro comercial al día",
        "Cuotas/permisos vigentes ÷ total exigido",
        "Mensual",
-       "Contabilidad",
+       "Gerente de Administración y Finanzas",
        "100%"
       ],
       [
        "Incidencias de infraestructura por tienda",
        "Incidencias reportadas por tienda en el período",
        "Mensual",
-       "Gerente de Ventas al Detal (País)",
+       "Gerente de Ventas",
        "Referencia de gestión"
       ]
      ]
@@ -29151,13 +29151,13 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual reúne cómo se opera hoy —y cómo debería operarse de forma homologada— el canal de venta digital de Grupo Kenex: sitios propios en Shopify, marketplaces regionales (Cachea en Venezuela y equivalentes) y de Estados Unidos (Amazon, Walmart, Target y otros marketplaces bajo la marca Cubitt), venta asistida por chat/WhatsApp, y todo el ciclo de toma, pago, preparación, facturación, despacho y devolución del pedido web. Sirve como referencia única para que un país nuevo, un asesor nuevo o quien asuma el rol de e-commerce pueda operar bajo el mismo criterio, sin depender de que \"alguien lo sepa de memoria\".",
     "alcance": "Desde la planificación comercial del canal digital hasta la devolución y logística inversa de un pedido web, pasando por la operación de sitios propios y marketplaces, la venta por chat, la validación de pagos, la preparación en el almacén web (independiente del almacén principal) y el despacho. No incluye la venta al detal en tienda física (macro 9, Ventas Retail) ni la venta al mayor a distribuidores y cadenas (macro 8, Ventas Mayor), aunque los tres canales comparten catálogo e inventario y a veces se cruzan (una venta corporativa grande puede resolverse pidiendo traslado al almacén principal). Tampoco incluye la garantía técnica del producto (macroproceso de Servicio Técnico y Postventa), a la que este manual deriva los reclamos de garantía.",
     "audiencia": [
-     "Gerente de E-commerce / Ventas Web (por país)",
-     "Gerente Regional Comercial / Retail",
-     "Gerente Corporativo(a) de Mercadeo",
-     "Supervisor(a) de Operaciones E-commerce",
-     "Asesor(a) de Ventas Web",
-     "Supervisor(a) de Bodega / Despacho",
-     "Analista de Sistemas / Datos",
+     "Gerente de E-Commerce",
+     "Gerente de Unidad de Negocio de E-commerce y Growth",
+     "Director de Mercadeo",
+     "Supervisor de Operaciones",
+     "Asesor de Ventas",
+     "Supervisor de Bodega",
+     "Analista de Tecnología y Sistemas",
      "Junta / Comité Directivo (seguimiento de venta digital y capacidad operativa)"
     ]
    },
@@ -29167,17 +29167,17 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Estratégico / regional",
-      "Gerente Regional Comercial / Retail · Gerente Corporativo(a) de Mercadeo (rol de e-commerce regional en formación)",
+      "Gerente de Unidad de Negocio de E-commerce y Growth · Director de Mercadeo (rol de e-commerce regional en formación)",
       "Aprueba decisiones de impacto en caja (p. ej. bajada inicial de un marketplace) y la estrategia de expansión a nuevos canales."
      ],
      [
       "País",
-      "Gerente de E-commerce / Ventas Web (por país)",
+      "Gerente de E-Commerce",
       "Opera el canal digital completo del país como una unidad casi autónoma: venta, almacén, chat, pagos y reposición."
      ],
      [
       "Estados Unidos (marca propia)",
-      "Gerente de E-commerce / Ventas Web (USA)",
+      "Gerente de E-Commerce (USA)",
       "Opera los 15 marketplaces de Cubitt en EE. UU., con apoyo de una agencia externa especializada y de una compañía hermana dedicada a Amazon."
      ]
     ],
@@ -29293,35 +29293,35 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Gerente de E-commerce / Ventas Web (por país)",
+      "Gerente de E-Commerce",
       "País",
       "Opera el canal digital completo: venta, almacén web, chat, validación de pagos y reposición.",
       "Decide reposición del almacén web, activa o desactiva delivery propio, define personal temporal.",
       "Decisiones con impacto en caja (bajada inicial de marketplace) escalan al nivel regional o a la Junta."
      ],
      [
-      "Gerente Regional Comercial / Retail",
+      "Gerente de Unidad de Negocio de E-commerce y Growth",
       "Regional",
       "Aprueba decisiones de impacto en caja y participa en la reunión informal de promociones.",
       "Ajustes de presupuesto de pauta y metas del canal digital.",
       "Sin instancia formal de reportería regional de e-commerce — hoy informal país por país."
      ],
      [
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Regional — rol de e-commerce en formación",
       "Encabeza la transición del e-commerce de Marketing hacia un departamento propio; aprueba campañas y banners.",
       "Ajustes de campaña y contenido visual.",
       "La estructura regional de e-commerce todavía no está formalmente constituida."
      ],
      [
-      "Supervisor(a) de Operaciones E-commerce",
+      "Supervisor de Operaciones",
       "Colombia — referencia regional",
       "Lidera marketplaces y sitio propio en el país más desarrollado en e-commerce del grupo.",
       "Gestión operativa de marketplaces y sitio propio.",
       "Aporta buenas prácticas a otros países sin instancia formal de réplica."
      ],
      [
-      "Asesor(a) de Ventas Web",
+      "Asesor de Ventas",
       "Operativo",
       "Atiende chats, monta pedidos, valida disponibilidad, ejecuta la venta asistida.",
       "Cotización y montaje de pedido dentro de la lista vigente.",
@@ -29333,7 +29333,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión informal de promociones",
       "Decidir el alcance, el descuento y el inventario disponible de una promoción de marketplace o de campaña.",
       "Por evento (varias veces al año)",
-      "Gerente de E-commerce / Ventas Web · Gerente de Operaciones y Logística · Analista de Logística · Gestión de Mercadeo, Marca y Comunicaciones · Gerente Regional Comercial / Retail (aprobación final)",
+      "Gerente de E-Commerce · Gerente de Operaciones y Logística · Analista de Logística · Gestión de Mercadeo, Marca y Comunicaciones · Gerente de Unidad de Negocio de E-commerce y Growth (aprobación final)",
       "Aprobación de la promoción por porcentaje y alcance",
       "Inventario disponible, rotación histórica, calendario comercial",
       "Promoción aprobada con inventario asegurado para reponer"
@@ -29342,7 +29342,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión mensual P&L Kenex USA",
       "Revisar el resultado financiero mensual de la operación en Estados Unidos.",
       "Mensual",
-      "Gerente de E-commerce / Ventas Web (USA) · Junta / Comité Directivo · Contabilidad",
+      "Gerente de E-Commerce (USA) · Junta / Comité Directivo · Contabilidad",
       "Ajustes de inversión en pauta y aprobación de gasto",
       "P&L sobre QuickBooks, reporte de ventas por marketplace",
       "Reporte mensual cerrado y acciones correctivas"
@@ -29351,7 +29351,7 @@ window.MANUAL_CONTENIDO = {
       "Planificación anual de temporada alta",
       "Dimensionar la capacidad de personal, espacio e inventario para los picos comerciales del año.",
       "Anual, por país (revisión previa a cada pico)",
-      "Gerente de E-commerce / Ventas Web · Coordinador(a) de Recursos Humanos · Analista de Logística · Planificador Financiero",
+      "Gerente de E-Commerce · Coordinador de Recursos Humanos · Analista de Logística · Coordinador Corporativo de Planificación y Control Financiero",
       "Plan de capacidad aprobado con headcount y presupuesto",
       "Proyección de volumen (histórico + IA), calendario de picos",
       "Plan de capacidad ejecutado antes del pico"
@@ -29544,114 +29544,114 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "10.1 Planificación comercial de e-commerce y forecast por canal",
-      "Gerente de E-commerce / Ventas Web",
-      "Gerente Regional Comercial / Retail",
-      "Planificador Financiero · Gerente Corporativo(a) de Mercadeo",
+      "Gerente de E-Commerce",
+      "Gerente de Unidad de Negocio de E-commerce y Growth",
+      "Coordinador Corporativo de Planificación y Control Financiero · Director de Mercadeo",
       "Junta / Comité Directivo"
      ],
      [
       "10.2 Onboarding y expansión de marketplaces",
-      "Gerente de E-commerce / Ventas Web",
-      "Gerente Regional Comercial / Retail",
-      "Analista de Contenido (E-commerce y Growth) · Agencia externa especializada",
+      "Gerente de E-Commerce",
+      "Gerente de Unidad de Negocio de E-commerce y Growth",
+      "Analista de Contenido y Diseño (E-commerce) · Agencia externa especializada",
       "—"
      ],
      [
       "10.3 Gestión operativa de sitios propios Shopify",
-      "Analista de Contenido (E-commerce y Growth)",
-      "Gerente de E-commerce / Ventas Web",
-      "Gestión de Mercadeo, Marca y Comunicaciones · Coordinador(a) de Sistemas",
+      "Analista de Contenido y Diseño (E-commerce)",
+      "Gerente de E-Commerce",
+      "Gestión de Mercadeo, Marca y Comunicaciones · Coordinador de Sistemas",
       "—"
      ],
      [
       "10.4 Gestión operativa de marketplaces LATAM",
-      "Asesor(a) de Ventas Web",
-      "Gerente de E-commerce / Ventas Web",
-      "Supervisor(a) de Operaciones E-commerce",
+      "Asesor de Ventas",
+      "Gerente de E-Commerce",
+      "Supervisor de Operaciones",
       "—"
      ],
      [
       "10.5 Gestión operativa de marketplaces USA",
-      "Gerente de E-commerce / Ventas Web (USA)",
-      "Gerente Corporativo(a) de Mercadeo",
-      "Agencia externa especializada · Asistente de E-commerce / Almacén Web",
+      "Gerente de E-Commerce (USA)",
+      "Director de Mercadeo",
+      "Agencia externa especializada · Asistente Comercial (E-commerce)",
       "Junta / Comité Directivo"
      ],
      [
       "10.6 Venta asistida por chat multiplataforma",
-      "Asesor(a) de Ventas Web",
-      "Gerente de E-commerce / Ventas Web",
-      "Coordinador(a) de Soporte / Servicio al Cliente",
+      "Asesor de Ventas",
+      "Gerente de E-Commerce",
+      "Coordinador de Servicio al Cliente",
       "—"
      ],
      [
       "10.7 Toma y montaje del pedido en Odoo/WMS",
-      "Asesor(a) de Ventas Web",
-      "Gerente de E-commerce / Ventas Web",
-      "Supervisor(a) de Bodega / Despacho",
+      "Asesor de Ventas",
+      "Gerente de E-Commerce",
+      "Supervisor de Bodega",
       "—"
      ],
      [
       "10.8 Validación de pagos y conciliación multi-instrumento",
-      "Gerente de E-commerce / Ventas Web",
-      "Gerente de E-commerce / Ventas Web",
-      "Analista de Cuentas por Cobrar · Contabilidad",
-      "Coordinador(a) de Tesorería / Cobranzas"
+      "Gerente de E-Commerce",
+      "Gerente de E-Commerce",
+      "Analista de Administración y Finanzas (CxC) · Contabilidad",
+      "Coordinador de Administración y Finanzas (Tesorería)"
      ],
      [
       "10.9 Preparación, embalaje y escaneo de pedidos e-commerce",
-      "Supervisor(a) de Bodega / Despacho",
-      "Gerente de E-commerce / Ventas Web",
-      "Asistente de E-commerce / Almacén Web",
+      "Supervisor de Bodega",
+      "Gerente de E-Commerce",
+      "Asistente Comercial (E-commerce)",
       "—"
      ],
      [
       "10.10 Facturación fiscal del pedido web",
-      "Analista de Facturación",
-      "Gerente de E-commerce / Ventas Web",
-      "Asesor(a) de Ventas Web · Coordinador(a) de Sistemas",
+      "Analista de Administración y Finanzas (Facturación)",
+      "Gerente de E-Commerce",
+      "Asesor de Ventas · Coordinador de Sistemas",
       "—"
      ],
      [
       "10.11 Despacho, retiro en tienda y última milla e-commerce",
-      "Supervisor(a) de Bodega / Despacho",
-      "Gerente de E-commerce / Ventas Web",
-      "Auxiliar / Ayudante de Bodega y Tráfico",
+      "Supervisor de Bodega",
+      "Gerente de E-Commerce",
+      "Ayudante de Almacén",
       "—"
      ],
      [
       "10.12 Reposición e inventario del almacén e-commerce",
-      "Gerente de E-commerce / Ventas Web",
-      "Gerente de E-commerce / Ventas Web",
+      "Gerente de E-Commerce",
+      "Gerente de E-Commerce",
       "Analista de Logística · Gerente de Operaciones y Logística",
       "—"
      ],
      [
       "10.13 Servicio al cliente digital pre y postventa",
-      "Asesor(a) de Ventas Web",
-      "Coordinador(a) de Soporte / Servicio al Cliente",
-      "Gerente de Postventa (corporativo)",
+      "Asesor de Ventas",
+      "Coordinador de Servicio al Cliente",
+      "Gerente de Unidad de Negocio de Postventa",
       "—"
      ],
      [
       "10.14 Devoluciones y logística inversa e-commerce",
-      "Supervisor(a) de Bodega / Despacho",
-      "Gerente de E-commerce / Ventas Web",
-      "Gerente de Postventa (corporativo) · Contabilidad",
-      "Coordinador(a) de Sistemas"
+      "Supervisor de Bodega",
+      "Gerente de E-Commerce",
+      "Gerente de Unidad de Negocio de Postventa · Contabilidad",
+      "Coordinador de Sistemas"
      ],
      [
       "10.15 Planificación de temporadas altas y capacidad operativa",
-      "Gerente de E-commerce / Ventas Web",
-      "Gerente de E-commerce / Ventas Web",
-      "Coordinador(a) de Recursos Humanos · Analista de Logística",
-      "Planificador Financiero"
+      "Gerente de E-Commerce",
+      "Gerente de E-Commerce",
+      "Coordinador de Recursos Humanos · Analista de Logística",
+      "Coordinador Corporativo de Planificación y Control Financiero"
      ],
      [
       "10.16 Reportería y KPIs de e-commerce",
-      "Analista de Sistemas / Datos",
-      "Gerente Regional Comercial / Retail",
-      "Gerente Corporativo(a) de Mercadeo · Planificador Financiero",
+      "Analista de Tecnología y Sistemas",
+      "Gerente de Unidad de Negocio de E-commerce y Growth",
+      "Director de Mercadeo · Coordinador Corporativo de Planificación y Control Financiero",
       "Junta / Comité Directivo"
      ]
     ],
@@ -29660,25 +29660,25 @@ window.MANUAL_CONTENIDO = {
       "Odoo / WMS",
       "Montaje del pedido, tablet de preparación, facturación",
       "10.7 · 10.9 · 10.10 · 10.12",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Shopify",
       "Sitios propios, agregador de marketplaces y pagos",
       "10.2 · 10.3",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Mercateli",
       "CRM de chats de WhatsApp y redes sociales",
       "10.4 · 10.6 · 10.13",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Sellerboard",
       "Analítica de ventas e inventario en EE. UU.",
       "10.5 · 10.12",
-      "Gerente de E-commerce / Ventas Web (USA)"
+      "Gerente de E-Commerce (USA)"
      ],
      [
       "LARK (grupo \"Confirmaciones\")",
@@ -29794,27 +29794,27 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente de Unidad de Negocio de E-commerce y Growth",
        "texto": "Define el incremento esperado sobre el año anterior como base del forecast regional."
       },
       {
        "id": "a2",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Construye el forecast del país por canal digital, con el histórico de venta y de chats como base."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Aporta el histórico de venta y de chats por canal para dimensionar la proyección."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Valida el presupuesto de pauta digital asignado a cada país."
       },
       {
        "id": "a5",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Coordina la pauta de marca —awareness y lanzamientos— del plan de campañas con la pauta de performance de e-commerce, para que Finanzas consolide las dos sin contar doble."
       },
       {
@@ -29824,46 +29824,46 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Comunica las metas al equipo de e-commerce del país."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial / Retail",
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
        "Comité Comercial",
-       "Gerente de E-commerce / Ventas Web",
-       "Gerente de Contabilidad / Administración",
-       "Gerente Corporativo(a) de Mercadeo"
+       "Gerente de E-Commerce",
+       "Gerente de Administración y Finanzas",
+       "Director de Mercadeo"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente de Unidad de Negocio de E-commerce y Growth",
         "tipo": "inicio",
         "n": "Arranca la planificación anual del canal"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente de Unidad de Negocio de E-commerce y Growth",
         "tipo": "tarea",
         "n": "Definir incremento esperado sobre el año anterior"
        },
        {
         "id": "n2",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Construir el forecast por canal digital"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Validar presupuesto de pauta digital"
        },
        {
         "id": "n4",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Coordinar pauta digital con el plan de campañas"
        },
@@ -29875,19 +29875,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5alt",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Ajustar el forecast y re-presentar"
        },
        {
         "id": "n6",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Comunicar metas al equipo del país"
        },
        {
         "id": "n7",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Forecast vigente y comunicado"
        }
@@ -29974,21 +29974,21 @@ window.MANUAL_CONTENIDO = {
        "Precisión del forecast por canal",
        "Venta real ÷ forecast, por canal digital",
        "Trimestral",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "±20%"
       ],
       [
        "Presupuesto de pauta ejecutado ÷ asignado",
        "Proporción del gasto real sobre el presupuesto de pauta digital",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "90%-110%"
       ],
       [
        "Metas comunicadas antes del inicio del ciclo",
        "Equipos notificados a tiempo ÷ total de equipos de país",
        "Anual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "100%"
       ]
      ]
@@ -30010,94 +30010,94 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Identifica la oportunidad de un marketplace nuevo o la necesidad de reactivar una cuenta suspendida."
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente de Unidad de Negocio de E-commerce y Growth",
        "texto": "Aprueba la entrada al marketplace o la reactivación de la cuenta."
       },
       {
        "id": "a3",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Completa la postulación y gestiona la aceptación del marketplace."
       },
       {
        "id": "a4",
-       "rol": "Analista de Contenido (E-commerce y Growth)",
+       "rol": "Analista de Contenido y Diseño (E-commerce)",
        "texto": "Sube todos los listings con los campos específicos que exige el marketplace."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Conecta la cuenta bancaria y la integración con Shopify."
       },
       {
        "id": "a6",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Ejecuta pruebas de flujo end-to-end antes de declarar el marketplace operativo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de E-commerce / Ventas Web",
-       "Gerente Regional Comercial / Retail",
-       "Analista de Contenido (E-commerce y Growth)",
-       "Coordinador(a) de Sistemas"
+       "Gerente de E-Commerce",
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
+       "Analista de Contenido y Diseño (E-commerce)",
+       "Coordinador de Sistemas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "inicio",
         "n": "Marketplace nuevo o por reactivar"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente de Unidad de Negocio de E-commerce y Growth",
         "tipo": "decision",
         "n": "¿Entrada o reactivación aprobada?"
        },
        {
         "id": "n1alt",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Descartar o posponer la oportunidad"
        },
        {
         "id": "n2",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Completar postulación y gestionar aceptación"
        },
        {
         "id": "n3",
-        "carril": "Analista de Contenido (E-commerce y Growth)",
+        "carril": "Analista de Contenido y Diseño (E-commerce)",
         "tipo": "tarea",
         "n": "Subir listings con los campos específicos del marketplace"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Conectar cuenta bancaria e integración con Shopify"
        },
        {
         "id": "n5",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Ejecutar pruebas de flujo end-to-end"
        },
        {
         "id": "n1fin",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Oportunidad descartada o diferida"
        },
        {
         "id": "n6",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Marketplace operativo con primer pedido procesado"
        }
@@ -30180,21 +30180,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de onboarding de un marketplace nuevo",
        "Fecha de operación estable − fecha de postulación",
        "Por evento",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Referencia de seguimiento"
       ],
       [
        "Marketplaces activos sobre candidatos identificados",
        "Marketplaces activos ÷ total de candidatos evaluados",
        "Anual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
        "Referencia de avance"
       ],
       [
        "Cuentas reactivadas exitosamente",
        "Reactivaciones logradas ÷ intentadas",
        "Por evento",
-       "Gerente de E-commerce / Ventas Web (USA)",
+       "Gerente de E-Commerce (USA)",
        "100% de las intentadas"
       ]
      ]
@@ -30217,77 +30217,77 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Contenido (E-commerce y Growth)",
+       "rol": "Analista de Contenido y Diseño (E-commerce)",
        "texto": "Carga masivamente el producto nuevo a todas las webs desde Odoo."
       },
       {
        "id": "a2",
-       "rol": "Diseñador(a) creativo(a) local (Mercadeo país)",
+       "rol": "Analista de Contenido y Diseño (Mercadeo)",
        "texto": "Adapta y actualiza los banners y el contenido visual de la web según la campaña activa, con las piezas de Diseño y Estrategia de Marca y su sistema de diseño (procesos 16.4 y 16.12)."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Activa nuevos métodos de pago y las integraciones de envío (MRW, Zoom)."
       },
       {
        "id": "a4",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Monitorea disponibilidad, precios y reglas de envío vigentes."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Coordina la implementación de integraciones nuevas cuando lo requieren."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Contenido (E-commerce y Growth)",
-       "Diseñador(a) creativo(a) local (Mercadeo país)",
-       "Coordinador(a) de Sistemas",
-       "Gerente de E-commerce / Ventas Web"
+       "Analista de Contenido y Diseño (E-commerce)",
+       "Analista de Contenido y Diseño (Mercadeo)",
+       "Coordinador de Sistemas",
+       "Gerente de E-Commerce"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Contenido (E-commerce y Growth)",
+        "carril": "Analista de Contenido y Diseño (E-commerce)",
         "tipo": "inicio",
         "n": "Mercancía nueva o campaña"
        },
        {
         "id": "n1",
-        "carril": "Analista de Contenido (E-commerce y Growth)",
+        "carril": "Analista de Contenido y Diseño (E-commerce)",
         "tipo": "tarea",
         "n": "Cargar producto nuevo en la web"
        },
        {
         "id": "n2",
-        "carril": "Diseñador(a) creativo(a) local (Mercadeo país)",
+        "carril": "Analista de Contenido y Diseño (Mercadeo)",
         "tipo": "tarea",
         "n": "Actualizar banners y contenido visual"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "decision",
         "n": "¿Hay método de pago nuevo?"
        },
        {
         "id": "n3alt",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Activar el método de pago o la integración"
        },
        {
         "id": "n4",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Monitorear disponibilidad, precios y reglas de envío"
        },
        {
         "id": "n5",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Web al día"
        }
@@ -30366,21 +30366,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de publicación de producto nuevo",
        "Fecha de publicación − fecha de llegada de la mercancía",
        "Por producto",
-       "Analista de Contenido (E-commerce y Growth)",
+       "Analista de Contenido y Diseño (E-commerce)",
        "≤48 horas"
       ],
       [
        "Métodos de pago activos por marca y país",
        "Métodos activos ÷ métodos aprobados",
        "Mensual",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "100%"
       ],
       [
        "Incidencias de pasarela de pago resueltas dentro del SLA",
        "Incidencias resueltas a tiempo ÷ total de incidencias",
        "Mensual",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "≥90%"
       ]
      ]
@@ -30403,59 +30403,59 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Monitorea los pedidos entrantes del marketplace durante el horario operativo."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Registra el pedido a procesar en la base de Lark del marketplace (en Venezuela, «Cachea Cubitt» o «Cachea Casio», según marca) y lo cruza manualmente contra Odoo para descartar los cancelados."
       },
       {
        "id": "a3",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Evalúa la participación en una promoción estructural anunciada por el marketplace."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Coordina la comunicación asociada a la promoción del marketplace."
       },
       {
        "id": "a5",
-       "rol": "Supervisor(a) de Operaciones E-commerce",
+       "rol": "Supervisor de Operaciones",
        "texto": "Da seguimiento al KPI de tiempo de respuesta exigido por el marketplace."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Ventas Web",
-       "Gerente de E-commerce / Ventas Web",
-       "Gerente de Mercadeo (país)",
-       "Supervisor(a) de Operaciones E-commerce"
+       "Asesor de Ventas",
+       "Gerente de E-Commerce",
+       "Gerente de Mercadeo",
+       "Supervisor de Operaciones"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "inicio",
         "n": "Pedido o promoción del marketplace"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "decision",
         "n": "¿Pedido o promoción?"
        },
        {
         "id": "n1alt",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Evaluar participación en la promoción estructural"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Registrar en la base de Lark del marketplace y cruzar contra Odoo",
         "sistemas": [
@@ -30464,19 +30464,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Coordinar comunicación de la promoción cuando aplica"
        },
        {
         "id": "n4",
-        "carril": "Supervisor(a) de Operaciones E-commerce",
+        "carril": "Supervisor de Operaciones",
         "tipo": "tarea",
         "n": "Dar seguimiento al KPI de tiempo de respuesta"
        },
        {
         "id": "n5",
-        "carril": "Supervisor(a) de Operaciones E-commerce",
+        "carril": "Supervisor de Operaciones",
         "tipo": "fin",
         "n": "Pedido cruzado o promoción ejecutada"
        }
@@ -30555,21 +30555,21 @@ window.MANUAL_CONTENIDO = {
        "Pedidos cruzados correctamente sobre el total recibido",
        "Pedidos cruzados sin error ÷ total de pedidos entrantes",
        "Diaria",
-       "Asesor(a) de Ventas Web",
+       "Asesor de Ventas",
        "≥98%"
       ],
       [
        "Tiempo de respuesta del marketplace",
        "Tiempo promedio de primera respuesta al chat del marketplace",
        "Diaria",
-       "Supervisor(a) de Operaciones E-commerce",
+       "Supervisor de Operaciones",
        "Según meta del marketplace"
       ],
       [
        "Cumplimiento de inventario en promociones estructurales",
        "Inventario disponible ÷ inventario comprometido en la promoción",
        "Por evento",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "100% de lo comprometido"
       ]
      ]
@@ -30592,22 +30592,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de E-commerce / Ventas Web (USA)",
+       "rol": "Gerente de E-Commerce (USA)",
        "texto": "Revisa cada día las órdenes entrantes de los marketplaces y libera para preparación las que están completas y pagadas."
       },
       {
        "id": "a1b",
-       "rol": "Asistente de E-commerce / Almacén Web",
+       "rol": "Asistente Comercial (E-commerce)",
        "texto": "Imprime las órdenes de los marketplaces a los que el almacén no tiene acceso directo y arma con ellas la cola de preparación del día. ⚠️ Es un puente, no un diseño: el objetivo es **dar al almacén acceso de lectura a esas plataformas** y que la cola entre sola."
       },
       {
        "id": "a2",
-       "rol": "Asistente de E-commerce / Almacén Web",
+       "rol": "Asistente Comercial (E-commerce)",
        "texto": "Prepara y envía el pedido según la instrucción impresa."
       },
       {
        "id": "a3",
-       "rol": "Gerente de E-commerce / Ventas Web (USA)",
+       "rol": "Gerente de E-Commerce (USA)",
        "texto": "Atiende el customer service de Amazon y de los demás marketplaces."
       },
       {
@@ -30617,49 +30617,49 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente de E-commerce / Ventas Web (USA)",
+       "rol": "Gerente de E-Commerce (USA)",
        "texto": "Envía inventario a Amazon FBA varias veces por semana."
       },
       {
        "id": "a6",
-       "rol": "Gerente de E-commerce / Ventas Web (USA)",
+       "rol": "Gerente de E-Commerce (USA)",
        "texto": "Pone en cero el inventario de un producto agotado en todos los marketplaces."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de E-commerce / Ventas Web (USA)",
-       "Asistente de E-commerce / Almacén Web",
+       "Gerente de E-Commerce (USA)",
+       "Asistente Comercial (E-commerce)",
        "Agencia externa especializada"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de E-commerce / Ventas Web (USA)",
+        "carril": "Gerente de E-Commerce (USA)",
         "tipo": "inicio",
         "n": "Pedidos entrantes diarios en los 15 marketplaces"
        },
        {
         "id": "n1",
-        "carril": "Gerente de E-commerce / Ventas Web (USA)",
+        "carril": "Gerente de E-Commerce (USA)",
         "tipo": "tarea",
         "n": "Revisar y liberar las órdenes del día"
        },
        {
         "id": "n1b",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "tarea",
         "n": "Imprimir la cola de preparación"
        },
        {
         "id": "n2",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "tarea",
         "n": "Preparar y enviar el pedido"
        },
        {
         "id": "n3",
-        "carril": "Gerente de E-commerce / Ventas Web (USA)",
+        "carril": "Gerente de E-Commerce (USA)",
         "tipo": "tarea",
         "n": "Atender customer service de Amazon y otros marketplaces"
        },
@@ -30674,25 +30674,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente de E-commerce / Ventas Web (USA)",
+        "carril": "Gerente de E-Commerce (USA)",
         "tipo": "decision",
         "n": "¿Producto agotado en algún marketplace?"
        },
        {
         "id": "n5alt",
-        "carril": "Gerente de E-commerce / Ventas Web (USA)",
+        "carril": "Gerente de E-Commerce (USA)",
         "tipo": "tarea",
         "n": "Poner el producto en cero en todos los marketplaces"
        },
        {
         "id": "n6",
-        "carril": "Gerente de E-commerce / Ventas Web (USA)",
+        "carril": "Gerente de E-Commerce (USA)",
         "tipo": "tarea",
         "n": "Enviar inventario a Amazon FBA"
        },
        {
         "id": "n7",
-        "carril": "Gerente de E-commerce / Ventas Web (USA)",
+        "carril": "Gerente de E-Commerce (USA)",
         "tipo": "fin",
         "n": "Jornada cerrada: pedidos, atención e inventario"
        }
@@ -30783,7 +30783,7 @@ window.MANUAL_CONTENIDO = {
        "Órdenes impresas y despachadas el mismo día",
        "Órdenes despachadas el mismo día ÷ total de órdenes del día",
        "Diaria",
-       "Gerente de E-commerce / Ventas Web (USA)",
+       "Gerente de E-Commerce (USA)",
        "100%"
       ],
       [
@@ -30797,7 +30797,7 @@ window.MANUAL_CONTENIDO = {
        "Productos con sobreventa por falta de actualización a cero",
        "Casos de sobreventa detectados en el período",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web (USA)",
+       "Gerente de E-Commerce (USA)",
        "0 casos"
       ]
      ]
@@ -30820,45 +30820,45 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Recibe al cliente por WhatsApp Business o por DM de red social redirigido; si es un revendedor/minorista (canal documentado en Panamá), registra primero su perfil como interesado."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Cotiza con la lista de precios vigente usando el CRM de chats."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Monta el pedido directamente en Odoo, sin redirigir al cliente a la web, para no perder la venta."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Valida el pago móvil o la transferencia informada por el cliente."
       },
       {
        "id": "a5",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Cierra la venta e informa la promesa de entrega al cliente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Ventas Web",
-       "Coordinador(a) de Tesorería / Cobranzas"
+       "Asesor de Ventas",
+       "Coordinador de Administración y Finanzas (Tesorería)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "inicio",
         "n": "Cliente escribe por un canal digital"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Cotizar con la lista de precios vigente",
         "sistemas": [
@@ -30867,37 +30867,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Montar el pedido directamente en Odoo"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Validar pago móvil o transferencia"
        },
        {
         "id": "n4",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "decision",
         "n": "¿Pago validado?"
        },
        {
         "id": "n4alt",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Solicitar comprobante de pago adicional al cliente"
        },
        {
         "id": "n5",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Cerrar la venta e informar la promesa de entrega"
        },
        {
         "id": "n6",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "fin",
         "n": "Pedido montado y pagado"
        }
@@ -30987,21 +30987,21 @@ window.MANUAL_CONTENIDO = {
        "Venta por WhatsApp sobre venta total del canal digital",
        "Venta por WhatsApp ÷ venta total del canal digital",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Referencia de seguimiento (tendencia creciente)"
       ],
       [
        "Tiempo de cierre de la venta por chat",
        "Fecha de cierre − fecha del primer mensaje del cliente",
        "Por venta",
-       "Asesor(a) de Ventas Web",
+       "Asesor de Ventas",
        "Según meta grupal de tiempo de respuesta"
       ],
       [
        "Chats atendidos por asesor por día",
        "Chats atendidos ÷ asesores activos",
        "Diaria",
-       "Coordinador(a) de Soporte / Servicio al Cliente",
+       "Coordinador de Servicio al Cliente",
        "Referencia de carga operativa"
       ]
      ]
@@ -31023,70 +31023,70 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Ingresa el pedido en Odoo con el origen correspondiente al canal de venta."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Asigna el método de envío: delivery propio, courier nacional, retiro en oficina o en tienda."
       },
       {
        "id": "a3",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Confirma que el pago del pedido está validado antes de disparar la preparación."
       },
       {
        "id": "a4",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Envía el comando de preparación al WMS del almacén web."
       },
       {
        "id": "a5",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Recibe el pedido en la tablet y lo asigna a un preparador."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Ventas Web",
-       "Gerente de E-commerce / Ventas Web",
-       "Supervisor(a) de Bodega / Despacho"
+       "Asesor de Ventas",
+       "Gerente de E-Commerce",
+       "Supervisor de Bodega"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "inicio",
         "n": "Confirmación de pago validado del cliente"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Ingresar el pedido en Odoo con su origen"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Asignar método de envío"
        },
        {
         "id": "n3",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "decision",
         "n": "¿Pago confirmado validado?"
        },
        {
         "id": "n3alt",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Esperar confirmación de validación de pago (proceso 10.8)"
        },
        {
         "id": "n4",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Enviar comando de preparación al WMS",
         "sistemas": [
@@ -31095,13 +31095,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Recibir en tablet y asignar a un preparador"
        },
        {
         "id": "n6",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "fin",
         "n": "Pedido en preparación"
        }
@@ -31184,21 +31184,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo entre pago validado y comando de preparación enviado",
        "Fecha de envío del comando − fecha de validación del pago",
        "Por pedido",
-       "Asesor(a) de Ventas Web",
+       "Asesor de Ventas",
        "≤30 minutos"
       ],
       [
        "Pedidos con origen correctamente asignado",
        "Pedidos con origen correcto ÷ total de pedidos",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "100%"
       ],
       [
        "Pedidos montados por asesor dedicado por día",
        "Pedidos montados ÷ día",
        "Diaria",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "Referencia de carga operativa"
       ]
      ]
@@ -31221,47 +31221,47 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Envía el número de pedido al grupo de notificación de pagos cuando recibe la confirmación del cliente."
       },
       {
        "id": "a2",
-       "rol": "Asistente de Tesorería / Cobranzas",
+       "rol": "Asistente de Administración y Finanzas",
        "texto": "Entra al portal del banco y verifica referencia contra referencia y monto. **La verificación del cobro queda fuera del área que vende**: quien confirma que el dinero entró no es quien hizo la venta."
       },
       {
        "id": "a3",
-       "rol": "Asistente de Tesorería / Cobranzas",
+       "rol": "Asistente de Administración y Finanzas",
        "texto": "Responde en el grupo con la fecha, la referencia y el monto validados, que es lo que libera el pedido a preparación."
       },
       {
        "id": "a4",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Hace seguimiento a la cola de pagos pendientes de validación y escala los que se atascan, para que ningún pedido se quede parado esperando confirmación. **No valida pagos**: su responsabilidad es que la cola fluya, no comprobar cobros de su propia venta."
       },
       {
        "id": "a5",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Ejecuta la conciliación mensual de cada marketplace (en EE. UU., sobre QuickBooks)."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Ventas Web",
-       "Gerente de E-commerce / Ventas Web",
-       "Asistente de Tesorería / Cobranzas",
-       "Analista Contable Senior / Contador(a)"
+       "Asesor de Ventas",
+       "Gerente de E-Commerce",
+       "Asistente de Administración y Finanzas",
+       "Analista de Administración y Finanzas II"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "inicio",
         "n": "Pago recibido notificado por el asesor"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Enviar número de pedido al grupo de notificación",
         "sistemas": [
@@ -31270,31 +31270,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Asistente de Tesorería / Cobranzas",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Validar el pago contra el banco"
        },
        {
         "id": "n3",
-        "carril": "Asistente de Tesorería / Cobranzas",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Responder con fecha, referencia y monto validados"
        },
        {
         "id": "n4",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Seguir la cola y escalar lo atascado"
        },
        {
         "id": "n5",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Ejecutar conciliación mensual de cada marketplace"
        },
        {
         "id": "n6",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "fin",
         "n": "Pago verificado y pedido liberado a preparación"
        }
@@ -31367,21 +31367,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de validación del pago",
        "Fecha de validación − fecha de notificación del asesor",
        "Por pago",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Mismo día"
       ],
       [
        "Pagos validados sin discrepancia de monto o referencia",
        "Pagos sin discrepancia ÷ total de pagos validados",
        "Mensual",
-       "Asistente de Tesorería / Cobranzas",
+       "Asistente de Administración y Finanzas",
        "≥98%"
       ],
       [
        "Conciliaciones mensuales de marketplace cerradas a tiempo",
        "Conciliaciones cerradas a tiempo ÷ total de marketplaces",
        "Mensual",
-       "Analista Contable Senior / Contador(a)",
+       "Analista de Administración y Finanzas II",
        "100%"
       ]
      ]
@@ -31404,111 +31404,111 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Recibe el pedido en la tablet WMS y lo asigna a un preparador."
       },
       {
        "id": "a2",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Registra en el formulario de control el almacenista y el vendedor responsable del pedido, antes de iniciar el empaque (práctica documentada en Panamá)."
       },
       {
        "id": "a3",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Busca el producto físicamente y arma el paquete, adaptando el empaque al método de entrega (ej. nota y aseguramiento especial para pedidos prioritarios, bolsa abierta para retiro en oficina)."
       },
       {
        "id": "a4",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Escanea cada producto empacado y verifica cantidad contra la lista de empaque."
       },
       {
        "id": "a5",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Imprime o genera la guía según el canal (automática por integración, o manual para venta por WhatsApp)."
       },
       {
        "id": "a6",
-       "rol": "Asistente de E-commerce / Almacén Web",
+       "rol": "Asistente Comercial (E-commerce)",
        "texto": "Escanea la caja con pistola cuando el marketplace lo exige, y envía la evidencia (foto de la etiqueta o notificación automática, según el país) al grupo de facturación."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Asistente de E-commerce / Almacén Web"
+       "Supervisor de Bodega",
+       "Ayudante de Almacén",
+       "Asistente Comercial (E-commerce)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "inicio",
         "n": "Pedido listo para preparar"
        },
        {
         "id": "n1",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Asignar el pedido a un preparador"
        },
        {
         "id": "n1b",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Registrar quién prepara y quién vendió"
        },
        {
         "id": "n2",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Buscar el producto y armar el paquete según el método de entrega"
        },
        {
         "id": "n2b",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Escanear cada producto y verificar contra la lista de empaque"
        },
        {
         "id": "n3",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "decision",
         "n": "¿La guía la genera la integración?"
        },
        {
         "id": "n3alt",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Generar guía manual con datos del cliente"
        },
        {
         "id": "n4",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "tarea",
         "n": "Pegar la guía a la caja"
        },
        {
         "id": "n5",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "decision",
         "n": "¿Marketplace exige escaneo de caja?"
        },
        {
         "id": "n5alt",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "tarea",
         "n": "Escanear la caja con pistola"
        },
        {
         "id": "n6",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "tarea",
         "n": "Enviar evidencia (foto o notificación automática) al grupo de facturación"
        },
        {
         "id": "n7",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "fin",
         "n": "Pedido empacado y listo para facturación"
        }
@@ -31620,28 +31620,28 @@ window.MANUAL_CONTENIDO = {
        "Pedidos preparados dentro del SLA",
        "Pedidos preparados a tiempo ÷ total de pedidos del día",
        "Diaria",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "≥90%"
       ],
       [
        "Cajas escaneadas correctamente cuando el marketplace lo exige",
        "Cajas escaneadas ÷ cajas que lo requieren",
        "Diaria",
-       "Asistente de E-commerce / Almacén Web",
+       "Asistente Comercial (E-commerce)",
        "100%"
       ],
       [
        "Tiempo entre preparación y envío de foto a facturación",
        "Fecha de envío de foto − fecha de fin de preparación",
        "Por pedido",
-       "Asistente de E-commerce / Almacén Web",
+       "Asistente Comercial (E-commerce)",
        "≤15 minutos"
       ],
       [
        "Pedidos con formulario de control completo (almacenista y vendedor registrados)",
        "Pedidos con formulario completo ÷ total de pedidos empacados",
        "Diaria",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "100% donde aplica (Panamá); referencia para evaluar en el resto"
       ]
      ]
@@ -31664,77 +31664,77 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asistente de E-commerce / Almacén Web",
+       "rol": "Asistente Comercial (E-commerce)",
        "texto": "Envía la foto de la etiqueta al grupo de facturación."
       },
       {
        "id": "a2",
-       "rol": "Analista de Facturación",
+       "rol": "Analista de Administración y Finanzas (Facturación)",
        "texto": "Emite la factura física del pedido."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Enlaza la factura con la guía impresa en el caso de marketplaces que la exigen."
       },
       {
        "id": "a4",
-       "rol": "Asistente de E-commerce / Almacén Web",
+       "rol": "Asistente Comercial (E-commerce)",
        "texto": "Cierra la caja una vez recibida la factura enlazada."
       },
       {
        "id": "a5",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Vigila cuántos pedidos quedan empacados pero sin cerrar porque todavía esperan su factura, y destraba la cola cuando se acumula. Es donde el flujo se detiene: el paquete está listo y no puede salir."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asistente de E-commerce / Almacén Web",
-       "Analista de Facturación",
-       "Asesor(a) de Ventas Web",
-       "Gerente de E-commerce / Ventas Web"
+       "Asistente Comercial (E-commerce)",
+       "Analista de Administración y Finanzas (Facturación)",
+       "Asesor de Ventas",
+       "Gerente de E-Commerce"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "inicio",
         "n": "Etiqueta enviada a facturación"
        },
        {
         "id": "n1",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "tarea",
         "n": "Emitir la factura física del pedido"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "decision",
         "n": "¿Exige guía con la factura?"
        },
        {
         "id": "n2alt",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Enlazar la factura con la guía impresa"
        },
        {
         "id": "n3",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "tarea",
         "n": "Cerrar la caja con la factura recibida"
        },
        {
         "id": "n4",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Vigilar los pedidos que esperan factura"
        },
        {
         "id": "n5",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Facturado y listo para despacho"
        }
@@ -31798,7 +31798,7 @@ window.MANUAL_CONTENIDO = {
        "Evaluar automatizar el enlace factura-guía dentro de Odoo tras la migración digital."
       ],
       [
-       "Analista de Facturación como punto único, sin respaldo documentado",
+       "Analista de Administración y Finanzas (Facturación) como punto único, sin respaldo documentado",
        "La emisión de todas las facturas del canal depende de una sola persona.",
        "Media",
        "Alto",
@@ -31813,21 +31813,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo entre preparación y factura emitida",
        "Fecha de emisión de factura − fecha de fin de preparación",
        "Por pedido",
-       "Analista de Facturación",
+       "Analista de Administración y Finanzas (Facturación)",
        "≤30 minutos (meta tras migración digital)"
       ],
       [
        "Cajas abiertas esperando factura al cierre del día",
        "Conteo de cajas abiertas al cierre de la jornada",
        "Diaria",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "0 al cierre"
       ],
       [
        "Facturas con guía correctamente enlazada",
        "Facturas enlazadas ÷ total de facturas que lo requieren",
        "Diaria",
-       "Asesor(a) de Ventas Web",
+       "Asesor de Ventas",
        "100%"
       ]
      ]
@@ -31849,88 +31849,88 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Decide la modalidad de salida del pedido según el método asignado: delivery propio, retiro o courier."
       },
       {
        "id": "a2",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Entrega el pedido al motorizado propio o a la flota de terceros de respaldo (Yummy Rides en Venezuela), o prepara la colecta del courier nacional (MRW, Zoom — vía casillero corporativo en Venezuela)."
       },
       {
        "id": "a3",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Coordina la entrega al cliente en el punto de operación cuando la modalidad es retiro."
       },
       {
        "id": "a4",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Contabiliza el envío por agencia y confirma la firma de recepción."
       },
       {
        "id": "a5",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Gestiona el reclamo con el courier cuando hay pérdida o daño en tránsito."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Gerente de E-commerce / Ventas Web"
+       "Supervisor de Bodega",
+       "Ayudante de Almacén",
+       "Gerente de E-Commerce"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "inicio",
         "n": "Pedido facturado y físicamente listo"
        },
        {
         "id": "n1",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "decision",
         "n": "¿Modalidad de salida asignada?"
        },
        {
         "id": "n1a",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Entregar a la flota propia o de respaldo"
        },
        {
         "id": "n1b",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Coordinar entrega en el punto de operación (retiro)"
        },
        {
         "id": "n1c",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Preparar la colecta del courier nacional"
        },
        {
         "id": "n2",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Contabilizar el envío y confirmar firma de recepción"
        },
        {
         "id": "n3",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "decision",
         "n": "¿Hubo pérdida o daño en tránsito?"
        },
        {
         "id": "n3alt",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Gestionar el reclamo con el courier"
        },
        {
         "id": "n4",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Pedido entregado a tiempo"
        }
@@ -32035,21 +32035,21 @@ window.MANUAL_CONTENIDO = {
        "Envíos entregados dentro del SLA",
        "Envíos entregados a tiempo ÷ total de envíos del período",
        "Diaria",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "≥90%"
       ],
       [
        "Reclamos por pérdida o daño resueltos por el courier",
        "Reclamos resueltos ÷ reclamos presentados",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Referencia de seguimiento"
       ],
       [
        "Envíos despachados por modalidad",
        "Distribución de envíos entre delivery, retiro y courier",
        "Mensual",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "Referencia de mezcla de canal"
       ]
      ]
@@ -32072,12 +32072,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Cruza diariamente el inventario del almacén web contra el del almacén principal en Odoo."
       },
       {
        "id": "a2",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Genera un pedido sugerido proactivo cuando detecta un producto por agotarse o una promoción próxima."
       },
       {
@@ -32092,32 +32092,32 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Asistente de E-commerce / Almacén Web",
+       "rol": "Asistente Comercial (E-commerce)",
        "texto": "Recibe físicamente el traslado y lo carga al inventario del almacén web."
       },
       {
        "id": "a6",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Ejecuta el inventario mensual de ajuste para corregir discrepancias."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Analista de Logística",
        "Gerente de Operaciones y Logística",
-       "Asistente de E-commerce / Almacén Web"
+       "Asistente Comercial (E-commerce)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "inicio",
         "n": "Nivel bajo detectado o promoción"
        },
        {
         "id": "n1",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Cruzar inventario del almacén web contra el principal",
         "sistemas": [
@@ -32126,7 +32126,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Generar pedido sugerido proactivo"
        },
@@ -32150,19 +32150,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Asistente de E-commerce / Almacén Web",
+        "carril": "Asistente Comercial (E-commerce)",
         "tipo": "tarea",
         "n": "Recibir el traslado y cargarlo al inventario"
        },
        {
         "id": "n6",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Ejecutar inventario mensual de ajuste"
        },
        {
         "id": "n7",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Inventario sincronizado"
        }
@@ -32249,7 +32249,7 @@ window.MANUAL_CONTENIDO = {
        "Discrepancias detectadas en el inventario mensual",
        "Conteo de discrepancias por inventario de ajuste",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Tendencia a la baja"
       ],
       [
@@ -32263,7 +32263,7 @@ window.MANUAL_CONTENIDO = {
        "Productos con sobreventa por sincronización tardía",
        "Casos de sobreventa detectados en el período",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "0 casos"
       ]
      ]
@@ -32285,88 +32285,88 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Atiende la consulta de preventa: producto, disponibilidad, ayuda para completar la compra."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Atiende el seguimiento postventa del pedido (\"¿ya salió?\", \"¿cuándo llega?\")."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Soporte / Servicio al Cliente",
+       "rol": "Coordinador de Servicio al Cliente",
        "texto": "Evalúa si el reclamo postventa es de garantía técnica."
       },
       {
        "id": "a4",
-       "rol": "Asesor(a) de Ventas Web",
+       "rol": "Asesor de Ventas",
        "texto": "Resuelve con una respuesta de plantilla ya preparada o, si el caso no encaja en ninguna, redactándola con apoyo de IA. Las dos vías evitan escribir cada respuesta desde cero."
       },
       {
        "id": "a5",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Actualiza la métrica de tiempo de primera respuesta y tiempo promedio."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Ventas Web",
-       "Coordinador(a) de Soporte / Servicio al Cliente",
-       "Analista de Sistemas / Datos"
+       "Asesor de Ventas",
+       "Coordinador de Servicio al Cliente",
+       "Analista de Tecnología y Sistemas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "inicio",
         "n": "Cliente escribe por cualquier canal digital"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "decision",
         "n": "¿Es preventa o postventa?"
        },
        {
         "id": "n1a",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Atender consulta de preventa"
        },
        {
         "id": "n1b",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Atender seguimiento postventa del pedido"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Soporte / Servicio al Cliente",
+        "carril": "Coordinador de Servicio al Cliente",
         "tipo": "decision",
         "n": "¿Es reclamo de garantía técnica?"
        },
        {
         "id": "n2alt",
-        "carril": "Coordinador(a) de Soporte / Servicio al Cliente",
+        "carril": "Coordinador de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Escalar el reclamo a Servicio Técnico"
        },
        {
         "id": "n3",
-        "carril": "Asesor(a) de Ventas Web",
+        "carril": "Asesor de Ventas",
         "tipo": "tarea",
         "n": "Responder con plantilla o con apoyo de IA"
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Actualizar la métrica de tiempo de respuesta"
        },
        {
         "id": "n5",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Consulta resuelta o escalada, métrica actualizada"
        }
@@ -32459,21 +32459,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de primera respuesta",
        "Tiempo entre el mensaje del cliente y la primera respuesta del asesor",
        "Diaria",
-       "Coordinador(a) de Soporte / Servicio al Cliente",
+       "Coordinador de Servicio al Cliente",
        "Meta grupal vigente"
       ],
       [
        "Tiempo promedio de resolución",
        "Tiempo promedio entre apertura y cierre del chat",
        "Diaria",
-       "Coordinador(a) de Soporte / Servicio al Cliente",
+       "Coordinador de Servicio al Cliente",
        "Meta grupal vigente"
       ],
       [
        "Chats mensuales por país",
        "Conteo de chats recibidos por país en el mes",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "Referencia de dimensionamiento"
       ]
      ]
@@ -32496,70 +32496,71 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Recibe físicamente la mercancía devuelta, del courier o del cliente."
       },
       {
        "id": "a2",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Clasifica el motivo de la devolución: daño en tránsito, cambio sin defecto, retracto o garantía técnica."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Postventa (corporativo)",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Recibe la devolución cuando el motivo es garantía técnica."
       },
       {
        "id": "a4",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Reingresa la mercancía al inventario del almacén web con el estado marcado (nuevo, usado, dañado)."
       },
       {
        "id": "a5",
-       "rol": "Contabilidad",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Emite la nota de crédito cuando corresponde."
       },
       {
        "id": "a6",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Decide si el producto se rehabilita, se repone, se desecha o se reporta a fábrica."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Gerente de Postventa (corporativo)",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Contabilidad"
+       "Supervisor de Bodega",
+       "Gerente de Unidad de Negocio de Postventa",
+       "Ayudante de Almacén",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
+       "Gerente de E-Commerce"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "inicio",
         "n": "Cliente reporta problema o retorno del courier"
        },
        {
         "id": "n1",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Recibir físicamente la mercancía devuelta"
        },
        {
         "id": "n2",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "decision",
         "n": "¿Es garantía técnica?"
        },
        {
         "id": "n2alt",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Recibir la devolución por garantía técnica"
        },
        {
         "id": "n3",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Reingresar al inventario con estado marcado",
         "sistemas": [
@@ -32568,19 +32569,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Contabilidad",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Emitir nota de crédito cuando corresponde"
        },
        {
         "id": "n5",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Decidir rehabilitar, reponer, desechar o reportar a fábrica"
        },
        {
         "id": "n6",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Devolución cerrada y acreditada"
        }
@@ -32663,21 +32664,21 @@ window.MANUAL_CONTENIDO = {
        "Devoluciones reingresadas con estado marcado",
        "Devoluciones con estado marcado ÷ total de devoluciones",
        "Mensual",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
+       "Ayudante de Almacén",
        "100% tras el tracker"
       ],
       [
        "Tiempo de emisión de nota de crédito",
        "Fecha de emisión − fecha de recepción de la devolución",
        "Por caso",
-       "Contabilidad",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "≤5 días hábiles"
       ],
       [
        "Devoluciones sobre el total de pedidos del período",
        "Devoluciones ÷ total de pedidos",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Referencia de seguimiento (EE. UU. especialmente)"
       ]
      ]
@@ -32699,22 +32700,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Proyecta el volumen esperado del pico cruzando venta histórica, chats promedio y tiempo por chat con apoyo de IA."
       },
       {
        "id": "a2",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Determina el headcount adicional necesario para chat y almacén, y sincroniza la fecha con Marketing."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Aprueba el presupuesto de contratación temporal."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Ejecuta la contratación de personal temporal según el headcount determinado."
       },
       {
@@ -32724,46 +32725,46 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Adecúa el espacio del almacén web para el volumen esperado del pico."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Gerente de E-commerce / Ventas Web",
-       "Gerente de Contabilidad / Administración",
-       "Coordinador(a) de Recursos Humanos",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de E-Commerce",
+       "Gerente de Administración y Finanzas",
+       "Coordinador de Recursos Humanos",
        "Analista de Logística"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Temporada alta o campaña a la vista"
        },
        {
         "id": "n1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Proyectar volumen esperado con histórico + IA"
        },
        {
         "id": "n2",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Determinar headcount adicional y sincronizar con Marketing"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Aprobar presupuesto de contratación temporal"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Ejecutar la contratación de personal temporal"
        },
@@ -32775,13 +32776,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Adecuar el almacén web a la temporada"
        },
        {
         "id": "n7",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "fin",
         "n": "Capacidad lista antes de la temporada"
        }
@@ -32858,21 +32859,21 @@ window.MANUAL_CONTENIDO = {
        "Precisión de la proyección de volumen del pico",
        "Volumen real ÷ volumen proyectado",
        "Por evento",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "±15%"
       ],
       [
        "Personal temporal contratado a tiempo antes del pico",
        "Contrataciones a tiempo ÷ headcount aprobado",
        "Por evento",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "100%"
       ],
       [
        "Órdenes procesadas por día durante el pico vs. proyectado",
        "Órdenes procesadas ÷ órdenes proyectadas por día",
        "Diaria (durante el pico)",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "≥90% del proyectado sin colapso operativo"
       ]
      ]
@@ -32895,77 +32896,77 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Extrae el reporte básico de Odoo por origen al cierre de cada mes."
       },
       {
        "id": "a2",
-       "rol": "Supervisor(a) de Operaciones E-commerce",
+       "rol": "Supervisor de Operaciones",
        "texto": "Alimenta el dashboard de pauta digital y e-commerce en Colombia."
       },
       {
        "id": "a3",
-       "rol": "Gerente de E-commerce / Ventas Web",
+       "rol": "Gerente de E-Commerce",
        "texto": "Presenta informalmente el reporte a la Gerencia Regional Comercial / Retail al cierre de mes."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Consolida los KPI de servicio (tiempo de respuesta) de forma semanal."
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente de Unidad de Negocio de E-commerce y Growth",
        "texto": "Prioriza acciones correctivas por canal a partir del reporte mensual."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Supervisor(a) de Operaciones E-commerce",
-       "Gerente de E-commerce / Ventas Web",
-       "Gerente Regional Comercial / Retail"
+       "Analista de Tecnología y Sistemas",
+       "Supervisor de Operaciones",
+       "Gerente de E-Commerce",
+       "Gerente de Unidad de Negocio de E-commerce y Growth"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Cierre semanal o mensual del canal"
        },
        {
         "id": "n1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Extraer el reporte básico de Odoo por origen"
        },
        {
         "id": "n2",
-        "carril": "Supervisor(a) de Operaciones E-commerce",
+        "carril": "Supervisor de Operaciones",
         "tipo": "tarea",
         "n": "Alimentar el dashboard de pauta digital y e-commerce"
        },
        {
         "id": "n3",
-        "carril": "Gerente de E-commerce / Ventas Web",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Presentar el reporte al cierre de mes"
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Consolidar KPI de servicio semanalmente"
        },
        {
         "id": "n5",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente de Unidad de Negocio de E-commerce y Growth",
         "tipo": "tarea",
         "n": "Priorizar acciones correctivas por canal"
        },
        {
         "id": "n6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente de Unidad de Negocio de E-commerce y Growth",
         "tipo": "fin",
         "n": "Reporte entregado y acciones abiertas"
        }
@@ -33038,21 +33039,21 @@ window.MANUAL_CONTENIDO = {
        "Venta, unidades y tickets por canal reportados mensualmente",
        "Canales con reporte completo ÷ total de canales",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "100% de los canales"
       ],
       [
        "Tasa de conversión por canal",
        "Ventas cerradas ÷ visitas o chats recibidos, por canal",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Referencia de seguimiento"
       ],
       [
        "Tasa de devolución por canal",
        "Devoluciones ÷ pedidos, por canal",
        "Mensual",
-       "Gerente de E-commerce / Ventas Web",
+       "Gerente de E-Commerce",
        "Referencia de seguimiento"
       ]
      ]
@@ -33067,15 +33068,15 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual reúne cómo se opera hoy —y cómo debería operarse de forma homologada— la postventa y la experiencia del cliente de Grupo Kenex: la atención omnicanal del cliente final, la garantía y el reemplazo del producto de marca propia (Cubitt), la gestión de casos técnicos y el reporte de calidad a fábrica, el servicio de reparación de la marca representada (Casio), la gestión de repuestos y accesorios de servicio, la atención de garantías en mercados sin operación propia, el escalamiento del cliente insatisfecho, los reembolsos, la disposición final del producto defectuoso (scrap), y el gobierno del modelo de servicio y su medición. Sirve como referencia única para que un país nuevo, un socio o una persona nueva en el cargo puedan operar bajo el mismo estándar de garantía que hoy sostiene, según el propio equipo, \"el pilar más importante\" del éxito de la marca.",
     "alcance": "Desde el contacto del cliente por cualquier canal (WhatsApp, correo, chat web, redes o presencial) hasta el cierre del caso —reemplazo, reparación, corrección de software, reembolso o rechazo documentado—, y desde la detección de un patrón de fallas hasta el reporte formal a fábrica. No incluye la venta original del producto (macro de Ventas), de la que este macroproceso recibe el registro de compra como insumo, ni el registro contable del reembolso o del costo de la garantía en sí (macros Contabilidad y Administración y Finanzas), aunque interactúa con ambos en cada cierre de mes.",
     "audiencia": [
-     "Gerente de Postventa (corporativo)",
+     "Gerente de Unidad de Negocio de Postventa",
      "Subgerente de Servicio Técnico",
-     "Gerente de Postventa (por país)",
-     "Asesor(a) de Servicio al Cliente",
-     "Técnico(a) de Servicio / Relojero(a)",
-     "Especialista de Producto / Proyecto",
-     "Supervisor(a) de Bodega / Despacho",
-     "Coordinador(a) de Logística y Bodega",
-     "Gerente Corporativo(a) de Mercadeo",
+     "Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
+     "Analista de Servicio al Cliente",
+     "Analista de Servicio Técnico",
+     "Especialista de Producto y Proyectos",
+     "Supervisor de Bodega",
+     "Coordinador de Operaciones",
+     "Director de Mercadeo",
      "Junta Directiva"
     ]
    },
@@ -33085,17 +33086,17 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Regional / holding",
-      "Gerente de Postventa (corporativo)",
+      "Gerente de Unidad de Negocio de Postventa",
       "Dueño regional del soporte técnico y la postventa de toda la región salvo Venezuela, que mantiene un liderazgo propio; define el estándar de garantía, la carta de garantía y el modelo de escalamiento."
      ],
      [
       "País / operación",
-      "Gerente de Postventa (por país) / Subgerente de Servicio Técnico",
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico / Subgerente de Servicio Técnico",
       "Responsable de la operación diaria de garantías, reparación, repuestos y bodega de desecho en su país, y de la auditoría de cierre de mes."
      ],
      [
       "Función específica",
-      "Asesor(a) de Servicio al Cliente",
+      "Analista de Servicio al Cliente",
       "Atiende al cliente final por los canales de contacto habilitados y ejecuta la primera línea de diagnóstico y reemplazo."
      ]
     ],
@@ -33200,7 +33201,7 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Gerente de Postventa (corporativo)",
+      "Gerente de Unidad de Negocio de Postventa",
       "Regional",
       "Define el estándar de garantía, el modelo de escalamiento y los protocolos de atención; opera el centro de mando y consolida el reporte a la Junta.",
       "Aprobación de excepciones de alto impacto (cambio de generación, reembolso fuera de política).",
@@ -33211,24 +33212,24 @@ window.MANUAL_CONTENIDO = {
       "Regional / país",
       "Coordina la gestión de casos técnicos, el reporte de calidad a fábrica y la disposición final de producto (scrap).",
       "Clasificación de casos por producto/serial/lote y cierre de la conciliación mensual.",
-      "Patrones de defecto recurrente escalan al Gerente de Postventa (corporativo) y a Marketing regional."
+      "Patrones de defecto recurrente escalan al Gerente de Unidad de Negocio de Postventa y a Marketing regional."
      ],
      [
-      "Gerente de Postventa (por país)",
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
       "País",
       "Ejecuta la operación diaria de garantías, reparación, repuestos y auditoría de bodega en su país.",
       "Aprobación de pedidos de repuestos dentro del umbral del país; contacto directo con clientes escalados.",
-      "Pedidos sobre el umbral escalan al Country Manager; excepciones de alto impacto escalan al gerente regional."
+      "Pedidos sobre el umbral escalan al Gerente País; excepciones de alto impacto escalan al gerente regional."
      ],
      [
-      "Asesor(a) de Servicio al Cliente",
+      "Analista de Servicio al Cliente",
       "Operación",
       "Atiende al cliente por los canales habilitados, diagnostica, reemplaza o deriva el caso.",
       "Reemplazo directo dentro de la política estándar de garantía.",
-      "Casos fuera de política o clientes molestos escalan al Gerente de Postventa (por país)."
+      "Casos fuera de política o clientes molestos escalan al Gerente de Servicio al Cliente / Gerente de Servicio Técnico."
      ],
      [
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Regional",
       "Decide sobre defectos de producto confirmados con fábrica y aprueba excepciones de alto impacto al cliente.",
       "Aprobación de cobertura de garantía extendida o retiro de lote.",
@@ -33247,7 +33248,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión mensual de soporte técnico regional",
       "Repasar el estado de los casos, las brechas de homologación y las iniciativas de mejora entre los países.",
       "Mensual",
-      "Gerente de Postventa (corporativo) (hoy delegada en el Coordinador de Soporte) · Gerente de Postventa (por país)",
+      "Gerente de Unidad de Negocio de Postventa (hoy delegada en el Coordinador de Soporte) · Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
       "Reporte de casos y tablero de garantías del mes",
       "Ajustes de proceso y compromisos de homologación por país",
       "Minuta y compromisos de seguimiento"
@@ -33256,7 +33257,7 @@ window.MANUAL_CONTENIDO = {
       "Seguimiento individual (one to one) con cada país",
       "Dar seguimiento cercano a cada equipo de país y detectar cuellos de botella no visibles en el tablero.",
       "Semanal (objetivo declarado, no siempre cumplido)",
-      "Gerente de Postventa (corporativo) · Gerente de Postventa (por país)",
+      "Gerente de Unidad de Negocio de Postventa · Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
       "Novedades del país por WhatsApp o llamada",
       "Ajustes puntuales de operación",
       "Compromisos de la semana"
@@ -33265,7 +33266,7 @@ window.MANUAL_CONTENIDO = {
       "Gobierno del modelo de servicio (recomendado, sin formalizar hoy)",
       "Revisar y aprobar cambios a la carta de garantía, los protocolos y la homologación entre países, con participación formal de más de una persona.",
       "Trimestral (propuesto)",
-      "Gerente de Postventa (corporativo) · Gerente de Postventa (por país) · Gerente de Proyectos (PMO)",
+      "Gerente de Unidad de Negocio de Postventa · Gerente de Servicio al Cliente / Gerente de Servicio Técnico · Gerente de Proyectos",
       "Brechas de homologación reportadas por país",
       "Cambios de política o protocolo aprobados de forma colegiada",
       "Estándar actualizado publicado en el wiki"
@@ -33392,79 +33393,79 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "11.1 Gestión de la atención omnicanal al cliente",
-      "Asesor(a) de Servicio al Cliente",
-      "Gerente de Postventa (por país)",
-      "Gerente de Postventa (corporativo) · Coordinador(a) de Soporte / Servicio al Cliente (Colombia)",
+      "Analista de Servicio al Cliente",
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
+      "Gerente de Unidad de Negocio de Postventa · Coordinador de Servicio al Cliente (Colombia)",
       "—"
      ],
      [
       "11.2 Gestión de garantías y reemplazo de producto de marca propia",
-      "Asesor(a) de Servicio al Cliente",
-      "Gerente de Postventa (corporativo)",
-      "Supervisor(a) de Bodega / Despacho · Gerente de Tienda / Supervisor de Ventas",
+      "Analista de Servicio al Cliente",
+      "Gerente de Unidad de Negocio de Postventa",
+      "Supervisor de Bodega · Gerente de Tienda",
       "—"
      ],
      [
       "11.3 Gestión de casos técnicos y reporte de calidad con fábrica",
-      "Especialista de Producto / Proyecto",
+      "Especialista de Producto y Proyectos",
       "Subgerente de Servicio Técnico",
-      "Asesor(a) de Servicio al Cliente · fábrica",
-      "Gerente Corporativo(a) de Mercadeo"
+      "Analista de Servicio al Cliente · fábrica",
+      "Director de Mercadeo"
      ],
      [
       "11.4 Servicio técnico y reparación de marca representada",
-      "Técnico(a) de Servicio / Relojero(a)",
-      "Gerente de Postventa (por país)",
-      "Asesor(a) de Servicio al Cliente · Gerente de Tienda / Supervisor de Ventas",
+      "Analista de Servicio Técnico",
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
+      "Analista de Servicio al Cliente · Gerente de Tienda",
       "—"
      ],
      [
       "11.5 Gestión de repuestos y accesorios de servicio",
-      "Gerente de Postventa (por país)",
-      "Country Manager",
-      "Técnico(a) de Servicio / Relojero(a) · Gerente Corporativo(a) de Mercadeo",
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
+      "Gerente País",
+      "Analista de Servicio Técnico · Director de Mercadeo",
       "Gerente de Postventa de otros países"
      ],
      [
       "11.6 Gestión de garantías en mercados sin operación propia",
-      "agente de servicio del país (externo o freelance)",
-      "Gerente de Postventa (corporativo)",
-      "Coordinador(a) de Logística y Bodega · Analista de Cuentas por Cobrar",
+      "Agente de servicio del país (externo)",
+      "Gerente de Unidad de Negocio de Postventa",
+      "Coordinador de Operaciones · Analista de Administración y Finanzas (CxC)",
       "—"
      ],
      [
       "11.7 Escalamiento y recuperación del cliente insatisfecho",
-      "Gerente de Postventa (por país)",
-      "Gerente de Postventa (corporativo)",
-      "Gerente Corporativo(a) de Mercadeo",
-      "Asesor(a) de Servicio al Cliente"
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
+      "Gerente de Unidad de Negocio de Postventa",
+      "Director de Mercadeo",
+      "Analista de Servicio al Cliente"
      ],
      [
       "11.8 Gestión de reembolsos y reversos de postventa",
-      "Analista de Cuentas por Cobrar",
-      "Gerente de Contabilidad / Administración",
-      "Gerente de Postventa (corporativo) · Asesor(a) de Servicio al Cliente",
+      "Analista de Administración y Finanzas (CxC)",
+      "Gerente de Administración y Finanzas",
+      "Gerente de Unidad de Negocio de Postventa · Analista de Servicio al Cliente",
       "—"
      ],
      [
       "11.9 Disposición final de producto defectuoso (scrap)",
-      "Supervisor(a) de Bodega / Despacho",
+      "Supervisor de Bodega",
       "Subgerente de Servicio Técnico",
-      "Gerente de Postventa (por país)",
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
       "—"
      ],
      [
       "11.10 Gobierno del modelo de servicio, estándares y base de conocimiento",
-      "Gerente de Postventa (por país)",
-      "Gerente de Postventa (corporativo)",
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico",
+      "Gerente de Unidad de Negocio de Postventa",
+      "Gerente de Proyectos",
       "Junta Directiva"
      ],
      [
       "11.11 Medición de la experiencia del cliente y reportería de postventa",
-      "Analista de Sistemas / Datos",
-      "Gerente de Postventa (corporativo)",
-      "Gerente Regional Comercial / Retail",
+      "Analista de Tecnología y Sistemas",
+      "Gerente de Unidad de Negocio de Postventa",
+      "Gerente Corporativo Comercial",
       "Junta Directiva"
      ]
     ],
@@ -33473,37 +33474,37 @@ window.MANUAL_CONTENIDO = {
       "LARK",
       "Tabla de casos software/hardware, wiki, formulario de garantías (RMA), grupos con fábrica",
       "11.1 · 11.2 · 11.3 · 11.9 · 11.10 · 11.11",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Mercately",
       "Omnicanalidad (WhatsApp/chat) por país",
       "11.1 · 11.7",
-      "Gerente de Postventa (corporativo)"
+      "Gerente de Unidad de Negocio de Postventa"
      ],
      [
       "Odoo (ERP)",
       "Traslado del producto reemplazado, inventario de servicio",
       "11.2 · 11.5 · 11.9",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Sistema propio de RMA (en desarrollo)",
       "Digitalización de la recepción de garantía",
       "11.2",
-      "Gerente de Postventa (por país) — Panamá"
+      "Gerente de Servicio al Cliente / Gerente de Servicio Técnico — Panamá"
      ],
      [
       "Centro de mando de omnicanalidad (Supabase + IA)",
       "Tiempo de respuesta, calidad de redacción, sentimiento del cliente",
       "11.1 · 11.11",
-      "Gerente de Postventa (corporativo)"
+      "Gerente de Unidad de Negocio de Postventa"
      ],
      [
       "DHL / Servientrega / ASAP",
       "Envío internacional o nacional del reemplazo o la reparación",
       "11.4 · 11.6",
-      "Coordinador(a) de Logística y Bodega"
+      "Coordinador de Operaciones"
      ]
     ],
     "interfaces_detalle": [
@@ -33617,87 +33618,87 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Recibe el contacto del cliente por el canal que use (WhatsApp, correo, chat web, DM o presencial) a través de la plataforma de omnicanalidad."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Clasifica el contacto entre ruta comercial (consulta de venta o producto nuevo) y ruta de soporte (garantía, reparación o queja), y verifica el registro del cliente y del producto cuando aplica."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Atiende el caso dentro del guion de comunicación corporativo (saludo, personalización, empatía) o lo deriva a la tienda física más cercana cuando el canal no permite resolverlo a distancia."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio al Cliente",
        "texto": "Supervisa el tablero de tiempos de respuesta y calidad de redacción, e interviene cuando un caso se acerca al límite del SLA o el cliente escala su tono."
       },
       {
        "id": "a5",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Cierra el contacto en la plataforma con el resultado y el tiempo de respuesta registrado, o lo deriva al proceso de garantía, reparación o escalamiento correspondiente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Postventa (por país)",
-       "Asesor(a) de Servicio al Cliente"
+       "Gerente de Servicio al Cliente",
+       "Analista de Servicio al Cliente"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "inicio",
         "n": "Entra un contacto del cliente por cualquier canal"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Clasificar el contacto en ruta comercial o ruta de soporte"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "decision",
         "n": "¿Requiere derivar a otro proceso?"
        },
        {
         "id": "n3",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Atender y responder con el guion corporativo"
        },
        {
         "id": "n2alt",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Registrar la derivación y notificar al proceso correspondiente"
        },
        {
         "id": "n2fin",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "fin",
         "n": "Caso derivado a garantía, reparación o escalamiento"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio al Cliente",
         "tipo": "decision",
         "n": "¿Se acerca al límite del SLA?"
        },
        {
         "id": "n4alt",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Intervenir directamente o reasignar el caso"
        },
        {
         "id": "n5",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "fin",
         "n": "Contacto cerrado con el tiempo de respuesta registrado"
        }
@@ -33786,21 +33787,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de primera respuesta por canal",
        "Hora de primera respuesta del agente − hora del contacto entrante",
        "Diaria",
-       "Gerente de Postventa (por país)",
+       "Gerente de Servicio al Cliente",
        "Referencia interna (sin meta formal de la organización)"
       ],
       [
        "Casos atendidos por canal y por agente",
        "Conteo de casos cerrados por canal y por agente",
        "Diaria",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Referencia de volumen"
       ],
       [
        "Errores de ortografía o redacción detectados",
        "Alertas de calidad de redacción ÷ total de respuestas",
        "Semanal",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Tendencia a la baja"
       ]
      ]
@@ -33823,99 +33824,99 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Recibe el producto reclamado y solicita la factura de compra y el número de serie para verificar la elegibilidad contra la carta de garantía (un año, sin daño por mal uso)."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Diagnostica la falla (reinicio forzoso, prueba de carga en el hub) y la clasifica como reemplazo directo por hardware o como caso de software a derivar al proceso de gestión de casos técnicos (11.3)."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Abre el traslado en el ERP hacia la bodega de desecho y retiene el producto dañado como respaldo del cambio."
       },
       {
        "id": "a4",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Recibe y valida el producto dañado contra el traslado, y libera el producto nuevo para la entrega al cliente."
       },
       {
        "id": "a5",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Entrega el producto nuevo al cliente y carga el caso en el formulario de garantías de LARK (cliente, serial, motivo, subcategoría, cómo fue resuelto)."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Servicio al Cliente",
-       "Supervisor(a) de Bodega / Despacho"
+       "Analista de Servicio al Cliente",
+       "Supervisor de Bodega"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "inicio",
         "n": "Cliente presenta un Cubitt con falla en garantía"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Verificar factura y serial contra la carta de garantía"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "decision",
         "n": "¿El producto es elegible bajo la carta de garantía?"
        },
        {
         "id": "n2alt",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "fin",
         "n": "No aplica: cerrado sin cambio"
        },
        {
         "id": "n3",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Diagnosticar la falla (reinicio forzoso, prueba de carga)"
        },
        {
         "id": "n4",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "decision",
         "n": "¿La falla es de hardware?"
        },
        {
         "id": "n4alt",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Derivar el caso de software a 11.3"
        },
        {
         "id": "n5",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Abrir el traslado en el ERP hacia la bodega de desecho"
        },
        {
         "id": "n6",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Validar el dañado contra el traslado y liberar el nuevo"
        },
        {
         "id": "n7",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "fin",
         "n": "Reemplazo entregado y caso cargado en garantías"
        },
        {
         "id": "n4fin",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "fin",
         "n": "Caso derivado a 11.3"
        }
@@ -34015,28 +34016,28 @@ window.MANUAL_CONTENIDO = {
        "Casos de garantía atendidos por día",
        "Conteo de casos de garantía ÷ día",
        "Diaria",
-       "Gerente de Postventa (por país)",
+       "Gerente de Servicio al Cliente",
        "Referencia de volumen (25 a 30/día en Panamá)"
       ],
       [
        "Tiempo de resolución del reemplazo",
        "Hora de entrega del producto nuevo − hora de recepción del reclamo",
        "Por caso",
-       "Asesor(a) de Servicio al Cliente",
+       "Analista de Servicio al Cliente",
        "Mismo día (falla de hardware)"
       ],
       [
        "% de garantías sobre sell-out",
        "Unidades reemplazadas ÷ unidades vendidas del período",
        "Mensual",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "< 4% (referencia de industria: 4% a 6%)"
       ],
       [
        "Traslados de garantía sin conciliar al cierre de mes",
        "Traslados abiertos ÷ total de traslados del período",
        "Mensual",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "0"
       ]
      ]
@@ -34059,17 +34060,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Recibe un caso ya diagnosticado como falla de software (pantalla, sensor, notificaciones) y lo carga en la tabla compartida con la fábrica con el archivo de diagnóstico del dispositivo."
       },
       {
        "id": "a2",
-       "rol": "Especialista de Producto / Proyecto",
+       "rol": "Especialista de Producto y Proyectos",
        "texto": "Da seguimiento a la tabla y coordina con el agente de la fábrica la revisión del archivo y el envío de la actualización correctiva al dispositivo."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Mantiene el producto en espera hasta siete días, aplica la actualización cuando llega y prueba el dispositivo antes de devolverlo al cliente sin reemplazo."
       },
       {
@@ -34079,16 +34080,16 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente de Postventa (corporativo)",
-       "texto": "Revisa el reporte de defecto recurrente con la fábrica y decide, junto con el Especialista de Producto / Proyecto, si procede la cobertura de garantía extendida, el retiro del lote o la revisión preventiva de todo el stock de la referencia."
+       "rol": "Gerente de Unidad de Negocio de Postventa",
+       "texto": "Revisa el reporte de defecto recurrente con la fábrica y decide, junto con el Especialista de Producto y Proyectos, si procede la cobertura de garantía extendida, el retiro del lote o la revisión preventiva de todo el stock de la referencia."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Servicio al Cliente",
-       "Especialista de Producto / Proyecto",
+       "Analista de Servicio al Cliente",
+       "Especialista de Producto y Proyectos",
        "Subgerente de Servicio Técnico",
-       "Gerente de Postventa (corporativo)"
+       "Gerente de Unidad de Negocio de Postventa"
       ],
       "nodos": [
        {
@@ -34111,19 +34112,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Cargar el caso y el diagnóstico en la tabla de la fábrica"
        },
        {
         "id": "n3",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Producto y Proyectos",
         "tipo": "tarea",
         "n": "Coordinar con la fábrica la actualización correctiva"
        },
        {
         "id": "n4",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Aplicar la actualización, probar y devolver al cliente"
        },
@@ -34135,7 +34136,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5alt",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Decidir la cobertura, el retiro o la revisión del lote"
        },
@@ -34234,7 +34235,7 @@ window.MANUAL_CONTENIDO = {
        "Casos de software resueltos dentro del ciclo de 7 días",
        "Casos resueltos a tiempo ÷ total de casos de software",
        "Mensual",
-       "Especialista de Producto / Proyecto",
+       "Especialista de Producto y Proyectos",
        "≥ 90%"
       ],
       [
@@ -34271,82 +34272,82 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Tienda / Supervisor de Ventas",
+       "rol": "Gerente de Tienda",
        "texto": "Recibe el producto de la marca representada del cliente y abre la orden de servicio con los datos del cliente, el producto y la factura o comprobante de compra."
       },
       {
        "id": "a2",
-       "rol": "Técnico(a) de Servicio / Relojero(a)",
+       "rol": "Analista de Servicio Técnico",
        "texto": "Realiza la valoración técnica del producto y determina si la falla está cubierta por la garantía vigente o requiere presupuesto."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Presenta el presupuesto al cliente cuando el producto está fuera de garantía y gestiona el cobro antes de proceder con la reparación."
       },
       {
        "id": "a4",
-       "rol": "Técnico(a) de Servicio / Relojero(a)",
+       "rol": "Analista de Servicio Técnico",
        "texto": "Repara el producto, prueba su funcionamiento y cierra la orden de servicio con el repuesto utilizado."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Tienda / Supervisor de Ventas",
+       "rol": "Gerente de Tienda",
        "texto": "Devuelve el producto reparado al cliente en la tienda de origen o coordina su envío cuando el cliente lo entregó en otra sede."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Tienda / Supervisor de Ventas",
-       "Técnico(a) de Servicio / Relojero(a)",
-       "Asesor(a) de Servicio al Cliente"
+       "Gerente de Tienda",
+       "Analista de Servicio Técnico",
+       "Analista de Servicio al Cliente"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Tienda / Supervisor de Ventas",
+        "carril": "Gerente de Tienda",
         "tipo": "inicio",
         "n": "Cliente entrega un Casio para reparar"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Tienda / Supervisor de Ventas",
+        "carril": "Gerente de Tienda",
         "tipo": "tarea",
         "n": "Abrir la orden de servicio con cliente y producto"
        },
        {
         "id": "n2",
-        "carril": "Técnico(a) de Servicio / Relojero(a)",
+        "carril": "Analista de Servicio Técnico",
         "tipo": "tarea",
         "n": "Realizar la valoración técnica de la falla"
        },
        {
         "id": "n3",
-        "carril": "Técnico(a) de Servicio / Relojero(a)",
+        "carril": "Analista de Servicio Técnico",
         "tipo": "decision",
         "n": "¿La falla está en garantía?"
        },
        {
         "id": "n3alt",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Presentar el presupuesto al cliente y gestionar el cobro"
        },
        {
         "id": "n4",
-        "carril": "Técnico(a) de Servicio / Relojero(a)",
+        "carril": "Analista de Servicio Técnico",
         "tipo": "tarea",
         "n": "Reparar el producto y probar su funcionamiento"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Tienda / Supervisor de Ventas",
+        "carril": "Gerente de Tienda",
         "tipo": "tarea",
         "n": "Cerrar la orden de servicio y devolver el producto al cliente"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Tienda / Supervisor de Ventas",
+        "carril": "Gerente de Tienda",
         "tipo": "fin",
         "n": "Producto reparado y entregado, orden cerrada"
        }
@@ -34429,21 +34430,21 @@ window.MANUAL_CONTENIDO = {
        "Órdenes de servicio cerradas por mes",
        "Conteo de órdenes de servicio cerradas",
        "Mensual",
-       "Gerente de Postventa (por país)",
+       "Gerente de Servicio Técnico",
        "Referencia de volumen (≈700/mes en Venezuela)"
       ],
       [
        "Tiempo de ciclo de reparación",
        "Fecha de cierre − fecha de apertura de la orden",
        "Por orden",
-       "Técnico(a) de Servicio / Relojero(a)",
+       "Analista de Servicio Técnico",
        "≤ 7 días"
       ],
       [
        "% de órdenes fuera de garantía con presupuesto cobrado",
        "Órdenes cobradas ÷ órdenes fuera de garantía",
        "Mensual",
-       "Asesor(a) de Servicio al Cliente",
+       "Analista de Servicio al Cliente",
        "Referencia de gestión"
       ]
      ]
@@ -34466,88 +34467,88 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Técnico(a) de Servicio / Relojero(a)",
+       "rol": "Analista de Servicio Técnico",
        "texto": "Detecta la necesidad de un repuesto durante la valoración o la reparación y la reporta al responsable de repuestos del país."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio Técnico",
        "texto": "Consolida las solicitudes de repuestos del taller y de otros países, y valida que la cantidad pedida sea razonable frente al volumen histórico de servicio."
       },
       {
        "id": "a3",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Aprueba los pedidos que superan el umbral definido antes de colocarlos ante la casa matriz de la marca representada."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio Técnico",
        "texto": "Coloca el pedido ante la casa matriz (marca representada) o ante la fábrica (marca propia), y define el tope de precio de venta del repuesto cuando aplica cobro al cliente."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio Técnico",
        "texto": "Recibe el repuesto, lo registra en el inventario de servicio y, cuando la fábrica no lo suministra en el plazo normal, evalúa alternativas (recuperación de piezas de unidades ya reemplazadas) para sostener el servicio mientras llega el pedido regular."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Técnico(a) de Servicio / Relojero(a)",
-       "Gerente de Postventa (por país)",
-       "Country Manager"
+       "Analista de Servicio Técnico",
+       "Gerente de Servicio Técnico",
+       "Gerente País"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Técnico(a) de Servicio / Relojero(a)",
+        "carril": "Analista de Servicio Técnico",
         "tipo": "inicio",
         "n": "Se necesita un repuesto (taller, país o mayorista)"
        },
        {
         "id": "n1",
-        "carril": "Técnico(a) de Servicio / Relojero(a)",
+        "carril": "Analista de Servicio Técnico",
         "tipo": "tarea",
         "n": "Reportar la necesidad de repuesto al responsable del país"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio Técnico",
         "tipo": "tarea",
         "n": "Consolidar la solicitud y validar la cantidad"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio Técnico",
         "tipo": "decision",
         "n": "¿Supera el umbral del país?"
        },
        {
         "id": "n3alt",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Aprobar o rechazar el pedido antes de colocarlo"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio Técnico",
         "tipo": "tarea",
         "n": "Pedir a la fábrica y fijar el tope de precio de venta"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio Técnico",
         "tipo": "decision",
         "n": "¿La fábrica lo surte a tiempo?"
        },
        {
         "id": "n5alt",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio Técnico",
         "tipo": "tarea",
         "n": "Evaluar piezas recuperables mientras llega el pedido"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio Técnico",
         "tipo": "fin",
         "n": "Repuesto en inventario con precio topado"
        }
@@ -34640,21 +34641,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de ciclo de reposición de repuestos",
        "Fecha de recepción − fecha de pedido",
        "Por pedido",
-       "Gerente de Postventa (por país)",
+       "Gerente de Servicio Técnico",
        "Referencia actual: 6 a 8 meses (marca representada, repuestos no estándar)"
       ],
       [
        "Pedidos de repuestos rechazados por validación antifraude",
        "Pedidos rechazados ÷ total de pedidos",
        "Mensual",
-       "Country Manager",
+       "Gerente País",
        "Referencia de control"
       ],
       [
        "Órdenes de reparación detenidas por falta de repuesto",
        "Órdenes en espera de repuesto ÷ total de órdenes abiertas",
        "Mensual",
-       "Gerente de Postventa (por país)",
+       "Gerente de Servicio Técnico",
        "Tendencia a la baja"
       ]
      ]
@@ -34677,76 +34678,76 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Recibe el reclamo de un cliente en un mercado sin operación propia, ya sea por compra en tránsito aeroportuario o por contacto directo con el agente del país."
       },
       {
        "id": "a2",
-       "rol": "agente de servicio del país (externo o freelance)",
+       "rol": "Agente de servicio del país (externo)",
        "texto": "Evalúa el caso con el stock de reposición disponible y, si no tiene el producto, lo escala al equipo regional de soporte técnico."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Coordina el despacho internacional del producto de reemplazo por courier (DHL u otro) cuando el agente no tiene el stock disponible."
       },
       {
        "id": "a4",
-       "rol": "agente de servicio del país (externo o freelance)",
+       "rol": "Agente de servicio del país (externo)",
        "texto": "Entrega el reemplazo al cliente en el mercado remoto."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Registra el costo del envío y de la mercancía en el control de gasto logístico del macroproceso, y evalúa si corresponde reponer el stock del agente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Servicio al Cliente",
-       "agente de servicio del país (externo o freelance)",
-       "Coordinador(a) de Logística y Bodega"
+       "Analista de Servicio al Cliente",
+       "Agente de servicio del país (externo)",
+       "Coordinador de Operaciones"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "inicio",
         "n": "Reclamo en mercado sin operación o agente sin stock"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Recibir el reclamo y verificar la garantía"
        },
        {
         "id": "n2",
-        "carril": "agente de servicio del país (externo o freelance)",
+        "carril": "Agente de servicio del país (externo)",
         "tipo": "decision",
         "n": "¿El agente tiene stock de reemplazo?"
        },
        {
         "id": "n2alt",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Coordinar el despacho internacional del reemplazo por courier"
        },
        {
         "id": "n3",
-        "carril": "agente de servicio del país (externo o freelance)",
+        "carril": "Agente de servicio del país (externo)",
         "tipo": "tarea",
         "n": "Entregar el reemplazo al cliente en el mercado remoto"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Registrar costo de envío y mercancía en el gasto logístico"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "fin",
         "n": "Reemplazo entregado y costo de envío registrado"
        }
@@ -34825,21 +34826,21 @@ window.MANUAL_CONTENIDO = {
        "Costo logístico total de garantías en mercados sin operación propia",
        "Suma de costo de envío + mercancía del período",
        "Mensual",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "Referencia de control de gasto"
       ],
       [
        "Tiempo de entrega del reemplazo en mercado remoto",
        "Fecha de entrega − fecha del reclamo",
        "Por caso",
-       "agente de servicio del país (externo o freelance)",
+       "Agente de servicio del país (externo)",
        "Referencia de gestión"
       ],
       [
        "Reposiciones de stock al agente por período",
        "Conteo de reposiciones de stock realizadas",
        "Trimestral",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Cada 2 a 3 meses"
       ]
      ]
@@ -34862,82 +34863,82 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Identifica un caso crítico (reincidencia del producto, cliente visiblemente molesto o con exposición pública) y lo clasifica según el nivel de escalamiento."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio al Cliente",
        "texto": "Revisa el historial completo del cliente y del producto (número de cambios previos, antigüedad de la compra) antes de intervenir directamente."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio al Cliente",
        "texto": "Contacta al cliente de forma personal (llamada o atención presencial) para explicar la situación y ofrecer las opciones disponibles."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Postventa (corporativo)",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Evalúa y aprueba la solución excepcional cuando implica cambio de generación de producto, reembolso o compensación fuera de la política estándar de garantía."
       },
       {
        "id": "a5",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Cierra el caso con la solución acordada y registra el acuerdo excepcional en el historial del cliente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Servicio al Cliente",
-       "Gerente de Postventa (por país)",
-       "Gerente de Postventa (corporativo)"
+       "Analista de Servicio al Cliente",
+       "Gerente de Servicio al Cliente",
+       "Gerente de Unidad de Negocio de Postventa"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "inicio",
         "n": "Caso crítico por reincidencia o reclamo"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Clasificar el caso según el nivel de escalamiento"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Revisar el historial del cliente y del producto"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Contactar al cliente y presentar las opciones"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio al Cliente",
         "tipo": "decision",
         "n": "¿Requiere una excepción a la política?"
        },
        {
         "id": "n4alt",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Evaluar y aprobar la solución excepcional"
        },
        {
         "id": "n5",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "fin",
         "n": "Caso cerrado y solución registrada"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "fin",
         "n": "Excepción aprobada y caso cerrado"
        }
@@ -35016,21 +35017,21 @@ window.MANUAL_CONTENIDO = {
        "Casos escalados por nivel de criticidad",
        "Conteo de casos por nivel (rojo/naranja/amarillo)",
        "Mensual",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Referencia de gestión"
       ],
       [
        "Tiempo de resolución de un caso escalado",
        "Fecha de cierre − fecha de escalamiento",
        "Por caso",
-       "Gerente de Postventa (por país)",
+       "Gerente de Servicio al Cliente",
        "≤ 48 horas"
       ],
       [
        "Reincidencia de escalamiento por el mismo cliente o producto",
        "Casos repetidos ÷ total de casos escalados",
        "Trimestral",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Tendencia a la baja"
       ]
      ]
@@ -35053,76 +35054,76 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Acuerda con el cliente la procedencia del reembolso (falta de stock, reincidencia o decisión propia) y levanta la solicitud en el flujo de aprobación."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio al Cliente",
        "texto": "Valida que el caso cumpla el criterio de reembolso y aprueba la solicitud antes de enviarla a Contabilidad."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Valida la solicitud contra el monto de la compra original y autoriza la ejecución del pago."
       },
       {
        "id": "a4",
-       "rol": "Analista de Cuentas por Cobrar",
+       "rol": "Analista de Administración y Finanzas (CxC)",
        "texto": "Ejecuta el pago del reembolso al cliente por el medio acordado."
       },
       {
        "id": "a5",
-       "rol": "Asesor(a) de Servicio al Cliente",
+       "rol": "Analista de Servicio al Cliente",
        "texto": "Confirma al cliente la ejecución del reembolso dentro del SLA vigente y cierra el caso."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asesor(a) de Servicio al Cliente",
-       "Gerente de Contabilidad / Administración",
-       "Analista de Cuentas por Cobrar"
+       "Analista de Servicio al Cliente",
+       "Gerente de Administración y Finanzas",
+       "Analista de Administración y Finanzas (CxC)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "inicio",
         "n": "Reembolso acordado con el cliente"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Levantar la solicitud de reembolso en el flujo de aprobación"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "decision",
         "n": "¿Cumple el criterio de reembolso?"
        },
        {
         "id": "n2alt",
-        "carril": "Asesor(a) de Servicio al Cliente",
+        "carril": "Analista de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Informar que no procede y ofrecer reemplazo o reparación"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Validar contra la compra original y autorizar el pago"
        },
        {
         "id": "n4",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "tarea",
         "n": "Ejecutar el pago del reembolso al cliente"
        },
        {
         "id": "n5",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "fin",
         "n": "Reembolso ejecutado y confirmado en el SLA"
        }
@@ -35201,21 +35202,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de ejecución del reembolso",
        "Fecha de pago − fecha de solicitud",
        "Por caso",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "48 horas a 5 días"
       ],
       [
        "Reembolsos ejecutados por mes",
        "Conteo de reembolsos ejecutados",
        "Mensual",
-       "Analista de Cuentas por Cobrar",
+       "Analista de Administración y Finanzas (CxC)",
        "Referencia de volumen"
       ],
       [
        "% de reembolsos sobre el total de casos de postventa",
        "Reembolsos ÷ total de casos cerrados",
        "Mensual",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Tendencia a la baja"
       ]
      ]
@@ -35241,55 +35242,55 @@ window.MANUAL_CONTENIDO = {
         "n": "Cierre de mes: conciliar traslados de garantía",
         "id": "n0",
         "tipo": "inicio",
-        "carril": "Gerente de Postventa (por país)"
+        "carril": "Gerente de Servicio Técnico"
        },
        {
         "n": "Acumular el producto reemplazado del mes en la bodega de desecho",
         "id": "n1",
         "tipo": "tarea",
-        "carril": "Supervisor(a) de Bodega / Despacho"
+        "carril": "Supervisor de Bodega"
        },
        {
         "n": "¿Algo es recuperable?",
         "id": "n2",
         "tipo": "decision",
-        "carril": "Supervisor(a) de Bodega / Despacho"
+        "carril": "Supervisor de Bodega"
        },
        {
         "n": "Separar lo recuperable y registrarlo para repuestos (11.5)",
         "id": "n2alt",
         "tipo": "tarea",
-        "carril": "Supervisor(a) de Bodega / Despacho"
+        "carril": "Supervisor de Bodega"
        },
        {
         "n": "Extraer el registro de traslados de garantía del ERP del período",
         "id": "n3",
         "tipo": "tarea",
-        "carril": "Supervisor(a) de Bodega / Despacho"
+        "carril": "Supervisor de Bodega"
        },
        {
         "n": "¿Concilia con garantías e inventario?",
         "id": "n4",
         "tipo": "decision",
-        "carril": "Gerente de Postventa (por país)"
+        "carril": "Gerente de Servicio Técnico"
        },
        {
         "n": "Investigar y resolver la diferencia antes de continuar",
         "id": "n4alt",
         "tipo": "tarea",
-        "carril": "Gerente de Postventa (por país)"
+        "carril": "Gerente de Servicio Técnico"
        },
        {
         "n": "Entregar el lote conciliado a la empresa de reciclaje certificada",
         "id": "n5",
         "tipo": "tarea",
-        "carril": "Supervisor(a) de Bodega / Despacho"
+        "carril": "Supervisor de Bodega"
        },
        {
         "n": "Lote desechado con certificado y conciliado",
         "id": "n6",
         "tipo": "fin",
-        "carril": "Supervisor(a) de Bodega / Despacho"
+        "carril": "Supervisor de Bodega"
        }
       ],
       "aristas": [
@@ -35339,34 +35340,34 @@ window.MANUAL_CONTENIDO = {
        }
       ],
       "carriles": [
-       "Supervisor(a) de Bodega / Despacho",
-       "Gerente de Postventa (por país)"
+       "Supervisor de Bodega",
+       "Gerente de Servicio Técnico"
       ]
      },
      "actividades": [
       {
        "id": "a1",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Recibe y acumula el producto reemplazado proveniente de los traslados de garantía durante el mes."
       },
       {
        "id": "a2",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Da una segunda revisión al lote acumulado para identificar unidades o partes recuperables antes de clasificarlo como desecho definitivo."
       },
       {
        "id": "a3",
-       "rol": "Supervisor(a) de Bodega / Despacho",
-       "texto": "Extrae al cierre de mes el registro de todos los traslados de garantía del ERP del período y lo entrega al Gerente de Postventa (corporativo) para su conciliación."
+       "rol": "Supervisor de Bodega",
+       "texto": "Extrae al cierre de mes el registro de todos los traslados de garantía del ERP del período y lo entrega al Gerente de Unidad de Negocio de Postventa para su conciliación."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio Técnico",
        "texto": "Concilia el registro extraído contra los reportes de garantía cargados en LARK y el inventario físico de bodega."
       },
       {
        "id": "a5",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Coordina con la empresa de reciclaje certificada el pesaje, retiro y certificado de disposición del lote conciliado."
       }
      ]
@@ -35418,14 +35419,14 @@ window.MANUAL_CONTENIDO = {
        "Diferencias sin explicar al cierre de la conciliación",
        "Diferencias abiertas ÷ total de traslados del período",
        "Mensual",
-       "Gerente de Postventa (por país)",
+       "Gerente de Servicio Técnico",
        "0"
       ],
       [
        "Unidades o partes recuperadas en la segunda revisión",
        "Conteo de unidades o partes recuperadas",
        "Mensual",
-       "Supervisor(a) de Bodega / Despacho",
+       "Supervisor de Bodega",
        "Referencia de gestión"
       ]
      ]
@@ -35448,76 +35449,76 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Postventa (corporativo)",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Revisa y actualiza la carta de garantía, los protocolos de atención y los manuales del wiki cuando cambia una política, se abre un nuevo mercado o se lanza un producto nuevo."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Postventa (por país)",
+       "rol": "Gerente de Servicio al Cliente",
        "texto": "Aplica el estándar vigente en su país y reporta al gerente regional las brechas de homologación (falta de plataforma, falta de acceso a LARK, diferencias de criterio)."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Postventa (corporativo)",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Induce a los nuevos agentes de atención al cliente en los estándares y el guion de comunicación corporativa antes de que atiendan casos reales."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Da seguimiento a las iniciativas transversales de mejora del macroproceso (automatización del formulario de garantías, trazabilidad por serial y lote, digitalización del RMA)."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Postventa (corporativo)",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Sostiene la agenda de mejora del macroproceso y decide qué desarrollo local (Panamá, Colombia) se formaliza como estándar para replicar en los demás países."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Postventa (corporativo)",
-       "Gerente de Postventa (por país)",
-       "Gerente de Proyectos (PMO)"
+       "Gerente de Unidad de Negocio de Postventa",
+       "Gerente de Servicio al Cliente",
+       "Gerente de Proyectos"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "inicio",
         "n": "Nuevo mercado, cambio de política o brecha"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Actualizar carta de garantía, protocolos y wiki"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "decision",
         "n": "¿Requiere una mejora transversal?"
        },
        {
         "id": "n2alt",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Dar seguimiento a la iniciativa de mejora hasta su cierre"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Postventa (por país)",
+        "carril": "Gerente de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Aplicar el estándar y reportar brechas del país"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Inducir a los nuevos agentes en el estándar y el guion"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "fin",
         "n": "Carta y protocolos vigentes y homologados"
        }
@@ -35596,21 +35597,21 @@ window.MANUAL_CONTENIDO = {
        "Manuales y protocolos del wiki actualizados en el período",
        "Conteo de actualizaciones publicadas",
        "Trimestral",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Referencia de gestión"
       ],
       [
        "Países operando bajo el estándar homologado",
        "Países alineados ÷ total de países con operación",
        "Semestral",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "100%"
       ],
       [
        "Nuevos agentes inducidos en el estándar antes de atender casos reales",
        "Agentes inducidos ÷ total de agentes nuevos",
        "Mensual",
-       "Gerente de Postventa (por país)",
+       "Gerente de Servicio al Cliente",
        "100%"
       ]
      ]
@@ -35633,22 +35634,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Actualiza los tableros de garantías por país, producto y motivo a partir de la carga diaria del formulario de LARK."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Postventa (corporativo)",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Solicita al área comercial el dato de sell-out del período y lo cruza manualmente con las garantías reportadas para calcular el porcentaje de garantías sobre venta."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Postventa (corporativo)",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Revisa el centro de mando de omnicanalidad (tiempo de respuesta, calidad de redacción, sentimiento del cliente) y da seguimiento a las alertas que arroja."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Postventa (corporativo)",
+       "rol": "Gerente de Unidad de Negocio de Postventa",
        "texto": "Consolida los tableros y el cálculo de garantías sobre sell-out en un reporte mensual resumido para la Junta Directiva."
       },
       {
@@ -35659,44 +35660,44 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Gerente de Postventa (corporativo)",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Unidad de Negocio de Postventa",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Cierre mensual con casos y garantías cargados"
        },
        {
         "id": "n1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Actualizar los tableros de garantías por país, producto y motivo"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Pedir el sell-out y calcular el % de garantías"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "decision",
         "n": "¿Alguna cifra fuera de rango?"
        },
        {
         "id": "n3alt",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Investigar la causa antes de reportar"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Postventa (corporativo)",
+        "carril": "Gerente de Unidad de Negocio de Postventa",
         "tipo": "tarea",
         "n": "Consolidar el reporte mensual de postventa"
        },
@@ -35781,28 +35782,28 @@ window.MANUAL_CONTENIDO = {
        "SLA de tiempo de respuesta al cliente",
        "Tiempo de primera respuesta por canal",
        "Diaria",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "Referencia interna (sin meta formal de la organización)"
       ],
       [
        "% de garantías sobre sell-out",
        "Unidades en garantía ÷ unidades vendidas del período",
        "Mensual",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "< 4% (referencia de industria 4% a 6%; actual ≈3,5% en productos críticos)"
       ],
       [
        "Calificación de la marca en tiendas de aplicaciones y reseñas",
        "Promedio de estrellas en App Store, Google Play y reseñas",
        "Mensual",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "≥ 4 estrellas"
       ],
       [
        "Reportes mensuales entregados a la Junta a tiempo",
        "Reportes entregados ÷ 12",
        "Anual",
-       "Gerente de Postventa (corporativo)",
+       "Gerente de Unidad de Negocio de Postventa",
        "100%"
       ]
      ]
