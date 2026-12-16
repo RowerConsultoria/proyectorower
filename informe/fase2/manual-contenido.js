@@ -35818,12 +35818,12 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual reúne cómo se opera hoy —y cómo debería operarse de forma homologada— el registro contable, el cierre y la reportería financiera de Grupo Kenex: desde que una operación económica ocurre en cualquier área hasta que su cifra queda en un estado financiero auditable. Sirve como referencia única para que un país nuevo, una entidad nueva o una persona nueva en el cargo puedan operar bajo el mismo estándar, sin depender de que alguien \"lo sepa de memoria\".",
     "alcance": "Desde el registro y la imputación de cada operación hasta el cierre contable, la reportería a la Dirección y a terceros, y la atención de auditoría externa y revisoría fiscal, incluidos los procesos de apoyo que sostienen esas cifras (conciliación bancaria, validación de ingresos, activos fijos, cumplimiento tributario, control interno y gobierno de la política contable del grupo). No incluye la ejecución de pagos ni la gestión de tesorería y cobranza (macro 13, Administración y Finanzas), aunque Contabilidad depende de la información que ese macroproceso genera y le entrega la suya a su vez para pagar. Tampoco incluye el cálculo de la nómina (macroproceso de Gestión del Talento Humano), del que Contabilidad solo recibe el reporte para contabilizarlo.",
     "audiencia": [
-     "Gerente de Contabilidad / Administración (por país/entidad)",
-     "Planificador Financiero",
-     "Coordinador(a) Contable",
-     "Analista Contable Senior / Contador(a)",
-     "Revisor(a) Fiscal (Colombia)",
-     "Asesor(a) Externo de Finanzas y Auditoría",
+     "Gerente de Administración y Finanzas (por país/entidad)",
+     "Coordinador Corporativo de Planificación y Control Financiero",
+     "Coordinador de Administración y Finanzas (Contabilidad)",
+     "Analista de Administración y Finanzas II",
+     "Revisor Fiscal (Colombia)",
+     "Asesor Externo de Finanzas y Auditoría",
      "Junta Directiva / Comité de Finanzas"
     ]
    },
@@ -35833,17 +35833,17 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Regional / holding",
-      "Planificador Financiero · Asesor(a) Externo de Finanzas y Auditoría",
+      "Coordinador Corporativo de Planificación y Control Financiero · Asesor Externo de Finanzas y Auditoría",
       "Homologan criterios contables entre países, participan en los tres comités de finanzas (Venezuela, Panamá, Miami) y acompañan la firma de los informes ante la banca."
      ],
      [
       "País / entidad legal",
-      "Gerente de Contabilidad / Administración",
+      "Gerente de Administración y Finanzas",
       "Ejecuta el registro, el cierre y la reportería de su entidad; firma los estados financieros y responde ante la auditoría y la autoridad fiscal de su país."
      ],
      [
       "Operación específica",
-      "Coordinador(a) Contable",
+      "Coordinador de Administración y Finanzas (Contabilidad)",
       "Coordina al equipo operativo del día a día: conciliaciones, análisis de cuentas, cumplimiento de fechas de cierre y de declaración."
      ]
     ],
@@ -35948,42 +35948,42 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Gerente de Contabilidad / Administración (por país)",
+      "Gerente de Administración y Finanzas",
       "País / entidad",
       "Ejecuta el registro, cierre y reportería; firma los estados financieros de su entidad.",
       "Ajustes y reclasificaciones dentro del período; criterio de capitalización de activos hasta que se homologue.",
-      "Diferencias sin resolver en cuentas de balance y hallazgos de control interno escalan al Planificador Financiero."
+      "Diferencias sin resolver en cuentas de balance y hallazgos de control interno escalan al Coordinador Corporativo de Planificación y Control Financiero."
      ],
      [
-      "Planificador Financiero",
+      "Coordinador Corporativo de Planificación y Control Financiero",
       "Regional",
       "Homologa criterios contables, recibe la reportería consolidada y la presenta al Comité de Finanzas.",
       "Ajustes de forma de la reportería regional.",
       "Decisiones de política contable del grupo o de endeudamiento entre entidades escalan al Comité de Finanzas / Junta Directiva."
      ],
      [
-      "Coordinador(a) Contable",
+      "Coordinador de Administración y Finanzas (Contabilidad)",
       "Operación",
       "Coordina el equipo operativo, valida cierres parciales y el cumplimiento de fechas.",
       "Asignación de tareas del equipo; primera revisión de diferencias.",
-      "Diferencias sin explicación tras la primera revisión escalan al Gerente de Contabilidad / Administración."
+      "Diferencias sin explicación tras la primera revisión escalan al Gerente de Administración y Finanzas."
      ],
      [
-      "Analista Contable Senior / Contador(a)",
+      "Analista de Administración y Finanzas II",
       "Operación",
       "Ejecuta el registro, la conciliación, el análisis de cuentas y las declaraciones de su especialidad.",
       "Registro y corrección dentro de su cuenta o proceso asignado.",
-      "Diferencias que no logra explicar o que involucran a otra área escalan al Coordinador(a) Contable."
+      "Diferencias que no logra explicar o que involucran a otra área escalan al Coordinador de Administración y Finanzas (Contabilidad)."
      ],
      [
-      "Revisor(a) Fiscal (Colombia)",
+      "Revisor Fiscal (Colombia)",
       "País — figura obligatoria",
       "Revisa de forma continua los estados financieros y las declaraciones antes de presentarlas.",
       "Solicitud de ajustes y de soportes adicionales antes de dar el visto bueno.",
       "Sin su visto bueno la declaración no se presenta."
      ],
      [
-      "Asesor(a) Externo de Finanzas y Auditoría",
+      "Asesor Externo de Finanzas y Auditoría",
       "Regional — rol externo de confianza",
       "Participa en los comités de finanzas de Venezuela, Panamá y Miami; acompaña la relación con la banca; asesora en estructura de endeudamiento.",
       "Recomendaciones de estructura financiera y fiscal.",
@@ -35995,7 +35995,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de Finanzas (Venezuela / Panamá / Miami)",
       "Revisar estados financieros, endeudamiento, caja y proyecciones; validar lo que se lleva a la Junta.",
       "Quincenal",
-      "Gerente de Contabilidad / Administración · Planificador Financiero · Asesor(a) Externo de Finanzas y Auditoría · Dirección de Finanzas",
+      "Gerente de Administración y Finanzas · Coordinador Corporativo de Planificación y Control Financiero · Asesor Externo de Finanzas y Auditoría · Dirección de Finanzas",
       "Estados financieros del período, proyección de caja, endeudamiento",
       "Ajustes de forma antes de la presentación a la Junta; alertas y decisiones que requieren su aprobación"
      ],
@@ -36003,7 +36003,7 @@ window.MANUAL_CONTENIDO = {
       "Cierre ejecutivo mensual (por entidad)",
       "Revisar el resultado del mes por tienda/canal/centro de costo antes de consolidar.",
       "Mensual",
-      "Gerente de Contabilidad / Administración · Coordinador(a) Contable",
+      "Gerente de Administración y Finanzas · Coordinador de Administración y Finanzas (Contabilidad)",
       "Estado de resultados y balance del mes",
       "Rentabilidad por centro de costo, cuentas de balance analizadas",
       "Cierre validado y listo para la reportería regional"
@@ -36012,8 +36012,8 @@ window.MANUAL_CONTENIDO = {
       "Junta Directiva (presentación de estados financieros)",
       "Presentar el resultado consolidado y las decisiones que requieren su aprobación.",
       "Mensual/quincenal, según el país",
-      "Junta Directiva · Planificador Financiero · Asesor(a) Externo de Finanzas y Auditoría",
-      "Estados financieros presentados por el Planificador Financiero",
+      "Junta Directiva · Coordinador Corporativo de Planificación y Control Financiero · Asesor Externo de Finanzas y Auditoría",
+      "Estados financieros presentados por el Coordinador Corporativo de Planificación y Control Financiero",
       "Consolidado regional, alertas del Comité de Finanzas",
       "Decisiones aprobadas y comunicadas a los países"
      ]
@@ -36175,87 +36175,87 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "12.1 Registro contable de operaciones y control de la imputación",
-      "Analista Contable Senior / Contador(a)",
-      "Gerente de Contabilidad / Administración",
-      "Coordinador(a) de Sistemas · Analista de Cuentas por Cobrar",
+      "Analista de Administración y Finanzas II",
+      "Gerente de Administración y Finanzas",
+      "Coordinador de Sistemas · Analista de Administración y Finanzas (CxC)",
       "—"
      ],
      [
       "12.2 Validación de ingresos y control del cierre de caja de punto de venta",
-      "Auxiliar Contable",
-      "Coordinador(a) Contable",
-      "Gerente de Tienda / Supervisor de Ventas · Asistente Administrativo(a) / Servicios Generales",
+      "Asistente de Administración y Finanzas",
+      "Coordinador de Administración y Finanzas (Contabilidad)",
+      "Gerente de Tienda · Coordinador País de Servicios Generales",
       "—"
      ],
      [
       "12.3 Conciliación bancaria y de plataformas de recaudo",
-      "Analista Contable Senior / Contador(a)",
-      "Coordinador(a) Contable",
-      "Gerente de Contabilidad / Administración",
+      "Analista de Administración y Finanzas II",
+      "Coordinador de Administración y Finanzas (Contabilidad)",
+      "Gerente de Administración y Finanzas",
       "—"
      ],
      [
       "12.4 Análisis y depuración de cuentas de balance",
-      "Analista Contable Senior / Contador(a)",
-      "Coordinador(a) Contable",
+      "Analista de Administración y Finanzas II",
+      "Coordinador de Administración y Finanzas (Contabilidad)",
       "Responsable del área que originó el registro",
-      "Gerente de Contabilidad / Administración"
+      "Gerente de Administración y Finanzas"
      ],
      [
       "12.5 Facturación fiscal y emisión de documentos accesorios",
-      "Analista de Facturación",
-      "Gerente de Contabilidad / Administración",
-      "Gerente de Tesorería · Supervisor(a) de Bodega / Despacho",
+      "Analista de Administración y Finanzas (Facturación)",
+      "Gerente de Administración y Finanzas",
+      "Gerente de Tesorería · Supervisor de Bodega",
       "—"
      ],
      [
       "12.6 Gestión tributaria y cumplimiento de obligaciones fiscales",
-      "Analista Contable Senior / Contador(a)",
-      "Gerente de Contabilidad / Administración",
-      "Revisor(a) Fiscal (Colombia) · Gerente de Tesorería",
+      "Analista de Administración y Finanzas II",
+      "Gerente de Administración y Finanzas",
+      "Revisor Fiscal (Colombia) · Gerente de Tesorería",
       "—"
      ],
      [
       "12.7 Gestión de activos fijos y depreciación",
-      "Analista Contable Senior / Contador(a)",
-      "Gerente de Contabilidad / Administración",
-      "Coordinador(a) de Sistemas",
+      "Analista de Administración y Finanzas II",
+      "Gerente de Administración y Finanzas",
+      "Coordinador de Sistemas",
       "—"
      ],
      [
       "12.8 Cierre contable y emisión de estados financieros",
-      "Coordinador(a) Contable",
-      "Gerente de Contabilidad / Administración",
-      "Analista Contable Senior / Contador(a)",
-      "Planificador Financiero"
+      "Coordinador de Administración y Finanzas (Contabilidad)",
+      "Gerente de Administración y Finanzas",
+      "Analista de Administración y Finanzas II",
+      "Coordinador Corporativo de Planificación y Control Financiero"
      ],
      [
       "12.9 Reportería contable a la dirección y a terceros",
-      "Analista Contable Senior / Contador(a)",
-      "Planificador Financiero",
-      "Gerente de Contabilidad / Administración",
+      "Analista de Administración y Finanzas II",
+      "Coordinador Corporativo de Planificación y Control Financiero",
+      "Gerente de Administración y Finanzas",
       "Junta Directiva"
      ],
      [
       "12.10 Atención de la auditoría externa y de la revisoría fiscal",
-      "Analista Contable Senior / Contador(a)",
-      "Gerente de Contabilidad / Administración",
+      "Analista de Administración y Finanzas II",
+      "Gerente de Administración y Finanzas",
       "Gerente de Tesorería · Gerente de Talento Humano",
-      "Asesor(a) Externo de Finanzas y Auditoría"
+      "Asesor Externo de Finanzas y Auditoría"
      ],
      [
       "12.11 Control interno contable y verificación de cumplimiento",
-      "Gerente de Contabilidad / Administración",
-      "Coordinador(a) Contable",
+      "Gerente de Administración y Finanzas",
+      "Coordinador de Administración y Finanzas (Contabilidad)",
       "dueños de los procesos auditados",
-      "Asesor(a) Externo de Finanzas y Auditoría"
+      "Asesor Externo de Finanzas y Auditoría"
      ],
      [
       "12.12 Gobierno de la política contable del grupo y documentación de procedimientos",
-      "Planificador Financiero",
-      "Gerente de Contabilidad / Administración (Venezuela, Panamá y Colombia)",
-      "Coordinador(a) de Sistemas · Coordinador(a) Contable",
-      "Asesor(a) Externo de Finanzas y Auditoría"
+      "Coordinador Corporativo de Planificación y Control Financiero",
+      "Gerente de Administración y Finanzas (Venezuela, Panamá y Colombia)",
+      "Coordinador de Sistemas · Coordinador de Administración y Finanzas (Contabilidad)",
+      "Asesor Externo de Finanzas y Auditoría"
      ]
     ],
     "catalogo_sistemas": [
@@ -36263,31 +36263,31 @@ window.MANUAL_CONTENIDO = {
       "Odoo (ERP)",
       "Registro contable, conciliación bancaria, activos fijos, facturación, cuentas transitorias",
       "12.1 · 12.2 · 12.3 · 12.5 · 12.6 · 12.7 · 12.8",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "NAF (legado, sobre Oracle)",
       "Sistema contable propio anterior a Odoo, en salida progresiva por país",
       "12.1 (entidades aún no migradas)",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "LARK",
       "Solicitudes de pago, aprobación de caja menuda, memorandos de control interno, documentación de procedimientos",
       "12.1 · 12.11 · 12.12",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Portales de la autoridad tributaria (SENIAT/ITAC, DGI, DIAN/Secretaría de Hacienda)",
       "Presentación de declaraciones e informes de compras/ventas",
       "12.6",
-      "Analista Contable Senior / Contador(a)"
+      "Analista de Administración y Finanzas II"
      ],
      [
       "PAC de facturación electrónica (WebPOS y equivalentes)",
       "Enlace entre el ERP y la autoridad tributaria para transmitir cada factura",
       "12.5",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Excel (paralelo)",
@@ -36415,89 +36415,89 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Identifica el origen de la operación: nace en el propio departamento (asiento de diario, provisión, ajuste cambiario) o llega de otra área (ventas, cuentas por pagar, nómina, importaciones)."
       },
       {
        "id": "a2",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Registra el asiento de diario cuando la operación nace en Contabilidad, con la nomenclatura estándar que agrupa el lote (ej. un reembolso de caja menuda) para facilitar el pago y el registro masivo."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Valida que la imputación de un registro originado en otra área haya afectado la cuenta contable correcta."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Levanta un ticket con el partner del ERP cuando la imputación es incorrecta por un error de parametrización."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Revisa y aprueba los asientos de mayor monto o impacto en los estados financieros antes del cierre del período."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista Contable Senior / Contador(a)",
-       "Coordinador(a) Contable",
-       "Coordinador(a) de Sistemas",
-       "Gerente de Contabilidad / Administración"
+       "Analista de Administración y Finanzas II",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
+       "Coordinador de Sistemas",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "inicio",
         "n": "Operación económica o imputación errónea detectada"
        },
        {
         "id": "n1",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "decision",
         "n": "¿Nace en Contabilidad o en otra área?"
        },
        {
         "id": "n1alt",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Validar la imputación del registro originado en otra área"
        },
        {
         "id": "n2",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Registrar el asiento con la nomenclatura del lote"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "decision",
         "n": "¿La imputación es correcta?"
        },
        {
         "id": "n3alt",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Abrir ticket de parametrización con el partner del ERP"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Aplicar el asiento corregido tras ajustar la parametrización"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Revisar y aprobar los asientos de mayor monto o impacto"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Operación registrada e imputada en el ERP"
        }
@@ -36590,21 +36590,21 @@ window.MANUAL_CONTENIDO = {
        "Asientos registrados el mismo día de la operación",
        "Asientos same-day ÷ total de asientos del período",
        "Diaria",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "≥95%"
       ],
       [
        "Tickets de parametrización resueltos dentro del plazo acordado",
        "Tickets resueltos a tiempo ÷ total de tickets abiertos",
        "Mensual",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "100%"
       ],
       [
        "Procesos con instrucción de trabajo documentada y vigente",
        "Procesos documentados ÷ total de procesos del área",
        "Trimestral",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Referencia de avance"
       ]
      ]
@@ -36627,22 +36627,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Tienda / Supervisor de Ventas y Asesor(a) de Ventas - Tienda",
-       "texto": "Emite el cierre de caja diario con su reporte fiscal (reporte Z) y los soportes por cada medio de pago, y realiza el arqueo físico del efectivo."
+       "rol": "Gerente de Tienda",
+       "texto": "Emite (junto con el Asesor de Ventas) el cierre de caja diario con su reporte fiscal (reporte Z) y los soportes por cada medio de pago, y realiza el arqueo físico del efectivo."
       },
       {
        "id": "a2",
-       "rol": "Auxiliar Contable",
+       "rol": "Asistente de Administración y Finanzas",
        "texto": "Descarga el reporte de venta del punto de venta en el sistema y lo coteja contra el arqueo físico, el detalle de ventas y los apuntes contables, medio de pago por medio de pago."
       },
       {
        "id": "a3",
-       "rol": "Auxiliar Contable",
+       "rol": "Asistente de Administración y Finanzas",
        "texto": "Documenta cualquier diferencia: redondeo del impuesto (centavos), factura registrada en fecha distinta a la venta, o gasto de tienda sin comprobante."
       },
       {
        "id": "a4",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Recibe el efectivo y las divisas que llegan por valija desde las tiendas, con la periodicidad de traslado que aplique en cada país."
       },
       {
@@ -36654,8 +36654,8 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Auxiliar Contable",
-       "Asistente Administrativo(a) / Servicios Generales"
+       "Asistente de Administración y Finanzas",
+       "Coordinador País de Servicios Generales"
       ],
       "nodos": [
        {
@@ -36672,25 +36672,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Auxiliar Contable",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Descargar el reporte de venta del sistema"
        },
        {
         "id": "n3",
-        "carril": "Auxiliar Contable",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Cotejar arqueo, ventas y apuntes contables por medio de pago"
        },
        {
         "id": "n4",
-        "carril": "Auxiliar Contable",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "decision",
         "n": "¿Los tres montos cuadran?"
        },
        {
         "id": "n4alt",
-        "carril": "Auxiliar Contable",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Documentar la diferencia y pedir justificación a la tienda"
        },
@@ -36702,13 +36702,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
         "n": "Recibir el efectivo y las divisas por valija"
        },
        {
         "id": "n7",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "fin",
         "n": "Ingreso validado y cargado a la cuenta transitoria"
        }
@@ -36795,21 +36795,21 @@ window.MANUAL_CONTENIDO = {
        "Puntos de venta con cierre de caja cuadrado el mismo día",
        "Puntos cuadrados ÷ total de puntos de venta",
        "Diaria",
-       "Auxiliar Contable",
+       "Asistente de Administración y Finanzas",
        "≥95%"
       ],
       [
        "Diferencias resueltas dentro del plazo",
        "Diferencias resueltas a tiempo ÷ total de diferencias detectadas",
        "Mensual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "100%"
       ],
       [
        "Tiempo entre cierre de caja y validación contable",
        "Fecha de validación − fecha de cierre de caja",
        "Por punto de venta",
-       "Auxiliar Contable",
+       "Asistente de Administración y Finanzas",
        "≤2 días hábiles"
       ]
      ]
@@ -36832,87 +36832,87 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Descarga o carga el extracto bancario del período (arrastrado directo a Odoo, o transcrito a una plantilla CSV según el país)."
       },
       {
        "id": "a2",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Cruza cada línea del extracto contra la contrapartida contable: cierre de caja, factura de cliente o de proveedor, o modelo de conciliación rápido para cargos bancarios recurrentes."
       },
       {
        "id": "a3",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Concilia individualmente las cuentas de mayor complejidad (marketplaces, pasarelas de pago), cruzando cada transacción contra el reporte propio de la plataforma."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Revisa las partidas no identificadas al cierre del día y las investiga con el equipo de ingresos, la tienda o el área que corresponda, sin validarlas a ciegas."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) Contable",
-       "texto": "Emite el informe de conciliación por cuenta, con el saldo Odoo vs. banco en cero y las partidas en tránsito documentadas, y lo entrega firmado al Gerente de Contabilidad / Administración."
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
+       "texto": "Emite el informe de conciliación por cuenta, con el saldo Odoo vs. banco en cero y las partidas en tránsito documentadas, y lo entrega firmado al Gerente de Administración y Finanzas."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista Contable Senior / Contador(a)",
-       "Coordinador(a) Contable"
+       "Analista de Administración y Finanzas II",
+       "Coordinador de Administración y Finanzas (Contabilidad)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "inicio",
         "n": "Extracto bancario o reporte de recaudo disponible"
        },
        {
         "id": "n1",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Cargar el extracto al diario de banco correspondiente"
        },
        {
         "id": "n2",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "decision",
         "n": "¿Cuenta de alto volumen (marketplace, e-commerce)?"
        },
        {
         "id": "n2alt",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Conciliar cada transacción contra el reporte de la plataforma"
        },
        {
         "id": "n3",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Cruzar cada línea contra su contrapartida contable"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "decision",
         "n": "¿Todas las partidas quedaron cruzadas?"
        },
        {
         "id": "n4alt",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Investigar con el área la partida no identificada"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Emitir el informe de conciliación por cuenta"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "fin",
         "n": "Conciliación cerrada y transitoria en cero"
        }
@@ -37012,21 +37012,21 @@ window.MANUAL_CONTENIDO = {
        "Cuentas conciliadas con diferencia cero al cierre del mes",
        "Cuentas en cero ÷ total de cuentas bancarias",
        "Mensual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "100%"
       ],
       [
        "Partidas no identificadas resueltas dentro del plazo",
        "Partidas resueltas a tiempo ÷ total de partidas no identificadas",
        "Mensual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "100% dentro de 3 días hábiles (referencia de Panamá)"
       ],
       [
        "Tiempo de conciliación de plataformas de marketplace/pasarela",
        "Fecha de cierre de la conciliación − fecha de disponibilidad del reporte de la plataforma",
        "Por plataforma",
-       "Analista Contable Senior / Contador(a)",
+       "Analista de Administración y Finanzas II",
        "Referencia de carga operativa"
       ]
      ]
@@ -37041,9 +37041,9 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Gerente de Contabilidad / Administración (revisión final)",
-      "Coordinador(a) Contable",
-      "Analista Contable Senior / Contador(a)",
+      "Gerente de Administración y Finanzas (revisión final)",
+      "Coordinador de Administración y Finanzas (Contabilidad)",
+      "Analista de Administración y Finanzas II",
       "Responsable del área que originó el registro"
      ]
     },
@@ -37055,75 +37055,75 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Revisa semanalmente las cuentas transitorias a medida que avanza la conciliación bancaria, para detectar temprano una partida que no cierra."
       },
       {
        "id": "a2",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Al cierre del mes, revisa el auxiliar completo de cuentas por cobrar, cuentas por pagar y anticipos contra el mayor."
       },
       {
        "id": "a3",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Investiga el origen de un saldo sin explicación: si nace de un error de registro en otra área, del desconocimiento de qué cuenta afecta a cuál, o de un saldo histórico heredado."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Ordena el ajuste o el reproceso al área responsable del registro original."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Revisa el cierre de las cuentas de balance antes de aprobar el cierre contable del período (proceso 12.8)."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista Contable Senior / Contador(a)",
-       "Coordinador(a) Contable"
+       "Analista de Administración y Finanzas II",
+       "Coordinador de Administración y Finanzas (Contabilidad)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "inicio",
         "n": "Corte quincenal, cierre mensual o saldo sin explicar"
        },
        {
         "id": "n1",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Revisar el auxiliar contra el mayor por cuenta de balance"
        },
        {
         "id": "n2",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "decision",
         "n": "¿El auxiliar concilia con el mayor?"
        },
        {
         "id": "n2alt",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Investigar el origen del saldo (registro, cuenta o histórico)"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Ordenar el ajuste o el reproceso al área responsable del registro"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Depurar la cuenta transitoria del período"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "fin",
         "n": "Cuentas de balance analizadas y depuradas"
        }
@@ -37202,21 +37202,21 @@ window.MANUAL_CONTENIDO = {
        "Cuentas de balance con el auxiliar conciliado contra el mayor",
        "Cuentas conciliadas ÷ total de cuentas de balance",
        "Mensual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "100% al cierre"
       ],
       [
        "Saldos sin explicación pendientes de un período a otro",
        "Saldos pendientes al cierre ÷ total de saldos revisados",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Tendencia decreciente"
       ],
       [
        "Tiempo de investigación de un saldo sin explicación",
        "Fecha de resolución − fecha de detección",
        "Por saldo",
-       "Analista Contable Senior / Contador(a)",
+       "Analista de Administración y Finanzas II",
        "Referencia de seguimiento"
       ]
      ]
@@ -37231,10 +37231,10 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Analista de Facturación (emite y transmite la factura y las notas)",
-      "Analista/Ejecutivo(a) Comercial (monta el pedido aprobado)",
-      "Coordinador(a) de Tesorería / Cobranzas (confirma y registra el pago de contado)",
-      "Supervisor(a) de Bodega / Despacho (prepara el pedido y lo marca como listo)",
+      "Analista de Administración y Finanzas (Facturación) (emite y transmite la factura y las notas)",
+      "Ejecutivo Comercial (monta el pedido aprobado)",
+      "Coordinador de Administración y Finanzas (Tesorería) (confirma y registra el pago de contado)",
+      "Supervisor de Bodega (prepara el pedido y lo marca como listo)",
       "Proveedor de facturación electrónica y autoridad tributaria (actores externos)"
      ]
     },
@@ -37246,112 +37246,112 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Monta en el ERP el pedido ya aprobado (con la doble autorización de Ventas Mayor) y, si es de contado, adjunta el comprobante de pago. En la venta en línea lo hace el asesor del canal."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "En pedidos de contado, verifica que el pago entró al banco y lo registra en el ERP según el método (efectivo, transferencia, tarjeta, ACH), incluido el excedente si el cliente pagó de más. Si el pago no aparece, retiene el pedido y avisa al vendedor."
       },
       {
        "id": "a3",
-       "rol": "Supervisor(a) de Bodega / Despacho",
+       "rol": "Supervisor de Bodega",
        "texto": "Prepara el pedido y lo marca como listo en el ERP; hasta ese momento no se factura."
       },
       {
        "id": "a4",
-       "rol": "Analista de Facturación",
+       "rol": "Analista de Administración y Finanzas (Facturación)",
        "texto": "Comprueba que el pedido tiene el pago confirmado —o la condición de crédito aprobada— y la preparación terminada, y emite la factura por el medio autorizado del país (máquina fiscal, proveedor de facturación digital o PAC). En pedidos a crédito registra la factura sin el pago, que Tesorería aplicará cuando el cliente cancele (proceso 13.6)."
       },
       {
        "id": "a5",
-       "rol": "Analista de Facturación",
+       "rol": "Analista de Administración y Finanzas (Facturación)",
        "texto": "Transmite la factura a la autoridad tributaria y la envía al cliente."
       },
       {
        "id": "a6",
-       "rol": "Analista de Facturación",
+       "rol": "Analista de Administración y Finanzas (Facturación)",
        "texto": "Emite la nota de crédito o de débito cuando corresponde (devolución, rectificativa, ajuste por diferencial cambiario) y notifica a bodega si detecta un faltante o error en el pedido."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista/Ejecutivo(a) Comercial",
-       "Supervisor(a) de Bodega / Despacho",
-       "Coordinador(a) de Tesorería / Cobranzas",
-       "Analista de Facturación"
+       "Ejecutivo Comercial",
+       "Supervisor de Bodega",
+       "Coordinador de Administración y Finanzas (Tesorería)",
+       "Analista de Administración y Finanzas (Facturación)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "inicio",
         "n": "Pedido aprobado en el ERP"
        },
        {
         "id": "n1",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿Es de contado o a crédito?"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "decision",
         "n": "¿El pago entró al banco?"
        },
        {
         "id": "n2b",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Registrar el pago en el ERP"
        },
        {
         "id": "n2x",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Retener el pedido y avisar al vendedor"
        },
        {
         "id": "n2f",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "fin",
         "n": "Pedido retenido sin pago confirmado"
        },
        {
         "id": "n3",
-        "carril": "Supervisor(a) de Bodega / Despacho",
+        "carril": "Supervisor de Bodega",
         "tipo": "tarea",
         "n": "Preparar el pedido y marcarlo como listo"
        },
        {
         "id": "n4",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "tarea",
         "n": "Emitir la factura por el medio autorizado del país"
        },
        {
         "id": "n5",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "tarea",
         "n": "Transmitir la factura a la autoridad tributaria"
        },
        {
         "id": "n6",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "decision",
         "n": "¿Aplica nota de crédito o de débito?"
        },
        {
         "id": "n6alt",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "tarea",
         "n": "Emitir la nota de crédito o de débito correspondiente"
        },
        {
         "id": "n7",
-        "carril": "Analista de Facturación",
+        "carril": "Analista de Administración y Finanzas (Facturación)",
         "tipo": "fin",
         "n": "Factura fiscal emitida y transmitida"
        }
@@ -37458,21 +37458,21 @@ window.MANUAL_CONTENIDO = {
        "Pedidos facturados el mismo día en que se validó el pago",
        "Pedidos facturados el mismo día ÷ total de pedidos validados",
        "Diaria",
-       "Analista de Facturación",
+       "Analista de Administración y Finanzas (Facturación)",
        "≥90%"
       ],
       [
        "Facturas emitidas y transmitidas sin rechazo de la autoridad tributaria",
        "Facturas aceptadas ÷ total de facturas transmitidas",
        "Mensual",
-       "Analista de Facturación",
+       "Analista de Administración y Finanzas (Facturación)",
        "≥99%"
       ],
       [
        "Notas de crédito/débito emitidas dentro del SLA de devolución",
        "Notas emitidas a tiempo ÷ total de solicitudes",
        "Mensual",
-       "Analista de Facturación",
+       "Analista de Administración y Finanzas (Facturación)",
        "Según el SLA de cada canal"
       ]
      ]
@@ -37495,22 +37495,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Extrae de Odoo el reporte o libro de ventas y de compras del período a declarar."
       },
       {
        "id": "a2",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Cruza el impuesto al consumo (IVA/ITBMS/IGTF) del reporte contra el registrado en el sistema, documentando cualquier diferencia de fecha o de régimen especial."
       },
       {
        "id": "a3",
-       "rol": "Revisor(a) Fiscal",
+       "rol": "Revisor Fiscal",
        "texto": "Revisa la información y los soportes antes de dar el visto bueno para presentar, en el país donde esta figura es obligatoria."
       },
       {
        "id": "a4",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Carga la declaración en la plataforma de la autoridad tributaria (nacional o municipal) dentro del calendario fiscal correspondiente."
       },
       {
@@ -37521,44 +37521,44 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Analista Contable Senior / Contador(a)",
-       "Revisor(a) Fiscal",
+       "Analista de Administración y Finanzas II",
+       "Revisor Fiscal",
        "Gerente de Tesorería"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "inicio",
         "n": "Llegada de la fecha del calendario fiscal de un tributo"
        },
        {
         "id": "n1",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Extraer el reporte o libro de ventas/compras de Odoo del período"
        },
        {
         "id": "n2",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Cruzar el impuesto contra el sistema y documentar diferencias"
        },
        {
         "id": "n3",
-        "carril": "Revisor(a) Fiscal",
+        "carril": "Revisor Fiscal",
         "tipo": "decision",
         "n": "¿Exige Revisoría Fiscal previa?"
        },
        {
         "id": "n3alt",
-        "carril": "Revisor(a) Fiscal",
+        "carril": "Revisor Fiscal",
         "tipo": "tarea",
         "n": "Obtener el visto bueno de Revisoría Fiscal"
        },
        {
         "id": "n4",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Cargar la declaración en la plataforma de la autoridad tributaria"
        },
@@ -37663,21 +37663,21 @@ window.MANUAL_CONTENIDO = {
        "Declaraciones presentadas dentro del plazo legal",
        "Declaraciones a tiempo ÷ total de declaraciones del período",
        "Según calendario fiscal",
-       "Analista Contable Senior / Contador(a)",
+       "Analista de Administración y Finanzas II",
        "100%"
       ],
       [
        "Diferencias entre el reporte fiscal y el sistema documentadas",
        "Diferencias documentadas ÷ total de diferencias detectadas",
        "Mensual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "100%"
       ],
       [
        "Multas o recargos por presentación extemporánea",
        "Conteo de sanciones por período",
        "Por período fiscal",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "0 casos"
       ]
      ]
@@ -37692,9 +37692,9 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Gerente de Contabilidad / Administración (aprueba el criterio de capitalización)",
-      "Analista Contable Senior / Contador(a) (registra la compra, el alta, la depreciación y las bajas)",
-      "Coordinador(a) de Sistemas (activos de cómputo)",
+      "Gerente de Administración y Finanzas (aprueba el criterio de capitalización)",
+      "Analista de Administración y Finanzas II (registra la compra, el alta, la depreciación y las bajas)",
+      "Coordinador de Sistemas (activos de cómputo)",
       "Firma de auditoría externa o revisoría fiscal (requerimiento anual)"
      ]
     },
@@ -37706,81 +37706,81 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Registra la compra del activo en una cuenta transitoria de \"activos en proceso\" hasta que la Gerencia de Contabilidad confirma si supera el umbral de capitalización del país."
       },
       {
        "id": "a2",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Da de alta el activo por categoría (equipo de cómputo, mobiliario, vehículos, maquinaria) y calcula la depreciación en línea recta del período."
       },
       {
        "id": "a3",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Registra la baja del activo por daño, retiro o venta, y su efecto en la depreciación acumulada."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Aprueba el criterio de capitalización cuando un caso no es evidente (ej. un grupo de muebles de bajo valor individual)."
       },
       {
        "id": "a5",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Actualiza el cuadro de activos fijos para la auditoría anual y la declaración de renta, conciliado contra la contabilidad."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista Contable Senior / Contador(a)",
-       "Gerente de Contabilidad / Administración"
+       "Analista de Administración y Finanzas II",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "inicio",
         "n": "Compra o baja de un activo, o cierre mensual"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "decision",
         "n": "¿Supera el umbral de capitalización?"
        },
        {
         "id": "n1alt",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Registrar el gasto directo, sin crear el activo"
        },
        {
         "id": "n2",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Dar de alta el activo y calcular su depreciación del período"
        },
        {
         "id": "n3",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "decision",
         "n": "¿Hubo una baja de activo en el período?"
        },
        {
         "id": "n3alt",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Registrar la baja y su efecto en la depreciación acumulada"
        },
        {
         "id": "n4",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Actualizar el cuadro de activos fijos conciliado contra la contabilidad"
        },
        {
         "id": "n5",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "fin",
         "n": "Cuadro de activos fijos actualizado"
        }
@@ -37869,21 +37869,21 @@ window.MANUAL_CONTENIDO = {
        "Activos dados de alta dentro del mes de su compra",
        "Activos registrados a tiempo ÷ total de activos comprados en el mes",
        "Mensual",
-       "Analista Contable Senior / Contador(a)",
+       "Analista de Administración y Finanzas II",
        "100%"
       ],
       [
        "Cuadro de activos fijos conciliado contra la contabilidad",
        "Diferencia entre el cuadro y el mayor",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "$0"
       ],
       [
        "Activos con identificación física",
        "Activos etiquetados ÷ total de activos registrados",
        "Anual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "Referencia de avance (hoy 0% en los tres países)"
       ]
      ]
@@ -37906,76 +37906,76 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Verifica que los procesos previos al cierre del período (ingresos, conciliación bancaria, análisis de cuentas de balance, activos fijos) estén cerrados."
       },
       {
        "id": "a2",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Registra los ajustes y provisiones de cierre (diferencial cambiario, depreciación del período, provisiones de gasto)."
       },
       {
        "id": "a3",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Cuadra los auxiliares de cada cuenta contra el mayor antes de cerrar el período."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Emite y firma el estado de resultados y el estado de situación financiera de la entidad."
       },
       {
        "id": "a5",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Recibe los estados financieros para la reportería regional y la presentación al Comité de Finanzas."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) Contable",
-       "Analista Contable Senior / Contador(a)",
-       "Gerente de Contabilidad / Administración"
+       "Coordinador de Administración y Finanzas (Contabilidad)",
+       "Analista de Administración y Finanzas II",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "inicio",
         "n": "Fin del período contable"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "decision",
         "n": "¿Están cerrados los procesos previos?"
        },
        {
         "id": "n1alt",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Escalar al área responsable el proceso pendiente de cierre"
        },
        {
         "id": "n2",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Registrar los ajustes y provisiones de cierre"
        },
        {
         "id": "n3",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Cuadrar los auxiliares contra el mayor"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Emitir y firmar los estados de resultados y de situación"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Estados financieros emitidos y firmados"
        }
@@ -38040,10 +38040,10 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Cierre firmado por una sola persona sin segunda revisión formal",
-       "La emisión y firma de los estados financieros recae en el Gerente de Contabilidad / Administración de cada país, sin una revisión cruzada regional antes de circular.",
+       "La emisión y firma de los estados financieros recae en el Gerente de Administración y Finanzas de cada país, sin una revisión cruzada regional antes de circular.",
        "Baja",
        "Medio",
-       "Evaluar una revisión cruzada del Planificador Financiero antes de la presentación a la Junta."
+       "Evaluar una revisión cruzada del Coordinador Corporativo de Planificación y Control Financiero antes de la presentación a la Junta."
       ]
      ]
     },
@@ -38054,21 +38054,21 @@ window.MANUAL_CONTENIDO = {
        "Días hábiles para el cierre contable completo",
        "Fecha de cierre − primer día del mes",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "≤5 días hábiles (meta interna)"
       ],
       [
        "Procesos previos cerrados a tiempo para el cierre",
        "Procesos cerrados a tiempo ÷ total de procesos previos al cierre",
        "Mensual",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "100%"
       ],
       [
        "Estados financieros presentados con balance y resultado completos",
        "Cierres completos ÷ total de cierres del período",
        "Mensual",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "100%"
       ]
      ]
@@ -38091,82 +38091,82 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Descarga y consolida la información contable del cierre por centro de costo (tienda, canal o entidad)."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Analiza las variaciones más relevantes del período frente al mes o año anterior, a tasa de cambio comparable."
       },
       {
        "id": "a3",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Revisa el reporte con la Dirección de Finanzas antes de la sesión del Comité de Finanzas."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Prepara, cuando lo requiere un banco o un ente externo, el paquete de información puntual (flujo de caja proyectado, estados financieros a valores comparables)."
       },
       {
        "id": "a5",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Presenta el reporte de análisis financiero y el paquete de información a la Junta Directiva o al tercero solicitante."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista Contable Senior / Contador(a)",
-       "Gerente de Contabilidad / Administración",
-       "Planificador Financiero"
+       "Analista de Administración y Finanzas II",
+       "Gerente de Administración y Finanzas",
+       "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "inicio",
         "n": "Cierre, Comité de Finanzas o requerimiento"
        },
        {
         "id": "n1",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Consolidar la información por centro de costo"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Analizar las variaciones más relevantes del período"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "decision",
         "n": "¿Es para el Comité o la Junta, o externo?"
        },
        {
         "id": "n3a",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Revisar con la Dirección de Finanzas antes del Comité"
        },
        {
         "id": "n3b",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Preparar el paquete de información puntual para el banco o ente externo"
        },
        {
         "id": "n4",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Presentar el reporte o el paquete al destinatario"
        },
        {
         "id": "n5",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "fin",
         "n": "Análisis financiero e información entregados"
        }
@@ -38228,7 +38228,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Dependencia de una sola persona para el análisis de variaciones de mayor peso",
-       "El análisis ejecutivo recae en el Gerente de Contabilidad / Administración de cada país, sin un segundo puesto que pueda cubrirlo.",
+       "El análisis ejecutivo recae en el Gerente de Administración y Finanzas de cada país, sin un segundo puesto que pueda cubrirlo.",
        "Baja",
        "Medio",
        "Formar un respaldo para el análisis de variaciones antes de la temporada de cierre anual."
@@ -38249,21 +38249,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de respuesta a una solicitud de información",
        "Fecha de entrega − fecha de la solicitud",
        "Por solicitud",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Mismo día o el siguiente hábil"
       ],
       [
        "Paquetes de información a terceros entregados dentro del plazo solicitado",
        "Paquetes a tiempo ÷ total de paquetes solicitados",
        "Por evento",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "100%"
       ],
       [
        "Rentabilidad por centro de costo reportada mensualmente",
        "Centros de costo reportados ÷ total de centros de costo activos",
        "Mensual",
-       "Analista Contable Senior / Contador(a)",
+       "Analista de Administración y Finanzas II",
        "100%"
       ]
      ]
@@ -38286,81 +38286,81 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Comparte el balance de comprobación con la firma de auditoría o con Revisoría Fiscal al inicio del ciclo."
       },
       {
        "id": "a2",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Recibe el listado de requerimientos y de muestras, y coordina con cada área (tesorería, cartera, activos fijos, talento humano) la entrega de los soportes."
       },
       {
        "id": "a3",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Responde las observaciones del auditor o del revisor fiscal, ajustando o explicando lo señalado."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Elabora, junto con el auditor, las notas a los estados financieros."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Recibe los estados financieros auditados y los concilia con la declaración de renta del período."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista Contable Senior / Contador(a)",
-       "Gerente de Contabilidad / Administración"
+       "Analista de Administración y Finanzas II",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "inicio",
         "n": "Inicio de la auditoría o entrega de requerimientos"
        },
        {
         "id": "n1",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Compartir el balance de comprobación"
        },
        {
         "id": "n2",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Coordinar con cada área la entrega de soportes y muestras solicitadas"
        },
        {
         "id": "n3",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "decision",
         "n": "¿Hay observaciones de auditoría?"
        },
        {
         "id": "n3alt",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Responder la observación, ajustando o explicando lo señalado"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Elaborar las notas a los estados financieros"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Conciliar los estados auditados con la declaración de renta"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Estados auditados y observaciones atendidas"
        }
@@ -38443,21 +38443,21 @@ window.MANUAL_CONTENIDO = {
        "Requerimientos de auditoría atendidos dentro del plazo solicitado",
        "Requerimientos a tiempo ÷ total de requerimientos",
        "Por ciclo de auditoría",
-       "Analista Contable Senior / Contador(a)",
+       "Analista de Administración y Finanzas II",
        "100%"
       ],
       [
        "Observaciones de auditoría con plan de acción acordado",
        "Observaciones con plan ÷ total de observaciones",
        "Por ciclo de auditoría",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ],
       [
        "Tiempo entre el cierre de la auditoría y la emisión de estados auditados",
        "Fecha de emisión − fecha de cierre de la auditoría",
        "Anual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Referencia de seguimiento"
       ]
      ]
@@ -38472,11 +38472,11 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Gerente de Contabilidad / Administración (define el plan, emite el memorando y sigue el plan de acción)",
-      "Coordinador(a) Contable (ejecuta las verificaciones)",
-      "Analista Contable Senior / Contador(a) (verifica la segregación de funciones y documenta los hallazgos)",
+      "Gerente de Administración y Finanzas (define el plan, emite el memorando y sigue el plan de acción)",
+      "Coordinador de Administración y Finanzas (Contabilidad) (ejecuta las verificaciones)",
+      "Analista de Administración y Finanzas II (verifica la segregación de funciones y documenta los hallazgos)",
       "Dueños de los procesos auditados (tiendas, tesorería, cartera, almacén)",
-      "Asesor(a) Externo de Finanzas y Auditoría"
+      "Asesor Externo de Finanzas y Auditoría"
      ]
     },
     "disparador": {
@@ -38487,82 +38487,82 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Define el plan de verificaciones del período: qué se revisa, con qué frecuencia y con qué grado de anticipación (programada o sorpresiva)."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Ejecuta la verificación —arqueo sorpresivo de efectivo, custodia de divisas en una sede o toma física de activos— o la encarga a alguien ajeno al proceso verificado. No arquea el efectivo que custodia Tesorería con personal de Tesorería."
       },
       {
        "id": "a3",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Verifica la segregación de funciones en un proceso crítico (ej. que quien cobra no sea quien concilia ni quien registra)."
       },
       {
        "id": "a4",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Documenta el hallazgo con su causa raíz cuando la verificación detecta una desviación."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Emite el memorando de hallazgos con el plan de acción y lo asigna al dueño del proceso auditado."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Contabilidad / Administración",
-       "Coordinador(a) Contable",
-       "Analista Contable Senior / Contador(a)"
+       "Gerente de Administración y Finanzas",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
+       "Analista de Administración y Finanzas II"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "inicio",
         "n": "Hallazgo contable o verificación programada"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Definir el alcance y el tipo de verificación"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Ejecutar la verificación (arqueo, custodia, toma física, funciones)"
        },
        {
         "id": "n3",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "decision",
         "n": "¿Se detectó una desviación?"
        },
        {
         "id": "n3alt",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Documentar el hallazgo con su causa raíz"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Emitir el memorando de hallazgos con plan de acción"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Asignar el plan de acción al dueño del proceso auditado"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
         "n": "Verificación cerrada y plan de acción"
        }
@@ -38634,7 +38634,7 @@ window.MANUAL_CONTENIDO = {
        "Un arqueo hecho por alguien del propio equipo pierde parte del efecto disuasivo de un arqueo sorpresivo hecho por alguien ajeno al proceso — la buena práctica de control interno (COSO) recomienda justamente esa distancia.",
        "Baja",
        "Medio",
-       "Mientras se cubre la Coordinación corporativa de Planificación y Control Financiero de la estructura To-Be, el Coordinador(a) Contable ejecuta las verificaciones sobre efectivo, divisas y activos, que no maneja Contabilidad; la segregación de funciones dentro de la propia Contabilidad conviene encargarla al Asesor(a) Externo de Finanzas y Auditoría."
+       "Mientras se cubre la Coordinación corporativa de Planificación y Control Financiero de la estructura To-Be, el Coordinador de Administración y Finanzas (Contabilidad) ejecuta las verificaciones sobre efectivo, divisas y activos, que no maneja Contabilidad; la segregación de funciones dentro de la propia Contabilidad conviene encargarla al Asesor Externo de Finanzas y Auditoría."
       ]
      ]
     },
@@ -38645,21 +38645,21 @@ window.MANUAL_CONTENIDO = {
        "Verificaciones de control interno ejecutadas según el plan del período",
        "Verificaciones ejecutadas ÷ verificaciones planificadas",
        "Trimestral",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100% (referencia, sin línea base hoy)"
       ],
       [
        "Hallazgos con plan de acción cerrado dentro del plazo",
        "Hallazgos cerrados a tiempo ÷ total de hallazgos",
        "Por hallazgo",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Referencia de seguimiento"
       ],
       [
        "Procesos críticos con segregación de funciones verificada",
        "Procesos verificados ÷ total de procesos críticos identificados",
        "Anual",
-       "Analista Contable Senior / Contador(a)",
+       "Analista de Administración y Finanzas II",
        "Referencia de avance"
       ]
      ]
@@ -38682,84 +38682,84 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Identifica una divergencia de criterio entre países (ej. el umbral de capitalización) o una buena práctica desarrollada en un solo país que valdría la pena homologar."
       },
       {
        "id": "a2",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Convoca a los Gerentes de Contabilidad / Administración de los países involucrados para acordar el criterio común."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) Contable",
+       "rol": "Coordinador de Administración y Finanzas (Contabilidad)",
        "texto": "Redacta o actualiza la instrucción de trabajo del proceso, tomando como base la versión más desarrollada existente entre los países."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Parametriza en el ERP el criterio acordado (umbral, cuenta, plantilla) para que aplique de forma consistente."
       },
       {
        "id": "a5",
-       "rol": "Asesor(a) Externo de Finanzas y Auditoría",
+       "rol": "Asesor Externo de Finanzas y Auditoría",
        "texto": "Valida que el criterio acordado sea consistente con la normativa fiscal de cada país antes de publicarlo como política del grupo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Contabilidad / Administración",
-       "Planificador Financiero",
-       "Coordinador(a) Contable",
-       "Coordinador(a) de Sistemas",
-       "Asesor(a) Externo de Finanzas y Auditoría"
+       "Gerente de Administración y Finanzas",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
+       "Coordinador de Sistemas",
+       "Asesor Externo de Finanzas y Auditoría"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "inicio",
         "n": "Divergencia, cambio normativo o brecha"
        },
        {
         "id": "n1",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Convocar a los Gerentes de Contabilidad de cada país"
        },
        {
         "id": "n2",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Acordar el criterio común sobre el desarrollo más maduro"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) Contable",
+        "carril": "Coordinador de Administración y Finanzas (Contabilidad)",
         "tipo": "tarea",
         "n": "Redactar o actualizar la instrucción de trabajo del proceso"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "decision",
         "n": "¿El criterio requiere parametrización en el ERP?"
        },
        {
         "id": "n4alt",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Parametrizar el criterio en el ERP de cada entidad"
        },
        {
         "id": "n5",
-        "carril": "Asesor(a) Externo de Finanzas y Auditoría",
+        "carril": "Asesor Externo de Finanzas y Auditoría",
         "tipo": "tarea",
         "n": "Validar el criterio contra la normativa fiscal de cada país"
        },
        {
         "id": "n6",
-        "carril": "Asesor(a) Externo de Finanzas y Auditoría",
+        "carril": "Asesor Externo de Finanzas y Auditoría",
         "tipo": "fin",
         "n": "Política contable vigente y publicada"
        }
@@ -38842,21 +38842,21 @@ window.MANUAL_CONTENIDO = {
        "Criterios contables homologados entre los tres países",
        "Criterios homologados ÷ total de criterios identificados como divergentes",
        "Semestral",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Referencia de avance (hoy sin línea base)"
       ],
       [
        "Procesos con instrucción de trabajo vigente y publicada",
        "Procesos documentados ÷ total de procesos del macroproceso",
        "Semestral",
-       "Coordinador(a) Contable",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "100% (meta)"
       ],
       [
        "Tiempo entre la detección de una divergencia y su homologación",
        "Fecha de homologación − fecha de detección",
        "Por criterio",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Referencia de seguimiento"
       ]
      ]
@@ -38872,12 +38872,12 @@ window.MANUAL_CONTENIDO = {
     "alcance": "Desde la recepción de una factura de proveedor o la afiliación de un cliente a crédito, hasta la ejecución del pago o la aplicación del cobro, la conciliación de los saldos entre países, y la reportería financiera a la Junta. No incluye el registro contable de esas operaciones en sí (macro 12, Contabilidad), del que este macroproceso es el principal proveedor de información y, a la vez, el principal destinatario de la validación contable. Tampoco incluye el cálculo de la nómina (Gestión del Talento Humano), aunque Tesorería ejecuta el pago de las retenciones laborales.",
     "audiencia": [
      "Gerente de Tesorería",
-     "Coordinador(a) de Tesorería / Cobranzas",
-     "Analista de Cuentas por Cobrar",
-     "Asistente de Tesorería / Cobranzas",
-     "Supervisor(a) de Cuentas por Cobrar/Pagar",
-     "Planificador Financiero",
-     "Gerente de Contabilidad / Administración",
+     "Coordinador de Administración y Finanzas (Tesorería)",
+     "Analista de Administración y Finanzas (CxC)",
+     "Asistente de Administración y Finanzas",
+     "Coordinador de Administración y Finanzas (CxC)/Pagar",
+     "Coordinador Corporativo de Planificación y Control Financiero",
+     "Gerente de Administración y Finanzas",
      "Junta Directiva / Comité de Finanzas"
     ]
    },
@@ -38887,7 +38887,7 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Regional / holding",
-      "Planificador Financiero",
+      "Coordinador Corporativo de Planificación y Control Financiero",
       "Supervisa y aprueba pagos por monto según la matriz de aprobación; homologa criterios financieros entre países; consolida la reportería a la Junta."
      ],
      [
@@ -38897,7 +38897,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Función específica",
-      "Coordinador(a) de Tesorería / Cobranzas",
+      "Coordinador de Administración y Finanzas (Tesorería)",
       "Coordina las funciones de cuentas por pagar, crédito y cobranza dentro de Tesorería, según cómo esté repartido el equipo en cada país."
      ]
     ],
@@ -39009,35 +39009,35 @@ window.MANUAL_CONTENIDO = {
       "Montos que exceden el umbral de su departamento en la matriz de aprobación escalan al siguiente nivel (regional o Junta)."
      ],
      [
-      "Coordinador(a) de Tesorería / Cobranzas",
+      "Coordinador de Administración y Finanzas (Tesorería)",
       "Función (CxP, crédito o cobranza, según el país)",
       "Coordina el equipo operativo de su función y la relación día a día con proveedores o clientes.",
       "Aprobación de crédito dentro del rango delegado; gestión de excepciones menores de cobranza.",
-      "Nuevas líneas de crédito, cambios de condición o casos de cobranza mayores escalan al Gerente de Tesorería o al Planificador Financiero."
+      "Nuevas líneas de crédito, cambios de condición o casos de cobranza mayores escalan al Gerente de Tesorería o al Coordinador Corporativo de Planificación y Control Financiero."
      ],
      [
-      "Analista de Cuentas por Cobrar",
+      "Analista de Administración y Finanzas (CxC)",
       "Operación",
       "Registra los cobros, gestiona la cartera de clientes y concilia las cuentas transitorias.",
       "Registro y corrección dentro de su cuenta o proceso asignado.",
-      "Diferencias sin explicación o clientes nuevos escalan al Coordinador(a) de Tesorería / Cobranzas."
+      "Diferencias sin explicación o clientes nuevos escalan al Coordinador de Administración y Finanzas (Tesorería)."
      ],
      [
-      "Asistente de Tesorería / Cobranzas",
+      "Asistente de Administración y Finanzas",
       "Operación",
       "Registra las facturas de proveedor, las retenciones y los pagos ejecutados, y archiva el expediente de pago.",
       "Registro y corrección dentro de su proceso asignado.",
-      "Diferencias sin explicación o proveedores nuevos escalan al Coordinador(a) de Tesorería / Cobranzas."
+      "Diferencias sin explicación o proveedores nuevos escalan al Coordinador de Administración y Finanzas (Tesorería)."
      ],
      [
-      "Planificador Financiero",
+      "Coordinador Corporativo de Planificación y Control Financiero",
       "Regional",
       "Aprueba pagos por matriz de monto, homologa criterios financieros, consolida presupuesto y reportería.",
       "Aprobación de pagos sobre el umbral departamental; ajustes de forma del presupuesto.",
       "Decisiones de financiamiento, política de crédito o presupuesto del grupo escalan a la Junta Directiva."
      ],
      [
-      "Junta Directiva / Director(a) Externo(a) de Junta Directiva",
+      "Junta Directiva / Director Externo de Junta Directiva",
       "Regional",
       "Aprueba el endeudamiento, el presupuesto anual y las líneas de crédito de mayor cuantía.",
       "N/A — instancia de aprobación final.",
@@ -39049,7 +39049,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de Finanzas (Venezuela / Panamá / Miami)",
       "Revisar estados financieros, endeudamiento, caja y proyecciones — el mismo comité que en Contabilidad (macro 12).",
       "Quincenal",
-      "Gerente de Tesorería · Planificador Financiero · Gerente de Contabilidad / Administración · Asesor(a) Externo de Finanzas y Auditoría",
+      "Gerente de Tesorería · Coordinador Corporativo de Planificación y Control Financiero · Gerente de Administración y Finanzas · Asesor Externo de Finanzas y Auditoría",
       "Flujo de caja proyectado, estado de la cartera, endeudamiento vigente",
       "Ajustes de pago y de cobranza; decisiones que requieren aprobación de Junta",
       "Alertas y compromisos de la quincena siguiente"
@@ -39058,7 +39058,7 @@ window.MANUAL_CONTENIDO = {
       "Revisión de cartera con la fuerza de ventas",
       "Revisar el estado de la cobranza por vendedor y por cliente, y comprometer fechas de cobro.",
       "Varias veces al mes, según la dinámica comercial",
-      "Coordinador(a) de Tesorería / Cobranzas · vendedores",
+      "Coordinador de Administración y Finanzas (Tesorería) · vendedores",
       "Reporte de antigüedad de cartera por vendedor/cliente",
       "Compromisos de cobro registrados y dados de seguimiento",
       "Cartera actualizada y compromisos de la semana"
@@ -39067,7 +39067,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de crédito (recomendado, sin formalizar hoy)",
       "Aprobar líneas de crédito y cambios de condición que superen un umbral, con participación de más de un nivel de la organización.",
       "Por evento",
-      "Planificador Financiero · Gerente Comercial · Coordinador(a) de Tesorería / Cobranzas",
+      "Coordinador Corporativo de Planificación y Control Financiero · Gerente Comercial · Coordinador de Administración y Finanzas (Tesorería)",
       "Solicitud de afiliación o cambio de condición con matriz de riesgo",
       "Línea aprobada, ajustada o rechazada, con la decisión documentada",
       "Condición de crédito vigente y trazable en LARK"
@@ -39204,65 +39204,65 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "13.1 Gestión de cuentas por pagar a proveedores",
-      "Asistente de Tesorería / Cobranzas",
-      "Coordinador(a) de Tesorería / Cobranzas",
-      "Gerente de Contabilidad / Administración · Gerente de Tesorería",
+      "Asistente de Administración y Finanzas",
+      "Coordinador de Administración y Finanzas (Tesorería)",
+      "Gerente de Administración y Finanzas · Gerente de Tesorería",
       "—"
      ],
      [
       "13.2 Gestión del flujo de caja y ejecución de pagos",
       "Gerente de Tesorería",
-      "Planificador Financiero",
-      "Coordinador(a) de Tesorería / Cobranzas · Analista de Recursos Humanos",
+      "Coordinador Corporativo de Planificación y Control Financiero",
+      "Coordinador de Administración y Finanzas (Tesorería) · Analista de Recursos Humanos",
       "—"
      ],
      [
       "13.3 Gestión de compra de divisas y repatriación de fondos",
-      "Coordinador(a) de Tesorería / Cobranzas",
+      "Coordinador de Administración y Finanzas (Tesorería)",
       "Gerente de Tesorería",
-      "Planificador Financiero · Analista de Cuentas por Cobrar",
+      "Coordinador Corporativo de Planificación y Control Financiero · Analista de Administración y Finanzas (CxC)",
       "—"
      ],
      [
       "13.4 Gestión del financiamiento bancario y relación con entidades financieras",
       "Gerente de Tesorería",
-      "Planificador Financiero",
-      "Gerente de Contabilidad / Administración",
-      "Junta Directiva · Director(a) Externo(a) de Junta Directiva"
+      "Coordinador Corporativo de Planificación y Control Financiero",
+      "Gerente de Administración y Finanzas",
+      "Junta Directiva · Director Externo de Junta Directiva"
      ],
      [
       "13.5 Evaluación y aprobación de crédito de clientes",
-      "Coordinador(a) de Tesorería / Cobranzas",
+      "Coordinador de Administración y Finanzas (Tesorería)",
       "Gerente de Tesorería",
-      "Analista de Cuentas por Cobrar · Coordinador(a) Comercial y fuerza de ventas",
-      "Planificador Financiero"
+      "Analista de Administración y Finanzas (CxC) · Coordinador Comercial y fuerza de ventas",
+      "Coordinador Corporativo de Planificación y Control Financiero"
      ],
      [
       "13.6 Gestión de cuentas por cobrar y cobranza",
-      "Analista de Cuentas por Cobrar",
-      "Coordinador(a) de Tesorería / Cobranzas",
-      "Coordinador(a) Comercial y fuerza de ventas · Coordinador(a) Contable",
+      "Analista de Administración y Finanzas (CxC)",
+      "Coordinador de Administración y Finanzas (Tesorería)",
+      "Coordinador Comercial y fuerza de ventas · Coordinador de Administración y Finanzas (Contabilidad)",
       "—"
      ],
      [
       "13.7 Conciliación de operaciones y saldos intercompañía",
-      "Supervisor(a) de Cuentas por Cobrar · Coordinador(a) de Tesorería / Cobranzas",
+      "Coordinador de Administración y Finanzas (CxC) · Coordinador de Administración y Finanzas (Tesorería)",
       "Gerente de Tesorería",
-      "Gerente de Contabilidad / Administración de cada país",
-      "Director(a) de Finanzas"
+      "Gerente de Administración y Finanzas de cada país",
+      "Director Corporativo de Administración y Finanzas"
      ],
      [
       "13.8 Planificación financiera y reporte de resultados a la dirección",
-      "Planificador Financiero",
-      "Planificador Financiero",
-      "Gerente de Contabilidad / Administración · Coordinador(a) de Tesorería / Cobranzas",
-      "Junta Directiva · Asesor(a) Externo de Finanzas y Auditoría"
+      "Coordinador Corporativo de Planificación y Control Financiero",
+      "Coordinador Corporativo de Planificación y Control Financiero",
+      "Gerente de Administración y Finanzas · Coordinador de Administración y Finanzas (Tesorería)",
+      "Junta Directiva · Asesor Externo de Finanzas y Auditoría"
      ],
      [
       "13.9 Gestión presupuestaria y control del gasto",
-      "Planificador Financiero",
+      "Coordinador Corporativo de Planificación y Control Financiero",
       "Junta Directiva",
-      "Gerente de Contabilidad / Administración · líderes de área",
+      "Gerente de Administración y Finanzas · líderes de área",
       "—"
      ]
     ],
@@ -39271,13 +39271,13 @@ window.MANUAL_CONTENIDO = {
       "Odoo (ERP)",
       "Cuentas por pagar/cobrar, pagos, conciliación, líneas de crédito, antigüedad de cartera",
       "13.1 · 13.2 · 13.4 · 13.5 · 13.6 · 13.7",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "LARK",
       "Solicitud y aprobación de pago, cambio de condiciones de crédito, drive de archivo",
       "13.1 · 13.2 · 13.5 · 13.6",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Cuadro Multitasas (Excel maestro)",
@@ -39289,19 +39289,19 @@ window.MANUAL_CONTENIDO = {
       "SIGMA / WOMPI",
       "Enlaces de pago para cobro de clientes en Panamá",
       "13.6",
-      "Coordinador(a) de Tesorería / Cobranzas"
+      "Coordinador de Administración y Finanzas (Tesorería)"
      ],
      [
       "Plataforma UAF",
       "Declaración de depósitos en efectivo sobre el umbral semanal",
       "13.6",
-      "Gerente de Tesorería (Panamá)"
+      "Gerente de Tesorería"
      ],
      [
       "Portal 2RConnect (cliente)",
       "Carga de factura para pago por un cliente corporativo con portal propio",
       "13.6",
-      "Analista de Cuentas por Cobrar"
+      "Analista de Administración y Finanzas (CxC)"
      ]
     ],
     "interfaces_detalle": [
@@ -39403,11 +39403,11 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Asistente de Tesorería / Cobranzas (registra la factura, la retención y el pago)",
-      "Coordinador(a) de Tesorería / Cobranzas (verifica el neto a pagar y prepara el expediente)",
+      "Asistente de Administración y Finanzas (registra la factura, la retención y el pago)",
+      "Coordinador de Administración y Finanzas (Tesorería) (verifica el neto a pagar y prepara el expediente)",
       "Gerente de Tesorería (aprueba y programa el pago)",
-      "Gerente de Contabilidad / Administración (recepción y validación de facturas y control de anticipos)",
-      "Coordinador(a) Contable (conciliación y causación posterior)"
+      "Gerente de Administración y Finanzas (recepción y validación de facturas y control de anticipos)",
+      "Coordinador de Administración y Finanzas (Contabilidad) (conciliación y causación posterior)"
      ]
     },
     "disparador": {
@@ -39418,17 +39418,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asistente de Tesorería / Cobranzas",
+       "rol": "Asistente de Administración y Finanzas",
        "texto": "Recibe la factura del proveedor (nacional o de importación) y verifica que esté en el maestro de contactos, con su condición fiscal y datos bancarios completos."
       },
       {
        "id": "a2",
-       "rol": "Asistente de Tesorería / Cobranzas",
+       "rol": "Asistente de Administración y Finanzas",
        "texto": "Registra la factura en el ERP, calcula la retención de ley aplicable y coteja el monto contra la orden de compra y la recepción de la mercancía (conciliación a tres vías)."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Verifica el neto a pagar (factura menos retenciones) y prepara el expediente para Tesorería, respetando el día de caja y el corte de recepción."
       },
       {
@@ -39438,50 +39438,50 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Asistente de Tesorería / Cobranzas",
+       "rol": "Asistente de Administración y Finanzas",
        "texto": "Registra el pago una vez ejecutado, distribuye el costo de importación al inventario cuando aplica, y archiva el expediente para auditoría."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asistente de Tesorería / Cobranzas",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Asistente de Administración y Finanzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Gerente de Tesorería"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asistente de Tesorería / Cobranzas",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "inicio",
         "n": "Factura o solicitud de pago recibida"
        },
        {
         "id": "n1",
-        "carril": "Asistente de Tesorería / Cobranzas",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Verificar al proveedor en el maestro de contactos"
        },
        {
         "id": "n2",
-        "carril": "Asistente de Tesorería / Cobranzas",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Registrar la factura y calcular la retención aplicable"
        },
        {
         "id": "n3",
-        "carril": "Asistente de Tesorería / Cobranzas",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "decision",
         "n": "¿Importación con gastos asociados?"
        },
        {
         "id": "n3alt",
-        "carril": "Asistente de Tesorería / Cobranzas",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Registrar y prorratear los gastos en destino al costo del producto"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Verificar el neto a pagar y preparar el expediente de Tesorería"
        },
@@ -39616,7 +39616,7 @@ window.MANUAL_CONTENIDO = {
        "Tiempo promedio del ciclo de procesamiento de facturas",
        "Fecha de registro y aprobación en el ERP − fecha de recepción de la factura",
        "Por factura",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "≤48 horas"
       ],
       [
@@ -39645,9 +39645,9 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Coordinador(a) de Tesorería / Cobranzas",
-      "Asistente de Tesorería / Cobranzas (registra el pago ejecutado)",
-      "Planificador Financiero (supervisión y aprobación por monto según matriz)",
+      "Coordinador de Administración y Finanzas (Tesorería)",
+      "Asistente de Administración y Finanzas (registra el pago ejecutado)",
+      "Coordinador Corporativo de Planificación y Control Financiero (supervisión y aprobación por monto según matriz)",
       "Analista de Recursos Humanos (estimado de nómina)"
      ]
     },
@@ -39659,7 +39659,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Recibe el expediente de pago validado de Cuentas por Pagar antes del corte del día de caja."
       },
       {
@@ -39674,7 +39674,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Asistente de Tesorería / Cobranzas",
+       "rol": "Asistente de Administración y Finanzas",
        "texto": "Recibe de vuelta el expediente con el soporte de pago y registra el pago en el ERP para cerrar la cuenta por pagar."
       },
       {
@@ -39685,14 +39685,14 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Gerente de Tesorería",
-       "Asistente de Tesorería / Cobranzas"
+       "Asistente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "inicio",
         "n": "Apertura del día con solicitudes de pago aprobadas"
        },
@@ -39710,7 +39710,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2alt",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Programar el pago para el siguiente día de caja"
        },
@@ -39728,7 +39728,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Asistente de Tesorería / Cobranzas",
+        "carril": "Asistente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Registrar el pago en el ERP para cerrar la cuenta por pagar"
        },
@@ -39841,7 +39841,7 @@ window.MANUAL_CONTENIDO = {
        "Tiempo entre la ejecución del pago y su registro en el ERP",
        "Fecha de registro − fecha de ejecución del pago",
        "Por pago",
-       "Asistente de Tesorería / Cobranzas",
+       "Asistente de Administración y Finanzas",
        "≤2 días hábiles"
       ]
      ]
@@ -39864,7 +39864,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Monitorea la tasa de cambio oficial y la velocidad de devaluación para decidir el momento de la compra de divisas."
       },
       {
@@ -39879,43 +39879,43 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Distribuye los fondos entre cuentas y ejecuta la repatriación hacia la casa matriz para sostener el ciclo de compra internacional."
       },
       {
        "id": "a5",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Calcula los indicadores cambiarios (velocidad de devaluación, pérdida por diferencial cambiario, escudo fiscal) y alerta al área comercial y a Tesorería cuando superan el umbral crítico."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Gerente de Tesorería",
-       "Planificador Financiero"
+       "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "inicio",
         "n": "Bolívares disponibles para pago internacional"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Monitorear la tasa BCV y la velocidad de devaluación"
        },
        {
         "id": "n2",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "decision",
         "n": "¿La devaluación supera el umbral?"
        },
        {
         "id": "n2alt",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Alertar a Tesorería y al área comercial y evaluar un título de cobertura"
        },
@@ -39933,13 +39933,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Distribuir los fondos y ejecutar la repatriación a la casa matriz"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "fin",
         "n": "Divisas adquiridas, repatriadas y registradas"
        }
@@ -40022,14 +40022,14 @@ window.MANUAL_CONTENIDO = {
        "Velocidad de devaluación semanal",
        "(Tasa BCV actual ÷ Tasa BCV semana anterior − 1) × 100",
        "Semanal",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Alerta crítica si supera 2%"
       ],
       [
        "Pérdida por diferencial cambiario sobre la venta",
        "Pérdida neta por diferencial cambiario ÷ ventas del período × 100",
        "Semanal",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Alerta si supera el umbral fijado por Tesorería"
       ],
       [
@@ -40064,7 +40064,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Prepara y entrega a la banca los estados financieros y la información requerida para la renovación o la negociación de una línea."
       },
       {
@@ -40086,7 +40086,7 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Tesorería",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Junta Directiva"
       ],
       "nodos": [
@@ -40098,7 +40098,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n1",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Preparar y entregar a la banca los estados financieros requeridos"
        },
@@ -40224,7 +40224,7 @@ window.MANUAL_CONTENIDO = {
        "Costo financiero promedio ponderado",
        "Suma de (monto × tasa) ÷ monto total financiado",
        "Trimestral",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Referencia de seguimiento"
       ],
       [
@@ -40254,17 +40254,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) Comercial y fuerza de ventas",
+       "rol": "Coordinador Comercial",
        "texto": "Completa en LARK el formulario de afiliación del cliente con sus datos, el documento de relación comercial firmado y los soportes requeridos."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Realiza la debida diligencia y el análisis de riesgo del cliente, hoy apoyado con IA en la evaluación de clientes locales para estimar su perfil de riesgo."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Define la línea de crédito propuesta (monto y plazo) según el resultado del análisis de riesgo."
       },
       {
@@ -40274,51 +40274,51 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Analista de Cuentas por Cobrar",
+       "rol": "Analista de Administración y Finanzas (CxC)",
        "texto": "Crea el cliente en el ERP con la línea aprobada y aplica el control de bloqueo automático por saldo vencido en pedidos futuros."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) Comercial y fuerza de ventas",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador Comercial",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Gerente de Tesorería",
-       "Analista de Cuentas por Cobrar"
+       "Analista de Administración y Finanzas (CxC)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) Comercial y fuerza de ventas",
+        "carril": "Coordinador Comercial",
         "tipo": "inicio",
         "n": "Solicitud de afiliación o de crédito"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) Comercial y fuerza de ventas",
+        "carril": "Coordinador Comercial",
         "tipo": "tarea",
         "n": "Completar la afiliación con el documento de relación comercial"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Realizar la debida diligencia y el análisis de riesgo del cliente"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "decision",
         "n": "¿Cliente internacional sin matriz de riesgo?"
        },
        {
         "id": "n3alt",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Evaluar con el criterio disponible, sin comité de crédito formal"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Definir la línea de crédito propuesta"
        },
@@ -40336,13 +40336,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "tarea",
         "n": "Crear el cliente con la línea aprobada en el ERP"
        },
        {
         "id": "n7",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "fin",
         "n": "Cliente creado con crédito aprobado y documentado"
        }
@@ -40439,21 +40439,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de aprobación de una solicitud de crédito",
        "Fecha de aprobación − fecha de la solicitud en LARK",
        "Por solicitud",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Referencia de servicio"
       ],
       [
        "Clientes con documento de relación comercial completo",
        "Clientes con documento ÷ total de clientes afiliados a crédito",
        "Mensual",
-       "Analista de Cuentas por Cobrar",
+       "Analista de Administración y Finanzas (CxC)",
        "100%"
       ],
       [
        "Pedidos bloqueados por saldo vencido resueltos antes del despacho",
        "Pedidos resueltos ÷ total de pedidos bloqueados",
        "Mensual",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Referencia de control de crédito"
       ]
      ]
@@ -40476,93 +40476,93 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Cuentas por Cobrar",
+       "rol": "Analista de Administración y Finanzas (CxC)",
        "texto": "Recibe el comprobante de pago del cliente (transferencia, ACH, enlace de pago o depósito) y lo coteja contra el movimiento bancario antes de registrarlo."
       },
       {
        "id": "a2",
-       "rol": "Analista de Cuentas por Cobrar",
+       "rol": "Analista de Administración y Finanzas (CxC)",
        "texto": "Registra el cobro y lo concilia (emparejamiento) contra las facturas abiertas del cliente, aplicando la tasa del día cuando corresponde."
       },
       {
        "id": "a3",
-       "rol": "Analista de Cuentas por Cobrar",
+       "rol": "Analista de Administración y Finanzas (CxC)",
        "texto": "Procesa la nota de crédito o de débito solicitada, según el motivo (garantía, descuento comercial, ajuste de otro departamento) y su aprobación previa."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Da seguimiento a la cartera por antigüedad y por vendedor, comparte el reporte con la fuerza de ventas y escala los saldos vencidos."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Emite el informe de morosidad periódico y evalúa, junto con la Dirección, los saldos que se consideran incobrables."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Cuentas por Cobrar",
-       "Coordinador(a) de Tesorería / Cobranzas"
+       "Analista de Administración y Finanzas (CxC)",
+       "Coordinador de Administración y Finanzas (Tesorería)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "inicio",
         "n": "Factura a crédito emitida o cobro recibido"
        },
        {
         "id": "n1",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "tarea",
         "n": "Cotejar el comprobante de pago contra el movimiento bancario"
        },
        {
         "id": "n2",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "decision",
         "n": "¿El monto coincide con lo transferido?"
        },
        {
         "id": "n2alt",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "tarea",
         "n": "Registrar la diferencia (cargo bancario) y documentar la partida"
        },
        {
         "id": "n3",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "tarea",
         "n": "Registrar el cobro y conciliarlo contra las facturas abiertas"
        },
        {
         "id": "n4",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "decision",
         "n": "¿Hay nota de crédito o débito asociada?"
        },
        {
         "id": "n4alt",
-        "carril": "Analista de Cuentas por Cobrar",
+        "carril": "Analista de Administración y Finanzas (CxC)",
         "tipo": "tarea",
         "n": "Procesar la nota de crédito o de débito según el motivo aprobado"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Actualizar la cartera por antigüedad y compartirla con ventas"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Escalar los saldos vencidos y emitir el informe de morosidad"
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "fin",
         "n": "Cobro aplicado, cartera conciliada e informe de morosidad"
        }
@@ -40666,28 +40666,28 @@ window.MANUAL_CONTENIDO = {
        "Índice de morosidad de la cartera",
        "Saldo vencido ÷ saldo total de la cartera",
        "Mensual",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "<3%"
       ],
       [
        "Efectividad de cobranza mensual",
        "Monto cobrado ÷ monto proyectado a cobrar",
        "Mensual",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "≥80-85%"
       ],
       [
        "Tiempo de aplicación del pago",
        "Fecha de aplicación del cobro − fecha de recepción del comprobante",
        "Por cobro",
-       "Analista de Cuentas por Cobrar",
+       "Analista de Administración y Finanzas (CxC)",
        "Mismo día"
       ],
       [
        "Rotación de cartera (días)",
        "(Cuentas por cobrar promedio de clientes a crédito ÷ ventas a crédito) × 365",
        "Mensual",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Referencia de seguimiento (pendiente de depurar en Panamá)"
       ]
      ]
@@ -40702,11 +40702,11 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Supervisor(a) de Cuentas por Cobrar (casa matriz, Panamá) — cruza ambos lados y resuelve las diferencias con cada filial",
-      "Coordinador(a) de Tesorería / Cobranzas (cada filial) — valida su lado de la cuenta y aplica cada pago a su factura",
-      "Gerente de Contabilidad / Administración de cada país — registra los ajustes en su entidad",
-      "Gerente de Tesorería (Panamá) — confirma el saldo cuadrado y lo reporta",
-      "Director(a) de Finanzas — arbitra las diferencias que las dos entidades no resuelven"
+      "Coordinador de Administración y Finanzas (CxC) (casa matriz, Panamá) — cruza ambos lados y resuelve las diferencias con cada filial",
+      "Coordinador de Administración y Finanzas (Tesorería) (cada filial) — valida su lado de la cuenta y aplica cada pago a su factura",
+      "Gerente de Administración y Finanzas de cada país — registra los ajustes en su entidad",
+      "Gerente de Tesorería — confirma el saldo cuadrado y lo reporta",
+      "Director Corporativo de Administración y Finanzas — arbitra las diferencias que las dos entidades no resuelven"
      ]
     },
     "disparador": {
@@ -40717,101 +40717,101 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas (VE · CO)",
+       "rol": "Coordinador de Administración y Finanzas (Tes. VE·CO)",
        "texto": "Cada filial descarga el estado de cuenta intercompañía del período (compras a Kenex Trading, repatriaciones, notas) y, al pagar, indica a qué factura se aplica cada pago y cuánto queda pendiente."
       },
       {
        "id": "a2",
-       "rol": "Supervisor(a) de Cuentas por Cobrar (Panamá)",
+       "rol": "Coordinador de Administración y Finanzas (CxC PA)",
        "texto": "Cruza las facturas y los pagos entre las cuentas por cobrar de la casa matriz y las cuentas por pagar de cada filial, apoyándose en IA para el cruce de grandes volúmenes de transacciones."
       },
       {
        "id": "a3",
-       "rol": "Supervisor(a) de Cuentas por Cobrar (Panamá)",
+       "rol": "Coordinador de Administración y Finanzas (CxC PA)",
        "texto": "Identifica las diferencias (facturas no aplicadas, duplicadas o de período distinto) y determina con la contraparte si son de timing o requieren ajuste."
       },
       {
        "id": "a4",
-       "rol": "Director(a) de Finanzas",
+       "rol": "Director Corporativo de Administración y Finanzas",
        "texto": "Si las dos entidades no llegan a un acuerdo sobre una diferencia, la arbitra y fija el saldo que ambas reconocen."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Contabilidad / Administración (cada país)",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Aplica en la contabilidad de su entidad el patrón acordado entre países: deja abiertas solo las facturas más recientes y cierra el resto del saldo."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Tesorería (Panamá)",
+       "rol": "Gerente de Tesorería",
        "texto": "Confirma el saldo intercompañía cuadrado al centavo con la contraparte de cada filial y lo reporta a la Dirección de Finanzas."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Tesorería / Cobranzas (VE · CO)",
-       "Director(a) de Finanzas",
-       "Supervisor(a) de Cuentas por Cobrar (Panamá)",
-       "Gerente de Contabilidad / Administración (cada país)",
-       "Gerente de Tesorería (Panamá)"
+       "Coordinador de Administración y Finanzas (Tes. VE·CO)",
+       "Director Corporativo de Administración y Finanzas",
+       "Coordinador de Administración y Finanzas (CxC PA)",
+       "Gerente de Administración y Finanzas",
+       "Gerente de Tesorería"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas (VE · CO)",
+        "carril": "Coordinador de Administración y Finanzas (Tes. VE·CO)",
         "tipo": "inicio",
         "n": "Cierre de período o descuadre entre relacionadas"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas (VE · CO)",
+        "carril": "Coordinador de Administración y Finanzas (Tes. VE·CO)",
         "tipo": "tarea",
         "n": "Descargar el estado de cuenta y señalar la factura de cada pago"
        },
        {
         "id": "n2",
-        "carril": "Supervisor(a) de Cuentas por Cobrar (Panamá)",
+        "carril": "Coordinador de Administración y Finanzas (CxC PA)",
         "tipo": "tarea",
         "n": "Cruzar facturas y pagos de ambos lados"
        },
        {
         "id": "n3",
-        "carril": "Supervisor(a) de Cuentas por Cobrar (Panamá)",
+        "carril": "Coordinador de Administración y Finanzas (CxC PA)",
         "tipo": "decision",
         "n": "¿Difiere lo que reporta cada país?"
        },
        {
         "id": "n3alt",
-        "carril": "Supervisor(a) de Cuentas por Cobrar (Panamá)",
+        "carril": "Coordinador de Administración y Finanzas (CxC PA)",
         "tipo": "tarea",
         "n": "Identificar con la contraparte si es de timing o ajuste"
        },
        {
         "id": "n3b",
-        "carril": "Supervisor(a) de Cuentas por Cobrar (Panamá)",
+        "carril": "Coordinador de Administración y Finanzas (CxC PA)",
         "tipo": "decision",
         "n": "¿Se resolvió entre las dos entidades?"
        },
        {
         "id": "n3c",
-        "carril": "Director(a) de Finanzas",
+        "carril": "Director Corporativo de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Arbitrar la diferencia y fijar el saldo"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración (cada país)",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Aplicar el patrón acordado: abiertas solo las facturas recientes"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Tesorería (Panamá)",
+        "carril": "Gerente de Tesorería",
         "tipo": "tarea",
         "n": "Confirmar el saldo intercompañía cuadrado con la contraparte"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Tesorería (Panamá)",
+        "carril": "Gerente de Tesorería",
         "tipo": "fin",
         "n": "Saldos intercompañía conciliados y cuadrados"
        }
@@ -40908,7 +40908,7 @@ window.MANUAL_CONTENIDO = {
        "Saldos intercompañía conciliados al cierre del período",
        "Saldos conciliados ÷ total de saldos intercompañía",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ],
       [
@@ -40922,7 +40922,7 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de conciliación intercompañía por país",
        "Fecha de cierre de la conciliación − fecha de inicio del cruce",
        "Por país",
-       "Supervisor(a) de Cuentas por Cobrar",
+       "Coordinador de Administración y Finanzas (CxC)",
        "Referencia de eficiencia (mejorada con apoyo de IA)"
       ]
      ]
@@ -40945,22 +40945,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Contabilidad / Administración",
-       "texto": "Entrega los insumos del cierre contable del período (estados financieros, cuentas de balance) al Planificador Financiero."
+       "rol": "Gerente de Administración y Finanzas",
+       "texto": "Entrega los insumos del cierre contable del período (estados financieros, cuentas de balance) al Coordinador Corporativo de Planificación y Control Financiero."
       },
       {
        "id": "a2",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Elabora la situación financiera y la proyección del período, ajustando el análisis de margen al efecto del diferencial cambiario cuando aplica."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Aporta el flujo de caja proyectado y el estado de la cartera como insumo de la reportería."
       },
       {
        "id": "a4",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Presenta la situación financiera y el análisis de resultados al Comité de Finanzas."
       },
       {
@@ -40971,51 +40971,51 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Contabilidad / Administración",
-       "Planificador Financiero",
-       "Coordinador(a) de Tesorería / Cobranzas",
+       "Gerente de Administración y Finanzas",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Coordinador de Administración y Finanzas (Tesorería)",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "inicio",
         "n": "Cierre del período o requerimiento de Junta o banca"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Entregar los insumos del cierre contable"
        },
        {
         "id": "n2",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Elaborar la situación financiera y la proyección del período"
        },
        {
         "id": "n3",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "decision",
         "n": "¿El margen requiere ajuste cambiario?"
        },
        {
         "id": "n3alt",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Ajustar el análisis de margen a una tasa de cambio comparable"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Incorporar el flujo de caja proyectado y el estado de la cartera"
        },
        {
         "id": "n5",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Presentar la situación financiera al Comité de Finanzas"
        },
@@ -41083,7 +41083,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Dependencia de una sola persona para el análisis financiero regional",
-       "El Planificador Financiero concentra el análisis y la presentación a la Junta sin un respaldo documentado.",
+       "El Coordinador Corporativo de Planificación y Control Financiero concentra el análisis y la presentación a la Junta sin un respaldo documentado.",
        "Baja",
        "Medio",
        "Formar un respaldo para el análisis financiero antes de la temporada de cierre anual."
@@ -41104,21 +41104,21 @@ window.MANUAL_CONTENIDO = {
        "Situación financiera presentada dentro del plazo del Comité de Finanzas",
        "Presentaciones a tiempo ÷ total de sesiones del Comité de Finanzas",
        "Quincenal",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "100%"
       ],
       [
        "Variación de margen explicada por efecto cambiario vs. efecto de negocio",
        "Variación total − variación atribuible al diferencial cambiario",
        "Mensual",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Referencia de análisis"
       ],
       [
        "Paquetes de información a la banca entregados dentro del plazo solicitado",
        "Paquetes a tiempo ÷ total de paquetes solicitados",
        "Por evento",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "100%"
       ]
      ]
@@ -41141,7 +41141,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Convoca a los líderes de área para la formulación del presupuesto operativo del ciclo anual."
       },
       {
@@ -41151,7 +41151,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Consolida el presupuesto del grupo y lo somete a la Junta Directiva para su aprobación."
       },
       {
@@ -41161,32 +41161,32 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Clasifica el gasto real por centro de costo y por rubro al cierre de cada mes."
       },
       {
        "id": "a5",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Compara la ejecución contra el presupuesto y reporta las desviaciones a los líderes de área y a la Junta."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Líderes de área",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "inicio",
         "n": "Ciclo presupuestario o revisión de ejecución"
        },
        {
         "id": "n1",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Convocar a los líderes de área a formular el presupuesto"
        },
@@ -41198,7 +41198,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Consolidar el presupuesto del grupo"
        },
@@ -41210,25 +41210,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Clasificar el gasto real por centro de costo al cierre de cada mes"
        },
        {
         "id": "n6",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "decision",
         "n": "¿La ejecución se desvía significativamente?"
        },
        {
         "id": "n6alt",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Reportar la desviación al líder de área y a la Junta"
        },
        {
         "id": "n7",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "fin",
         "n": "Presupuesto aprobado y ejecución reportada"
        }
@@ -41315,21 +41315,21 @@ window.MANUAL_CONTENIDO = {
        "Desviación del gasto real vs. presupuestado por centro de costo",
        "(Gasto real − gasto presupuestado) ÷ gasto presupuestado",
        "Mensual",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Referencia de control (umbral a definir por rubro)"
       ],
       [
        "Presupuesto formulado y aprobado dentro del calendario anual",
        "Fecha de aprobación − fecha objetivo del calendario",
        "Anual",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "A tiempo"
       ],
       [
        "Centros de costo con clasificación analítica completa",
        "Centros de costo clasificados ÷ total de centros de costo activos",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ]
      ]
@@ -41344,20 +41344,20 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Describir cómo el grupo decide, construye, protege y sostiene su tecnología: qué plataformas usa y cómo se conectan, cómo se pide y se entrega un cambio en el ERP, cómo se pasa a producción sin detener la venta, quién entra a qué sistema y cómo se atiende un incidente de seguridad, cómo se da soporte a oficinas, tiendas y bodegas, cómo se equipa un punto de venta nuevo y cómo se gobierna a los terceros de los que depende la operación tecnológica. Es el macroproceso que mantiene en pie los sistemas sobre los que corren todos los demás.",
     "alcance": "Cubre los siete procesos del macroproceso: arquitectura de sistemas e integraciones; requerimientos y evolución funcional del ERP; ciclo de desarrollo y despliegue a producción; accesos, ciberseguridad y protección de la información; soporte a usuario y parque tecnológico; habilitación tecnológica de puntos de venta y sedes nuevas, y gestión de proveedores y partners tecnológicos. Aplica a las operaciones propias de Panamá, Venezuela y Colombia, que comparten el equipo regional de sistemas y el ERP; Costa Rica y Kenex USA operan con plataformas propias y entran solo en lo que tocan al grupo. No cubre la captación, normalización y calidad del dato analítico ni la publicación de tableros, que son del macroproceso de Gestión de Datos e Inteligencia de Negocio; ni la política de uso de la inteligencia artificial y su licenciamiento, que son del macroproceso de Adopción de IA y Transformación Digital; ni la apertura de una tienda como proyecto, que conducen la PMO y Ventas Retail; ni el mantenimiento físico de las sedes, que es de Servicios Generales.",
     "audiencia": [
-     "Gerente de Tecnología / Sistemas",
-     "Coordinador(a) de Sistemas",
-     "Especialista de Tecnología (Web/Infraestructura)",
-     "Encargado(a) de Soporte Técnico",
-     "Analista de Sistemas / Datos",
+     "Gerente de Tecnología y Sistemas",
+     "Coordinador de Sistemas",
+     "Especialista de Tecnología",
+     "Coordinador de Soporte Técnico",
+     "Analista de Tecnología y Sistemas",
      "Gerente de Proyectos",
-     "Gerente de Contabilidad / Administración",
+     "Gerente de Administración y Finanzas",
      "Gerente de Recursos Humanos",
-     "Coordinador(a) de Recursos Humanos",
+     "Coordinador de Recursos Humanos",
      "Gerente de Operaciones y Logística",
-     "Gerente de E-commerce / Ventas Web",
-     "Gerente Corporativo(a) de Mercadeo",
+     "Gerente de E-Commerce",
+     "Director de Mercadeo",
      "Gerente de Tienda",
-     "Country Manager",
+     "Gerente País",
      "Junta Directiva"
     ]
    },
@@ -41367,27 +41367,27 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Macroproceso / regional",
-      "Gerente de Tecnología / Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "Responde por la arquitectura de plataformas, la evolución del ERP, el pase a producción, la seguridad y los proveedores tecnológicos de los tres países con ERP; es el punto de escalamiento de todo el equipo."
      ],
      [
       "País (Venezuela)",
-      "Coordinador(a) de Sistemas",
+      "Coordinador de Sistemas",
       "Conduce el soporte de segundo nivel y la configuración del ERP en el país con más tiendas, parametriza los puntos de venta, certifica los desarrollos con el usuario y habilita la tecnología de las aperturas."
      ],
      [
       "Regional / seguridad",
-      "Especialista de Tecnología (Web/Infraestructura)",
+      "Especialista de Tecnología",
       "Ejecuta las altas, cambios y bajas de acceso, custodia las credenciales de servicio, revisa la consola de seguridad, administra dominios y sitios web y compra los equipos de la región."
      ],
      [
       "Operativo / soporte",
-      "Encargado(a) de Soporte Técnico",
+      "Coordinador de Soporte Técnico",
       "Opera el canal único de soporte: registra, clasifica y resuelve en primer nivel las incidencias de equipos, redes, cámaras y conectividad, y lleva el inventario del parque."
      ],
      [
       "Operativo / campo",
-      "Analista de Sistemas / Datos",
+      "Analista de Tecnología y Sistemas",
       "Atiende en sitio equipos, redes, puntos de venta e impresoras fiscales, y habilita la infraestructura de las tiendas nuevas; en las bodegas, los usuarios expertos del WMS ocupan este mismo cargo."
      ],
      [
@@ -41574,35 +41574,35 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Gerente de Tecnología / Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "Regional (Panamá, Venezuela, Colombia)",
       "Mantiene el mapa de plataformas e interfaces, evalúa y prioriza los requerimientos, aprueba cada pase a producción, autoriza los accesos privilegiados, conduce la respuesta a incidentes y coordina a partners y desarrolladores.",
       "Viabilidad y vía de cada requerimiento; prioridad y asignación de desarrolladores; aprobación y clasificación de cada cambio; gasto tecnológico dentro de su umbral.",
       "Plataformas nuevas, partners estratégicos y gasto sobre el umbral escalan a la Junta Directiva; un incidente que compromete datos personales, a la Junta con la asesoría jurídica del grupo."
      ],
      [
-      "Coordinador(a) de Sistemas",
+      "Coordinador de Sistemas",
       "Venezuela, con alcance regional en aperturas",
       "Clasifica la entrada, atiende el segundo nivel del ERP, parametriza los puntos de venta, certifica con el usuario, programa los pases y recibe el primer reporte de un incidente de seguridad.",
       "Clasificación de un pedido; programación del pase dentro de la ventana; reversión ante una falla; habilitación de una tienda cuando la lista de verificación está completa.",
       "Lo que no resuelve escala a la Gerencia de Tecnología; lo que es localización, al partner del país con ticket."
      ],
      [
-      "Especialista de Tecnología (Web/Infraestructura)",
+      "Especialista de Tecnología",
       "Regional",
       "Ejecuta altas, cambios y bajas en todas las plataformas, custodia las credenciales de servicio, revisa la consola de seguridad, administra dominios y sitios, compra equipos y da acceso a los proveedores.",
       "Perfil estándar según la matriz de perfiles; bloqueo inmediato de una cuenta ante sospecha.",
       "Accesos privilegiados y excepciones a la matriz escalan a la Gerencia de Tecnología."
      ],
      [
-      "Encargado(a) de Soporte Técnico",
+      "Coordinador de Soporte Técnico",
       "Por país",
       "Opera el canal único, registra y clasifica cada caso, resuelve el primer nivel y lleva el inventario del parque.",
       "Prioridad del caso según impacto; activación de la factura de contingencia en tienda.",
       "Fallas de aplicación, a la coordinación; fallas de proveedor, a quien lleva la relación."
      ],
      [
-      "Analista de Sistemas / Datos",
+      "Analista de Tecnología y Sistemas",
       "Por país y bodegas",
       "Atiende en sitio equipos, redes, puntos de venta e impresoras fiscales; inspecciona y equipa las tiendas nuevas; en bodega, opera como usuario experto del WMS.",
       "Reemplazo de un equipo dentro del parque disponible; correcciones de red menores.",
@@ -41628,7 +41628,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión quincenal del equipo de sistemas",
       "Poner en común el avance de cada país, la cola de requerimientos y el calendario de cambios, y enterarse a tiempo de las aperturas y de los cambios de las áreas.",
       "Quincenal, de una a dos horas",
-      "Gerente de Tecnología / Sistemas · Coordinador(a) de Sistemas · Especialista de Tecnología (Web/Infraestructura) · Encargado(a) de Soporte Técnico · Analista de Sistemas / Datos",
+      "Gerente de Tecnología y Sistemas · Coordinador de Sistemas · Especialista de Tecnología · Coordinador de Soporte Técnico · Analista de Tecnología y Sistemas",
       "Prioridades operativas, reasignación de tareas y cambios de la quincena.",
       "Tablero de tareas, cola de requerimientos y registro de soporte.",
       "Existe hoy como reunión de avances; el calendario de cambios y los indicadores del soporte son lo que se le añade."
@@ -41637,7 +41637,7 @@ window.MANUAL_CONTENIDO = {
       "Seguimiento semanal con los desarrolladores externos",
       "Revisar el avance de cada desarrollo, las fechas comprometidas y las horas consumidas.",
       "Semanal",
-      "Gerente de Tecnología / Sistemas · Coordinador(a) de Sistemas · desarrolladores externos",
+      "Gerente de Tecnología y Sistemas · Coordinador de Sistemas · desarrolladores externos",
       "Aceptación de lo culminado, que habilita el pago, y reajuste de fechas.",
       "Tareas asignadas y solicitudes de pago.",
       "Existe hoy; se le añade el contraste de horas contra tareas culminadas."
@@ -41646,7 +41646,7 @@ window.MANUAL_CONTENIDO = {
       "Revisión mensual con la dirección comercial",
       "Revisar con la dirección los requerimientos de mayor impacto y su prioridad, para que los pedidos de la dirección entren a la misma cola que los demás.",
       "Mensual",
-      "Gerente de Tecnología / Sistemas · Gerente Comercial (País / Canal)",
+      "Gerente de Tecnología y Sistemas · Gerente Comercial",
       "Prioridad de los requerimientos de alto impacto.",
       "Cola de requerimientos con su estado.",
       "Existe hoy como encuentro individual mensual; se formaliza con la cola a la vista."
@@ -41655,7 +41655,7 @@ window.MANUAL_CONTENIDO = {
       "Revisión trimestral de tecnología con la Junta",
       "Presentar los indicadores del macroproceso —soporte, cambios, accesos, incidentes, proveedores—, el avance del plan de seguridad y las decisiones pendientes de plataforma y gasto.",
       "Trimestral",
-      "Gerente de Tecnología / Sistemas · Junta Directiva",
+      "Gerente de Tecnología y Sistemas · Junta Directiva",
       "Aprobación de plataformas, partners estratégicos y gasto; prioridad del plan de seguridad.",
       "Tablero de indicadores del macroproceso.",
       "No existe hoy con indicadores: el seguimiento del equipo termina en un reporte a la Junta sin medidas acordadas, y la propia dirección dice no saber qué hace TI por falta de ellas."
@@ -41844,52 +41844,52 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "14.1 Gestión de la arquitectura de sistemas y de las integraciones",
-      "Gerente de Tecnología / Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "Junta Directiva",
-      "Coordinador(a) de Sistemas · Gerente de Contabilidad / Administración · Gerente de Operaciones y Logística · Gerente de E-commerce / Ventas Web",
-      "Especialista de Tecnología (Web/Infraestructura) · Analista de Sistemas / Datos"
+      "Coordinador de Sistemas · Gerente de Administración y Finanzas · Gerente de Operaciones y Logística · Gerente de E-Commerce",
+      "Especialista de Tecnología · Analista de Tecnología y Sistemas"
      ],
      [
       "14.2 Gestión de requerimientos y evolución funcional del ERP",
-      "Gerente de Tecnología / Sistemas",
-      "Gerente de Tecnología / Sistemas (la Junta Directiva cuando requiere sistema o gasto nuevo)",
-      "Coordinador(a) de Sistemas · gerentes de las áreas solicitantes · Gerente de Proyectos",
-      "Gerente Comercial (País / Canal)"
+      "Gerente de Tecnología y Sistemas",
+      "Gerente de Tecnología y Sistemas (la Junta Directiva cuando requiere sistema o gasto nuevo)",
+      "Coordinador de Sistemas · gerentes de las áreas solicitantes · Gerente de Proyectos",
+      "Gerente Comercial"
      ],
      [
       "14.3 Gestión del ciclo de desarrollo y despliegue a producción",
-      "Coordinador(a) de Sistemas",
-      "Gerente de Tecnología / Sistemas",
+      "Coordinador de Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "usuario funcional del área solicitante · desarrolladores externos · partner del ERP",
       "Gerente de Tienda · gerentes de las áreas afectadas"
      ],
      [
       "14.4 Gestión de accesos, ciberseguridad y protección de la información",
-      "Especialista de Tecnología (Web/Infraestructura)",
-      "Gerente de Tecnología / Sistemas",
-      "Coordinador(a) de Recursos Humanos · gerentes de área · asesoría jurídica del grupo",
+      "Especialista de Tecnología",
+      "Gerente de Tecnología y Sistemas",
+      "Coordinador de Recursos Humanos · gerentes de área · asesoría jurídica del grupo",
       "Junta Directiva"
      ],
      [
       "14.5 Soporte a usuario y gestión del parque tecnológico",
-      "Encargado(a) de Soporte Técnico",
-      "Gerente de Tecnología / Sistemas",
-      "Coordinador(a) de Sistemas · Analista de Sistemas / Datos · Analista Contable Senior / Contador(a)",
+      "Coordinador de Soporte Técnico",
+      "Gerente de Tecnología y Sistemas",
+      "Coordinador de Sistemas · Analista de Tecnología y Sistemas · Analista de Administración y Finanzas II",
       "Gerente de Tienda"
      ],
      [
       "14.6 Habilitación tecnológica de puntos de venta y sedes nuevas",
-      "Coordinador(a) de Sistemas",
-      "Gerente de Tecnología / Sistemas",
-      "Gerente de Proyectos · Analista de Sistemas / Datos · Gerente de Contabilidad / Administración · Especialista de Tecnología (Web/Infraestructura)",
-      "Gerente de Tienda · Gerente Regional Comercial / Retail"
+      "Coordinador de Sistemas",
+      "Gerente de Tecnología y Sistemas",
+      "Gerente de Proyectos · Analista de Tecnología y Sistemas · Gerente de Administración y Finanzas · Especialista de Tecnología",
+      "Gerente de Tienda · Gerente Corporativo Comercial"
      ],
      [
       "14.7 Gestión de proveedores y partners tecnológicos",
-      "Gerente de Tecnología / Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "Junta Directiva",
-      "Coordinador(a) de Sistemas · Gerente de Contabilidad / Administración · asesoría jurídica del grupo",
-      "Especialista de Tecnología (Web/Infraestructura)"
+      "Coordinador de Sistemas · Gerente de Administración y Finanzas · asesoría jurídica del grupo",
+      "Especialista de Tecnología"
      ]
     ],
     "catalogo_sistemas": [
@@ -41897,73 +41897,73 @@ window.MANUAL_CONTENIDO = {
       "ERP (Odoo), una instancia por país",
       "Ventas, compras, inventario, contabilidad, facturación, punto de venta y, en Venezuela, nómina",
       "14.1 · 14.2 · 14.3 · 14.4 · 14.5 · 14.6",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "WMS",
       "Operación de bodega integrada al ERP",
       "14.1 · 14.7",
-      "Gerente de Operaciones y Logística (proceso) · Gerente de Tecnología / Sistemas (integración)"
+      "Gerente de Operaciones y Logística (proceso) · Gerente de Tecnología y Sistemas (integración)"
      ],
      [
       "Lark",
       "Requerimientos, tareas, grupos de soporte, formularios y avisos del ERP",
       "14.2 · 14.4 · 14.5 · 14.6",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "Plataforma del grupo (propuesta)",
       "Lógica nueva, integraciones y conexión de las herramientas de las áreas",
       "14.1 · 14.3 · 14.4",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "Catálogo de interfaces",
       "Ficha de cada interfaz con origen, destino, dueño, frecuencia y credencial",
       "14.1",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "Repositorio de código",
       "Código de las personalizaciones y de los desarrollos, bajo control de la empresa",
       "14.3 · 14.7",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Custodia de credenciales",
       "Credenciales de servicio y de administración, con suplente",
       "14.1 · 14.4",
-      "Especialista de Tecnología (Web/Infraestructura)"
+      "Especialista de Tecnología"
      ],
      [
       "Consola de seguridad de los equipos",
       "Antivirus, filtros y alertas",
       "14.4 · 14.5",
-      "Especialista de Tecnología (Web/Infraestructura)"
+      "Especialista de Tecnología"
      ],
      [
       "Registro de soporte",
       "Casos con clasificación, prioridad, nivel de servicio y cierre",
       "14.5",
-      "Encargado(a) de Soporte Técnico"
+      "Coordinador de Soporte Técnico"
      ],
      [
       "Inventario del parque",
       "Equipos con serie, ubicación, responsable y ciclo de vida, incluidos datáfonos e impresoras fiscales",
       "14.5 · 14.6",
-      "Encargado(a) de Soporte Técnico"
+      "Coordinador de Soporte Técnico"
      ],
      [
       "Inventario de proveedores",
       "Proveedores tecnológicos con criticidad, contacto interno, contrato y fecha de revisión",
       "14.7",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "Tiendas web, facturación electrónica e integración bancaria",
       "Canales digitales, documentos fiscales y cobro en el punto de venta",
       "14.1 · 14.6 · 14.7",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ]
     ],
     "interfaces_detalle": [
@@ -42147,12 +42147,12 @@ window.MANUAL_CONTENIDO = {
     "variaciones_pais": [
      [
       "Panamá",
-      "Sede de la gerencia regional. Opera varias compañías en una misma instancia del ERP, el WMS integrado en la bodega de Zona Libre y la facturación electrónica por proveedor autorizado. El pase a producción lo ejecutan los propios desarrolladores tras la aprobación de la gerencia, y el punto de venta lo configura hoy la gerencia; el primer nivel de soporte lo cubre el Encargado(a) de Soporte Técnico.",
+      "Sede de la gerencia regional. Opera varias compañías en una misma instancia del ERP, el WMS integrado en la bodega de Zona Libre y la facturación electrónica por proveedor autorizado. El pase a producción lo ejecutan los propios desarrolladores tras la aprobación de la gerencia, y el punto de venta lo configura hoy la gerencia; el primer nivel de soporte lo cubre el Coordinador de Soporte Técnico.",
       "Rol de hub, estructura multiempresa y régimen de Zona Libre."
      ],
      [
       "Venezuela",
-      "País con más tiendas y mayor volumen de soporte. Tiene coordinación de sistemas propia, soporte remoto de tiendas de siete días y técnicos de campo que ocupan el cargo de Analista de Sistemas / Datos. El partner retiene el pase a producción. Máquinas fiscales, facturación digital en la web, pago móvil y varias monedas condicionan la configuración del punto de venta.",
+      "País con más tiendas y mayor volumen de soporte. Tiene coordinación de sistemas propia, soporte remoto de tiendas de siete días y técnicos de campo que ocupan el cargo de Analista de Tecnología y Sistemas. El partner retiene el pase a producción. Máquinas fiscales, facturación digital en la web, pago móvil y varias monedas condicionan la configuración del punto de venta.",
       "Régimen fiscal, cambiario y de conectividad propio."
      ],
      [
@@ -42182,14 +42182,14 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Tecnología / Sistemas",
+     "dueno": "Gerente de Tecnología y Sistemas",
      "participantes": [
-      "Gerente de Tecnología / Sistemas — dueño del proceso: mantiene el mapa de plataformas e interfaces, decide con el dueño de cada dominio qué sistema manda sobre el dato y aprueba el diseño de cada interfaz.",
-      "Coordinador(a) de Sistemas — levanta el impacto de la interfaz en su país y coordina su construcción y su prueba.",
-      "Especialista de Tecnología (Web/Infraestructura) — crea y custodia la credencial de servicio de cada interfaz y revisa que no exponga datos.",
-      "Analista de Sistemas / Datos — vigila en producción la cola de errores y el cuadre diario entre origen y destino.",
-      "Gerente de Contabilidad / Administración — valida el efecto contable y fiscal de toda interfaz que genere asientos o documentos.",
-      "Gerente de Operaciones y Logística y Gerente de E-commerce / Ventas Web — dueños de los dominios de almacén y de canal digital, acuerdan la fuente de verdad de su dato.",
+      "Gerente de Tecnología y Sistemas — dueño del proceso: mantiene el mapa de plataformas e interfaces, decide con el dueño de cada dominio qué sistema manda sobre el dato y aprueba el diseño de cada interfaz.",
+      "Coordinador de Sistemas — levanta el impacto de la interfaz en su país y coordina su construcción y su prueba.",
+      "Especialista de Tecnología — crea y custodia la credencial de servicio de cada interfaz y revisa que no exponga datos.",
+      "Analista de Tecnología y Sistemas — vigila en producción la cola de errores y el cuadre diario entre origen y destino.",
+      "Gerente de Administración y Finanzas — valida el efecto contable y fiscal de toda interfaz que genere asientos o documentos.",
+      "Gerente de Operaciones y Logística y Gerente de E-Commerce — dueños de los dominios de almacén y de canal digital, acuerdan la fuente de verdad de su dato.",
       "Junta Directiva — aprueba la incorporación de una plataforma nueva o el gasto de una integración.",
       "Desarrolladores externos y partners del ERP de cada país (actores externos) — construyen la interfaz y mantienen la localización."
      ],
@@ -42226,22 +42226,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Registra el disparador en el catálogo de interfaces —una plataforma o una entidad que se incorpora, o un dato que un área copia a mano entre sistemas— y abre su ficha con origen, destino, dato, frecuencia y dueño del proceso."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Decide con el dueño del dominio qué sistema es la fuente única de verdad para ese dato —producto, cliente, precio, inventario, contabilidad— y en qué sentido viaja, de modo que nadie lo capture dos veces ni lo cree fuera de su origen."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Levanta con las áreas afectadas de cada país el impacto de la interfaz en contabilidad, inventario, facturación y logística, y deja escrita la regla de réplica cuando el dato es un maestro que se sincroniza entre las instancias."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Decide dónde se construye: por la API estándar del ERP y de la otra plataforma, con la lógica nueva en la plataforma del grupo, nunca como módulo adicional del ERP. Si exige una plataforma o un gasto nuevo, lo eleva a la Junta."
       },
       {
@@ -42251,49 +42251,49 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Crea la credencial de servicio de la interfaz a nombre de la empresa, con el mínimo permiso que necesita y nunca con el perfil de una persona; la guarda en la custodia de credenciales y anota en la ficha quién la administra."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Coordina la construcción con el desarrollador asignado y la prueba de punta a punta en el ambiente de pruebas, con datos de cada país e incluido el caso de error, siguiendo el ciclo de desarrollo y despliegue de 14.3."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Valida, antes del pase a producción, que la interfaz no genere asientos, documentos fiscales ni movimientos que Contabilidad no reconozca, sobre todo cuando toca facturación electrónica, operaciones entre compañías o diarios del punto de venta."
       },
       {
        "id": "a9",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Vigila la interfaz en producción: revisa cada día la cola de errores y el cuadre entre origen y destino —por ejemplo, existencias del WMS contra el ERP— y abre una incidencia en soporte cuando algo no cuadra o no llegó."
       },
       {
        "id": "a10",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Mantiene al día el catálogo de interfaces y lo revisa completo una vez al año, o cuando entra un país o una plataforma, retirando las interfaces que ya nadie usa y registrando las herramientas de las áreas que se conectan a la plataforma."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Tecnología / Sistemas",
-       "Coordinador(a) de Sistemas",
+       "Gerente de Tecnología y Sistemas",
+       "Coordinador de Sistemas",
        "Junta Directiva",
-       "Especialista de Tecnología (Web/Infraestructura)",
-       "Gerente de Contabilidad / Administración",
-       "Analista de Sistemas / Datos"
+       "Especialista de Tecnología",
+       "Gerente de Administración y Finanzas",
+       "Analista de Tecnología y Sistemas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Plataforma nueva o dato que no viaja entre sistemas"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Abrir la ficha de la interfaz",
         "sistemas": [
@@ -42302,19 +42302,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Fijar la fuente de verdad del dato"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Levantar el impacto en cada país"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Requiere plataforma o gasto nuevo?"
        },
@@ -42326,7 +42326,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Crear la credencial de servicio",
         "sistemas": [
@@ -42335,7 +42335,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Construir y probar la interfaz (14.3)",
         "sistemas": [
@@ -42345,7 +42345,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Validar el efecto contable y fiscal",
         "sistemas": [
@@ -42354,13 +42354,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Cuadran origen y destino?"
        },
        {
         "id": "n10",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Abrir incidencia en soporte (14.5)",
         "sistemas": [
@@ -42369,7 +42369,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Actualizar el catálogo de interfaces",
         "sistemas": [
@@ -42378,7 +42378,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Interfaz documentada y vigilada"
        }
@@ -42511,35 +42511,35 @@ window.MANUAL_CONTENIDO = {
        "Interfaces con ficha completa",
        "Interfaces en producción con dueño, fuente de verdad y credencial de servicio registrados ÷ interfaces en producción",
        "Trimestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Diferencias de cuadre sin explicar entre sistemas",
        "Diferencias entre origen y destino no explicadas al cierre del día (por ejemplo, existencias del WMS contra el ERP)",
        "Diaria",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "0 al cierre del día"
       ],
       [
        "Incidencias por falla de interfaz",
        "Casos del registro de soporte cuya causa es una interfaz ÷ total de casos",
        "Mensual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "A fijar tras tres meses de medición"
       ],
       [
        "Personalizaciones nuevas en el ERP",
        "Módulos propios nuevos incorporados al ERP fuera de la localización",
        "Trimestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "0"
       ],
       [
        "Herramientas de las áreas conectadas a la plataforma",
        "Herramientas de las áreas conectadas por la plataforma del grupo ÷ herramientas de las áreas inventariadas",
        "Semestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 % al cierre de la primera ola de la plataforma"
       ]
      ]
@@ -42553,10 +42553,10 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Tecnología / Sistemas",
+     "dueno": "Gerente de Tecnología y Sistemas",
      "participantes": [
-      "Gerente de Tecnología / Sistemas — dueño del proceso: valida el valor con el área, evalúa el impacto cruzado, decide la vía y la prioridad, y asigna al desarrollador.",
-      "Coordinador(a) de Sistemas — clasifica la entrada, deriva lo que no es evolución funcional y lleva los tickets al partner del país.",
+      "Gerente de Tecnología y Sistemas — dueño del proceso: valida el valor con el área, evalúa el impacto cruzado, decide la vía y la prioridad, y asigna al desarrollador.",
+      "Coordinador de Sistemas — clasifica la entrada, deriva lo que no es evolución funcional y lleva los tickets al partner del país.",
       "gerente del área solicitante — registra el requerimiento, confirma su valor y valida el resultado con el usuario funcional.",
       "Gerente de Proyectos — recibe lo que resulta ser un proyecto de varias áreas o con presupuesto propio.",
       "Junta Directiva — aprueba lo que requiere un sistema nuevo, una conexión nueva o un gasto fuera del presupuesto.",
@@ -42597,27 +42597,27 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "gerente del área solicitante",
+       "rol": "Gerente del área solicitante",
        "texto": "Registra el requerimiento en el formulario único de Lark con su contenido mínimo: problema, resultado esperado, áreas y países afectados, urgencia y un ejemplo. Lo que llega por chat, llamada o en persona lo registra TI antes de evaluarlo, también si viene de la dirección."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Clasifica la entrada: si es una incidencia o una solicitud preacordada, la deriva a soporte (14.5); si involucra varias áreas o presupuesto propio, a la PMO como proyecto; si es evolución funcional del ERP, sigue en este proceso."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Valida con el gerente del área que el pedido responde a una necesidad del negocio y no a una preferencia personal, y convoca a las áreas que el cambio toca —contabilidad, inventario, logística, fiscal— para medir su impacto cruzado."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Evalúa si otro país necesitará lo mismo, para construirlo una sola vez, y decide si el pedido es viable; si no lo es, lo descarta con una justificación escrita que se comunica al solicitante."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Decide la vía y deja escrito su motivo: configuración estándar del ERP, localización del partner del país o componente en la plataforma del grupo. Nunca un módulo nuevo sobre el ERP. Si requiere un sistema o un gasto nuevo, lo eleva a la Junta."
       },
       {
@@ -42627,42 +42627,42 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Cuando la vía es la localización, levanta el ticket al partner del país con evidencias, explicación, ejemplos y posibles soluciones, y le da seguimiento hasta la fecha comprometida, registrando cada incumplimiento para la evaluación del partner (14.7)."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Prioriza el requerimiento en la cola con el criterio escrito —dinero que genera o evita perder, cumplimiento legal, usuarios afectados— y lo asigna al desarrollador con competencia en el módulo, con fecha comprometida visible para el área."
       },
       {
        "id": "a9",
-       "rol": "gerente del área solicitante",
+       "rol": "Gerente del área solicitante",
        "texto": "Valida el resultado con el usuario funcional en el ambiente de pruebas, dentro del ciclo de 14.3, y confirma que resuelve lo que pidió; si no, lo devuelve con observaciones concretas para su corrección."
       },
       {
        "id": "a10",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Cierra el requerimiento en su registro, resuelto y validado o descartado con justificación, y presenta una vez al mes el estado de la cola —abiertos, cerrados, antigüedad— en la revisión con la dirección comercial."
       }
      ],
      "diagrama": {
       "carriles": [
-       "gerente del área solicitante",
-       "Coordinador(a) de Sistemas",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente del área solicitante",
+       "Coordinador de Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "gerente del área solicitante",
+        "carril": "Gerente del área solicitante",
         "tipo": "inicio",
         "n": "Necesidad funcional o cambio normativo"
        },
        {
         "id": "n1",
-        "carril": "gerente del área solicitante",
+        "carril": "Gerente del área solicitante",
         "tipo": "tarea",
         "n": "Registrar el requerimiento con su contenido mínimo",
         "sistemas": [
@@ -42671,43 +42671,43 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "decision",
         "n": "¿Es evolución funcional?"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Derivar a soporte o a la PMO"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "fin",
         "n": "Derivado a 14.5 o a la PMO"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Validar el valor y el impacto cruzado"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Es viable?"
        },
        {
         "id": "n7",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Decidir la vía: estándar, localización o plataforma"
        },
        {
         "id": "n8",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Requiere sistema o gasto nuevo?"
        },
@@ -42719,7 +42719,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Priorizar y asignar con fecha",
         "sistemas": [
@@ -42728,7 +42728,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "gerente del área solicitante",
+        "carril": "Gerente del área solicitante",
         "tipo": "tarea",
         "n": "Validar el resultado en pruebas (14.3)",
         "sistemas": [
@@ -42737,13 +42737,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Cerrar con registro o justificación"
        },
        {
         "id": "n13",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Requerimiento validado o descartado"
        }
@@ -42876,35 +42876,35 @@ window.MANUAL_CONTENIDO = {
        "Requerimientos registrados en el canal único",
        "Requerimientos atendidos con registro en el formulario ÷ requerimientos atendidos",
        "Mensual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Tiempo hasta la decisión",
        "Fecha de la decisión (vía o descarte) − fecha de registro, en días hábiles",
        "Mensual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "10 días hábiles o menos"
       ],
       [
        "Cumplimiento de la fecha comprometida",
        "Requerimientos cerrados en su fecha ÷ requerimientos cerrados",
        "Mensual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "Más del 80 %"
       ],
       [
        "Validación al primer intento",
        "Requerimientos validados por el área sin devolución ÷ requerimientos validados",
        "Trimestral",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "Más del 80 %"
       ],
       [
        "Requerimientos abiertos sin fecha con más de 90 días",
        "Conteo al cierre del mes",
        "Mensual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "0"
       ]
      ]
@@ -42938,72 +42938,72 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "desarrollador asignado",
+       "rol": "Especialista de Tecnología",
        "texto": "Construye el desarrollo en el ambiente de desarrollo, en una rama propia del repositorio de la empresa y con pruebas unitarias; no toca la localización del partner, y lo que no es configuración estándar lo construye en la plataforma del grupo."
       },
       {
        "id": "a2",
-       "rol": "desarrollador asignado",
+       "rol": "Especialista de Tecnología",
        "texto": "Pasa el desarrollo al ambiente de pruebas, con copia de datos reales, y documenta el cambio: qué hace, qué módulos e interfaces toca, cómo se revierte y con qué casos se certifica. Sin esa ficha el cambio no avanza."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Revisa el código y su impacto antes de certificar, siempre alguien distinto del autor, y corre la prueba de regresión sobre las interfaces y los reportes que el cambio toca; luego agenda la certificación con el usuario funcional."
       },
       {
        "id": "a4",
-       "rol": "usuario funcional del área solicitante",
+       "rol": "Usuario funcional del área solicitante",
        "texto": "Certifica en el ambiente de pruebas con sus propios casos, incluidos los de otro país cuando aplica, y deja constancia de aprobado u observado. Lo observado vuelve al desarrollador como corrección, sin reabrir el requerimiento."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Aprueba formalmente el pase y lo clasifica: estándar, de bajo riesgo y preautorizado; normal, que se programa en la ventana, o de emergencia, que se aprueba de inmediato y se revisa después. Ningún pase se ejecuta sin esta aprobación."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Programa el pase normal en el calendario de cambios, dentro de la ventana nocturna de lunes a jueves, avisa a las áreas y tiendas afectadas y confirma que hay respaldo reciente y plan de reversión."
       },
       {
        "id": "a7",
-       "rol": "desarrollador asignado",
+       "rol": "Especialista de Tecnología",
        "texto": "Ejecuta el pase en la ventana —o lo solicita al partner del país donde este conserva esa potestad— y comprueba en producción que el cambio funciona. El acceso de escritura a producción lo tiene solo quien ejecuta pases."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Verifica a primera hora del día siguiente con las tiendas y las áreas que la operación sigue normal; ante una falla, ejecuta la reversión prevista, abre la incidencia en soporte y avisa de quién era el módulo."
       },
       {
        "id": "a9",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Hace la revisión posterior al pase y registra el desarrollo en el inventario de personalizaciones de su país, con la ficha del cambio y su código en el repositorio de la empresa; sin ese registro el requerimiento no se cierra."
       },
       {
        "id": "a10",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Planifica cada año con el partner la actualización de versión del ERP, con su costo, usando el inventario de personalizaciones para decidir qué se migra, qué se retira y qué pasa a la plataforma del grupo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "desarrollador asignado",
-       "Coordinador(a) de Sistemas",
-       "usuario funcional del área solicitante",
-       "Gerente de Tecnología / Sistemas"
+       "Especialista de Tecnología",
+       "Coordinador de Sistemas",
+       "Usuario funcional del área solicitante",
+       "Gerente de Tecnología y Sistemas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "desarrollador asignado",
+        "carril": "Especialista de Tecnología",
         "tipo": "inicio",
         "n": "Requerimiento aprobado y asignado (14.2)"
        },
        {
         "id": "n1",
-        "carril": "desarrollador asignado",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Construir, probar y documentar el cambio",
         "sistemas": [
@@ -43013,7 +43013,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Revisar el código y correr la regresión",
         "sistemas": [
@@ -43022,7 +43022,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "usuario funcional del área solicitante",
+        "carril": "Usuario funcional del área solicitante",
         "tipo": "tarea",
         "n": "Certificar con casos propios",
         "sistemas": [
@@ -43031,13 +43031,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "usuario funcional del área solicitante",
+        "carril": "Usuario funcional del área solicitante",
         "tipo": "decision",
         "n": "¿Queda certificado?"
        },
        {
         "id": "n5",
-        "carril": "desarrollador asignado",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Corregir y recertificar lo observado",
         "sistemas": [
@@ -43046,25 +43046,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Aprobar y clasificar el cambio"
        },
        {
         "id": "n7",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Es de emergencia?"
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Programar en la ventana y avisar"
        },
        {
         "id": "n9",
-        "carril": "desarrollador asignado",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Ejecutar el pase a producción",
         "sistemas": [
@@ -43073,13 +43073,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "decision",
         "n": "¿Opera normal al día siguiente?"
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Revertir y abrir la incidencia",
         "sistemas": [
@@ -43088,7 +43088,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Registrar en el inventario de personalizaciones",
         "sistemas": [
@@ -43097,7 +43097,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n13",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Cambio documentado y revisado"
        }
@@ -43234,35 +43234,35 @@ window.MANUAL_CONTENIDO = {
        "Tasa de cambios con falla",
        "Cambios que causan una incidencia en producción ÷ cambios desplegados",
        "Mensual",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "Menos del 10 %"
       ],
       [
        "Cambios certificados antes del pase",
        "Cambios con certificación del usuario en pruebas ÷ cambios desplegados (excluidos los de emergencia)",
        "Mensual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Pases fuera de ventana sin ser de emergencia",
        "Conteo de pases fuera de la ventana nocturna de lunes a jueves no clasificados como emergencia",
        "Mensual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "0"
       ],
       [
        "Personalizaciones documentadas",
        "Personalizaciones con ficha y código en el repositorio ÷ personalizaciones en producción",
        "Trimestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Tiempo de recuperación tras un pase fallido",
        "Hora de operación normal restablecida − hora de detección de la falla",
        "Por evento",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "A fijar tras medir los primeros pases"
       ]
      ]
@@ -43276,14 +43276,14 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Tecnología / Sistemas",
+     "dueno": "Gerente de Tecnología y Sistemas",
      "participantes": [
-      "Gerente de Tecnología / Sistemas — dueño del proceso: autoriza los accesos privilegiados, conduce la respuesta a incidentes y el aviso legal, y responde por el plan de seguridad.",
-      "Especialista de Tecnología (Web/Infraestructura) — ejecuta altas, cambios y bajas en todas las plataformas, custodia las credenciales, revisa la consola de seguridad y administra dominios y sitios.",
-      "Coordinador(a) de Sistemas — suplente en la ejecución de accesos en Venezuela y primer receptor, por el canal de soporte, del reporte de un posible incidente.",
-      "Coordinador(a) de Recursos Humanos — notifica cada ingreso, cambio de rol y salida con su fecha efectiva.",
+      "Gerente de Tecnología y Sistemas — dueño del proceso: autoriza los accesos privilegiados, conduce la respuesta a incidentes y el aviso legal, y responde por el plan de seguridad.",
+      "Especialista de Tecnología — ejecuta altas, cambios y bajas en todas las plataformas, custodia las credenciales, revisa la consola de seguridad y administra dominios y sitios.",
+      "Coordinador de Sistemas — suplente en la ejecución de accesos en Venezuela y primer receptor, por el canal de soporte, del reporte de un posible incidente.",
+      "Coordinador de Recursos Humanos — notifica cada ingreso, cambio de rol y salida con su fecha efectiva.",
       "gerente del área del colaborador — define el perfil de acceso de su equipo con la matriz de perfiles por cargo.",
-      "Gerente de E-commerce y Growth — prioriza y solicita los dominios y sitios nuevos por país.",
+      "Gerente de Unidad de Negocio de E-commerce y Growth — prioriza y solicita los dominios y sitios nuevos por país.",
       "Asesoría jurídica del grupo y asesor externo de seguridad (actores de apoyo) — acompañan el aviso legal de un incidente y la auditoría periódica."
      ],
      "evidencia": [
@@ -43324,96 +43324,96 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Notifica a TI por el formulario de accesos cada ingreso, cambio de rol y salida, con el cargo y la fecha efectiva; la salida se avisa antes o el mismo día, nunca después, para que la baja no dependa de enterarse por el pasillo."
       },
       {
        "id": "a2",
-       "rol": "gerente del área del colaborador",
+       "rol": "Gerente del área del colaborador",
        "texto": "Define el perfil de acceso que requiere el cargo a partir de la matriz de perfiles por cargo y justifica por escrito lo que se salga de ella; quién ve qué en los tableros lo decide el proceso de tableros (15.5)."
       },
       {
        "id": "a3",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Ejecuta el alta, el cambio o la baja en todas las plataformas del grupo —correo, colaboración, ERP, tiendas web, tableros— con cuenta nominal y mínimo privilegio; en la baja deshabilita en lugar de borrar, para conservar el rastro, y gestiona la recuperación del equipo."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Autoriza los accesos privilegiados —administración, producción, conexiones por API— solo en cuentas dedicadas, con doble factor y por tiempo definido; toda herramienta de un área se conecta con credencial de servicio, nunca con la cuenta de una persona."
       },
       {
        "id": "a5",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Revisa con una frecuencia fija, al menos semanal, la consola de seguridad de los equipos y los filtros, y cada trimestre recorre con cada gerente la lista de cuentas activas de su área para deshabilitar las que ya no corresponden."
       },
       {
        "id": "a6",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Administra los dominios y sitios de cada país como activos inventariados, con dueño, fecha de renovación y credencial en custodia; configura el sitio nuevo que pide E-commerce y Growth y da acceso al desarrollador externo por tiempo definido."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Recibe por el canal de soporte el reporte o la alerta de un posible incidente de seguridad, lo registra, contiene el daño —bloquea la cuenta, aísla el equipo— y preserva la evidencia y los registros para su análisis."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Clasifica el incidente por gravedad y determina si comprometió datos personales y de qué país; si es así, activa el aviso legal con la asesoría jurídica del grupo (18.5), y si el incidente vino de un proveedor, le exige su informe según el contrato."
       },
       {
        "id": "a9",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Avisa dentro del plazo legal de cada país: en Panamá, de inmediato a la autoridad y en 72 horas a los titulares; en Colombia, a la SIC en 15 días hábiles; en Florida, a los afectados en 30 días; en Costa Rica, plazo por verificar."
       },
       {
        "id": "a10",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Documenta cada incidente —fecha, causa, hechos, datos afectados y medidas— y lo cierra con sus acciones correctivas; una vez al año prueba la recuperación de los sistemas críticos y revisa el avance del plan de la auditoría de seguridad."
       },
       {
        "id": "a11",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Difunde las prácticas seguras —información confidencial solo por el canal corporativo, cuentas de la empresa para las herramientas de IA, credenciales que no se comparten— y las refuerza en la inducción (17.2) y después de cada incidente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Recursos Humanos",
-       "gerente del área del colaborador",
-       "Especialista de Tecnología (Web/Infraestructura)",
-       "Coordinador(a) de Sistemas",
-       "Gerente de Tecnología / Sistemas"
+       "Coordinador de Recursos Humanos",
+       "Gerente del área del colaborador",
+       "Especialista de Tecnología",
+       "Coordinador de Sistemas",
+       "Gerente de Tecnología y Sistemas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "inicio",
         "n": "Ingreso, cambio de rol o salida notificado"
        },
        {
         "id": "n1",
-        "carril": "gerente del área del colaborador",
+        "carril": "Gerente del área del colaborador",
         "tipo": "tarea",
         "n": "Definir el perfil según la matriz"
        },
        {
         "id": "n2",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "decision",
         "n": "¿Pide acceso privilegiado?"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Autorizar cuenta dedicada con doble factor"
        },
        {
         "id": "n4",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Ejecutar el alta, el cambio o la baja",
         "sistemas": [
@@ -43425,19 +43425,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "fin",
         "n": "Acceso vigente o retirado, con registro"
        },
        {
         "id": "n6",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "inicio",
         "n": "Revisión trimestral de cuentas activas"
        },
        {
         "id": "n7",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Recorrer las cuentas con cada gerente",
         "sistemas": [
@@ -43446,13 +43446,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "inicio",
         "n": "Alerta o reporte de posible incidente"
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Registrar, contener y preservar evidencia",
         "sistemas": [
@@ -43461,25 +43461,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Compromete datos personales?"
        },
        {
         "id": "n11",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Avisar según el plazo legal del país"
        },
        {
         "id": "n12",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Documentar causa y medidas correctivas"
        },
        {
         "id": "n13",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Incidente contenido, avisado y documentado"
        }
@@ -43612,35 +43612,35 @@ window.MANUAL_CONTENIDO = {
        "Bajas ejecutadas el día de la salida",
        "Bajas completas en todas las plataformas el día efectivo de la salida ÷ salidas del periodo",
        "Mensual",
-       "Especialista de Tecnología (Web/Infraestructura)",
+       "Especialista de Tecnología",
        "100 %"
       ],
       [
        "Cuentas sin titular vigente",
        "Cuentas activas sin titular o sin función que las justifique, detectadas en la revisión trimestral",
        "Trimestral",
-       "Especialista de Tecnología (Web/Infraestructura)",
+       "Especialista de Tecnología",
        "0 al cierre de la revisión"
       ],
       [
        "Accesos privilegiados con doble factor",
        "Cuentas privilegiadas con doble factor ÷ cuentas privilegiadas",
        "Trimestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Incidentes con datos personales avisados en plazo",
        "Incidentes con datos personales avisados dentro del plazo legal del país ÷ incidentes con datos personales",
        "Por evento",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Prueba anual de recuperación",
        "Sistemas críticos con prueba de recuperación documentada en el año ÷ sistemas críticos",
        "Anual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ]
      ]
@@ -43653,15 +43653,15 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Tecnología / Sistemas",
+     "dueno": "Gerente de Tecnología y Sistemas",
      "participantes": [
-      "Gerente de Tecnología / Sistemas — dueño del proceso: fija el nivel de servicio, atiende el tercer nivel y revisa cada mes los indicadores del soporte.",
-      "Encargado(a) de Soporte Técnico — opera el canal único: registra, clasifica y prioriza cada caso, resuelve el primer nivel en remoto y lleva el inventario del parque.",
-      "Analista de Sistemas / Datos — atiende en sitio equipos, redes, puntos de venta e impresoras fiscales.",
-      "Coordinador(a) de Sistemas — atiende el segundo nivel del ERP, escala al partner o al proveedor y analiza los problemas repetidos.",
-      "Especialista de Tecnología (Web/Infraestructura) — compra y prepara los equipos con la configuración estándar.",
+      "Gerente de Tecnología y Sistemas — dueño del proceso: fija el nivel de servicio, atiende el tercer nivel y revisa cada mes los indicadores del soporte.",
+      "Coordinador de Soporte Técnico — opera el canal único: registra, clasifica y prioriza cada caso, resuelve el primer nivel en remoto y lleva el inventario del parque.",
+      "Analista de Tecnología y Sistemas — atiende en sitio equipos, redes, puntos de venta e impresoras fiscales.",
+      "Coordinador de Sistemas — atiende el segundo nivel del ERP, escala al partner o al proveedor y analiza los problemas repetidos.",
+      "Especialista de Tecnología — compra y prepara los equipos con la configuración estándar.",
       "Gerente de Tienda — reporta la incidencia del punto de venta y confirma el cierre.",
-      "Analista Contable Senior / Contador(a) — da de alta y de baja los equipos como activo fijo.",
+      "Analista de Administración y Finanzas II — da de alta y de baja los equipos como activo fijo.",
       "Proveedores de conectividad, equipos y el partner del ERP (actores externos) — atienden lo que se les escala."
      ],
      "evidencia": [
@@ -43704,22 +43704,22 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Encargado(a) de Soporte Técnico",
+       "rol": "Coordinador de Soporte Técnico",
        "texto": "Registra y clasifica cada caso como incidente, solicitud preacordada o problema repetido, y le asigna prioridad por su impacto —una tienda que no puede facturar va primero— con el nivel de servicio que corresponde al horario de tiendas o al de oficina."
       },
       {
        "id": "a3",
-       "rol": "Encargado(a) de Soporte Técnico",
+       "rol": "Coordinador de Soporte Técnico",
        "texto": "Resuelve en remoto lo que es de acceso, configuración del equipo o uso; si la tienda no puede facturar, activa la factura de contingencia y deja constancia de que se cargará en el ERP cuando el sistema vuelva."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Atiende en sitio lo que no se resuelve en remoto —equipo, red, periférico de caja, impresora fiscal, datáfono— y reemplaza el equipo dañado con uno del parque ya preparado, actualizando el inventario."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Atiende en segundo nivel lo que es de configuración o de programa del ERP; lo que es de localización o del WMS lo escala al partner o al proveedor con ticket, evidencias y fecha comprometida, y vigila que se cumpla."
       },
       {
@@ -43729,39 +43729,39 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Revisa cada mes los incidentes repetidos —impresora fiscal, conectividad, cierres de caja, pedidos que no llegan al almacén— como problemas: busca la causa, documenta una solución provisional y propone el cambio definitivo por 14.2."
       },
       {
        "id": "a8",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Compra el equipo que se pide por ingreso, daño u obsolescencia, con la aprobación que corresponde a su monto, y lo entrega preparado con la configuración estándar del grupo y con la consola de seguridad instalada."
       },
       {
        "id": "a9",
-       "rol": "Encargado(a) de Soporte Técnico",
+       "rol": "Coordinador de Soporte Técnico",
        "texto": "Registra cada equipo en el inventario del parque —serie, ubicación, responsable, fecha de compra y garantía—, incluidos datáfonos, impresoras fiscales y equipos de red, y lo actualiza con cada entrega, traslado o retiro."
       },
       {
        "id": "a10",
-       "rol": "Analista Contable Senior / Contador(a)",
+       "rol": "Analista de Administración y Finanzas II",
        "texto": "Da de alta como activo fijo el equipo que supera el umbral del grupo, con su responsable, y lo da de baja cuando el parque lo retira; el inventario del parque y el registro contable se concilian una vez al año."
       },
       {
        "id": "a11",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Revisa cada mes los indicadores del soporte por país —tiempo de respuesta, cumplimiento del nivel de servicio, casos por tienda, problemas abiertos— y los lleva a la revisión trimestral de tecnología con la Junta."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Tienda",
-       "Encargado(a) de Soporte Técnico",
-       "Analista de Sistemas / Datos",
-       "Coordinador(a) de Sistemas",
-       "Gerente de Tecnología / Sistemas",
-       "Especialista de Tecnología (Web/Infraestructura)",
-       "Analista Contable Senior / Contador(a)"
+       "Coordinador de Soporte Técnico",
+       "Analista de Tecnología y Sistemas",
+       "Coordinador de Sistemas",
+       "Gerente de Tecnología y Sistemas",
+       "Especialista de Tecnología",
+       "Analista de Administración y Finanzas II"
       ],
       "nodos": [
        {
@@ -43781,7 +43781,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Encargado(a) de Soporte Técnico",
+        "carril": "Coordinador de Soporte Técnico",
         "tipo": "tarea",
         "n": "Registrar, clasificar y priorizar",
         "sistemas": [
@@ -43790,13 +43790,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Encargado(a) de Soporte Técnico",
+        "carril": "Coordinador de Soporte Técnico",
         "tipo": "decision",
         "n": "¿Es de equipo, red o acceso?"
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Resolver en remoto o en sitio",
         "sistemas": [
@@ -43805,7 +43805,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Resolver o escalar la falla del ERP",
         "sistemas": [
@@ -43820,7 +43820,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Revisar los indicadores del soporte",
         "sistemas": [
@@ -43829,25 +43829,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Caso cerrado con nivel de servicio medido"
        },
        {
         "id": "n9",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "inicio",
         "n": "Ingreso, daño u obsolescencia de un equipo"
        },
        {
         "id": "n10",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Comprar y preparar el equipo"
        },
        {
         "id": "n11",
-        "carril": "Encargado(a) de Soporte Técnico",
+        "carril": "Coordinador de Soporte Técnico",
         "tipo": "tarea",
         "n": "Registrar el equipo en el inventario",
         "sistemas": [
@@ -43856,7 +43856,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "tarea",
         "n": "Dar de alta el activo fijo",
         "sistemas": [
@@ -43865,7 +43865,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n13",
-        "carril": "Analista Contable Senior / Contador(a)",
+        "carril": "Analista de Administración y Finanzas II",
         "tipo": "fin",
         "n": "Equipo entregado, inventariado y contabilizado"
        }
@@ -43985,35 +43985,35 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento del nivel de servicio",
        "Casos resueltos dentro del nivel de servicio ÷ casos cerrados, separado por tienda y oficina",
        "Mensual",
-       "Encargado(a) de Soporte Técnico",
+       "Coordinador de Soporte Técnico",
        "Más del 90 %"
       ],
       [
        "Tiempo de restablecimiento de una tienda sin facturar",
        "Hora en que la tienda vuelve a facturar en el sistema − hora del reporte",
        "Por evento",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "A fijar tras tres meses de medición"
       ],
       [
        "Casos cerrados con confirmación del usuario",
        "Casos cerrados con confirmación ÷ casos cerrados",
        "Mensual",
-       "Encargado(a) de Soporte Técnico",
+       "Coordinador de Soporte Técnico",
        "100 %"
       ],
       [
        "Incidencias por tienda",
        "Casos de tiendas ÷ tiendas en operación",
        "Mensual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "Tendencia a la baja trimestre a trimestre"
       ],
       [
        "Equipos inventariados",
        "Equipos en el inventario del parque conciliados con el activo fijo ÷ equipos en uso",
        "Anual",
-       "Encargado(a) de Soporte Técnico",
+       "Coordinador de Soporte Técnico",
        "100 %"
       ]
      ]
@@ -44026,15 +44026,15 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Sistemas",
+     "dueno": "Coordinador de Sistemas",
      "participantes": [
-      "Coordinador(a) de Sistemas — dueño del proceso: define la dotación con el estándar de tienda, configura el punto de venta y da por habilitada la tienda cuando la lista de verificación está completa.",
+      "Coordinador de Sistemas — dueño del proceso: define la dotación con el estándar de tienda, configura el punto de venta y da por habilitada la tienda cuando la lista de verificación está completa.",
       "Gerente de Proyectos — conduce la apertura como proyecto y convoca a TI desde el plano, con la fecha de apertura.",
-      "Analista de Sistemas / Datos — inspecciona el local en obra, arma y prueba el laboratorio de equipos e instala; en Panamá lo hace el Encargado(a) de Soporte Técnico.",
-      "Especialista de Tecnología (Web/Infraestructura) — compra los equipos, contrata la conectividad y crea los usuarios y accesos del personal de la tienda.",
-      "Gerente de Contabilidad / Administración — crea los diarios de los métodos de pago, el centro de costo y la configuración fiscal de la localidad.",
+      "Analista de Tecnología y Sistemas — inspecciona el local en obra, arma y prueba el laboratorio de equipos e instala; en Panamá lo hace el Coordinador de Soporte Técnico.",
+      "Especialista de Tecnología — compra los equipos, contrata la conectividad y crea los usuarios y accesos del personal de la tienda.",
+      "Gerente de Administración y Finanzas — crea los diarios de los métodos de pago, el centro de costo y la configuración fiscal de la localidad.",
       "Gerente de Tienda — hace con TI la prueba integral y recibe el entrenamiento en los sistemas.",
-      "Gerente de Tecnología / Sistemas — aprueba las compras dentro de su umbral y resuelve lo que la coordinación escala.",
+      "Gerente de Tecnología y Sistemas — aprueba las compras dentro de su umbral y resuelve lo que la coordinación escala.",
       "Proveedores de conectividad, cableado, cámaras, telefonía e integración bancaria (actores externos)."
      ],
      "evidencia": [
@@ -44075,32 +44075,32 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Define con el proyecto la dotación tecnológica de la tienda —cajas, datáfonos, equipo fiscal, tableta de inventario, cámaras, red, sonido— a partir del estándar de tienda del grupo, y la convierte en orden de compra y en lista de proveedores a coordinar."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Inspecciona el local durante la obra sobre el plano: puntos eléctricos y de datos, acometida de internet y ruta del cableado; deja por escrito lo que el arquitecto debe corregir antes de cerrar paredes, para no rehacer la red después de inaugurar."
       },
       {
        "id": "a4",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Compra los equipos con la aprobación que corresponde a su monto, contrata la conectividad principal y la de respaldo, y crea los usuarios y accesos nominales del personal de la tienda antes de la fecha de apertura."
       },
       {
        "id": "a5",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Arma y prueba en el laboratorio las cajas y los equipos con la configuración estándar, incluidas pruebas de facturación y de cobro; luego instala en la tienda con cableado certificado y la red del punto de venta separada de la de invitados."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Crea, antes de que se configure el punto de venta, los diarios contables de los métodos de pago, el centro de costo de la tienda y la configuración fiscal que corresponde a su localidad, como un régimen especial o una zona exenta."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Configura el punto de venta en el ambiente de pruebas —métodos de pago, diarios, numeración fiscal, datos maestros, datáfonos— y lo pasa a producción por el ciclo de 14.3, nunca directamente en producción."
       },
       {
@@ -44110,17 +44110,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Da por habilitada la tienda cuando la lista de verificación está completa y la prueba integral pasó; registra los equipos en el inventario del parque y entrega la tienda al soporte regular (14.5) con su ficha tecnológica."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente de Proyectos",
-       "Coordinador(a) de Sistemas",
-       "Analista de Sistemas / Datos",
-       "Especialista de Tecnología (Web/Infraestructura)",
-       "Gerente de Contabilidad / Administración",
+       "Coordinador de Sistemas",
+       "Analista de Tecnología y Sistemas",
+       "Especialista de Tecnología",
+       "Gerente de Administración y Finanzas",
        "Gerente de Tienda"
       ],
       "nodos": [
@@ -44141,31 +44141,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Definir la dotación con el estándar"
        },
        {
         "id": "n3",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Inspeccionar el local sobre el plano"
        },
        {
         "id": "n4",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Comprar equipos, conectividad y accesos"
        },
        {
         "id": "n5",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Probar en laboratorio e instalar"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Crear diarios, centro de costo y fiscal",
         "sistemas": [
@@ -44174,7 +44174,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Configurar el punto de venta en pruebas",
         "sistemas": [
@@ -44198,13 +44198,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Corregir y repetir la prueba"
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Habilitar y entregar a soporte",
         "sistemas": [
@@ -44213,7 +44213,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "fin",
         "n": "Tienda lista para facturar"
        }
@@ -44341,7 +44341,7 @@ window.MANUAL_CONTENIDO = {
        "Aperturas con lista de verificación completa",
        "Aperturas con todos los puntos cerrados antes de la fecha ÷ aperturas del periodo",
        "Por apertura",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "100 %"
       ],
       [
@@ -44355,14 +44355,14 @@ window.MANUAL_CONTENIDO = {
        "Prueba integral superada al primer intento",
        "Aperturas que pasan la prueba integral sin correcciones ÷ aperturas",
        "Por apertura",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "Más del 80 %"
       ],
       [
        "Incidencias de TI en los primeros 30 días",
        "Casos del registro de soporte de la tienda en su primer mes",
        "Por apertura",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "A fijar tras las primeras aperturas medidas"
       ]
      ]
@@ -44376,13 +44376,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Tecnología / Sistemas",
+     "dueno": "Gerente de Tecnología y Sistemas",
      "participantes": [
-      "Gerente de Tecnología / Sistemas — dueño del proceso: clasifica a los proveedores por criticidad, evalúa las opciones, formaliza el contrato y evalúa cada año a los críticos.",
-      "Coordinador(a) de Sistemas — coordina en el día a día los tickets y las horas del partner de su país y de los desarrolladores.",
-      "Especialista de Tecnología (Web/Infraestructura) — da y retira los accesos de los proveedores y lleva la relación con los de equipos, dominios y licencias.",
-      "Analista de Sistemas / Datos — coordina a los proveedores locales de conectividad, cámaras y equipos fiscales.",
-      "Gerente de Contabilidad / Administración — registra el contrato y paga contra entregable aceptado.",
+      "Gerente de Tecnología y Sistemas — dueño del proceso: clasifica a los proveedores por criticidad, evalúa las opciones, formaliza el contrato y evalúa cada año a los críticos.",
+      "Coordinador de Sistemas — coordina en el día a día los tickets y las horas del partner de su país y de los desarrolladores.",
+      "Especialista de Tecnología — da y retira los accesos de los proveedores y lleva la relación con los de equipos, dominios y licencias.",
+      "Analista de Tecnología y Sistemas — coordina a los proveedores locales de conectividad, cámaras y equipos fiscales.",
+      "Gerente de Administración y Finanzas — registra el contrato y paga contra entregable aceptado.",
       "Junta Directiva — aprueba los partners estratégicos y el gasto por encima del umbral.",
       "Asesoría jurídica del grupo (actor de apoyo) — revisa las cláusulas del contrato.",
       "Partners, desarrolladores y proveedores (actores externos)."
@@ -44425,12 +44425,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Registra la necesidad de un tercero —una capacidad técnica que el equipo no cubre o el desempeño insuficiente de uno vigente— y la clasifica por criticidad: si su falla detiene la venta, la facturación o el acceso a los datos, el proveedor es crítico."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Evalúa al menos dos opciones con criterio escrito —capacidad técnica, integración por API estándar con las plataformas del grupo, costo total, soporte en el horario de tiendas, seguridad y condiciones de salida— y con el área usuaria cuando la toca."
       },
       {
@@ -44440,65 +44440,65 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Formaliza el contrato con la revisión de la asesoría jurídica (18.2): alcance frente al equipo interno, nivel de servicio, confidencialidad, entrega del código y de la documentación, cesión de la propiedad de los desarrollos y aviso de incidentes."
       },
       {
        "id": "a5",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Da al proveedor solo los accesos que su alcance necesita, con cuenta nominal y por tiempo definido, y lo registra en el inventario de proveedores con su contacto interno, su criticidad y su fecha de revisión."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Coordina en el día a día los tickets y las horas del partner y de los desarrolladores, contrasta las horas facturadas con las tareas culminadas y registra cada incumplimiento del nivel de servicio para la evaluación anual."
       },
       {
        "id": "a7",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Registra el contrato y paga contra tareas o entregables aceptados por la gerencia de tecnología, y reporta cada trimestre el gasto tecnológico por proveedor y por país."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Evalúa una vez al año a cada proveedor crítico —cumplimiento del nivel de servicio, incidentes, costo, dependencia— y decide renovar, corregir o sustituir; la sustitución arranca con el plan de salida pactado en el contrato."
       },
       {
        "id": "a9",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Cuando la relación termina, retira los accesos del proveedor ese mismo día, cambia las credenciales que conocía y confirma la recepción del código, los datos y la documentación antes de cerrar el registro."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "Junta Directiva",
-       "Especialista de Tecnología (Web/Infraestructura)",
-       "Coordinador(a) de Sistemas",
-       "Gerente de Contabilidad / Administración"
+       "Especialista de Tecnología",
+       "Coordinador de Sistemas",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Capacidad no cubierta o proveedor con bajo desempeño"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Clasificar la necesidad por criticidad"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Evaluar opciones con criterio escrito"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Supera el umbral o es estratégico?"
        },
@@ -44510,13 +44510,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Formalizar el contrato con nivel de servicio"
        },
        {
         "id": "n6",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Dar accesos por tiempo y registrar",
         "sistemas": [
@@ -44525,7 +44525,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Coordinar tickets y contrastar horas",
         "sistemas": [
@@ -44534,7 +44534,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Pagar contra entregables aceptados",
         "sistemas": [
@@ -44543,31 +44543,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Evaluar al proveedor cada año"
        },
        {
         "id": "n10",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Se renueva?"
        },
        {
         "id": "n11",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Proveedor renovado con su evaluación"
        },
        {
         "id": "n12",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Ejecutar la salida y retirar accesos"
        },
        {
         "id": "n13",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "fin",
         "n": "Proveedor sustituido con código y accesos devueltos"
        }
@@ -44702,35 +44702,35 @@ window.MANUAL_CONTENIDO = {
        "Proveedores críticos con contrato y nivel de servicio",
        "Proveedores críticos con contrato vigente y nivel de servicio ÷ proveedores críticos",
        "Semestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Cumplimiento del nivel de servicio del partner",
        "Tickets resueltos por el partner dentro del plazo pactado ÷ tickets cerrados",
        "Mensual",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "Más del 85 %"
       ],
       [
        "Horas conciliadas antes del pago",
        "Horas facturadas conciliadas con tareas culminadas ÷ horas facturadas",
        "Mensual",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "100 %"
       ],
       [
        "Proveedores críticos evaluados en el año",
        "Proveedores críticos con evaluación anual registrada ÷ proveedores críticos",
        "Anual",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Terceros con acceso y acuerdo de confidencialidad",
        "Terceros con acceso activo y acuerdo firmado ÷ terceros con acceso activo",
        "Trimestral",
-       "Especialista de Tecnología (Web/Infraestructura)",
+       "Especialista de Tecnología",
        "100 %"
       ]
      ]
@@ -44745,15 +44745,15 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Describir cómo el grupo convierte los datos que nacen en sus sistemas y en los de sus clientes en una cifra única y confiable, y cómo esa cifra llega, en forma de modelos y tableros, a quien tiene que decidir con ella. Es el macroproceso que sostiene la tesis de este informe de que el dato va antes que el agente: sin un dato certificado, ninguna automatización seria puede desplegarse sin multiplicar los errores.",
     "alcance": "Cubre los seis procesos del macroproceso: captación y normalización de los datos de origen, control de calidad y gobierno de la fuente de la verdad, calendario de entrega con las fuentes, desarrollo de modelos analíticos y reglas de negocio, construcción y publicación de tableros, y documentación, habilitación y medición del uso. Aplica a todas las entidades del grupo y a las cuentas de terceros que reportan su venta. No cubre la arquitectura de plataformas, el diseño de las interfaces ni la sincronización de maestros entre países, que son de Tecnología (14.1); tampoco la ejecución de las altas y bajas de acceso (14.4), el gobierno de la inteligencia artificial (5) ni las decisiones de negocio que se toman con el dato, que viven en cada macroproceso usuario.",
     "audiencia": [
-     "Analista de Sistemas / Datos",
-     "Gerente de Tecnología / Sistemas",
-     "Director(a) de Proyectos (PMO)",
-     "Gerente Regional Comercial / Retail",
-     "Gerente Comercial (País / Canal)",
-     "Analista/Ejecutivo(a) Comercial",
+     "Analista de Tecnología y Sistemas",
+     "Gerente de Tecnología y Sistemas",
+     "Gerente de Proyectos",
+     "Gerente Corporativo Comercial",
+     "Gerente Comercial",
+     "Ejecutivo Comercial",
      "Asistente Comercial",
-     "Coordinador(a) de Logística y Bodega",
-     "Gerente de Recursos Humanos (Formación y Desarrollo)",
+     "Coordinador de Operaciones",
+     "Coordinador Corporativo de Formación",
      "Junta Directiva"
     ]
    },
@@ -44763,22 +44763,22 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Macroproceso",
-      "Analista de Sistemas / Datos",
+      "Analista de Tecnología y Sistemas",
       "Lidera la célula de datos: responde por la tabla normalizada, su calidad, los modelos, los tableros y la documentación de cada producto analítico."
      ],
      [
       "Procesos",
-      "Gerente de Tecnología / Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "Habilita los puntos de conexión sobre el ERP, ejecuta los accesos y acuerda con la célula la prioridad de sus pedidos a Tecnología."
      ],
      [
       "Procesos",
-      "Director(a) de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Planifica la cartera de productos analíticos y decide si una solicitud justifica un producto nuevo."
      ],
      [
       "Procesos",
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo Comercial",
       "Es el área usuaria principal: plantea los problemas de decisión, fija las heurísticas, aprueba quién ve qué y decide reforzar o retirar un producto."
      ],
      [
@@ -44938,42 +44938,42 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Analista de Sistemas / Datos",
+      "Analista de Tecnología y Sistemas",
       "Grupo",
       "Lidera la célula de datos: catálogo de fuentes, tabla normalizada, controles de calidad, modelos, tableros y su documentación.",
       "El método estadístico de cada modelo, las reglas de control de calidad, la certificación de un lote y la frecuencia técnica de actualización.",
       "Las heurísticas las fija el área usuaria; la ampliación de licencias o de capacidad escala a Tecnología y a la Junta."
      ],
      [
-      "Gerente de Tecnología / Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "Grupo",
       "Habilita los puntos de conexión sobre el ERP, asigna las licencias de la herramienta de tableros y tramita las altas y bajas de acceso, que ejecuta el Especialista de Tecnología por la vía de 14.4.",
       "La fecha y la prioridad de los pedidos de la célula a Tecnología, y el diseño de las interfaces (14.1).",
       "La compra de licencias y de capacidad, a la Junta."
      ],
      [
-      "Director(a) de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Grupo",
       "Planifica la cartera de productos analíticos y la capacidad de la célula.",
       "Si una solicitud justifica un producto nuevo o se resuelve con uno existente, y su prioridad.",
       "Los conflictos de prioridad entre áreas, a la Junta."
      ],
      [
-      "Gerente Regional Comercial / Retail",
+      "Gerente Corporativo Comercial",
       "Regional",
       "Área usuaria principal: plantea los problemas de decisión, fija las heurísticas, aprueba la matriz de permisos y designa a los usuarios clave.",
       "Las heurísticas de su dominio, quién ve qué en sus tableros y si un producto se refuerza o se retira.",
       "Los cambios de política comercial que afectan a un modelo, a la Junta."
      ],
      [
-      "Analista/Ejecutivo(a) Comercial",
+      "Ejecutivo Comercial",
       "País / cuenta",
       "Interlocutor único de cada cuenta de tercero: acuerda la entrega, gestiona los faltantes y resuelve los nombres de producto.",
       "La fecha de entrega con la cuenta, dentro del mínimo mensual.",
       "La entrega que no se resuelve en plazo, a la gerencia regional comercial."
      ],
      [
-      "Coordinador(a) de Logística y Bodega",
+      "Coordinador de Operaciones",
       "País",
       "Usuaria clave de planificación y reposición: prueba en paralelo los modelos y reparte su resultado aguas abajo.",
       "El paso a producción de un modelo de reposición tras su ciclo de prueba.",
@@ -44992,7 +44992,7 @@ window.MANUAL_CONTENIDO = {
       "Mesa semanal de datos e inteligencia de negocio",
       "Revisar el avance de los productos en curso, los proyectos nuevos y los pedidos a Tecnología: lo que funciona hay que mantenerlo funcionando.",
       "Semanal; ya se reúne con estos tres roles",
-      "Analista de Sistemas / Datos · Gerente de Tecnología / Sistemas · Director(a) de Proyectos (PMO)",
+      "Analista de Tecnología y Sistemas · Gerente de Tecnología y Sistemas · Gerente de Proyectos",
       "Prioridad de la cartera y fechas de los pedidos a Tecnología",
       "Cartera de productos y tareas abiertas con Tecnología",
       "Acuerdos registrados con responsable y fecha"
@@ -45001,7 +45001,7 @@ window.MANUAL_CONTENIDO = {
       "Revisión mensual con el área comercial",
       "Escuchar a la célula de datos: cumplimiento del calendario de fuentes, heurísticas por validar y las pocas acciones que cada producto pide para el mes.",
       "Mensual; hoy no existe como rutina",
-      "Analista de Sistemas / Datos · Gerente Regional Comercial / Retail · Analista/Ejecutivo(a) Comercial · Coordinador(a) de Logística y Bodega",
+      "Analista de Tecnología y Sistemas · Gerente Corporativo Comercial · Ejecutivo Comercial · Coordinador de Operaciones",
       "Ajustes de calendario, tratamiento de incumplimientos y validación de heurísticas",
       "Cumplimiento del calendario por fuente y plan de acción de los productos",
       "Compromisos con responsable y fecha"
@@ -45010,7 +45010,7 @@ window.MANUAL_CONTENIDO = {
       "Revisión trimestral de uso y cartera analítica",
       "Decidir con la medición de uso qué producto se refuerza y cuál se retira, y revisar licencias y capacidad.",
       "Trimestral; hoy no existe",
-      "Analista de Sistemas / Datos · Director(a) de Proyectos (PMO) · Gerente Regional Comercial / Retail · Gerente de Tecnología / Sistemas",
+      "Analista de Tecnología y Sistemas · Gerente de Proyectos · Gerente Corporativo Comercial · Gerente de Tecnología y Sistemas",
       "Refuerzo o retiro de cada producto bajo el umbral; reasignación o ampliación de licencias",
       "Métricas de uso, acciones registradas y consumo de licencias y capacidad",
       "Catálogo de productos analíticos actualizado con cada decisión"
@@ -45186,44 +45186,44 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "15.1 Captación y normalización de datos de origen",
-      "Analista de Sistemas / Datos",
-      "Gerente de Tecnología / Sistemas",
-      "Analista/Ejecutivo(a) Comercial · Asistente Comercial",
-      "Gerente Regional Comercial / Retail"
+      "Analista de Tecnología y Sistemas",
+      "Gerente de Tecnología y Sistemas",
+      "Ejecutivo Comercial · Asistente Comercial",
+      "Gerente Corporativo Comercial"
      ],
      [
       "15.2 Control de calidad y gobierno de la fuente de la verdad",
-      "Analista de Sistemas / Datos",
-      "Gerente de Tecnología / Sistemas",
-      "Gerente Regional Comercial / Retail · Analista/Ejecutivo(a) Comercial",
+      "Analista de Tecnología y Sistemas",
+      "Gerente de Tecnología y Sistemas",
+      "Gerente Corporativo Comercial · Ejecutivo Comercial",
       "Junta Directiva"
      ],
      [
       "15.3 Gestión del calendario de entrega de datos con las fuentes",
-      "Analista de Sistemas / Datos · Analista/Ejecutivo(a) Comercial",
-      "Gerente Regional Comercial / Retail",
+      "Analista de Tecnología y Sistemas · Ejecutivo Comercial",
+      "Gerente Corporativo Comercial",
       "Asistente Comercial",
-      "Gerente Comercial (País / Canal)"
+      "Gerente Comercial"
      ],
      [
       "15.4 Desarrollo de modelos analíticos y reglas de negocio",
-      "Analista de Sistemas / Datos",
-      "Gerente Regional Comercial / Retail",
-      "Coordinador(a) de Logística y Bodega · Gerente Comercial (País / Canal)",
-      "Director(a) de Proyectos (PMO)"
+      "Analista de Tecnología y Sistemas",
+      "Gerente Corporativo Comercial",
+      "Coordinador de Operaciones · Gerente Comercial",
+      "Gerente de Proyectos"
      ],
      [
       "15.5 Construcción, publicación y mantenimiento de tableros",
-      "Analista de Sistemas / Datos",
-      "Director(a) de Proyectos (PMO)",
-      "Gerente Regional Comercial / Retail · Gerente de Tecnología / Sistemas",
+      "Analista de Tecnología y Sistemas",
+      "Gerente de Proyectos",
+      "Gerente Corporativo Comercial · Gerente de Tecnología y Sistemas",
       "Junta Directiva"
      ],
      [
       "15.6 Documentación, habilitación y medición del uso de los productos analíticos",
-      "Analista de Sistemas / Datos",
-      "Gerente Regional Comercial / Retail",
-      "Gerente de Recursos Humanos (Formación y Desarrollo) · Director(a) de Proyectos (PMO)",
+      "Analista de Tecnología y Sistemas",
+      "Gerente Corporativo Comercial",
+      "Coordinador Corporativo de Formación · Gerente de Proyectos",
       "Junta Directiva"
      ]
     ],
@@ -45232,55 +45232,55 @@ window.MANUAL_CONTENIDO = {
       "Repositorio analítico del grupo",
       "Réplica del ERP de cada país y modelo canónico con la tabla normalizada, la moneda con tasa fechada y la bitácora de cargas",
       "15.1 · 15.2 · 15.4",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Catálogo de fuentes",
       "Registro de cada fuente con responsable, formato, frecuencia, contenido mínimo, calendario y fecha de última carga",
       "15.1 · 15.3",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Tabla de equivalencias de producto",
       "Alias de cada cliente, de la marca y de los canales traducidos al código interno",
       "15.1 · 15.2",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Canal único de recepción de reportes",
       "Buzón y portal por el que las cuentas de terceros entregan su sell-out tal como lo exporta su sistema",
       "15.1 · 15.3",
-      "Analista/Ejecutivo(a) Comercial"
+      "Ejecutivo Comercial"
      ],
      [
       "ERP de cada país",
       "Origen de venta, inventario, compras y contabilidad; expone puntos de conexión de solo lectura",
       "15.1 · 15.2",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ],
      [
       "Herramienta de tableros",
       "Diseño, publicación, actualización programada, permisos por fila, licencias y métricas de uso",
       "15.5 · 15.6",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Inventario de modelos",
       "Modelos en producción con su dueño de negocio, supuestos, heurísticas, versión y fecha de calibración",
       "15.4",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Portal de documentación de productos analíticos",
       "Manual, diccionario de medidas, heurísticas, preguntas frecuentes, catálogo de productos y el asistente que responde con ese contenido",
       "15.2 · 15.6",
-      "Analista de Sistemas / Datos"
+      "Analista de Tecnología y Sistemas"
      ],
      [
       "Lark",
       "Tareas hacia Tecnología con fecha de vencimiento y recordatorios del calendario de fuentes",
       "15.1 · 15.3 · 15.5",
-      "Gerente de Tecnología / Sistemas"
+      "Gerente de Tecnología y Sistemas"
      ]
     ],
     "interfaces_detalle": [
@@ -45486,11 +45486,11 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista de Sistemas / Datos",
+     "dueno": "Analista de Tecnología y Sistemas",
      "participantes": [
-      "Analista de Sistemas / Datos — dueño del proceso: mantiene el catálogo de fuentes, extrae y transforma cada período, traduce los nombres de producto y carga la tabla normalizada.",
-      "Gerente de Tecnología / Sistemas — habilita los puntos de conexión de solo lectura sobre el ERP, según el diseño de interfaces que gobierna 14.1.",
-      "Analista/Ejecutivo(a) Comercial — responde por cada cuenta de tercero: acuerda que su reporte llegue al canal único y resuelve con ella los nombres de producto sin equivalencia.",
+      "Analista de Tecnología y Sistemas — dueño del proceso: mantiene el catálogo de fuentes, extrae y transforma cada período, traduce los nombres de producto y carga la tabla normalizada.",
+      "Gerente de Tecnología y Sistemas — habilita los puntos de conexión de solo lectura sobre el ERP, según el diseño de interfaces que gobierna 14.1.",
+      "Ejecutivo Comercial — responde por cada cuenta de tercero: acuerda que su reporte llegue al canal único y resuelve con ella los nombres de producto sin equivalencia.",
       "Asistente Comercial — solicita periódicamente el sell-out a los clientes y consolida lo recibido para la célula de datos.",
       "Cuenta de tercero (externa) — entrega su reporte tal como lo exporta su propio sistema."
      ],
@@ -45520,72 +45520,72 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Registra cada fuente nueva —punto de conexión del ERP, tienda propia o cuenta de tercero— en el catálogo de fuentes, con su responsable, formato, frecuencia pactada y contenido mínimo: país, período, punto de venta, producto, unidades, valor e inventario."
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Decide la vía de captación. Si la fuente vive en el ERP del grupo, pide a Tecnología un punto de conexión de solo lectura con los campos necesarios, como tarea con fecha de vencimiento; si es externa, habilita su recepción por el canal único."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Habilita el punto de conexión de solo lectura según el diseño de interfaces que gobierna 14.1, con solo los campos pedidos para no desbordar la capacidad de cómputo, y confirma en la tarea que quedó disponible con todas sus columnas."
       },
       {
        "id": "a4",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Acuerda con cada cuenta de tercero que su reporte llegue al canal único tal como lo exporta su sistema, sin plantilla impuesta, y deja anotadas en el catálogo las columnas de producto, venta e inventario de ese formato."
       },
       {
        "id": "a5",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Extrae la data del período de cada fuente —de madrugada las conectadas al ERP, al recibirse las externas— y la transforma con las claves de cada fuente registradas en el catálogo, sin retocar filas a mano."
       },
       {
        "id": "a6",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Traduce los nombres de producto de cada fuente al código interno con la tabla de equivalencias. La fila cuyo nombre no tiene equivalencia se retiene en una cola de pendientes en lugar de quedar fuera de la tabla."
       },
       {
        "id": "a7",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Resuelve con la cuenta los nombres nuevos o ambiguos de la cola de pendientes; la célula incorpora cada equivalencia a la tabla para que el mismo nombre no vuelva a detenerse en el período siguiente."
       },
       {
        "id": "a8",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Carga las filas homologadas en la tabla normalizada —país, fecha, cliente, tienda, producto, venta, inventario y cierre de mes en unidades—, con moneda y tasa fechada en toda cifra de valor, y descarta cualquier dato personal que la fuente traiga."
       },
       {
        "id": "a9",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Marca el lote como listo para el control de calidad (15.2) y registra en el catálogo la fecha de la última carga de cada fuente, que es la señal con la que 15.3 sigue el cumplimiento del calendario."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Gerente de Tecnología / Sistemas",
-       "Analista/Ejecutivo(a) Comercial"
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Tecnología y Sistemas",
+       "Ejecutivo Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Llega data del período o una fuente nueva"
        },
        {
         "id": "n1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Es una fuente nueva?"
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Registrar la fuente en el catálogo",
         "sistemas": [
@@ -45594,13 +45594,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿La fuente vive en el ERP?"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Habilitar el punto de conexión",
         "sistemas": [
@@ -45609,7 +45609,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Acordar el envío al canal único",
         "sistemas": [
@@ -45618,7 +45618,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Extraer y transformar el período",
         "sistemas": [
@@ -45627,7 +45627,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Traducir los nombres de producto",
         "sistemas": [
@@ -45636,13 +45636,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Todo tiene equivalencia?"
        },
        {
         "id": "n9",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Resolver los nombres pendientes",
         "sistemas": [
@@ -45651,7 +45651,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Cargar la tabla normalizada",
         "sistemas": [
@@ -45660,7 +45660,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Lote listo para control de calidad"
        }
@@ -45791,35 +45791,35 @@ window.MANUAL_CONTENIDO = {
        "Fuentes activas con ficha completa",
        "Fuentes con responsable, formato, frecuencia y contenido mínimo registrados ÷ fuentes activas",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Filas retenidas por falta de equivalencia",
        "Filas en la cola de pendientes ÷ filas recibidas en el período",
        "Por lote",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "Tendencia a la baja; meta a fijar tras medir los primeros ciclos"
       ],
       [
        "Tiempo de resolución de nombres pendientes",
        "Fecha de la equivalencia incorporada − fecha de retención de la fila, en días hábiles",
        "Mensual",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "5 días hábiles o menos"
       ],
       [
        "Cuentas que reportan por el canal único",
        "Cuentas de terceros que entregan por el canal único ÷ cuentas de terceros que reportan sell-out",
        "Trimestral",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "100 % al cabo del primer año"
       ],
       [
        "Cargas sin intervención manual",
        "Lotes cargados sin reproceso a mano ÷ lotes cargados",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "95 % o más"
       ]
      ]
@@ -45833,12 +45833,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista de Sistemas / Datos",
+     "dueno": "Analista de Tecnología y Sistemas",
      "participantes": [
-      "Analista de Sistemas / Datos — dueño del proceso: corre los controles, valida cálculos y monedas, devuelve los defectos, certifica el lote y mantiene el diccionario de medidas.",
-      "Analista/Ejecutivo(a) Comercial — corrige con la cuenta de tercero el dato devuelto dentro del plazo; en una fuente interna lo hace el responsable del área que la origina.",
-      "Gerente Regional Comercial / Retail — aprueba la definición de las medidas de su dominio antes de que entren al diccionario.",
-      "Gerente de Tecnología / Sistemas — recibe los defectos que nacen en un maestro del ERP para su corrección en el origen, dentro de la sincronización de maestros que gobierna 14.1."
+      "Analista de Tecnología y Sistemas — dueño del proceso: corre los controles, valida cálculos y monedas, devuelve los defectos, certifica el lote y mantiene el diccionario de medidas.",
+      "Ejecutivo Comercial — corrige con la cuenta de tercero el dato devuelto dentro del plazo; en una fuente interna lo hace el responsable del área que la origina.",
+      "Gerente Corporativo Comercial — aprueba la definición de las medidas de su dominio antes de que entren al diccionario.",
+      "Gerente de Tecnología y Sistemas — recibe los defectos que nacen en un maestro del ERP para su corrección en el origen, dentro de la sincronización de maestros que gobierna 14.1."
      ],
      "evidencia": [
       "E-18",
@@ -45867,71 +45867,71 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Corre sobre cada lote cargado las reglas de completitud, validez y oportunidad: que no haya ceros ni nulos sin explicación, que el período sea el esperado y que ninguna fila llegue incompleta o duplicada."
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Ejecuta la detección de valores atípicos y separa el atípico real —una venta especial, un cero por quiebre de stock— del error de origen, dejando anotada la causa de cada atípico que acepta."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Valida los cálculos y los tipos de dato: decimales, moneda y tasa fechada de cada cifra, y que ninguna columna mezcle monedas, el error que en Venezuela pudo llegar a reportes ya presentados."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Si el lote no pasa, devuelve el defecto a su responsable en un solo aviso por fuente, con la fila, la regla incumplida y un plazo; si nace en un maestro del ERP, lo deriva a quien lo gobierna (14.1)."
       },
       {
        "id": "a5",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Corrige o reenvía el dato con la cuenta dentro del plazo acordado. Cuando la fuente es interna, la corrección la hace el responsable del área que origina el dato, con el mismo plazo."
       },
       {
        "id": "a6",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Si la corrección no llega en plazo, carga la fuente marcada como no certificada para ese período, de modo que todo modelo y tablero que la use lo muestre, y lo registra para el seguimiento de 15.3."
       },
       {
        "id": "a7",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Cuadra los totales del lote contra su fuente autorizada —el ERP para la venta propia, el reporte de la cuenta para el sell-out— antes de marcarlo como certificado, y deja constancia de la diferencia que acepta."
       },
       {
        "id": "a8",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Cuando un producto requiere una medida nueva o cambia una regla de cálculo, redacta la definición con su fórmula, su fuente autorizada, su corte y su responsable, y la propone al área usuaria."
       },
       {
        "id": "a9",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Aprueba la definición de las medidas de su dominio antes de que entren al diccionario, de modo que un mismo indicador signifique lo mismo en todos los países y en todos los tableros del grupo."
       },
       {
        "id": "a10",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Certifica el lote y publica el diccionario actualizado con su versión; solo lo certificado alimenta los modelos y los tableros como cifra oficial del grupo, y lo demás se muestra con su marca."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente Regional Comercial / Retail"
+       "Analista de Tecnología y Sistemas",
+       "Ejecutivo Comercial",
+       "Gerente Corporativo Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Lote cargado o alerta de atípico"
        },
        {
         "id": "n1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Correr controles de completitud y atípicos",
         "sistemas": [
@@ -45940,7 +45940,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Validar cálculos, moneda y tasa",
         "sistemas": [
@@ -45949,13 +45949,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿El lote pasa los controles?"
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Devolver el defecto con plazo",
         "sistemas": [
@@ -45964,7 +45964,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Corregir el dato en el origen",
         "sistemas": [
@@ -45973,13 +45973,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Llegó la corrección en plazo?"
        },
        {
         "id": "n7",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Marcar la fuente como no certificada",
         "sistemas": [
@@ -45988,7 +45988,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Cuadrar contra la fuente autorizada",
         "sistemas": [
@@ -45998,13 +45998,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Hace falta una medida nueva?"
        },
        {
         "id": "n11",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Aprobar la definición de la medida",
         "sistemas": [
@@ -46013,7 +46013,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Certificar el lote y el diccionario",
         "sistemas": [
@@ -46023,7 +46023,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n13",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Lote publicado con su marca de certificación"
        }
@@ -46153,28 +46153,28 @@ window.MANUAL_CONTENIDO = {
        "Lotes certificados a la primera",
        "Lotes que pasan los controles sin devolución ÷ lotes recibidos",
        "Semanal",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "90 % o más"
       ],
       [
        "Defectos corregidos en plazo",
        "Defectos corregidos dentro del plazo ÷ defectos devueltos",
        "Mensual",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "95 % o más"
       ],
       [
        "Medidas publicadas con definición aprobada",
        "Medidas en uso en tableros con definición aprobada en el diccionario ÷ medidas en uso",
        "Trimestral",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Fuentes publicadas como no certificadas",
        "Fuentes-período publicadas como no certificadas ÷ fuentes-período del mes",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "5 % o menos"
       ]
      ]
@@ -46188,12 +46188,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista de Sistemas / Datos",
+     "dueno": "Analista de Tecnología y Sistemas",
      "participantes": [
-      "Analista de Sistemas / Datos — dueño del proceso: propone los cortes y el contenido mínimo, publica el calendario, registra el cumplimiento y lo consolida cada mes.",
-      "Analista/Ejecutivo(a) Comercial — interlocutor único de cada cuenta de tercero: acuerda la fecha, gestiona la entrega que falta y deja constancia del compromiso.",
+      "Analista de Tecnología y Sistemas — dueño del proceso: propone los cortes y el contenido mínimo, publica el calendario, registra el cumplimiento y lo consolida cada mes.",
+      "Ejecutivo Comercial — interlocutor único de cada cuenta de tercero: acuerda la fecha, gestiona la entrega que falta y deja constancia del compromiso.",
       "Asistente Comercial — apoya al interlocutor en la solicitud periódica del sell-out y en la consolidación de lo recibido.",
-      "Gerente Regional Comercial / Retail — recibe el escalamiento cuando la entrega no se resuelve y revisa cada mes las fuentes que incumplen.",
+      "Gerente Corporativo Comercial — recibe el escalamiento cuando la entrega no se resuelve y revisa cada mes las fuentes que incumplen.",
       "Cuenta de tercero (externa) — entrega su reporte en la fecha acordada."
      ],
      "evidencia": [
@@ -46221,67 +46221,67 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Propone para cada fuente del catálogo la fecha de corte y la frecuencia —mensual como piso, semanal o quincenal donde la cuenta ya lo permite— junto con el contenido mínimo que debe traer su reporte."
       },
       {
        "id": "a2",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Acuerda la fecha con cada cuenta a su cargo y le comunica el contenido mínimo, aceptando el archivo como lo exporta su sistema; con los responsables internos, la célula acuerda la fecha directamente."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Publica el calendario acordado en el catálogo de fuentes y programa el recordatorio automático que llega al interlocutor de cada cuenta unos días antes de cada fecha de corte."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Al vencer cada fecha, registra el cumplimiento de la entrega —a tiempo, tarde, incompleta o no recibida— a partir de la señal de carga que deja 15.1, sin depender de que alguien advierta la falta."
       },
       {
        "id": "a5",
-       "rol": "Analista/Ejecutivo(a) Comercial",
+       "rol": "Ejecutivo Comercial",
        "texto": "Gestiona con la cuenta la entrega que falta o llegó incompleta dentro de un plazo corto y deja constancia del compromiso con su fecha; un mensaje suelto sin fecha no cuenta como gestión."
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Recibe el escalamiento cuando la entrega no se resuelve en plazo, lo trata con la cuenta desde la relación comercial y decide si el período se recupera en la entrega siguiente o se da por perdido."
       },
       {
        "id": "a7",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Consolida cada mes el cumplimiento por fuente y por interlocutor —atrasos, faltantes y períodos perdidos— y lo lleva a la revisión mensual con el área comercial, donde se ajustan las fechas que no funcionan."
       },
       {
        "id": "a8",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Revisa en la reunión mensual las fuentes que incumplen de forma repetida, acuerda con cada interlocutor la acción correspondiente e incorpora al calendario las cuentas nuevas que empiezan a reportar sell-out."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente Regional Comercial / Retail"
+       "Analista de Tecnología y Sistemas",
+       "Ejecutivo Comercial",
+       "Gerente Corporativo Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Vence una fecha o entra una cuenta nueva"
        },
        {
         "id": "n1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Es una cuenta nueva?"
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Proponer corte y contenido mínimo",
         "sistemas": [
@@ -46290,13 +46290,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Acordar la fecha con la cuenta"
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Publicar calendario y recordatorio",
         "sistemas": [
@@ -46306,7 +46306,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Registrar el cumplimiento de la entrega",
         "sistemas": [
@@ -46315,13 +46315,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Llegó completa y a tiempo?"
        },
        {
         "id": "n7",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "tarea",
         "n": "Gestionar la entrega con plazo",
         "sistemas": [
@@ -46330,19 +46330,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Analista/Ejecutivo(a) Comercial",
+        "carril": "Ejecutivo Comercial",
         "tipo": "decision",
         "n": "¿Se resolvió en plazo?"
        },
        {
         "id": "n9",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Tratar el incumplimiento con la cuenta"
        },
        {
         "id": "n10",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Consolidar el cumplimiento del mes",
         "sistemas": [
@@ -46351,13 +46351,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Revisar incumplimientos repetidos"
        },
        {
         "id": "n12",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "fin",
         "n": "Calendario cumplido o excepción decidida"
        }
@@ -46485,28 +46485,28 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento del calendario",
        "Entregas completas y a tiempo ÷ entregas programadas",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "90 % o más"
       ],
       [
        "Cuentas con calendario acordado",
        "Cuentas de terceros con fecha y contenido mínimo acordados ÷ cuentas que reportan sell-out",
        "Trimestral",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "100 %"
       ],
       [
        "Atraso promedio de entrega",
        "Suma de días de atraso ÷ entregas tardías del mes",
        "Mensual",
-       "Analista/Ejecutivo(a) Comercial",
+       "Ejecutivo Comercial",
        "3 días o menos"
       ],
       [
        "Escalamientos con decisión registrada",
        "Escalamientos cerrados con entrega recuperada o decisión registrada ÷ escalamientos del mes",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo Comercial",
        "100 %"
       ]
      ]
@@ -46520,13 +46520,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista de Sistemas / Datos",
+     "dueno": "Analista de Tecnología y Sistemas",
      "participantes": [
-      "Analista de Sistemas / Datos — dueño del proceso: traduce el problema en un plan de modelo, contrasta las heurísticas con la historia, construye, documenta y calibra.",
-      "Gerente Regional Comercial / Retail — plantea el problema de decisión, fija las heurísticas de su dominio y decide la regla final a la vista de la evidencia.",
-      "Coordinador(a) de Logística y Bodega — usuaria clave de planificación y reposición: prueba el modelo en paralelo con su método vigente y aprueba su paso a producción.",
-      "Gerente Comercial (País / Canal) — aporta las heurísticas de su canal y los parámetros de compra que no viven en ningún sistema.",
-      "Director(a) de Proyectos (PMO) — registra la solicitud en la cartera y administra la capacidad de la célula (4.1 y 4.6)."
+      "Analista de Tecnología y Sistemas — dueño del proceso: traduce el problema en un plan de modelo, contrasta las heurísticas con la historia, construye, documenta y calibra.",
+      "Gerente Corporativo Comercial — plantea el problema de decisión, fija las heurísticas de su dominio y decide la regla final a la vista de la evidencia.",
+      "Coordinador de Operaciones — usuaria clave de planificación y reposición: prueba el modelo en paralelo con su método vigente y aprueba su paso a producción.",
+      "Gerente Comercial — aporta las heurísticas de su canal y los parámetros de compra que no viven en ningún sistema.",
+      "Gerente de Proyectos — registra la solicitud en la cartera y administra la capacidad de la célula (4.1 y 4.6)."
      ],
      "evidencia": [
       "E-18",
@@ -46552,72 +46552,72 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Plantea el problema de decisión que el modelo debe resolver —qué comprar, qué reponer, qué rebalancear o qué liquidar— y nombra al usuario clave que actuará sobre el resultado; la solicitud entra a la cartera por la oficina de proyectos (4.1)."
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Traduce el problema en un plan de modelo: nivel de negocio —mayor, tienda propia o tienda de tercero—, granularidad, variables y datos certificados que necesita; lo que falte lo abre como fuente nueva en 15.1."
       },
       {
        "id": "a3",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Define con la célula las heurísticas que gobernarán el modelo —coberturas objetivo por canal, umbrales de estancado, reglas de reparto— y los parámetros que no viven en ningún sistema, como el pedido mínimo o el tránsito por fábrica."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Contrasta cada heurística con la serie histórica y prueba varios métodos de proyección, midiendo la exactitud con datos no usados en el ajuste y con medidas que toleran los ceros de la venta por tienda y producto."
       },
       {
        "id": "a5",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Cuando la prueba no respalda una heurística, decide la regla final a la vista de la evidencia, como cuando un valor propuesto del 80 % se sustituyó por el 50 a 60 % que el modelo sostenía en la historia."
       },
       {
        "id": "a6",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Construye el modelo sobre el repositorio analítico —proyección, salud del inventario con plan de acción a 30 días, rebalanceo entre tiendas— y registra en el inventario de modelos sus supuestos, heurísticas, datos de entrada y versión."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Prueba el modelo en paralelo con su método vigente durante al menos un ciclo completo, incluidos los picos de temporada, y aprueba su paso a producción solo si sus recomendaciones son accionables."
       },
       {
        "id": "a8",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Si la prueba en paralelo no lo respalda, devuelve el modelo a desarrollo con las observaciones de la usuaria clave; reingresa como ajuste del mismo modelo y no como un proyecto nuevo de la cartera."
       },
       {
        "id": "a9",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Pone el modelo en producción con fecha de calibración y umbral de error; si el error lo supera o el negocio cambia, lo recalibra, registra la nueva versión y avisa a sus usuarios clave."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Regional Comercial / Retail",
-       "Analista de Sistemas / Datos",
-       "Coordinador(a) de Logística y Bodega"
+       "Gerente Corporativo Comercial",
+       "Analista de Tecnología y Sistemas",
+       "Coordinador de Operaciones"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "inicio",
         "n": "Problema de decisión o ajuste degradado"
        },
        {
         "id": "n1",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Plantear el problema y nombrar al usuario"
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Traducir el problema en plan de modelo",
         "sistemas": [
@@ -46626,7 +46626,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Definir heurísticas y parámetros por escrito",
         "sistemas": [
@@ -46635,7 +46635,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Probar métodos con datos no usados",
         "sistemas": [
@@ -46644,19 +46644,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿La prueba respalda la regla?"
        },
        {
         "id": "n6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Decidir la regla con la evidencia"
        },
        {
         "id": "n7",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Construir y documentar el modelo",
         "sistemas": [
@@ -46666,7 +46666,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Probar en paralelo un ciclo completo",
         "sistemas": [
@@ -46675,19 +46675,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "decision",
         "n": "¿Recomendaciones accionables?"
        },
        {
         "id": "n10",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Modelo devuelto con observaciones"
        },
        {
         "id": "n11",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Poner en producción con calibración",
         "sistemas": [
@@ -46696,7 +46696,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Modelo en producción y calibrado"
        }
@@ -46822,28 +46822,28 @@ window.MANUAL_CONTENIDO = {
        "Error de pronóstico fuera de muestra",
        "Error absoluto medio del modelo ÷ error del método ingenuo, en datos no usados en el ajuste",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "Menor que 1 en cada modelo en producción"
       ],
       [
        "Modelos con calibración vigente",
        "Modelos en producción calibrados dentro de su fecha ÷ modelos en producción",
        "Trimestral",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Modelos en uso a los 90 días",
        "Modelos con su usuario clave activo a los 90 días de publicados ÷ modelos publicados",
        "Trimestral",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo Comercial",
        "100 %"
       ],
       [
        "Heurísticas documentadas y validadas",
        "Heurísticas en uso con prueba estadística registrada ÷ heurísticas en uso",
        "Por modelo",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "100 %"
       ]
      ]
@@ -46857,12 +46857,12 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista de Sistemas / Datos",
+     "dueno": "Analista de Tecnología y Sistemas",
      "participantes": [
-      "Analista de Sistemas / Datos — dueño del proceso: diseña, desarrolla, verifica y publica cada tablero, programa su actualización y vigila la capacidad y las licencias.",
-      "Director(a) de Proyectos (PMO) — decide si una solicitud justifica un tablero nuevo o si ya existe uno que la resuelve, y la prioriza en la cartera.",
-      "Gerente Regional Comercial / Retail — como área usuaria dueña del tablero, aprueba la matriz de quién ve qué antes de publicar.",
-      "Gerente de Tecnología / Sistemas — asigna las licencias de los usuarios clave y tramita las altas de acceso, que ejecuta 14.4.",
+      "Analista de Tecnología y Sistemas — dueño del proceso: diseña, desarrolla, verifica y publica cada tablero, programa su actualización y vigila la capacidad y las licencias.",
+      "Gerente de Proyectos — decide si una solicitud justifica un tablero nuevo o si ya existe uno que la resuelve, y la prioriza en la cartera.",
+      "Gerente Corporativo Comercial — como área usuaria dueña del tablero, aprueba la matriz de quién ve qué antes de publicar.",
+      "Gerente de Tecnología y Sistemas — asigna las licencias de los usuarios clave y tramita las altas de acceso, que ejecuta 14.4.",
       "Junta Directiva — aprueba, con la gerencia de tecnología, la compra de licencias y la ampliación de la capacidad."
      ],
      "evidencia": [
@@ -46892,74 +46892,74 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director(a) de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Recibe la solicitud de un gerente de primera línea o el modelo listo para publicar, comprueba si ya existe un producto que resuelve la misma decisión y, si hace falta uno nuevo, lo incorpora a la cartera con su prioridad."
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Diseña con el área usuaria una interfaz orientada a la acción —pocas cosas que hacer, gestión por excepción— sobre medidas del diccionario y dato certificado, y fija la frecuencia de actualización según el uso."
       },
       {
        "id": "a3",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Como dueño del tablero, define quién ve qué por país, compañía, canal y rol, y aprueba la matriz de permisos antes de la publicación; ningún tablero sale con acceso abierto a toda la data."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Desarrolla el tablero con control de versiones en el entorno de prueba de la herramienta de tableros y aplica en él la matriz aprobada como seguridad por fila."
       },
       {
        "id": "a5",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Lo valida con una lista de verificación antes de publicar: cifras cuadradas contra la fuente autorizada, medidas con definición aprobada, carga de la primera página en pocos segundos y actualización programada con aviso de falla."
       },
       {
        "id": "a6",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Corrige los hallazgos de la verificación y lo publica en producción; programa la actualización —varias veces al día para el punto de venta, de madrugada o con consolidación mensual para los modelos— y el envío a quien no requiere licencia."
       },
       {
        "id": "a7",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Asigna las licencias de los usuarios clave y tramita las altas de acceso de los usuarios autorizados según la matriz aprobada, que ejecuta el Especialista de Tecnología por la vía de 14.4; la compra de licencias nuevas la aprueba con la Junta."
       },
       {
        "id": "a8",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Monitorea la capacidad de cómputo y el uso de licencias con alertas de sobrecarga; ante saturación o licencias sin uso, propone reasignar, consolidar la granularidad o ampliar, y lo lleva a la revisión trimestral."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director(a) de Proyectos (PMO)",
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail",
-       "Gerente de Tecnología / Sistemas"
+       "Gerente de Proyectos",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Corporativo Comercial",
+       "Gerente de Tecnología y Sistemas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "inicio",
         "n": "Solicitud de tablero o modelo listo"
        },
        {
         "id": "n1",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "decision",
         "n": "¿Hace falta un tablero nuevo?"
        },
        {
         "id": "n2",
-        "carril": "Director(a) de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "fin",
         "n": "Remitido al producto vigente"
        },
        {
         "id": "n3",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Diseñar la interfaz orientada a la acción",
         "sistemas": [
@@ -46968,13 +46968,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Aprobar la matriz de quién ve qué"
        },
        {
         "id": "n5",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Desarrollar en el entorno de prueba",
         "sistemas": [
@@ -46983,13 +46983,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Pasa la verificación?"
        },
        {
         "id": "n7",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Corregir los hallazgos",
         "sistemas": [
@@ -46998,7 +46998,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Publicar y programar la actualización",
         "sistemas": [
@@ -47008,7 +47008,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Tramitar accesos y licencias (14.4)",
         "sistemas": [
@@ -47017,7 +47017,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Monitorear capacidad y licencias",
         "sistemas": [
@@ -47026,7 +47026,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Tablero vigente con accesos autorizados"
        }
@@ -47148,35 +47148,35 @@ window.MANUAL_CONTENIDO = {
        "Tableros con matriz de permisos aprobada",
        "Tableros publicados con matriz aprobada ÷ tableros publicados",
        "Trimestral",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Actualizaciones programadas exitosas",
        "Actualizaciones completadas ÷ actualizaciones programadas",
        "Mensual",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "98 % o más"
       ],
       [
        "Licencias con uso reciente",
        "Licencias asignadas con acceso en los últimos 30 días ÷ licencias asignadas",
        "Trimestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "90 % o más"
       ],
       [
        "Tiempo de carga de la primera página",
        "Segundos hasta que carga la primera página del tablero",
        "Por publicación",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "5 segundos o menos"
       ],
       [
        "Tiempo de publicación",
        "Fecha de publicación − fecha de aprobación de la solicitud, en semanas",
        "Por tablero",
-       "Director(a) de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "A fijar tras medir los primeros ciclos"
       ]
      ]
@@ -47190,13 +47190,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Analista de Sistemas / Datos",
+     "dueno": "Analista de Tecnología y Sistemas",
      "participantes": [
-      "Analista de Sistemas / Datos — dueño del proceso: documenta cada producto, forma a los usuarios clave, mide el uso y ejecuta el refuerzo o el retiro.",
-      "Gerente Regional Comercial / Retail — designa a los usuarios clave de cada producto y decide, con la medición, si se refuerza o se retira.",
-      "Gerente de Recursos Humanos (Formación y Desarrollo) — programa la formación práctica de los usuarios clave dentro del plan de formación del grupo.",
-      "Coordinador(a) de Logística y Bodega y Asistente Comercial — usuarios clave por país en planificación, reposición y compras.",
-      "Director(a) de Proyectos (PMO) — recibe las decisiones de retiro y de refuerzo para la revisión de la cartera."
+      "Analista de Tecnología y Sistemas — dueño del proceso: documenta cada producto, forma a los usuarios clave, mide el uso y ejecuta el refuerzo o el retiro.",
+      "Gerente Corporativo Comercial — designa a los usuarios clave de cada producto y decide, con la medición, si se refuerza o se retira.",
+      "Coordinador Corporativo de Formación — programa la formación práctica de los usuarios clave dentro del plan de formación del grupo.",
+      "Coordinador de Operaciones y Asistente Comercial — usuarios clave por país en planificación, reposición y compras.",
+      "Gerente de Proyectos — recibe las decisiones de retiro y de refuerzo para la revisión de la cartera."
      ],
      "evidencia": [
       "E-18",
@@ -47225,66 +47225,66 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Entrega con cada producto publicado el manual de usuario, el diccionario de medidas y las heurísticas que lo gobiernan en un portal único de documentación, y habilita el asistente que responde con ese mismo contenido."
       },
       {
        "id": "a2",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Designa por país y canal a los usuarios clave de cada producto —quienes lo usarán para decidir y repartirán lo necesario aguas abajo— y confirma que tengan acceso y licencia antes de la formación."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Recursos Humanos (Formación y Desarrollo)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Programa con la célula una formación práctica de los usuarios clave, dirigida a qué hacer con el producto y no a sus fundamentos, y la incorpora al plan de formación del grupo (17.8)."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Imparte la formación con los datos reales de cada usuario, abre una hora de consulta periódica y avisa cada publicación o cambio relevante, sin depender de que el usuario lo recuerde."
       },
       {
        "id": "a5",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Mide cada trimestre el uso real en la herramienta de tableros —usuarios activos, frecuencia, páginas vistas, informes sin uso reciente— frente al uso declarado, y lo contrasta con las acciones registradas en el propio producto."
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Cuando el uso queda bajo el umbral, decide con esa evidencia si el producto se refuerza —otra formación, un ajuste de diseño, otro usuario clave— o se retira porque ya no sirve a una decisión."
       },
       {
        "id": "a7",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Si se refuerza, ejecuta el refuerzo acordado y fija la fecha en que se volverá a medir; el producto sigue en la misma revisión trimestral hasta que supere el umbral de uso."
       },
       {
        "id": "a8",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Si se retira, lo archiva, pide a Tecnología la baja de sus accesos (14.4) y libera la capacidad y las licencias que ocupaba, de modo que nadie siga viendo una cifra que ya no se mantiene."
       },
       {
        "id": "a9",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Registra cada decisión y el uso del trimestre en el catálogo de productos analíticos, que alimenta la revisión trimestral de la cartera con la oficina de proyectos."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail",
-       "Gerente de Recursos Humanos (Formación y Desarrollo)"
+       "Analista de Tecnología y Sistemas",
+       "Gerente Corporativo Comercial",
+       "Coordinador Corporativo de Formación"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "inicio",
         "n": "Producto publicado o uso marginal detectado"
        },
        {
         "id": "n1",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Entregar manual, diccionario y heurísticas",
         "sistemas": [
@@ -47293,19 +47293,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Designar a los usuarios clave"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Recursos Humanos (Formación y Desarrollo)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Programar la formación práctica"
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Formar y abrir hora de consulta",
         "sistemas": [
@@ -47315,7 +47315,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Medir el uso real del trimestre",
         "sistemas": [
@@ -47324,19 +47324,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Uso bajo el umbral?"
        },
        {
         "id": "n7",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "decision",
         "n": "¿Se refuerza el producto?"
        },
        {
         "id": "n8",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Reforzar la habilitación",
         "sistemas": [
@@ -47345,7 +47345,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Retirar y archivar el producto",
         "sistemas": [
@@ -47354,7 +47354,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Registrar la decisión en el catálogo",
         "sistemas": [
@@ -47363,7 +47363,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "fin",
         "n": "Producto habilitado, medido y decidido"
        }
@@ -47481,35 +47481,35 @@ window.MANUAL_CONTENIDO = {
        "Productos con documentación completa",
        "Productos publicados con manual, diccionario y heurísticas en el portal ÷ productos publicados",
        "Trimestral",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "100 %"
       ],
       [
        "Usuarios clave activos",
        "Usuarios clave con uso en el mes ÷ usuarios clave designados",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo Comercial",
        "90 % o más"
       ],
       [
        "Productos bajo umbral con decisión tomada",
        "Productos bajo el umbral con decisión de refuerzo o retiro registrada ÷ productos bajo el umbral",
        "Trimestral",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo Comercial",
        "100 %"
       ],
       [
        "Recomendaciones ejecutadas",
        "Acciones del plan registradas como ejecutadas ÷ acciones recomendadas por el producto",
        "Mensual",
-       "Gerente Regional Comercial / Retail",
+       "Gerente Corporativo Comercial",
        "A fijar tras medir los primeros ciclos"
       ],
       [
        "Satisfacción de los usuarios clave",
        "Promedio de la encuesta trimestral de utilidad del producto, de 1 a 5",
        "Trimestral",
-       "Analista de Sistemas / Datos",
+       "Analista de Tecnología y Sistemas",
        "4 o más"
       ]
      ]
@@ -47524,19 +47524,19 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual documenta cómo Grupo Kenex planifica, crea, produce, adapta por país y mide la comunicación de sus dos marcas —Cubitt, marca propia, y Casio, marca representada que opera bajo los lineamientos y la aprobación de Casio Brasil—, cómo define y custodia cómo se ven y se sienten esas marcas en cada producto, canal y espacio, y cómo esa comunicación se convierte en imagen de marca en cada punto de venta. Recorre la cadena completa: del plan anual y el presupuesto a las campañas, el tráfico creativo, la adaptación local, las redes sociales, los influencers y las alianzas, el visual merchandising y el reporte de resultados a la dirección; y, desde la revisión de la estructura del 06-nov-2026, los cuatro procesos de la Dirección de Diseño y Estrategia de Marca: la identidad y el sistema de marca, la producción central de contenido visual, el diseño de los espacios comerciales y el diseño de producto digital.",
     "alcance": "Aplica a la gerencia corporativa de Mercadeo —Insights y ROI, Social y Contenido, Cuentas Clave y Trade y Visual Merchandising— y a la gerencia de Mercadeo de cada país con sus coordinaciones (Panamá, Venezuela, Colombia y Costa Rica); a la gerencia corporativa de Marca Casio, de la Dirección Comercial; y a la Dirección de Diseño y Estrategia de Marca —con sus gerencias corporativas de Creatividad y Contenido Audiovisual y de Diseño de Identidad de Marca—. Costa Rica participa como socio: su equipo de mercadeo es propio, pero las piezas de Cubitt se aprueban desde lo corporativo. No incluye el desarrollo técnico del producto (macroproceso 3: el diseño industrial y el empaque se hacen allí, en el proceso 3.3, con Diseño y Estrategia de Marca), la operación de las webs y marketplaces, la pauta de performance ni la venta en línea (macroproceso 10, de E-commerce y Growth: su diseño sí está aquí, en 16.12), la definición de promociones, precios y surtido (macroprocesos 2, 8 y 9 —mercadeo las comunica, no las decide—), la compra de mercancía (macroproceso 6), la atención de garantías (macroproceso 11) ni el pago a proveedores (macroproceso 13).",
     "audiencia": [
-     "Gerente Corporativo(a) de Mercadeo",
-     "Gerente de Marca Casio",
-     "Analista de Insights y ROI",
+     "Director de Mercadeo",
+     "Gerente Corporativo de Marca Casio",
+     "Gerente de Unidad de Negocio de Insights y ROI",
      "Gerente de Social y Contenido",
-     "Gerente de Cuentas Clave y Trade",
-     "Gerente de Visual Merchandising",
-     "Gerente de Mercadeo (país) y sus coordinaciones (Marca, Social y Contenido, Trade y Activaciones, Visual Merchandising)",
-     "Director(a) de Diseño y Estrategia de Marca",
-     "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
-     "Director(a) de Arte · Diseño de Identidad de Marca",
-     "Gerente Corporativo(a) de Desarrollo y Calidad de Productos (diseño de producto y digital)",
+     "Gerente de Unidad de Negocio de Activación y Contenido",
+     "Gerente Corporativo de Visual Merchandising",
+     "Gerente de Mercadeo y sus coordinaciones (Marca, Social y Contenido, Trade y Activaciones, Visual Merchandising)",
+     "Director Corporativo de Diseño y Estrategia de Marca",
+     "Gerente Corporativo de Diseño y Creatividad",
+     "Gerente Corporativo de Diseño y Creatividad",
+     "Gerente Corporativo de Desarrollo y Calidad de Productos (diseño de producto y digital)",
      "Diseñadores internos y freelance",
-     "Gerente de E-commerce y Growth (pauta de performance y webs)",
+     "Gerente de Unidad de Negocio de E-commerce y Growth (pauta de performance y webs)",
      "Junta Directiva y Presidencia (aprobación del plan, del posicionamiento y reporte mensual)"
     ]
    },
@@ -47556,17 +47556,17 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Corporativo — mercadeo",
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Dueño de la inversión de mercadeo y de su retorno: conduce el plan, genera el mercadeo de Cubitt —plan de marca, portafolio y lanzamientos—, reparte el presupuesto por marca, país y canal, aprueba que cada concepto cumpla su brief y presenta los resultados a la Junta."
      ],
      [
       "Corporativo — Casio",
-      "Gerente de Marca Casio",
+      "Gerente Corporativo de Marca Casio",
       "Solo Casio, porque la mayor parte de su mercadeo lo define la casa matriz: lo estructura para la región, lleva el plan semestral y la coinversión, y emite las normas e indicaciones de gestión para los países. El mercadeo de Cubitt lo genera la gerencia corporativa."
      ],
      [
       "Corporativo — medición",
-      "Analista de Insights y ROI",
+      "Gerente de Unidad de Negocio de Insights y ROI",
       "Investigación del consumidor, medición del retorno incremental y salud de marca."
      ],
      [
@@ -47576,27 +47576,27 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Corporativo — cuentas",
-      "Gerente de Cuentas Clave y Trade",
+      "Gerente de Unidad de Negocio de Activación y Contenido",
       "Planes de mercadeo con cada cuenta clave: trade, activaciones y coinversión."
      ],
      [
       "Corporativo — punto de venta",
-      "Gerente de Visual Merchandising",
+      "Gerente Corporativo de Visual Merchandising",
       "Montaje y mantenimiento de la imagen en tiendas y clientes del mayor, como servicio a Retail y a Ventas al Mayor."
      ],
      [
       "País",
-      "Gerente de Mercadeo (país)",
+      "Gerente de Mercadeo",
       "Ejecuta el plan y el presupuesto de su país con sus coordinaciones de marca (Marca Cubitt y Marca Casio), contenido, trade y visual, y responde por los resultados locales."
      ],
      [
       "Dirección — diseño y marca",
-      "Director(a) de Diseño y Estrategia de Marca",
+      "Director Corporativo de Diseño y Estrategia de Marca",
       "Máximo responsable de la marca y de todo el diseño: identidad, manual y sistema de diseño, aprobación de la calidad de las piezas clave, presupuesto y capacidad del área."
      ],
      [
       "Diseño y Estrategia de Marca — gerencias corporativas",
-      "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual · Director(a) de Arte · Diseño de Identidad de Marca",
+      "Gerente Corporativo de Diseño y Creatividad · Gerente Corporativo de Diseño y Creatividad",
       "El concepto y el video de cada campaña, con su estudio; las piezas de campaña y las publicaciones en redes. La producción de foto y 3D, los espacios y el POP los lleva Visual Merchandising, en Mercadeo, y el diseño de producto (físico, digital y empaque), Desarrollo y Calidad de Productos."
      ]
     ],
@@ -47805,56 +47805,56 @@ window.MANUAL_CONTENIDO = {
       "—"
      ],
      [
-      "Presidencia",
+      "Presidente · CEO",
       "Corporativo",
       "Aprueba el posicionamiento de cada marca y resuelve los desacuerdos de prioridad entre áreas.",
       "Posicionamiento y prioridades en conflicto.",
       "—"
      ],
      [
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Corporativo — mercadeo",
       "Conduce el plan y el presupuesto, aprueba que cada concepto cumpla su brief, integra el tablero mensual y dirige a Insights y ROI, Social y Contenido, Cuentas Clave y Trade, Visual Merchandising y los países.",
       "Reparto del presupuesto aprobado, campañas dentro del plan y aprobación de negocio cuando el brief no nombra a otro.",
       "Presupuesto adicional, campañas de alto alcance y cambios de estrategia, a la Junta Directiva."
      ],
      [
-      "Gerente de Marca Casio",
+      "Gerente Corporativo de Marca Casio",
       "Corporativo — Casio",
       "Lleva el plan semestral de Casio, la coinversión con la casa matriz y la reportería a Casio Brasil.",
       "Acciones y piezas dentro del plan semestral aprobado.",
       "Toda acción o gasto fuera del plan, a Casio Brasil."
      ],
      [
-      "Director(a) de Diseño y Estrategia de Marca",
+      "Director Corporativo de Diseño y Estrategia de Marca",
       "Dirección — diseño y marca",
       "Define y custodia la identidad, aprueba la calidad de las piezas clave —producto, campañas, web, app y espacios—, gestiona el presupuesto y la capacidad del área y decide qué se hace en casa y qué se contrata.",
       "Calidad de las piezas, manual de marca y sistema de diseño, asignación de capacidad.",
       "Posicionamiento y desacuerdos de prioridad, a la Presidencia."
      ],
      [
-      "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+      "Gerente Corporativo de Diseño y Creatividad",
       "Diseño y Estrategia de Marca — marca",
       "Concepto, territorio visual y copy de las campañas, en dupla con la dirección de arte; manual de marca y auditorías de coherencia.",
       "Criterio creativo y rechazo de briefs incompletos.",
       "Lo que excede el presupuesto o la capacidad, a la Dirección de Diseño y Estrategia de Marca."
      ],
      [
-      "Gerente de Visual Merchandising",
+      "Gerente Corporativo de Visual Merchandising",
       "Corporativo — punto de venta",
       "Monta y mantiene la imagen en tiendas y clientes del mayor con el estándar de Diseño y Estrategia de Marca, aprueba presupuestos de montaje y reporta la ejecución.",
       "Gasto de montaje según su matriz de autorización y prioridad entre montajes del mismo plazo.",
       "Conflictos de prioridad entre canales, a la gerencia corporativa de Mercadeo."
      ],
      [
-      "Gerente de Mercadeo (país)",
+      "Gerente de Mercadeo",
       "País",
       "Ejecuta la estrategia y el presupuesto de su país con sus coordinaciones, adapta las campañas, aprueba las piezas locales, los influencers de campaña y los eventos.",
       "Piezas y acciones locales dentro del presupuesto y del manual de marca.",
       "Movimientos entre rubros, campañas fuera del plan y embajadores, a la gerencia corporativa."
      ],
      [
-      "Coordinador(a) de Social y Contenido (país)",
+      "Coordinador de Mercadeo (Social)",
       "País — contenido",
       "Construye el calendario de contenido del país y dirige la gestión de redes y comunidad.",
       "La aprobación del contenido orgánico del día a día.",
@@ -47873,7 +47873,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión semanal de operación",
       "Un solo plan de trabajo para Mercadeo, Diseño y Estrategia de Marca y E-commerce y Growth",
       "Semanal",
-      "Gerente Corporativo(a) de Mercadeo · Director(a) de Diseño y Estrategia de Marca · Gerente de E-commerce y Growth · Producto · Comercial; Retail y Operaciones según agenda",
+      "Director de Mercadeo · Director Corporativo de Diseño y Estrategia de Marca · Gerente de Unidad de Negocio de E-commerce y Growth · Producto · Comercial; Retail y Operaciones según agenda",
       "Calendario común: Mercadeo consolida el brief, E-commerce y Growth aporta lo digital y Diseño y Estrategia de Marca estima costo, capacidad y fechas",
       "Campañas y lanzamientos en curso",
       "Un responsable por cada presupuesto y cada entregable"
@@ -47882,7 +47882,7 @@ window.MANUAL_CONTENIDO = {
       "Revisión mensual de capacidad de Diseño y Estrategia de Marca",
       "Ajustar la carga del área a lo comprometido",
       "Mensual",
-      "Director(a) de Diseño y Estrategia de Marca · gerencias de Diseño y Estrategia de Marca · Gerente Corporativo(a) de Mercadeo",
+      "Director Corporativo de Diseño y Estrategia de Marca · gerencias de Diseño y Estrategia de Marca · Director de Mercadeo",
       "Toda urgencia muestra qué compromiso desplaza; qué se contrata con freelancers",
       "Horas comprometidas y disponibles, solicitudes abiertas",
       "Capacidad del mes siguiente aprobada"
@@ -47891,7 +47891,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión regional mensual de planificación",
       "Alinear las campañas y acciones del mes siguiente en cada país",
       "Mensual",
-      "Gerente Corporativo(a) de Mercadeo · gerencias de Mercadeo de cada país · Gerente de Marca Casio · Cuentas Clave y Trade · socio de Costa Rica",
+      "Director de Mercadeo · gerencias de Mercadeo de cada país · Gerente Corporativo de Marca Casio · Cuentas Clave y Trade · socio de Costa Rica",
       "Calendario del mes siguiente por país y requerimientos al equipo creativo",
       "Fechas locales, lanzamientos y promociones de cada país",
       "Plan mensual por país en la base de Lark"
@@ -47900,7 +47900,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión regional mensual de resultados",
       "Revisar lo ejecutado en el mes y sus aprendizajes",
       "Mensual",
-      "Gerente Corporativo(a) de Mercadeo · gerencias de Mercadeo de cada país · Insights y ROI · E-commerce y Growth",
+      "Director de Mercadeo · gerencias de Mercadeo de cada país · Insights y ROI · E-commerce y Growth",
       "Qué se repite, qué se ajusta",
       "Base de inversión y resultados y reportes de país",
       "Aprendizajes y ajustes registrados"
@@ -47909,7 +47909,7 @@ window.MANUAL_CONTENIDO = {
       "Estatus semanal por país",
       "Seguir la ejecución de campañas y resolver bloqueos",
       "Semanal (30 minutos)",
-      "Gerente Corporativo(a) de Mercadeo · Gerente de Mercadeo (país)",
+      "Director de Mercadeo · Gerente de Mercadeo",
       "Prioridades de la semana",
       "Campañas en curso",
       "Acuerdos registrados en Lark"
@@ -47918,7 +47918,7 @@ window.MANUAL_CONTENIDO = {
       "Estatus y tráfico creativo",
       "Priorizar la cola de Diseño y Estrategia de Marca contra el calendario común",
       "Semanal (lunes)",
-      "Director(a) de Arte · Diseño de Identidad de Marca · Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+      "Gerente Corporativo de Diseño y Creatividad · Gerente Corporativo de Diseño y Creatividad",
       "Orden de atención del tráfico creativo",
       "Base de tráfico creativo",
       "Prioridades de la semana"
@@ -47927,7 +47927,7 @@ window.MANUAL_CONTENIDO = {
       "Reporte mensual de mercadeo a la Junta Directiva",
       "Rendir cuentas de resultados e inversión y aprobar lo que requiera a la dirección",
       "Mensual",
-      "Gerente Corporativo(a) de Mercadeo · Junta Directiva",
+      "Director de Mercadeo · Junta Directiva",
       "Ajustes de presupuesto, prioridades y campañas",
       "Plan mensual con resultados contra forecast y objetivos",
       "Decisiones registradas"
@@ -47945,7 +47945,7 @@ window.MANUAL_CONTENIDO = {
       "Sincronización semanal de visual merchandising",
       "Aprobar y dar retroalimentación a los países de forma ordenada",
       "Semanal (lunes, con cierre los viernes)",
-      "Gerente de Visual Merchandising · coordinadoras regionales",
+      "Gerente Corporativo de Visual Merchandising · coordinadoras regionales",
       "Aprobaciones de la semana y prioridades",
       "Resumen consolidado por país",
       "Prioridades y compromisos de la semana"
@@ -47954,7 +47954,7 @@ window.MANUAL_CONTENIDO = {
       "Revisión semestral con Casio Brasil",
       "Cerrar el semestre y aprobar el siguiente plan de Casio",
       "Semestral",
-      "Gerente de Marca Casio · gerencias de país · Casio Brasil",
+      "Gerente Corporativo de Marca Casio · gerencias de país · Casio Brasil",
       "Aprobación del plan y del presupuesto del semestre",
       "Rendición del presupuesto y resultados",
       "Plan semestral aprobado"
@@ -47963,7 +47963,7 @@ window.MANUAL_CONTENIDO = {
       "Auditoría semestral de marca",
       "Medir la coherencia de la marca en todos los canales",
       "Semestral",
-      "Director(a) de Diseño y Estrategia de Marca · Director(a) Creativo(a) · Creatividad y Contenido Audiovisual · Gerente de Visual Merchandising · Gerente Corporativo(a) de Mercadeo",
+      "Director Corporativo de Diseño y Estrategia de Marca · Gerente Corporativo de Diseño y Creatividad · Gerente Corporativo de Visual Merchandising · Director de Mercadeo",
       "Correcciones por área y revisión del manual",
       "Auditoría con puntaje por canal y país",
       "Correcciones con responsable y fecha"
@@ -48250,87 +48250,87 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "16.1 Planificación del plan anual de mercadeo y del presupuesto",
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Junta Directiva (Cubitt) · Casio Brasil (Casio)",
-      "Gerente de Mercadeo (país) · Director(a) de Diseño y Estrategia de Marca · Gerente de E-commerce y Growth · Gerente Regional Comercial / Retail · Gerente de Proyectos (PMO)",
-      "Gerente de Marca Casio"
+      "Gerente de Mercadeo · Director Corporativo de Diseño y Estrategia de Marca · Gerente de Unidad de Negocio de E-commerce y Growth · Gerente Corporativo Comercial · Gerente de Proyectos",
+      "Gerente Corporativo de Marca Casio"
      ],
      [
       "16.2 Desarrollo y ejecución de campañas",
-      "Gerente Corporativo(a) de Mercadeo (Cubitt) · Gerente de Marca Casio (Casio) · Director(a) Creativo(a) · Creatividad y Contenido Audiovisual · Diseñador(a) (Diseño y Estrategia de Marca)",
-      "Gerente Corporativo(a) de Mercadeo (negocio) · Director(a) de Diseño y Estrategia de Marca (calidad) · Junta Directiva (alto alcance) · Casio Brasil (Casio)",
-      "Trafficker de campañas (Mercadeo) · Gerente de Visual Merchandising · Gerente de E-commerce y Growth · Gerente de Cuentas Clave y Trade",
-      "Gerente Regional Comercial / Retail · gerencias de país"
+      "Director de Mercadeo (Cubitt) · Gerente Corporativo de Marca Casio (Casio) · Gerente Corporativo de Diseño y Creatividad · Analista de Contenido y Diseño",
+      "Director de Mercadeo (negocio) · Director Corporativo de Diseño y Estrategia de Marca (calidad) · Junta Directiva (alto alcance) · Casio Brasil (Casio)",
+      "Especialista de Mercadeo (Pauta) · Gerente Corporativo de Visual Merchandising · Gerente de Unidad de Negocio de E-commerce y Growth · Gerente de Unidad de Negocio de Activación y Contenido",
+      "Gerente Corporativo Comercial · gerencias de país"
      ],
      [
       "16.3 Gestión de solicitudes y tráfico creativo",
-      "Director(a) de Arte · Diseño de Identidad de Marca · Diseñador(a) (Diseño y Estrategia de Marca)",
-      "Director(a) de Diseño y Estrategia de Marca",
+      "Gerente Corporativo de Diseño y Creatividad · Analista de Contenido y Diseño",
+      "Director Corporativo de Diseño y Estrategia de Marca",
       "Área solicitante",
-      "Gerente de Mercadeo (país)"
+      "Gerente de Mercadeo"
      ],
      [
       "16.4 Adaptación local y despliegue por país de la comunicación regional",
-      "Coordinador(a) de Marca (país) · Diseñador(a) creativo(a) local (Mercadeo país)",
-      "Gerente de Mercadeo (país)",
-      "Gerente Corporativo(a) de Mercadeo · Gerente de E-commerce (país) · Coordinador(a) de Visual Merchandising (país)",
-      "Gerente Regional Comercial / Retail"
+      "Coordinador de Mercadeo · Analista de Contenido y Diseño",
+      "Gerente de Mercadeo",
+      "Director de Mercadeo · Gerente de E-Commerce · Coordinador de Mercadeo (VM)",
+      "Gerente Corporativo Comercial"
      ],
      [
       "16.5 Gestión de contenido, redes sociales y comunidad",
-      "Coordinador(a) de Social y Contenido (país) · Creador(a) de contenido (Social y Contenido) · Analista de Social y Contenido (comunidad)",
-      "Gerente de Mercadeo (país)",
-      "Coordinador(a) de Soporte / Servicio al Cliente · Gerente de E-commerce (país) · Diseñador(a) (Diseño y Estrategia de Marca)",
+      "Coordinador de Mercadeo (Social) · Analista de Contenido y Diseño (Contenido) · Analista de Contenido y Diseño (Comunidad)",
+      "Gerente de Mercadeo",
+      "Coordinador de Servicio al Cliente · Gerente de E-Commerce · Analista de Contenido y Diseño",
       "Gerente de Social y Contenido"
      ],
      [
       "16.6 Gestión de influencers, embajadores y alianzas de marca",
-      "Analista de Influencers (Social y Contenido) · Gerente de Cuentas Clave y Trade en alianzas",
-      "Gerente de Mercadeo (país) · Junta Directiva (embajadores)",
-      "Coordinador(a) de Social y Contenido (país) · Director(a) Comercial Mayorista (Cubitt) · Gestión Legal",
-      "Gerente Corporativo(a) de Mercadeo"
+      "Analista de Contenido y Diseño (Influencers) · Gerente de Unidad de Negocio de Activación y Contenido en alianzas",
+      "Gerente de Mercadeo · Junta Directiva (embajadores)",
+      "Coordinador de Mercadeo (Social) · Director(a) Comercial Mayorista (Cubitt) · Gestión Legal",
+      "Director de Mercadeo"
      ],
      [
       "16.7 Visual merchandising y ejecución de la imagen en punto de venta",
-      "Coordinador(a) de Visual Merchandising (país) · Ejecutivo(a) de Visual Merchandising",
-      "Gerente de Visual Merchandising",
-      "Gerente de Visual Merchandising · Gerente Regional Comercial / Retail · Analista/Ejecutivo(a) Comercial · Compras Internas · Procura",
-      "Gerente Corporativo(a) de Mercadeo"
+      "Coordinador de Mercadeo (VM) · Ejecutivo de Visual Merchandising",
+      "Gerente Corporativo de Visual Merchandising",
+      "Gerente Corporativo de Visual Merchandising · Gerente Corporativo Comercial · Ejecutivo Comercial · Compras Internas · Procura",
+      "Director de Mercadeo"
      ],
      [
       "16.8 Reportería de mercadeo y medición del desempeño de marca",
-      "Analista de Insights y ROI · Gerente de Mercadeo (país)",
-      "Gerente Corporativo(a) de Mercadeo",
-      "Analista de Sistemas / Datos · Gerente de Marca Casio · Gerente de E-commerce y Growth",
+      "Gerente de Unidad de Negocio de Insights y ROI · Gerente de Mercadeo",
+      "Director de Mercadeo",
+      "Analista de Tecnología y Sistemas · Gerente Corporativo de Marca Casio · Gerente de Unidad de Negocio de E-commerce y Growth",
       "Junta Directiva · Casio Brasil"
      ],
      [
       "16.9 Gestión de la identidad y del sistema de marca",
-      "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual · Director(a) de Arte · Diseño de Identidad de Marca",
-      "Director(a) de Diseño y Estrategia de Marca · Presidencia (posicionamiento)",
-      "Gerente Corporativo(a) de Mercadeo · Gerente Corporativo(a) de Desarrollo y Calidad de Productos · Gerente de Visual Merchandising",
+      "Gerente Corporativo de Diseño y Creatividad · Gerente Corporativo de Diseño y Creatividad",
+      "Director Corporativo de Diseño y Estrategia de Marca · Presidencia (posicionamiento)",
+      "Director de Mercadeo · Gerente Corporativo de Desarrollo y Calidad de Productos · Gerente Corporativo de Visual Merchandising",
       "Equipos, proveedores, franquiciados y socios"
      ],
      [
       "16.10 Producción central de contenido visual",
-      "Gerente de Visual Merchandising · Director(a) de Arte · Diseño de Identidad de Marca · freelancers",
-      "Director(a) de Diseño y Estrategia de Marca (plan) · Director(a) Creativo(a) · Creatividad y Contenido Audiovisual (calidad)",
-      "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual · Logística",
+      "Gerente Corporativo de Visual Merchandising · Gerente Corporativo de Diseño y Creatividad · freelancers",
+      "Director Corporativo de Diseño y Estrategia de Marca (plan) · Gerente Corporativo de Diseño y Creatividad (calidad)",
+      "Gerente Corporativo de Diseño y Creatividad · Logística",
       "Áreas solicitantes"
      ],
      [
       "16.11 Diseño de espacios comerciales y estándares de exhibición",
-      "Gerente de Visual Merchandising · agencia de interiores",
-      "Director(a) de Diseño y Estrategia de Marca · Junta Directiva (GO de nuevos espacios)",
-      "Gerente de Visual Merchandising · Retail · Cuentas Clave y Trade",
+      "Gerente Corporativo de Visual Merchandising · agencia de interiores",
+      "Director Corporativo de Diseño y Estrategia de Marca · Junta Directiva (GO de nuevos espacios)",
+      "Gerente Corporativo de Visual Merchandising · Retail · Cuentas Clave y Trade",
       "PMO"
      ],
      [
       "16.12 Diseño de producto digital",
-      "Gerente Corporativo(a) de Desarrollo y Calidad de Productos · Diseñador(a) digital (freelance)",
-      "Director(a) de Diseño y Estrategia de Marca (calidad) · área solicitante (negocio)",
-      "Especialista de Tecnología (Web/Infraestructura) · Innovación y Desarrollo de Productos",
-      "Gerente de E-commerce y Growth"
+      "Gerente Corporativo de Desarrollo y Calidad de Productos · Diseñador digital (freelance)",
+      "Director Corporativo de Diseño y Estrategia de Marca (calidad) · área solicitante (negocio)",
+      "Especialista de Tecnología · Innovación y Desarrollo de Productos",
+      "Gerente de Unidad de Negocio de E-commerce y Growth"
      ]
     ],
     "catalogo_sistemas": [
@@ -48338,31 +48338,31 @@ window.MANUAL_CONTENIDO = {
       "Lark",
       "Solicitudes, tráfico, calendarios, presupuesto, cuadro de pauta, influencers, reportes, aprobaciones y bases de visual merchandising",
       "16.1 a 16.8",
-      "Gerente Corporativo(a) de Mercadeo · Gerente de Visual Merchandising"
+      "Director de Mercadeo · Gerente Corporativo de Visual Merchandising"
      ],
      [
       "Google Ads · Merchant Center · Analytics",
       "Pauta de búsqueda y Performance Max, catálogo y medición web",
       "16.2 · 16.8",
-      "Analista de Insights y ROI · Gerente de E-commerce y Growth"
+      "Gerente de Unidad de Negocio de Insights y ROI · Gerente de Unidad de Negocio de E-commerce y Growth"
      ],
      [
       "Meta Business Suite · Ads Manager",
       "Pauta en Facebook, Instagram y WhatsApp",
       "16.2 · 16.8",
-      "Analista de Insights y ROI · Gerente de E-commerce y Growth"
+      "Gerente de Unidad de Negocio de Insights y ROI · Gerente de Unidad de Negocio de E-commerce y Growth"
      ],
      [
       "AdRoll · TikTok Ads",
       "Pauta complementaria",
       "16.2 · 16.8",
-      "Analista de Insights y ROI · Gerente de E-commerce y Growth"
+      "Gerente de Unidad de Negocio de Insights y ROI · Gerente de Unidad de Negocio de E-commerce y Growth"
      ],
      [
       "ActiveCampaign",
       "Email marketing por país y marca",
       "16.2 · 16.8",
-      "Analista de Insights y ROI · Gerente de E-commerce y Growth"
+      "Gerente de Unidad de Negocio de Insights y ROI · Gerente de Unidad de Negocio de E-commerce y Growth"
      ],
      [
       "Instagram · TikTok · Facebook · YouTube · Strava",
@@ -48380,31 +48380,31 @@ window.MANUAL_CONTENIDO = {
       "Tablero de inversión y resultados",
       "Vista integrada de pauta, e-commerce, redes y email; herramienta y alojamiento no documentados",
       "16.8",
-      "Analista de Insights y ROI · Gerente de E-commerce y Growth"
+      "Gerente de Unidad de Negocio de Insights y ROI · Gerente de Unidad de Negocio de E-commerce y Growth"
      ],
      [
       "Odoo",
       "Ventas, inventario y pedidos de mercancía para marketing",
       "16.1 · 16.6 · 16.7 · 16.8",
-      "Gerente de Tecnología / Sistemas (macroproceso 14)"
+      "Gerente de Tecnología y Sistemas (macroproceso 14)"
      ],
      [
       "Dropbox · Google Drive",
       "Repositorio de piezas y material de campaña",
       "16.2 · 16.3 · 16.4",
-      "Director(a) de Arte · Diseño de Identidad de Marca"
+      "Gerente Corporativo de Diseño y Creatividad"
      ],
      [
       "Biblioteca de activos de marca",
       "Versión vigente, derechos y vencimiento de piezas, plantillas y manuales",
       "16.2 · 16.3 · 16.4 · 16.9 · 16.10 · 16.11",
-      "Director(a) de Arte · Diseño de Identidad de Marca"
+      "Gerente Corporativo de Diseño y Creatividad"
      ],
      [
       "Herramienta de diseño y prototipado",
       "Sistema de diseño digital, prototipos y especificaciones",
       "16.12",
-      "Gerente Corporativo(a) de Desarrollo y Calidad de Productos"
+      "Gerente Corporativo de Desarrollo y Calidad de Productos"
      ]
     ],
     "interfaces_detalle": [
@@ -48723,16 +48723,16 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Corporativo(a) de Mercadeo",
+     "dueno": "Director de Mercadeo",
      "participantes": [
       "Junta Directiva — aprueba el presupuesto y el plan de Cubitt.",
       "Casio Brasil — aprueba el plan semestral de Casio.",
-      "Gerente de Marca Casio — consolida y somete el plan semestral de Casio.",
-      "Gerente de Mercadeo (país) — propone el plan de su país con un objetivo por acción, con sus coordinaciones de marca (la de Marca Cubitt para Cubitt).",
-      "Director(a) de Diseño y Estrategia de Marca — estima el costo de producción de diseño, la capacidad y las fechas del calendario.",
-      "Gerente de E-commerce y Growth — planifica la pauta de performance y la consolida con la de marca.",
-      "Gerente Regional Comercial / Retail — alinea el plan con el calendario comercial y de promociones.",
-      "Gerente de Proyectos (PMO) — comparte el calendario anual de lanzamientos."
+      "Gerente Corporativo de Marca Casio — consolida y somete el plan semestral de Casio.",
+      "Gerente de Mercadeo — propone el plan de su país con un objetivo por acción, con sus coordinaciones de marca (la de Marca Cubitt para Cubitt).",
+      "Director Corporativo de Diseño y Estrategia de Marca — estima el costo de producción de diseño, la capacidad y las fechas del calendario.",
+      "Gerente de Unidad de Negocio de E-commerce y Growth — planifica la pauta de performance y la consolida con la de marca.",
+      "Gerente Corporativo Comercial — alinea el plan con el calendario comercial y de promociones.",
+      "Gerente de Proyectos — comparte el calendario anual de lanzamientos."
      ],
      "evidencia": [
       "E-22",
@@ -48759,42 +48759,42 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Marca Casio",
+       "rol": "Gerente Corporativo de Marca Casio",
        "texto": "Consolida con cada país el plan semestral de Casio —acciones, presupuesto y metas de venta por cliente y por tienda propia— y lo somete a Casio Brasil; una vez aprobado, lo incorpora al calendario como marco fijo de la marca."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Comparte el calendario anual de lanzamientos con la categoría de cada producto —nuevo, mejora de uno existente o color nuevo— y su fecha estimada de llegada por país, para que las campañas se preparen con al menos ocho semanas de anticipación."
       },
       {
        "id": "a4",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
-       "texto": "Mapea el calendario anual por marca y país —el de Cubitt directamente, con su plan de marca, su portafolio y sus lanzamientos; el de Casio con el Gerente de Marca Casio, sobre el plan semestral aprobado—: campañas fijas de temporada y efemérides, lanzamientos, eventos y patrocinios seleccionados y acciones con clientes clave, cuidando que varios lanzamientos no coincidan en el mismo mes."
+       "rol": "Director de Mercadeo",
+       "texto": "Mapea el calendario anual por marca y país —el de Cubitt directamente, con su plan de marca, su portafolio y sus lanzamientos; el de Casio con el Gerente Corporativo de Marca Casio, sobre el plan semestral aprobado—: campañas fijas de temporada y efemérides, lanzamientos, eventos y patrocinios seleccionados y acciones con clientes clave, cuidando que varios lanzamientos no coincidan en el mismo mes."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Propone, con sus coordinaciones de marca —la de Marca Cubitt para Cubitt—, el plan de su país sobre ese calendario: acciones por mes, eventos y activaciones, influencers y atletas, vallas, trade con clientes y montajes de visual merchandising, con el presupuesto de cada rubro y un objetivo medible para cada acción."
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Revisa que el plan acompañe el calendario comercial y de promociones de cada canal, señala los meses de mayor venta para concentrar lanzamientos y las categorías de baja rotación que conviene reforzar con exhibición."
       },
       {
        "id": "a7",
-       "rol": "Director(a) de Diseño y Estrategia de Marca",
+       "rol": "Director Corporativo de Diseño y Estrategia de Marca",
        "texto": "Estima para el calendario el costo de producción de diseño, la capacidad del equipo interno y de los freelancers y las fechas de entrega de cada campaña y lanzamiento, y señala lo que no cabe para que se reprograme o se contrate."
       },
       {
        "id": "a8",
-       "rol": "Gerente de E-commerce y Growth",
+       "rol": "Gerente de Unidad de Negocio de E-commerce y Growth",
        "texto": "Planifica la pauta de performance del año por país y mes —adquisición, audiencias y remarketing para vender en línea— y la cruza con la pauta de marca que propone mercadeo (awareness y lanzamientos), para que Finanzas consolide las dos sin contar doble."
       },
       {
        "id": "a9",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Consolida el plan —calendario, inversión por marca, país, rubro y canal con su retorno esperado, objetivos por marca, presupuesto de producción de diseño y el peso de la inversión sobre la venta— y lo presenta a la Junta Directiva para su aprobación."
       },
       {
@@ -48804,25 +48804,25 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a11",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Publica el plan aprobado en las bases de calendario y presupuesto de Lark, lo baja a cada país en la reunión mensual y lo revisa cada trimestre contra los objetivos para reasignar la inversión hacia los países, canales y productos con mejor retorno."
       },
       {
        "id": "a12",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Controla cada mes la ejecución del presupuesto por rubro, justifica ante la gerencia corporativa cualquier movimiento entre rubros y, al cierre del año, reporta cada inversión con el resultado que produjo."
       }
      ],
      "diagrama": {
       "carriles": [
        "Junta Directiva",
-       "Gerente de Marca Casio",
-       "Gerente de Proyectos (PMO)",
-       "Gerente Corporativo(a) de Mercadeo",
-       "Gerente de Mercadeo (país)",
-       "Gerente Regional Comercial / Retail",
-       "Director(a) de Diseño y Estrategia de Marca",
-       "Gerente de E-commerce y Growth"
+       "Gerente Corporativo de Marca Casio",
+       "Gerente de Proyectos",
+       "Director de Mercadeo",
+       "Gerente de Mercadeo",
+       "Gerente Corporativo Comercial",
+       "Director Corporativo de Diseño y Estrategia de Marca",
+       "Gerente de Unidad de Negocio de E-commerce y Growth"
       ],
       "nodos": [
        {
@@ -48839,19 +48839,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Marca Casio",
+        "carril": "Gerente Corporativo de Marca Casio",
         "tipo": "tarea",
         "n": "Consolidar y someter el plan semestral de Casio"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Compartir el calendario de lanzamientos"
        },
        {
         "id": "n4",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Mapear el calendario anual por marca y país",
         "sistemas": [
@@ -48860,31 +48860,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Proponer el plan del país con objetivos por acción"
        },
        {
         "id": "n6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Revisar la alineación con el calendario comercial"
        },
        {
         "id": "n7",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "tarea",
         "n": "Estimar costo, capacidad y fechas de producción"
        },
        {
         "id": "n7b",
-        "carril": "Gerente de E-commerce y Growth",
+        "carril": "Gerente de Unidad de Negocio de E-commerce y Growth",
         "tipo": "tarea",
         "n": "Planificar la pauta de performance"
        },
        {
         "id": "n8",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Consolidar y presentar el plan"
        },
@@ -48902,7 +48902,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Publicar el plan y revisarlo cada trimestre",
         "sistemas": [
@@ -48911,7 +48911,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Controlar la ejecución mensual por rubro",
         "sistemas": [
@@ -48920,7 +48920,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "fin",
         "n": "Plan anual aprobado y en ejecución"
        }
@@ -49053,35 +49053,35 @@ window.MANUAL_CONTENIDO = {
        "Ejecución del presupuesto",
        "Presupuesto ejecutado ÷ presupuesto aprobado, por país y rubro",
        "Mensual",
-       "Gerente de Mercadeo (país)",
+       "Gerente de Mercadeo",
        "Entre 95 % y 105 % al cierre del año"
       ],
       [
        "Cumplimiento del calendario de campañas",
        "Campañas ejecutadas en su fecha ÷ campañas planificadas",
        "Trimestral",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "≥ 90 %"
       ],
       [
        "Acciones con objetivo y resultado registrados",
        "Acciones del plan con objetivo y resultado en Lark ÷ acciones ejecutadas",
        "Trimestral",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "100 %"
       ],
       [
        "Inversión fuera del plan",
        "Inversión aprobada fuera del plan anual ÷ presupuesto aprobado",
        "Trimestral",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "Tendencia a la baja; referencia ≤ 10 %"
       ],
       [
        "Reasignación por retorno",
        "Inversión movida en la revisión trimestral hacia países, canales o productos de mejor retorno ÷ inversión revisada",
        "Trimestral",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "Referencia de seguimiento"
       ]
      ]
@@ -49095,18 +49095,18 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Corporativo(a) de Mercadeo",
+     "dueno": "Director de Mercadeo",
      "participantes": [
-      "Gerente de Marca Casio — en las campañas de Casio levanta el brief con la línea de la casa matriz y cierra la campaña con su resultado.",
-      "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual — concepto, territorio visual y copy, con la dirección de arte.",
-      "Diseñador(a) (Diseño y Estrategia de Marca) — key visual, adaptaciones y piezas; la foto, el video principal y el 3D se encargan por el proceso 16.10.",
-      "Director(a) de Diseño y Estrategia de Marca — aprueba la calidad de las piezas clave antes de su salida.",
+      "Gerente Corporativo de Marca Casio — en las campañas de Casio levanta el brief con la línea de la casa matriz y cierra la campaña con su resultado.",
+      "Gerente Corporativo de Diseño y Creatividad — concepto, territorio visual y copy, con la dirección de arte.",
+      "Analista de Contenido y Diseño — key visual, adaptaciones y piezas; la foto, el video principal y el 3D se encargan por el proceso 16.10.",
+      "Director Corporativo de Diseño y Estrategia de Marca — aprueba la calidad de las piezas clave antes de su salida.",
       "Junta Directiva — aprueba los lanzamientos y las campañas de alto alcance de Cubitt.",
       "Casio Brasil — aprueba las campañas de Casio.",
-      "Trafficker de campañas (Mercadeo) — monta y optimiza la pauta de marca.",
-      "Gerente de Visual Merchandising — lleva la campaña al punto de venta (proceso 16.7).",
-      "Gerente de E-commerce y Growth — su plan digital y la pauta de performance del lanzamiento.",
-      "Director(a) Comercial Mayorista (Cubitt) y Gerente de Cuentas Clave y Trade — participación de clientes clave en los lanzamientos."
+      "Especialista de Mercadeo (Pauta) — monta y optimiza la pauta de marca.",
+      "Gerente Corporativo de Visual Merchandising — lleva la campaña al punto de venta (proceso 16.7).",
+      "Gerente de Unidad de Negocio de E-commerce y Growth — su plan digital y la pauta de performance del lanzamiento.",
+      "Director(a) Comercial Mayorista (Cubitt) y Gerente de Unidad de Negocio de Activación y Contenido — participación de clientes clave en los lanzamientos."
      ],
      "evidencia": [
       "E-22",
@@ -49129,22 +49129,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
-       "texto": "Levanta el brief en Lark —un solo objetivo medible y el criterio con que se evaluará, público, insight, mensaje, oferta, mercados, formatos, fecha real de salida, presupuesto y el único aprobador de negocio— desde el calendario anual, un lanzamiento aprobado o una acción con cliente clave. En Casio lo levanta el Gerente de Marca Casio, con la línea de la casa matriz."
+       "rol": "Director de Mercadeo",
+       "texto": "Levanta el brief en Lark —un solo objetivo medible y el criterio con que se evaluará, público, insight, mensaje, oferta, mercados, formatos, fecha real de salida, presupuesto y el único aprobador de negocio— desde el calendario anual, un lanzamiento aprobado o una acción con cliente clave. En Casio lo levanta el Gerente Corporativo de Marca Casio, con la línea de la casa matriz."
       },
       {
        "id": "a2",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Verifica que el brief esté completo —si falta información no pasa a producción—, investiga la categoría y la competencia y presenta, con la dirección de arte, tres territorios visuales con referencias de color, luz, composición y tono."
       },
       {
        "id": "a3",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Define el concepto, el tagline, el copy y la primera expresión visual —el concepto y su arte se presentan juntos— y la bajada por canal: pieza principal, estáticas, reels, video, email, banners y material de punto de venta, en fases de expectativa, lanzamiento y sostenimiento."
       },
       {
        "id": "a4",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Revisa que el concepto cumpla el brief y el presupuesto —es el aprobador de negocio salvo que el brief nombre otro— y, en los lanzamientos y campañas de alto alcance de Cubitt, lo presenta a la Junta Directiva; las campañas de Casio, a Casio Brasil."
       },
       {
@@ -49154,60 +49154,60 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Diseñador(a) (Diseño y Estrategia de Marca)",
+       "rol": "Analista de Contenido y Diseño",
        "texto": "Produce el key visual, las adaptaciones y las piezas según el manual de marca —la foto, el video principal y el 3D por el proceso 16.10—, controla textos, precios, medidas y logotipo, contrasta cada atributo con la ficha técnica y archiva los finales en la biblioteca de activos."
       },
       {
        "id": "a7",
-       "rol": "Director(a) de Diseño y Estrategia de Marca",
+       "rol": "Director Corporativo de Diseño y Estrategia de Marca",
        "texto": "Aprueba la calidad de las piezas clave antes de su salida; Producto valida los atributos técnicos que se afirman. La aprobación de calidad no reabre el concepto ya aprobado por el negocio."
       },
       {
        "id": "a8",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Comparte con los países el paquete de la campaña —piezas, lineamientos, enlaces y fechas— con el tiempo que exige su adaptación local, que sigue el proceso 16.4, y coordina el lanzamiento: Cuentas Clave y Trade activa las cuentas, E-commerce y Growth la web y la pauta de performance."
       },
       {
        "id": "a9",
-       "rol": "Trafficker de campañas (Mercadeo)",
+       "rol": "Especialista de Mercadeo (Pauta)",
        "texto": "Monta la pauta de marca con el registro completo en el cuadro de Lark —texto, pieza, landing, llamado a la acción, presupuesto y fechas—, verifica que la medición funcione y activa las campañas en Meta y Google."
       },
       {
        "id": "a10",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Recibe la pieza principal aprobada y la guía de exhibición de Diseño y Estrategia de Marca, y coordina la producción e instalación del material de punto de venta para que esté en tiendas y clientes del mayor el día de salida, según el proceso 16.7."
       },
       {
        "id": "a11",
-       "rol": "Trafficker de campañas (Mercadeo)",
+       "rol": "Especialista de Mercadeo (Pauta)",
        "texto": "Sigue el rendimiento durante la campaña —cada día en las plataformas y cada semana por campaña—, pausa lo que no rinde, escala con cuidado lo que sí y pide a Diseño y Estrategia de Marca la rotación de las piezas desgastadas."
       },
       {
        "id": "a12",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
-       "texto": "Cierra la campaña con el resultado contra su objetivo —venta, alcance, tráfico, inversión y, con Insights y ROI, la venta incremental—, identifica las piezas que mejor funcionaron y registra los aprendizajes en Lark para el siguiente ciclo. En Casio cierra la campaña el Gerente de Marca Casio, que la incluye en el reporte a Casio Brasil."
+       "rol": "Director de Mercadeo",
+       "texto": "Cierra la campaña con el resultado contra su objetivo —venta, alcance, tráfico, inversión y, con Insights y ROI, la venta incremental—, identifica las piezas que mejor funcionaron y registra los aprendizajes en Lark para el siguiente ciclo. En Casio cierra la campaña el Gerente Corporativo de Marca Casio, que la incluye en el reporte a Casio Brasil."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Gerente Corporativo de Diseño y Creatividad",
+       "Director de Mercadeo",
        "Junta Directiva",
-       "Diseñador(a) (Diseño y Estrategia de Marca)",
-       "Director(a) de Diseño y Estrategia de Marca",
-       "Trafficker de campañas (Mercadeo)",
-       "Gerente de Visual Merchandising"
+       "Analista de Contenido y Diseño",
+       "Director Corporativo de Diseño y Estrategia de Marca",
+       "Especialista de Mercadeo (Pauta)",
+       "Gerente Corporativo de Visual Merchandising"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "inicio",
-        "n": "Campaña del calendario, lanzamiento o acción con cliente"
+        "n": "Campaña, lanzamiento o acción comercial"
        },
        {
         "id": "n1",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Levantar el brief de la campaña",
         "sistemas": [
@@ -49216,31 +49216,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "decision",
         "n": "¿Brief completo?"
        },
        {
         "id": "n2b",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "fin",
         "n": "Brief devuelto para completarse"
        },
        {
         "id": "n3",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Investigar y presentar tres territorios visuales"
        },
        {
         "id": "n4",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Definir concepto, copy y piezas por canal"
        },
        {
         "id": "n5",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Aprobar que el concepto cumpla el brief"
        },
@@ -49258,7 +49258,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Diseñador(a) (Diseño y Estrategia de Marca)",
+        "carril": "Analista de Contenido y Diseño",
         "tipo": "tarea",
         "n": "Producir key visual y piezas",
         "sistemas": [
@@ -49267,19 +49267,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7b",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "tarea",
         "n": "Aprobar la calidad de las piezas clave"
        },
        {
         "id": "n8",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Compartir el paquete y coordinar el lanzamiento"
        },
        {
         "id": "n9",
-        "carril": "Trafficker de campañas (Mercadeo)",
+        "carril": "Especialista de Mercadeo (Pauta)",
         "tipo": "tarea",
         "n": "Montar y activar la pauta de marca",
         "sistemas": [
@@ -49290,19 +49290,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Coordinar el material de punto de venta"
        },
        {
         "id": "n11",
-        "carril": "Trafficker de campañas (Mercadeo)",
+        "carril": "Especialista de Mercadeo (Pauta)",
         "tipo": "tarea",
         "n": "Optimizar la pauta durante la campaña"
        },
        {
         "id": "n12",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Medir el resultado y registrar aprendizajes",
         "sistemas": [
@@ -49311,7 +49311,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n13",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "fin",
         "n": "Campaña desplegada y medida"
        }
@@ -49446,28 +49446,28 @@ window.MANUAL_CONTENIDO = {
        "Campañas publicadas en fecha",
        "Campañas publicadas en la fecha comprometida ÷ campañas planificadas",
        "Mensual",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "≥ 90 %"
       ],
       [
        "Tasa de retrabajo creativo",
        "Piezas con más de una ronda de cambios ÷ piezas entregadas",
        "Mensual",
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "Gerente Corporativo de Diseño y Creatividad",
        "Tendencia a la baja"
       ],
       [
        "Campañas con un solo aprobador de negocio",
        "Campañas cuyo brief nombra un aprobador y se aprobaron sin segunda ronda de opiniones ÷ campañas del período",
        "Trimestral",
-       "Director(a) de Diseño y Estrategia de Marca",
+       "Director Corporativo de Diseño y Estrategia de Marca",
        "100 %"
       ],
       [
        "Resultado contra objetivo",
        "Resultado logrado ÷ objetivo del brief",
        "Por campaña",
-       "Gerente Corporativo(a) de Mercadeo (en Casio, Gerente de Marca Casio)",
+       "Director de Mercadeo / Gerente Corporativo de Marca Casio",
        "≥ 100 %"
       ]
      ]
@@ -49495,32 +49495,32 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Director(a) de Arte · Diseño de Identidad de Marca",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Revisa que la solicitud traiga la información completa y la prioriza contra el calendario común y la capacidad del mes; si falta información, la aclara en el mismo hilo de Lark antes de pasarla a diseño. Una urgencia se acepta mostrando qué compromiso desplaza."
       },
       {
        "id": "a3",
-       "rol": "Director(a) de Arte · Diseño de Identidad de Marca",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Asigna la solicitud en la base de tráfico creativo al diseñador interno o freelance que corresponde, según su carga y la disciplina, y fija la fecha de entrega: de tres a cinco días hábiles en las piezas para visual merchandising."
       },
       {
        "id": "a4",
-       "rol": "Diseñador(a) (Diseño y Estrategia de Marca)",
+       "rol": "Analista de Contenido y Diseño",
        "texto": "Desarrolla la pieza según el manual de marca —Cubitt o los lineamientos de Casio—, reutiliza cuando aplica piezas de la biblioteca de activos y la presenta para revisión en el hilo de la solicitud."
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Arte · Diseño de Identidad de Marca",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Revisa la coherencia visual y la calidad contra el manual y pide al solicitante que confirme por escrito en la solicitud precios, condiciones, vigencia o unidades ofertadas de cada promoción; todo cambio se pide por escrito."
       },
       {
        "id": "a6",
-       "rol": "Diseñador(a) (Diseño y Estrategia de Marca)",
+       "rol": "Analista de Contenido y Diseño",
        "texto": "Aplica los ajustes pedidos y entrega la versión final con nombre, formato, peso y medidas correctos, archivada en la biblioteca de activos con su campaña, mercado y vigencia para su reutilización."
       },
       {
        "id": "a7",
-       "rol": "Director(a) de Arte · Diseño de Identidad de Marca",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Cierra la solicitud en Lark, con lo que quedan registrados el tiempo de atención y el volumen atendido, y entrega al solicitante el enlace de la versión final. Con ese registro se hace la revisión mensual de capacidad de la dirección."
       },
       {
@@ -49532,8 +49532,8 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Área solicitante",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
-       "Diseñador(a) (Diseño y Estrategia de Marca)"
+       "Gerente Corporativo de Diseño y Creatividad",
+       "Analista de Contenido y Diseño"
       ],
       "nodos": [
        {
@@ -49553,13 +49553,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Director(a) de Arte · Diseño de Identidad de Marca",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "decision",
         "n": "¿Solicitud completa?"
        },
        {
         "id": "n2b",
-        "carril": "Director(a) de Arte · Diseño de Identidad de Marca",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Aclarar la información faltante",
         "sistemas": [
@@ -49568,7 +49568,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Director(a) de Arte · Diseño de Identidad de Marca",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Priorizar, asignar y fijar la entrega",
         "sistemas": [
@@ -49577,25 +49577,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Diseñador(a) (Diseño y Estrategia de Marca)",
+        "carril": "Analista de Contenido y Diseño",
         "tipo": "tarea",
         "n": "Desarrollar la pieza"
        },
        {
         "id": "n5",
-        "carril": "Director(a) de Arte · Diseño de Identidad de Marca",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Revisar calidad y confirmar textos y precios"
        },
        {
         "id": "n6",
-        "carril": "Director(a) de Arte · Diseño de Identidad de Marca",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "decision",
         "n": "¿Requiere ajustes?"
        },
        {
         "id": "n7",
-        "carril": "Diseñador(a) (Diseño y Estrategia de Marca)",
+        "carril": "Analista de Contenido y Diseño",
         "tipo": "tarea",
         "n": "Ajustar y entregar la versión final",
         "sistemas": [
@@ -49604,7 +49604,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Director(a) de Arte · Diseño de Identidad de Marca",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Cerrar la solicitud y entregar el enlace",
         "sistemas": [
@@ -49731,28 +49731,28 @@ window.MANUAL_CONTENIDO = {
        "Tiempo promedio de entrega de piezas",
        "Fecha de entrega − fecha de solicitud, en días hábiles",
        "Mensual",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
+       "Gerente Corporativo de Diseño y Creatividad",
        "≤ 5 días hábiles en piezas estándar"
       ],
       [
        "Solicitudes entregadas en plazo",
        "Solicitudes entregadas en la fecha fijada ÷ solicitudes cerradas",
        "Mensual",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
+       "Gerente Corporativo de Diseño y Creatividad",
        "≥ 90 %"
       ],
       [
        "Solicitudes que requirieron aclaración",
        "Solicitudes devueltas por información incompleta ÷ solicitudes recibidas",
        "Mensual",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
+       "Gerente Corporativo de Diseño y Creatividad",
        "Tendencia a la baja"
       ],
       [
        "Uso de la capacidad",
        "Horas comprometidas ÷ horas disponibles del equipo interno, por mes",
        "Mensual",
-       "Director(a) de Diseño y Estrategia de Marca",
+       "Director Corporativo de Diseño y Estrategia de Marca",
        "Entre 75 % y 90 %"
       ]
      ]
@@ -49775,69 +49775,69 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Publica el paquete de la campaña que produjo Diseño y Estrategia de Marca —piezas madre, lineamientos, textos, enlaces y fechas— con la anticipación que permite adaptar y tramitar permisos en cada país, y lo presenta en la reunión mensual."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Marca (país)",
+       "rol": "Coordinador de Mercadeo (Marca)",
        "texto": "Identifica lo que debe adaptarse en su país —tono, precios, moneda e impuestos, fechas locales, promociones propias, formatos de marketplaces, de tiendas y de clientes del mayor— y lo registra como solicitud en Lark."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Marca (país)",
+       "rol": "Coordinador de Mercadeo (Marca)",
        "texto": "Inicia en paralelo los permisos que exige la campaña —presentación de la promoción ante la autoridad de protección al consumidor o permisos municipales de publicidad— con el plazo que requiere cada trámite."
       },
       {
        "id": "a4",
-       "rol": "Diseñador(a) creativo(a) local (Mercadeo país)",
+       "rol": "Analista de Contenido y Diseño",
        "texto": "Adapta las piezas a los formatos y condiciones del país sin salirse del manual de marca —banners, pauta en redes, vallas—; lo que cambie el concepto o la identidad de la campaña se consulta antes con Diseño y Estrategia de Marca."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Aprueba las piezas adaptadas y, cuando la campaña incluye una promoción o un descuento local, confirma que cuenta con la aprobación comercial y con el permiso vigente antes de fijar la salida."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Marca (país)",
+       "rol": "Coordinador de Mercadeo (Marca)",
        "texto": "Publica o activa la campaña en los canales del país: redes con Social y Contenido, pauta con el trafficker, web y marketplaces con e-commerce, y tiendas y clientes del mayor con visual merchandising."
       },
       {
        "id": "a7",
-       "rol": "Gerente de E-commerce (país)",
+       "rol": "Gerente de E-Commerce",
        "texto": "Activa en la web y los marketplaces las piezas, promociones y productos en la fecha acordada, informa la promoción a los asesores de venta en línea y avisa si un producto no está disponible o la mecánica no cabe."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Instala el material de la campaña en tiendas y clientes del mayor, confirma que el precio promocional esté cargado en Odoo antes de que la tienda imprima sus etiquetas y registra en Lark la fotografía de cada punto de venta."
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Marca (país)",
+       "rol": "Coordinador de Mercadeo (Marca)",
        "texto": "Reporta la evidencia del despliegue y sube a la biblioteca de activos el material nuevo producido en el país, para que otros mercados lo reutilicen."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Corporativo(a) de Mercadeo",
-       "Coordinador(a) de Marca (país)",
-       "Diseñador(a) creativo(a) local (Mercadeo país)",
-       "Gerente de Mercadeo (país)",
-       "Gerente de E-commerce (país)",
-       "Coordinador(a) de Visual Merchandising (país)"
+       "Director de Mercadeo",
+       "Coordinador de Mercadeo (Marca)",
+       "Analista de Contenido y Diseño",
+       "Gerente de Mercadeo",
+       "Gerente de E-Commerce",
+       "Coordinador de Mercadeo (VM)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "inicio",
         "n": "Campaña aprobada y producida"
        },
        {
         "id": "n1",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Publicar el paquete de la campaña",
         "sistemas": [
@@ -49847,7 +49847,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Marca (país)",
+        "carril": "Coordinador de Mercadeo (Marca)",
         "tipo": "tarea",
         "n": "Identificar las adaptaciones del país",
         "sistemas": [
@@ -49856,43 +49856,43 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Marca (país)",
+        "carril": "Coordinador de Mercadeo (Marca)",
         "tipo": "tarea",
         "n": "Iniciar los permisos requeridos"
        },
        {
         "id": "n4",
-        "carril": "Diseñador(a) creativo(a) local (Mercadeo país)",
+        "carril": "Analista de Contenido y Diseño",
         "tipo": "tarea",
         "n": "Adaptar las piezas al país"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Aprobar las piezas adaptadas"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "decision",
         "n": "¿Lista para salir?"
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Marca (país)",
+        "carril": "Coordinador de Mercadeo (Marca)",
         "tipo": "tarea",
         "n": "Reprogramar la fecha de salida"
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Marca (país)",
+        "carril": "Coordinador de Mercadeo (Marca)",
         "tipo": "tarea",
         "n": "Publicar en los canales del país"
        },
        {
         "id": "n9",
-        "carril": "Gerente de E-commerce (país)",
+        "carril": "Gerente de E-Commerce",
         "tipo": "tarea",
         "n": "Activar web y marketplaces",
         "sistemas": [
@@ -49901,7 +49901,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Instalar el material en tiendas y clientes",
         "sistemas": [
@@ -49910,7 +49910,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) de Marca (país)",
+        "carril": "Coordinador de Mercadeo (Marca)",
         "tipo": "tarea",
         "n": "Reportar evidencia y compartir material",
         "sistemas": [
@@ -49920,7 +49920,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Coordinador(a) de Marca (país)",
+        "carril": "Coordinador de Mercadeo (Marca)",
         "tipo": "fin",
         "n": "Campaña desplegada en el país"
        }
@@ -50038,28 +50038,28 @@ window.MANUAL_CONTENIDO = {
        "Anticipación del paquete",
        "Fecha de salida − fecha de publicación del paquete, en días hábiles",
        "Por campaña",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "≥ 15 días hábiles en campañas fijas"
       ],
       [
        "Campañas desplegadas en fecha",
        "Campañas publicadas en la fecha regional ÷ campañas del período",
        "Mensual",
-       "Gerente de Mercadeo (país)",
+       "Gerente de Mercadeo",
        "≥ 95 %"
       ],
       [
        "Promociones publicadas con permiso vigente",
        "Promociones con permiso ÷ promociones que lo requieren",
        "Mensual",
-       "Gerente de Mercadeo (país)",
+       "Gerente de Mercadeo",
        "100 %"
       ],
       [
        "Despliegues con evidencia registrada",
        "Campañas con evidencia en Lark ÷ campañas desplegadas",
        "Mensual",
-       "Coordinador(a) de Marca (país)",
+       "Coordinador de Mercadeo (Marca)",
        "100 %"
       ]
      ]
@@ -50072,16 +50072,16 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Coordinador(a) de Social y Contenido (país)",
+     "dueno": "Coordinador de Mercadeo (Social)",
      "participantes": [
       "Gerente de Social y Contenido — fija la línea editorial, el calendario regional y la estrategia de comunidad, creadores y relaciones públicas.",
-      "Gerente de Mercadeo (país) — entrega las prioridades de venta del país y activa el protocolo de crisis.",
-      "Creador(a) de contenido (Social y Contenido) — produce el contenido ágil: fotografías, reels y coberturas.",
-      "Analista de Social y Contenido (comunidad) — atiende mensajes y comentarios y deriva los casos.",
-      "Diseñador(a) (Diseño y Estrategia de Marca) — artes derivadas del key visual y línea estética, por el formulario único (16.3).",
-      "Gerente de Marca Casio — lineamientos de las redes de Casio.",
-      "Gerente de E-commerce (país) — consultas de compra.",
-      "Coordinador(a) de Soporte / Servicio al Cliente — consultas de garantía y soporte."
+      "Gerente de Mercadeo — entrega las prioridades de venta del país y activa el protocolo de crisis.",
+      "Analista de Contenido y Diseño (Contenido) — produce el contenido ágil: fotografías, reels y coberturas.",
+      "Analista de Contenido y Diseño (Comunidad) — atiende mensajes y comentarios y deriva los casos.",
+      "Analista de Contenido y Diseño — artes derivadas del key visual y línea estética, por el formulario único (16.3).",
+      "Gerente Corporativo de Marca Casio — lineamientos de las redes de Casio.",
+      "Gerente de E-Commerce — consultas de compra.",
+      "Coordinador de Servicio al Cliente — consultas de garantía y soporte."
      ],
      "evidencia": [
       "E-49",
@@ -50102,84 +50102,84 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Antes de que se construya el calendario del mes siguiente, entrega a Social y Contenido qué se vendió y qué no rota, y los lanzamientos, promociones, eventos y fechas locales que el contenido debe acompañar."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Social y Contenido (país)",
+       "rol": "Coordinador de Mercadeo (Social)",
        "texto": "Construye, unos quince días antes del inicio del mes, el calendario de contenido por marca y país en Lark sobre la línea editorial y el calendario regional de la gerencia de Social y Contenido, y lo revisa con la gerencia del país."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Social y Contenido (país)",
+       "rol": "Coordinador de Mercadeo (Social)",
        "texto": "Pide a Diseño y Estrategia de Marca por el formulario único las artes derivadas del key visual y al creador de contenido las grabaciones del calendario, con formato, idea, textos y fecha de entrega de cada una."
       },
       {
        "id": "a4",
-       "rol": "Creador(a) de contenido (Social y Contenido)",
+       "rol": "Analista de Contenido y Diseño (Contenido)",
        "texto": "Produce el contenido ágil —fotografías, reels y coberturas en sesiones programadas o con creadores— dentro de la línea estética de la marca, y lo entrega para revisión con los textos y etiquetas propuestos. Las producciones grandes de foto, video y 3D se piden a Diseño y Estrategia de Marca (16.10)."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Social y Contenido (país)",
+       "rol": "Coordinador de Mercadeo (Social)",
        "texto": "Aprueba el contenido orgánico del día a día —el de campaña ya viene aprobado por el proceso 16.2— y programa las publicaciones en los horarios de mejor desempeño de cada red."
       },
       {
        "id": "a6",
-       "rol": "Analista de Social y Contenido (comunidad)",
+       "rol": "Analista de Contenido y Diseño (Comunidad)",
        "texto": "Atiende mensajes y comentarios con las respuestas oficiales del manual regional de postventa; deriva con los datos del cliente y el canal de origen la consulta de compra al canal de venta y la de garantía a servicio al cliente."
       },
       {
        "id": "a6b",
-       "rol": "Analista de Social y Contenido (comunidad)",
+       "rol": "Analista de Contenido y Diseño (Comunidad)",
        "texto": "Cuando un reclamo público crece, involucra la seguridad del producto o una falla de una referencia, lo escala en menos de una hora a la gerencia del país y deja de publicar contenido sobre ese producto."
       },
       {
        "id": "a6c",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Activa el protocolo de crisis: publica la declaración de espera preaprobada, coordina con postventa y la gerencia corporativa la respuesta de fondo y, cerrado el caso, registra qué se aprende para el protocolo."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Soporte / Servicio al Cliente",
+       "rol": "Coordinador de Servicio al Cliente",
        "texto": "Atiende por su canal los casos derivados desde las redes y avisa a la gestión de la comunidad cuando quedan resueltos, sobre todo si el reclamo se hizo en público."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Social y Contenido (país)",
+       "rol": "Coordinador de Mercadeo (Social)",
        "texto": "Monitorea el desempeño y la conversación —alcance, interacción, seguidores y quejas recurrentes— y prepara el reporte mensual de contenido, que la gerencia del país completa con el efecto en ventas."
       },
       {
        "id": "a9",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Revisa el reporte con Social y Contenido, lo cruza con la venta del país y define qué contenidos, formatos y horarios se repiten o se ajustan en el calendario siguiente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Mercadeo (país)",
-       "Coordinador(a) de Social y Contenido (país)",
-       "Creador(a) de contenido (Social y Contenido)",
-       "Analista de Social y Contenido (comunidad)",
-       "Coordinador(a) de Soporte / Servicio al Cliente"
+       "Gerente de Mercadeo",
+       "Coordinador de Mercadeo (Social)",
+       "Analista de Contenido y Diseño (Contenido)",
+       "Analista de Contenido y Diseño (Comunidad)",
+       "Coordinador de Servicio al Cliente"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "inicio",
         "n": "Inicio del ciclo mensual de contenido"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Entregar ventas, lanzamientos y fechas del mes"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Social y Contenido (país)",
+        "carril": "Coordinador de Mercadeo (Social)",
         "tipo": "tarea",
         "n": "Construir el calendario de contenido",
         "sistemas": [
@@ -50188,7 +50188,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Social y Contenido (país)",
+        "carril": "Coordinador de Mercadeo (Social)",
         "tipo": "tarea",
         "n": "Pedir artes y grabaciones",
         "sistemas": [
@@ -50197,13 +50197,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Creador(a) de contenido (Social y Contenido)",
+        "carril": "Analista de Contenido y Diseño (Contenido)",
         "tipo": "tarea",
         "n": "Producir el contenido ágil"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Social y Contenido (país)",
+        "carril": "Coordinador de Mercadeo (Social)",
         "tipo": "tarea",
         "n": "Aprobar y programar las publicaciones",
         "sistemas": [
@@ -50214,43 +50214,43 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Analista de Social y Contenido (comunidad)",
+        "carril": "Analista de Contenido y Diseño (Comunidad)",
         "tipo": "tarea",
         "n": "Atender mensajes y comentarios"
        },
        {
         "id": "n7",
-        "carril": "Analista de Social y Contenido (comunidad)",
+        "carril": "Analista de Contenido y Diseño (Comunidad)",
         "tipo": "decision",
         "n": "¿Tipo de caso?"
        },
        {
         "id": "n7c",
-        "carril": "Analista de Social y Contenido (comunidad)",
+        "carril": "Analista de Contenido y Diseño (Comunidad)",
         "tipo": "tarea",
         "n": "Escalar el caso y pausar el contenido"
        },
        {
         "id": "n7d",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Activar el protocolo de crisis"
        },
        {
         "id": "n8",
-        "carril": "Analista de Social y Contenido (comunidad)",
+        "carril": "Analista de Contenido y Diseño (Comunidad)",
         "tipo": "tarea",
         "n": "Derivar el caso con los datos del cliente"
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Soporte / Servicio al Cliente",
+        "carril": "Coordinador de Servicio al Cliente",
         "tipo": "tarea",
         "n": "Atender el caso derivado"
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Social y Contenido (país)",
+        "carril": "Coordinador de Mercadeo (Social)",
         "tipo": "tarea",
         "n": "Monitorear y preparar el reporte mensual",
         "sistemas": [
@@ -50259,13 +50259,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Revisar el reporte y ajustar el calendario"
        },
        {
         "id": "n12",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "fin",
         "n": "Contenido publicado y comunidad atendida"
        }
@@ -50388,28 +50388,28 @@ window.MANUAL_CONTENIDO = {
        "Publicaciones ejecutadas contra lo planificado",
        "Publicaciones realizadas ÷ publicaciones del calendario",
        "Mensual",
-       "Coordinador(a) de Social y Contenido (país)",
+       "Coordinador de Mercadeo (Social)",
        "≥ 95 %"
       ],
       [
        "Tasa de interacción",
        "Interacciones ÷ alcance, por cuenta",
        "Mensual",
-       "Coordinador(a) de Social y Contenido (país)",
+       "Coordinador de Mercadeo (Social)",
        "Según la línea base de cada cuenta"
       ],
       [
        "Tiempo de primera respuesta en mensajes directos",
        "Promedio de tiempo entre el mensaje del cliente y la primera respuesta",
        "Semanal",
-       "Analista de Social y Contenido (comunidad)",
+       "Analista de Contenido y Diseño (Comunidad)",
        "Referencia ≤ 1 hora en horario laboral"
       ],
       [
        "Crecimiento de seguidores",
        "(Seguidores al cierre − seguidores al inicio) ÷ seguidores al inicio",
        "Mensual",
-       "Coordinador(a) de Social y Contenido (país)",
+       "Coordinador de Mercadeo (Social)",
        "Según el objetivo anual de la marca"
       ]
      ]
@@ -50423,14 +50423,14 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Mercadeo (país)",
+     "dueno": "Gerente de Mercadeo",
      "participantes": [
-      "Analista de Influencers (Social y Contenido) — busca, negocia, formaliza y mide cada relación.",
-      "Coordinador(a) de Social y Contenido (país) — integra las publicaciones al calendario de contenido.",
-      "Gerente de Cuentas Clave y Trade — alianzas con clientes y marcas en sus mercados.",
+      "Analista de Contenido y Diseño (Influencers) — busca, negocia, formaliza y mide cada relación.",
+      "Coordinador de Mercadeo (Social) — integra las publicaciones al calendario de contenido.",
+      "Gerente de Unidad de Negocio de Activación y Contenido — alianzas con clientes y marcas en sus mercados.",
       "Junta Directiva — embajadores de alto perfil y alianzas con marcas que no son clientes.",
       "Director(a) Comercial Mayorista (Cubitt) — alianzas que cierra comercial.",
-      "Gerente Corporativo(a) de Mercadeo — presupuesto y criterio común entre países.",
+      "Director de Mercadeo — presupuesto y criterio común entre países.",
       "Creadores, embajadores, atletas y agencias (actores externos)."
      ],
      "evidencia": [
@@ -50453,17 +50453,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Define qué relaciones necesita el plan —embajador, influencers de campaña, envíos continuos de producto, equipo de atletas o alianza con otra marca— con su objetivo y el presupuesto disponible para cada una."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Cuentas Clave y Trade",
+       "rol": "Gerente de Unidad de Negocio de Activación y Contenido",
        "texto": "Cuando la relación es una alianza con otra marca o con un cliente, alinea con el equipo de marketing del socio lo negociable —logos, colores, mensajes y piezas, dentro del manual de marca— y el presupuesto de marketing asociado a lo vendido en la alianza."
       },
       {
        "id": "a3",
-       "rol": "Analista de Influencers (Social y Contenido)",
+       "rol": "Analista de Contenido y Diseño (Influencers)",
        "texto": "Busca y propone perfiles por mercado, solicita su media kit, revisa su trayectoria y su reputación pública y registra cada candidato con su estado en la base de influencers de Lark."
       },
       {
@@ -50473,71 +50473,71 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Aprueba los influencers de campaña y los intercambios dentro del presupuesto y define con comercial qué producto se entrega cuando la contraprestación es en especie, priorizando referencias de baja rotación."
       },
       {
        "id": "a6",
-       "rol": "Analista de Influencers (Social y Contenido)",
+       "rol": "Analista de Contenido y Diseño (Influencers)",
        "texto": "Negocia contraprestación y entregables y formaliza el acuerdo sobre la plantilla vigente —con cesión de derechos y obligación de identificar la publicidad, en video durante toda la pieza—, con revisión legal si hay pago recurrente o uso de imagen."
       },
       {
        "id": "a7",
-       "rol": "Analista de Influencers (Social y Contenido)",
+       "rol": "Analista de Contenido y Diseño (Influencers)",
        "texto": "Tramita el producto como traslado documentado con logística y el pago con el creador dado de alta como proveedor, y le entrega el brief, la guía de contenido y de identificación de la publicidad y su calendario de publicaciones."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Social y Contenido (país)",
+       "rol": "Coordinador de Mercadeo (Social)",
        "texto": "Coordina que las publicaciones de cada creador acompañen el calendario de contenido y las campañas, y las comparte o reutiliza en las redes de la marca con los derechos cedidos."
       },
       {
        "id": "a9",
-       "rol": "Analista de Influencers (Social y Contenido)",
+       "rol": "Analista de Contenido y Diseño (Influencers)",
        "texto": "Sigue cada mes lo publicado, verifica que cada pieza identifique la relación comercial y pide corregir la que no, y mide alcance, interacción y, cuando es posible, ventas o contactos, registrándolo en la base de influencers."
       },
       {
        "id": "a10",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Decide al vencimiento de cada acuerdo si se renueva o se cierra, con base en el resultado medido, y lo comunica al creador con anticipación."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Mercadeo (país)",
-       "Gerente de Cuentas Clave y Trade",
-       "Analista de Influencers (Social y Contenido)",
+       "Gerente de Mercadeo",
+       "Gerente de Unidad de Negocio de Activación y Contenido",
+       "Analista de Contenido y Diseño (Influencers)",
        "Junta Directiva",
-       "Coordinador(a) de Social y Contenido (país)"
+       "Coordinador de Mercadeo (Social)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "inicio",
         "n": "Campaña, lanzamiento o mercado que requiere vocería"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Definir relaciones, objetivo y presupuesto"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "decision",
         "n": "¿Alianza con otra marca?"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Cuentas Clave y Trade",
+        "carril": "Gerente de Unidad de Negocio de Activación y Contenido",
         "tipo": "tarea",
         "n": "Alinear la alianza con el socio"
        },
        {
         "id": "n4",
-        "carril": "Analista de Influencers (Social y Contenido)",
+        "carril": "Analista de Contenido y Diseño (Influencers)",
         "tipo": "tarea",
         "n": "Buscar y evaluar perfiles",
         "sistemas": [
@@ -50546,7 +50546,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista de Influencers (Social y Contenido)",
+        "carril": "Analista de Contenido y Diseño (Influencers)",
         "tipo": "decision",
         "n": "¿Embajador de alto perfil?"
        },
@@ -50558,19 +50558,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Aprobar influencers e intercambios"
        },
        {
         "id": "n8",
-        "carril": "Analista de Influencers (Social y Contenido)",
+        "carril": "Analista de Contenido y Diseño (Influencers)",
         "tipo": "tarea",
         "n": "Negociar y formalizar el acuerdo"
        },
        {
         "id": "n9",
-        "carril": "Analista de Influencers (Social y Contenido)",
+        "carril": "Analista de Contenido y Diseño (Influencers)",
         "tipo": "tarea",
         "n": "Tramitar producto y pago y entregar el brief",
         "sistemas": [
@@ -50580,13 +50580,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Social y Contenido (país)",
+        "carril": "Coordinador de Mercadeo (Social)",
         "tipo": "tarea",
         "n": "Integrar las publicaciones al calendario"
        },
        {
         "id": "n11",
-        "carril": "Analista de Influencers (Social y Contenido)",
+        "carril": "Analista de Contenido y Diseño (Influencers)",
         "tipo": "tarea",
         "n": "Medir el resultado de la relación",
         "sistemas": [
@@ -50595,13 +50595,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Renovar o cerrar al vencimiento"
        },
        {
         "id": "n13",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "fin",
         "n": "Relación medida y renovada o cerrada"
        }
@@ -50728,35 +50728,35 @@ window.MANUAL_CONTENIDO = {
        "Alcance por relación",
        "Alcance de las publicaciones del creador en el período",
        "Mensual",
-       "Analista de Influencers (Social y Contenido)",
+       "Analista de Contenido y Diseño (Influencers)",
        "Según el objetivo de cada campaña"
       ],
       [
        "Costo por mil impresiones de influencers",
        "(Inversión en influencers ÷ impresiones) × 1.000",
        "Mensual",
-       "Analista de Influencers (Social y Contenido)",
+       "Analista de Contenido y Diseño (Influencers)",
        "Tendencia a la baja"
       ],
       [
        "Relaciones con acuerdo escrito vigente",
        "Relaciones activas con acuerdo firmado ÷ relaciones activas",
        "Trimestral",
-       "Gerente de Mercadeo (país)",
+       "Gerente de Mercadeo",
        "100 %"
       ],
       [
        "Relaciones con resultado medido",
        "Relaciones con resultado registrado en la base ÷ relaciones activas",
        "Mensual",
-       "Analista de Influencers (Social y Contenido)",
+       "Analista de Contenido y Diseño (Influencers)",
        "100 %"
       ],
       [
        "Publicaciones pagadas correctamente identificadas",
        "Publicaciones de creadores que revelan la relación comercial ÷ publicaciones verificadas",
        "Mensual",
-       "Analista de Influencers (Social y Contenido)",
+       "Analista de Contenido y Diseño (Influencers)",
        "100 %"
       ]
      ]
@@ -50770,14 +50770,14 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Visual Merchandising",
+     "dueno": "Gerente Corporativo de Visual Merchandising",
      "participantes": [
-      "Coordinador(a) de Visual Merchandising (país) — recibe las necesidades, cotiza, sigue la producción y reporta el país.",
-      "Ejecutivo(a) de Visual Merchandising — instala y audita cada visita.",
-      "Diseñador(a) (Diseño y Estrategia de Marca) — artes para visual, por el formulario único (16.3).",
-      "Gerente Regional Comercial / Retail — prioridades de exhibición de las tiendas propias.",
-      "Analista/Ejecutivo(a) Comercial — solicitudes de clientes del mayor.",
-      "Gerente de Cuentas Clave y Trade — plan de exhibición con cada cuenta clave.",
+      "Coordinador de Mercadeo (VM) — recibe las necesidades, cotiza, sigue la producción y reporta el país.",
+      "Ejecutivo de Visual Merchandising — instala y audita cada visita.",
+      "Analista de Contenido y Diseño — artes para visual, por el formulario único (16.3).",
+      "Gerente Corporativo Comercial — prioridades de exhibición de las tiendas propias.",
+      "Ejecutivo Comercial — solicitudes de clientes del mayor.",
+      "Gerente de Unidad de Negocio de Activación y Contenido — plan de exhibición con cada cuenta clave.",
       "Compras Internas · Procura del país — compra del mobiliario y del material POP según la política de compra.",
       "Proveedores de mobiliario y producción gráfica (actores externos)."
      ],
@@ -50802,67 +50802,67 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Recibe la necesidad —campaña o promoción por implementar, solicitud de un cliente del mayor por formulario, hallazgo de una visita o apertura con concepto aprobado— y la registra en Lark con el canal que la pide, el punto de venta, los espacios disponibles, sus medidas y el plazo acordado con ese canal."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Cuando la solicitud es de un cliente del mayor, evalúa con el vendedor y con el plan de Cuentas Clave y Trade si justifica la inversión —antigüedad, compras del año, pagos al día y espacio disponible—; al cliente que aún compra poco se le atiende primero con material de bajo costo."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "En aperturas y remodelaciones recibe de Diseño y Estrategia de Marca el concepto del espacio y la guía de exhibición aprobados (16.11) y planifica con retail y la PMO el montaje, el mobiliario y las fechas."
       },
       {
        "id": "a4",
-       "rol": "Diseñador(a) (Diseño y Estrategia de Marca)",
+       "rol": "Analista de Contenido y Diseño",
        "texto": "Desarrolla o adapta los artes pedidos por el formulario único (16.3) en un plazo de tres a cinco días hábiles y los presenta a visual merchandising para revisar medidas y detalles."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Pide al menos dos cotizaciones a proveedores —descripción, cantidad, especificaciones del estándar de Diseño y Estrategia de Marca y fecha de entrega—, con la política de compra de la organización, y prepara la solicitud de presupuesto."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Aprueba el presupuesto por monto —la coordinación lo corriente, la gerencia lo nuevo o costoso—; la solicitud de pago sigue la matriz de finanzas y el apoyo a un cliente del mayor se liquida como nota de crédito."
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Sigue la producción, verifica la calidad contra el arte y el estándar aprobados antes de firmar conformidad, y coordina el despacho a las tiendas y clientes."
       },
       {
        "id": "a8",
-       "rol": "Ejecutivo(a) de Visual Merchandising",
+       "rol": "Ejecutivo de Visual Merchandising",
        "texto": "Instala el material o mobiliario según el estándar, retira el material vencido y audita la visita contra el planograma —exhibición, precio visible y material vigente— con fotografías fechadas del antes y el después en Lark; la tienda mantiene la exhibición día a día."
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Visual Merchandising (país)",
+       "rol": "Coordinador de Mercadeo (VM)",
        "texto": "Registra el gasto real con factura, comprobante y fotografías, y consolida el reporte mensual de gastos, de ejecución y de cumplimiento del estándar del país para la gerencia, que comparte los hallazgos con Diseño y Estrategia de Marca."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Visual Merchandising (país)",
-       "Gerente de Visual Merchandising",
-       "Diseñador(a) (Diseño y Estrategia de Marca)",
-       "Ejecutivo(a) de Visual Merchandising"
+       "Coordinador de Mercadeo (VM)",
+       "Gerente Corporativo de Visual Merchandising",
+       "Analista de Contenido y Diseño",
+       "Ejecutivo de Visual Merchandising"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "inicio",
         "n": "Campaña, solicitud de cliente, visita o apertura"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Registrar la necesidad con espacios, medidas y plazo",
         "sistemas": [
@@ -50871,43 +50871,43 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "decision",
         "n": "¿Tipo de necesidad?"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Evaluar al cliente con el vendedor"
        },
        {
         "id": "n3d",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "decision",
         "n": "¿Justifica la inversión?"
        },
        {
         "id": "n3f",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "fin",
         "n": "Atendido con material de bajo costo"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Recibir el concepto y la guía aprobados"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Planificar montaje y fechas con retail y la PMO"
        },
        {
         "id": "n6",
-        "carril": "Diseñador(a) (Diseño y Estrategia de Marca)",
+        "carril": "Analista de Contenido y Diseño",
         "tipo": "tarea",
         "n": "Desarrollar o adaptar los artes",
         "sistemas": [
@@ -50916,7 +50916,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Solicitar cotizaciones",
         "sistemas": [
@@ -50925,25 +50925,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "decision",
         "n": "¿Presupuesto aprobado?"
        },
        {
         "id": "n8f",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "fin",
         "n": "Solicitud devuelta sin ejecutar"
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Producir y verificar la calidad"
        },
        {
         "id": "n10",
-        "carril": "Ejecutivo(a) de Visual Merchandising",
+        "carril": "Ejecutivo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Instalar y registrar la visita con fotos",
         "sistemas": [
@@ -50952,7 +50952,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "tarea",
         "n": "Registrar el gasto y reportar el mes",
         "sistemas": [
@@ -50961,7 +50961,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Coordinador(a) de Visual Merchandising (país)",
+        "carril": "Coordinador de Mercadeo (VM)",
         "tipo": "fin",
         "n": "Punto de venta implementado según estándar"
        }
@@ -51099,35 +51099,35 @@ window.MANUAL_CONTENIDO = {
        "Cobertura de visitas",
        "Puntos de venta visitados ÷ puntos de venta programados en el cronograma",
        "Mensual",
-       "Coordinador(a) de Visual Merchandising (país)",
+       "Coordinador de Mercadeo (VM)",
        "≥ 90 %; ningún cliente de categoría A más de dos meses sin visita"
       ],
       [
        "Campañas implementadas en fecha",
        "Puntos de venta con material instalado el día de salida ÷ puntos de venta de la campaña",
        "Por campaña",
-       "Coordinador(a) de Visual Merchandising (país)",
+       "Coordinador de Mercadeo (VM)",
        "≥ 90 %"
       ],
       [
        "Cumplimiento del estándar en auditoría",
        "Puntos auditados que cumplen el planograma y el estándar ÷ puntos auditados, por canal: tienda propia, shop-in-shop y mayor",
        "Mensual",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "≥ 85 %, referencia de las guías sectoriales de ejecución en tienda"
       ],
       [
        "Ejecución del presupuesto de visual",
        "Gasto ejecutado ÷ presupuesto aprobado, por país",
        "Mensual",
-       "Coordinador(a) de Visual Merchandising (país)",
+       "Coordinador de Mercadeo (VM)",
        "≤ 100 %"
       ],
       [
        "Montajes en el plazo acordado por canal",
        "Montajes entregados en el plazo acordado ÷ montajes solicitados, por canal",
        "Mensual",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "≥ 90 %"
       ]
      ]
@@ -51141,13 +51141,13 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente Corporativo(a) de Mercadeo",
+     "dueno": "Director de Mercadeo",
      "participantes": [
-      "Analista de Insights y ROI — consolida la inversión y los resultados, mide el retorno incremental y la salud de marca.",
-      "Gerente de Mercadeo (país) — consolida las actividades del país con su resultado.",
-      "Gerente de Marca Casio — reportería para Casio Brasil.",
-      "Gerente de E-commerce y Growth — venta en línea, conversión y pauta de performance.",
-      "Analista de Sistemas / Datos — ventas por país, canal y producto.",
+      "Gerente de Unidad de Negocio de Insights y ROI — consolida la inversión y los resultados, mide el retorno incremental y la salud de marca.",
+      "Gerente de Mercadeo — consolida las actividades del país con su resultado.",
+      "Gerente Corporativo de Marca Casio — reportería para Casio Brasil.",
+      "Gerente de Unidad de Negocio de E-commerce y Growth — venta en línea, conversión y pauta de performance.",
+      "Analista de Tecnología y Sistemas — ventas por país, canal y producto.",
       "Junta Directiva — destinataria del tablero mensual.",
       "Casio Brasil — destinataria de los reportes de Casio."
      ],
@@ -51171,32 +51171,32 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Insights y ROI",
+       "rol": "Gerente de Unidad de Negocio de Insights y ROI",
        "texto": "Entre los días 1 y 5 de cada mes consolida por país, en la base de inversión y resultados de Lark, la inversión de cada canal —la pauta de marca de mercadeo y la de performance que reporta E-commerce y Growth, sin contar doble— y los indicadores de redes, email y comunidad."
       },
       {
        "id": "a2",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Entrega a mercadeo la venta del mes por país y canal —tiendas, web y mayor— y la de los productos y promociones de cada campaña, para cruzarla con la inversión."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Mercadeo (país)",
+       "rol": "Gerente de Mercadeo",
        "texto": "Consolida campañas, eventos, activaciones, influencers y clientes clave del mes con su inversión y resultado contra el objetivo fijado antes de ejecutarlos —cada evento, con informe en las dos semanas siguientes— y redacta los aprendizajes."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Marca Casio",
+       "rol": "Gerente Corporativo de Marca Casio",
        "texto": "Prepara el reporte mensual que exige Casio Brasil —acciones, resultados y próximas acciones— y, al cierre de cada semestre, la rendición del presupuesto factura por factura con su tasa de cambio, con cifras coherentes con lo reportado antes."
       },
       {
        "id": "a5",
-       "rol": "Analista de Insights y ROI",
+       "rol": "Gerente de Unidad de Negocio de Insights y ROI",
        "texto": "Calcula el retorno y la venta incremental de las campañas principales —con pruebas de grupo de control en el canal de mayor inversión— y, cada semestre, la salud de marca con el estudio de seguimiento: reconocimiento, consideración y recompra."
       },
       {
        "id": "a6",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Integra el tablero de marca e inversión: resultado contra forecast y objetivos por marca y país, retorno incremental, salud de marca, qué funcionó, qué no y qué se ajusta el mes siguiente."
       },
       {
@@ -51206,29 +51206,29 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Registra en Lark las decisiones y los aprendizajes y los lleva a la planificación del mes siguiente y a la revisión trimestral del plan anual."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Insights y ROI",
-       "Analista de Sistemas / Datos",
-       "Gerente de Mercadeo (país)",
-       "Gerente de Marca Casio",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Gerente de Unidad de Negocio de Insights y ROI",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Mercadeo",
+       "Gerente Corporativo de Marca Casio",
+       "Director de Mercadeo",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Insights y ROI",
+        "carril": "Gerente de Unidad de Negocio de Insights y ROI",
         "tipo": "inicio",
         "n": "Cierre del mes"
        },
        {
         "id": "n1",
-        "carril": "Analista de Insights y ROI",
+        "carril": "Gerente de Unidad de Negocio de Insights y ROI",
         "tipo": "tarea",
         "n": "Consolidar inversión y resultados por canal",
         "sistemas": [
@@ -51240,7 +51240,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Entregar la venta del mes por país y canal",
         "sistemas": [
@@ -51249,7 +51249,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Gerente de Mercadeo (país)",
+        "carril": "Gerente de Mercadeo",
         "tipo": "tarea",
         "n": "Consolidar actividades, resultados y aprendizajes",
         "sistemas": [
@@ -51258,19 +51258,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente de Marca Casio",
+        "carril": "Gerente Corporativo de Marca Casio",
         "tipo": "tarea",
         "n": "Preparar el reporte para Casio Brasil"
        },
        {
         "id": "n5",
-        "carril": "Analista de Insights y ROI",
+        "carril": "Gerente de Unidad de Negocio de Insights y ROI",
         "tipo": "tarea",
         "n": "Medir retorno incremental y salud de marca"
        },
        {
         "id": "n6",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Integrar el tablero de marca e inversión"
        },
@@ -51282,7 +51282,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Registrar decisiones y llevarlas al plan",
         "sistemas": [
@@ -51291,7 +51291,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "fin",
         "n": "Reporte presentado y decisiones registradas"
        }
@@ -51391,35 +51391,35 @@ window.MANUAL_CONTENIDO = {
        "Reporte mensual en plazo",
        "Reportes completados dentro de los primeros cinco días del mes ÷ reportes del mes",
        "Mensual",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "100 %"
       ],
       [
        "Campañas principales con retorno incremental medido",
        "Campañas principales con venta incremental medida ÷ campañas principales",
        "Trimestral",
-       "Analista de Insights y ROI",
+       "Gerente de Unidad de Negocio de Insights y ROI",
        "100 %"
       ],
       [
        "Salud de marca",
        "Reconocimiento, consideración y recompra por marca y país, del estudio de seguimiento",
        "Semestral",
-       "Analista de Insights y ROI",
+       "Gerente de Unidad de Negocio de Insights y ROI",
        "Según los objetivos del plan anual"
       ],
       [
        "Acciones con resultado medido",
        "Acciones del mes con resultado registrado ÷ acciones ejecutadas",
        "Mensual",
-       "Gerente de Mercadeo (país)",
+       "Gerente de Mercadeo",
        "≥ 90 %"
       ],
       [
        "Peso de la inversión sobre la venta",
        "Inversión en mercadeo ÷ venta del período, por país",
        "Mensual",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "Dentro del rango definido en el plan anual"
       ]
      ]
@@ -51442,104 +51442,104 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Entrega la lectura del consumidor y del mercado —investigación, encuestas y la data de la app y de ventas, de Insights y ROI— y propone a quién le habla cada marca y qué promete."
       },
       {
        "id": "a2",
-       "rol": "Director(a) de Diseño y Estrategia de Marca",
+       "rol": "Director Corporativo de Diseño y Estrategia de Marca",
        "texto": "Construye con Mercadeo el posicionamiento de cada marca y lo traduce en identidad: personalidad, tono, territorio visual y principios de diseño que deben verse en lo físico, lo digital y lo presencial."
       },
       {
        "id": "a3",
-       "rol": "Presidencia",
+       "rol": "Presidente · CEO",
        "texto": "Aprueba el posicionamiento o lo devuelve con observaciones por escrito; los desacuerdos entre Mercadeo y Diseño y Estrategia de Marca llegan con impacto y alternativas."
       },
       {
        "id": "a4",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
        "texto": "Desarrolla el manual de marca —logotipo, color, tipografía, fotografía, tono, usos correctos e incorrectos con ejemplos— y, con Desarrollo y Calidad de Productos, el sistema de diseño digital; lo prueba en piezas reales de cada canal antes de cerrarlo."
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Diseño y Estrategia de Marca",
+       "rol": "Director Corporativo de Diseño y Estrategia de Marca",
        "texto": "Aprueba el manual y el sistema de diseño, y cada revisión posterior, y registra la versión y su fecha; una versión no aprobada no se distribuye."
       },
       {
        "id": "a6",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
        "texto": "Publica el manual en la biblioteca única de activos con plantillas listas para usar, lo da a conocer a los equipos, proveedores, franquiciados y socios, e induce a quienes producen piezas, dentro y fuera del grupo."
       },
       {
        "id": "a7",
-       "rol": "Director(a) de Arte · Diseño de Identidad de Marca",
+       "rol": "Gte. Corp. de Diseño y Creatividad (Arte y Marca)",
        "texto": "Mantiene la biblioteca de activos: cada pieza con su campaña, mercado, versión, derechos de uso y fecha de vencimiento; avisa antes de que un derecho venza y retira las versiones y piezas vencidas."
       },
       {
        "id": "a8",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
        "texto": "Audita cada semestre la coherencia de la marca en una muestra de piezas, webs, redes, empaques, tiendas, clientes del mayor y franquicias, con fotografía fechada y puntaje contra el manual; Visual Merchandising aporta las auditorías de punto de venta (16.7)."
       },
       {
        "id": "a9",
-       "rol": "Director(a) de Diseño y Estrategia de Marca",
+       "rol": "Director Corporativo de Diseño y Estrategia de Marca",
        "texto": "Presenta a la dirección el resultado de la auditoría con las correcciones por área y decide si el manual necesita una revisión, que entra al ciclo siguiente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Corporativo(a) de Mercadeo",
-       "Director(a) de Diseño y Estrategia de Marca",
-       "Presidencia",
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
-       "Director(a) de Arte · Diseño de Identidad de Marca"
+       "Director de Mercadeo",
+       "Director Corporativo de Diseño y Estrategia de Marca",
+       "Presidente · CEO",
+       "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
+       "Gte. Corp. de Diseño y Creatividad (Arte y Marca)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "inicio",
         "n": "Renovación de la marca o revisión anual"
        },
        {
         "id": "n1",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Entregar la lectura del consumidor y del mercado"
        },
        {
         "id": "n2",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "tarea",
         "n": "Construir el posicionamiento y la identidad"
        },
        {
         "id": "n3",
-        "carril": "Presidencia",
+        "carril": "Presidente · CEO",
         "tipo": "decision",
         "n": "¿Posicionamiento aprobado?"
        },
        {
         "id": "n3b",
-        "carril": "Presidencia",
+        "carril": "Presidente · CEO",
         "tipo": "fin",
         "n": "Posicionamiento devuelto con observaciones"
        },
        {
         "id": "n4",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
         "tipo": "tarea",
         "n": "Desarrollar el manual y el sistema de diseño"
        },
        {
         "id": "n5",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "tarea",
         "n": "Aprobar y registrar la versión"
        },
        {
         "id": "n6",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
         "tipo": "tarea",
         "n": "Publicar el manual e inducir a los equipos",
         "sistemas": [
@@ -51548,7 +51548,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Director(a) de Arte · Diseño de Identidad de Marca",
+        "carril": "Gte. Corp. de Diseño y Creatividad (Arte y Marca)",
         "tipo": "tarea",
         "n": "Mantener la biblioteca y retirar lo vencido",
         "sistemas": [
@@ -51557,25 +51557,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
         "tipo": "tarea",
         "n": "Auditar la coherencia en todos los canales"
        },
        {
         "id": "n9",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "decision",
         "n": "¿Hace falta revisar el manual?"
        },
        {
         "id": "n10",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "tarea",
         "n": "Programar la revisión del manual"
        },
        {
         "id": "n11",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "fin",
         "n": "Marca publicada, custodiada y auditada"
        }
@@ -51687,28 +51687,28 @@ window.MANUAL_CONTENIDO = {
        "Coherencia de marca en auditoría",
        "Piezas y puntos auditados que cumplen el manual ÷ piezas y puntos auditados, por canal y país",
        "Semestral",
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
        "≥ 90 %"
       ],
       [
        "Adopción del manual",
        "Disciplinas, equipos y proveedores que trabajan con la versión vigente ÷ total",
        "Semestral",
-       "Director(a) de Diseño y Estrategia de Marca",
+       "Director Corporativo de Diseño y Estrategia de Marca",
        "100 %"
       ],
       [
        "Activos con derechos y vencimiento registrados",
        "Activos de la biblioteca con derechos y fecha de vencimiento ÷ activos de la biblioteca",
        "Trimestral",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
+       "Gte. Corp. de Diseño y Creatividad (Arte y Marca)",
        "100 %"
       ],
       [
        "Correcciones de auditoría cerradas en plazo",
        "Correcciones cerradas en la fecha acordada ÷ correcciones abiertas",
        "Semestral",
-       "Director(a) de Diseño y Estrategia de Marca",
+       "Director Corporativo de Diseño y Estrategia de Marca",
        "≥ 90 %"
       ]
      ]
@@ -51731,68 +51731,68 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
        "texto": "Consolida las necesidades de producción de las campañas y lanzamientos aprobados —fotos de producto, video principal, renders 3D y motion— en un brief de producción con usos, canales, formatos, fechas y presupuesto. El video lo produce su propia coordinación, con el videógrafo y el estudio."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Planifica la producción de foto, 3D y motion: decide qué se hace en casa y qué con freelancers o productora, cotiza, arma el calendario de sesiones y reserva con logística el producto que se va a fotografiar o filmar, como traslado documentado."
       },
       {
        "id": "a3",
-       "rol": "Director(a) de Diseño y Estrategia de Marca",
+       "rol": "Director Corporativo de Diseño y Estrategia de Marca",
        "texto": "Aprueba el plan y el presupuesto de producción; lo que excede el presupuesto aprobado en el plan anual se ajusta en alcance antes de contratar."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Ajusta el alcance —menos piezas, reutilización de activos de la biblioteca o cambio de formato— hasta que el plan cabe en el presupuesto."
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Arte · Diseño de Identidad de Marca",
+       "rol": "Gte. Corp. de Diseño y Creatividad (Arte y Marca)",
        "texto": "Dirige cada sesión con la lista de tomas, la dirección de arte y el estilo del manual de marca, y cuida que color, materiales y funciones del producto se vean como son."
       },
       {
        "id": "a6",
-       "rol": "Fotógrafo(a), productor(a) o freelance de 3D y motion (actor externo)",
+       "rol": "Productor / freelance 3D y motion (externo)",
        "texto": "Ejecuta la sesión, los renders o la animación según la dirección de arte y entrega los archivos con la cesión de derechos acordada."
       },
       {
        "id": "a7",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Revisa los entregables contra el brief y la ficha técnica —fidelidad del color, de las funciones y de lo que se afirma del producto— y pide los ajustes."
       },
       {
        "id": "a8",
-       "rol": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+       "rol": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
        "texto": "Aprueba la calidad final de las piezas principales; Mercadeo ya aprobó el concepto en la campaña y no se reabre."
       },
       {
        "id": "a9",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Archiva los finales en la biblioteca de activos con producto, campaña, usos, derechos de imagen y vencimiento, los entrega a los solicitantes y cierra con el costo real contra el presupuesto."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
-       "Gerente de Visual Merchandising",
-       "Director(a) de Diseño y Estrategia de Marca",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
-       "Fotógrafo(a), productor(a) o freelance de 3D y motion (actor externo)"
+       "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
+       "Gerente Corporativo de Visual Merchandising",
+       "Director Corporativo de Diseño y Estrategia de Marca",
+       "Gte. Corp. de Diseño y Creatividad (Arte y Marca)",
+       "Productor / freelance 3D y motion (externo)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
         "tipo": "inicio",
         "n": "Campaña o lanzamiento aprobado"
        },
        {
         "id": "n1",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
         "tipo": "tarea",
         "n": "Consolidar el brief de producción",
         "sistemas": [
@@ -51801,7 +51801,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Planificar, cotizar y reservar producto",
         "sistemas": [
@@ -51811,43 +51811,43 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "decision",
         "n": "¿Plan dentro del presupuesto?"
        },
        {
         "id": "n3b",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Ajustar el alcance de la producción"
        },
        {
         "id": "n4",
-        "carril": "Director(a) de Arte · Diseño de Identidad de Marca",
+        "carril": "Gte. Corp. de Diseño y Creatividad (Arte y Marca)",
         "tipo": "tarea",
         "n": "Dirigir la sesión con el manual de marca"
        },
        {
         "id": "n5",
-        "carril": "Fotógrafo(a), productor(a) o freelance de 3D y motion (actor externo)",
+        "carril": "Productor / freelance 3D y motion (externo)",
         "tipo": "tarea",
         "n": "Ejecutar sesión, renders o animación"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Revisar contra el brief y la ficha técnica"
        },
        {
         "id": "n7",
-        "carril": "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
+        "carril": "Gte. Corp. de Diseño y Creatividad (Audiovisual)",
         "tipo": "tarea",
         "n": "Aprobar la calidad final"
        },
        {
         "id": "n8",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Archivar con derechos y cerrar el costo",
         "sistemas": [
@@ -51856,7 +51856,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "fin",
         "n": "Contenido central disponible para todos los canales"
        }
@@ -51958,28 +51958,28 @@ window.MANUAL_CONTENIDO = {
        "Producciones entregadas en fecha",
        "Producciones entregadas en la fecha del brief ÷ producciones planificadas",
        "Mensual",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "≥ 90 %"
       ],
       [
        "Costo real contra presupuesto",
        "Costo real de producción ÷ presupuesto aprobado",
        "Trimestral",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "≤ 100 %"
       ],
       [
        "Reutilización de activos",
        "Activos centrales usados en dos o más canales o países ÷ activos producidos",
        "Trimestral",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "Tendencia al alza"
       ],
       [
        "Activos con derechos registrados",
        "Activos producidos con derechos y vencimiento en la biblioteca ÷ activos producidos",
        "Mensual",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
+       "Gte. Corp. de Diseño y Creatividad (Arte y Marca)",
        "100 %"
       ]
      ]
@@ -52007,7 +52007,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Levanta el brief del espacio con retail y visual merchandising: objetivo comercial, tráfico, surtido por línea, medidas reales, presupuesto, restricciones del local o del cliente y plazos."
       },
       {
@@ -52017,12 +52017,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Define con el diseñador de experiencia el mobiliario tipo, el material POP, la señalética y la guía de exhibición o planograma por canal, y valida con visual merchandising que se pueda montar y mantener al costo previsto."
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Diseño y Estrategia de Marca",
+       "rol": "Director Corporativo de Diseño y Estrategia de Marca",
        "texto": "Aprueba que el concepto exprese la marca y sea coherente entre lo físico, lo digital y lo presencial."
       },
       {
@@ -52032,26 +52032,26 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Cuando el concepto es nuevo, lo prueba en un piloto en un punto de venta, mide con retail cómo responde el cliente y ajusta antes de extenderlo."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Publica el estándar —manual de espacios, mobiliario tipo, POP y guía de exhibición por canal: tienda propia, shop-in-shop y cliente del mayor— en la biblioteca de activos y lo entrega a visual merchandising y a la PMO."
       },
       {
        "id": "a9",
-       "rol": "Gerente de Visual Merchandising",
+       "rol": "Gerente Corporativo de Visual Merchandising",
        "texto": "Verifica el cumplimiento del estándar en cada montaje y en las auditorías de punto de venta, y devuelve a Diseño y Estrategia de Marca lo que no funciona en los locales reales para que el estándar se actualice."
       }
      ],
      "diagrama": {
       "carriles": [
        "Área solicitante",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "Agencia de interiores (actor externo)",
-       "Director(a) de Diseño y Estrategia de Marca",
+       "Director Corporativo de Diseño y Estrategia de Marca",
        "Junta Directiva"
       ],
       "nodos": [
@@ -52072,7 +52072,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Levantar el brief del espacio"
        },
@@ -52084,25 +52084,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Definir mobiliario, POP y guía de exhibición"
        },
        {
         "id": "n5",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "decision",
         "n": "¿Concepto aprobado?"
        },
        {
         "id": "n5b",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "fin",
         "n": "Concepto devuelto con observaciones"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "decision",
         "n": "¿Nuevo espacio o remodelación?"
        },
@@ -52120,19 +52120,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "decision",
         "n": "¿Concepto nuevo?"
        },
        {
         "id": "n9",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Probar el concepto en un piloto"
        },
        {
         "id": "n10",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Publicar el estándar y entregarlo",
         "sistemas": [
@@ -52141,7 +52141,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "tarea",
         "n": "Verificar el cumplimiento y devolver hallazgos",
         "sistemas": [
@@ -52150,7 +52150,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12",
-        "carril": "Gerente de Visual Merchandising",
+        "carril": "Gerente Corporativo de Visual Merchandising",
         "tipo": "fin",
         "n": "Estándar del espacio vigente y verificado"
        }
@@ -52271,28 +52271,28 @@ window.MANUAL_CONTENIDO = {
        "Aperturas y remodelaciones con estándar verificado",
        "Puntos abiertos o remodelados que cumplen el estándar al inaugurar ÷ puntos abiertos o remodelados",
        "Trimestral",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "100 %"
       ],
       [
        "Tiempo de brief a GO",
        "Fecha del GO − fecha del brief, en días hábiles",
        "Por proyecto",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "Según el cronograma del proyecto"
       ],
       [
        "Cumplimiento del estándar en el punto de venta",
        "Puntos que cumplen el estándar en la auditoría de visual ÷ puntos auditados",
        "Semestral",
-       "Director(a) de Diseño y Estrategia de Marca",
+       "Director Corporativo de Diseño y Estrategia de Marca",
        "≥ 85 %"
       ],
       [
        "Costo real del espacio contra presupuesto",
        "Costo real del proyecto ÷ presupuesto aprobado",
        "Por proyecto",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Visual Merchandising",
        "≤ 100 %"
       ]
      ]
@@ -52320,27 +52320,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "texto": "Entiende el contexto de uso: la analítica y las pruebas de conversión previas, las quejas de clientes y, cuando hace falta, entrevistas o pruebas con usuarios; define los requisitos y los criterios con que se evaluará el diseño."
       },
       {
        "id": "a3",
-       "rol": "Diseñador(a) digital (freelance)",
+       "rol": "Diseñador digital (freelance)",
        "texto": "Diseña los flujos y las pantallas sobre el sistema de diseño y arma un prototipo navegable."
       },
       {
        "id": "a4",
-       "rol": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "texto": "Prueba el prototipo con usuarios contra los requisitos —que completen la tarea, en cuánto tiempo y con qué errores—, incluida la accesibilidad."
       },
       {
        "id": "a5",
-       "rol": "Diseñador(a) digital (freelance)",
+       "rol": "Diseñador digital (freelance)",
        "texto": "Ajusta el diseño con los hallazgos de la prueba."
       },
       {
        "id": "a6",
-       "rol": "Director(a) de Diseño y Estrategia de Marca",
+       "rol": "Director Corporativo de Diseño y Estrategia de Marca",
        "texto": "Aprueba la calidad y la coherencia con la marca de las piezas clave: una web, la app o un flujo de compra."
       },
       {
@@ -52350,12 +52350,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Especialista de Tecnología (Web/Infraestructura)",
+       "rol": "Especialista de Tecnología",
        "texto": "Implementa el diseño con las especificaciones entregadas; la app la desarrolla Innovación y Desarrollo de Productos con las mismas especificaciones."
       },
       {
        "id": "a9",
-       "rol": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "rol": "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "texto": "Verifica antes de publicar que lo implementado sea lo diseñado y suma al sistema de diseño los componentes nuevos, con su documentación."
       },
       {
@@ -52367,10 +52367,10 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Área solicitante",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
-       "Diseñador(a) digital (freelance)",
-       "Director(a) de Diseño y Estrategia de Marca",
-       "Especialista de Tecnología (Web/Infraestructura)"
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "Diseñador digital (freelance)",
+       "Director Corporativo de Diseño y Estrategia de Marca",
+       "Especialista de Tecnología"
       ],
       "nodos": [
        {
@@ -52390,7 +52390,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Entender el contexto y definir requisitos",
         "sistemas": [
@@ -52399,7 +52399,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Diseñador(a) digital (freelance)",
+        "carril": "Diseñador digital (freelance)",
         "tipo": "tarea",
         "n": "Diseñar flujos y prototipo",
         "sistemas": [
@@ -52408,25 +52408,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Probar el prototipo con usuarios"
        },
        {
         "id": "n5",
-        "carril": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "decision",
         "n": "¿Cumple los requisitos?"
        },
        {
         "id": "n5b",
-        "carril": "Diseñador(a) digital (freelance)",
+        "carril": "Diseñador digital (freelance)",
         "tipo": "tarea",
         "n": "Ajustar el diseño con los hallazgos"
        },
        {
         "id": "n6",
-        "carril": "Director(a) de Diseño y Estrategia de Marca",
+        "carril": "Director Corporativo de Diseño y Estrategia de Marca",
         "tipo": "tarea",
         "n": "Aprobar calidad y coherencia de marca"
        },
@@ -52438,7 +52438,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Especialista de Tecnología (Web/Infraestructura)",
+        "carril": "Especialista de Tecnología",
         "tipo": "tarea",
         "n": "Implementar el diseño",
         "sistemas": [
@@ -52447,7 +52447,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+        "carril": "Gerente Corporativo de Desarrollo y Calidad de Productos",
         "tipo": "tarea",
         "n": "Verificar la implementación y actualizar el sistema"
        },
@@ -52565,28 +52565,28 @@ window.MANUAL_CONTENIDO = {
        "Éxito de tareas en prueba con usuarios",
        "Tareas completadas sin ayuda ÷ tareas probadas",
        "Por proyecto",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "≥ 80 %"
       ],
       [
        "Diseños medidos tras el lanzamiento",
        "Cambios con resultado medido contra su objetivo ÷ cambios publicados",
        "Trimestral",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "100 %"
       ],
       [
        "Desvíos de implementación",
        "Desvíos detectados en la verificación de diseño ÷ pantallas verificadas",
        "Por proyecto",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "Tendencia a la baja"
       ],
       [
        "Componentes documentados en el sistema de diseño",
        "Componentes en uso documentados ÷ componentes en uso",
        "Trimestral",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
        "100 %"
       ]
      ]
@@ -52600,17 +52600,17 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "texto": "Cubre la incorporación de personal nuevo a la organización: desde que un gerente formaliza la necesidad de cubrir una vacante hasta que el colaborador queda contratado, registrado ante los entes de seguridad social y laborales del país y con su expediente abierto. No incluye la inducción ni la entrega de accesos y dotación al colaborador ya contratado (proceso 17.2).",
-     "nota_estado": "El proceso sigue la misma secuencia general en Venezuela y Panamá —publicación, filtro, entrevistas, oferta y contratación—, pero cada país lo ejecuta con su propio criterio, sin un procedimiento único documentado que lo homologue entre ellos; en Colombia, además, está completamente tercerizado con una empresa de servicios de personal que contrata en su propio nombre. En Panamá la requisición se hace con un formulario que aprueban la dirección y el gerente, y las búsquedas urgentes o estratégicas se encargan a una empresa de reclutamiento; en Venezuela la requisición llega por correo y, además de LinkedIn, se usa un portal de empleo nacional y la red de referidos, históricamente el canal principal. La decisión sobre el personal operativo y de tienda la toman Recursos Humanos y la gerencia solicitante —en tiendas, junto con la Gerencia de Ventas al Detal—; en las posiciones gerenciales o clave decide el Comité Directivo, que con frecuencia identifica y entrevista directamente al candidato y hace entrar a Recursos Humanos a mitad del proceso. La formalización también difiere: en Panamá el contrato se firma y se registra ante el Ministerio de Trabajo; en Venezuela el ingreso se formaliza hoy con el registro ante la seguridad social y la carta de trabajo, y la adopción de un contrato escrito está en evaluación con los abogados. En Colombia, donde no hay área de Recursos Humanos, el Country Manager lleva la contratación del equipo local."
+     "nota_estado": "El proceso sigue la misma secuencia general en Venezuela y Panamá —publicación, filtro, entrevistas, oferta y contratación—, pero cada país lo ejecuta con su propio criterio, sin un procedimiento único documentado que lo homologue entre ellos; en Colombia, además, está completamente tercerizado con una empresa de servicios de personal que contrata en su propio nombre. En Panamá la requisición se hace con un formulario que aprueban la dirección y el gerente, y las búsquedas urgentes o estratégicas se encargan a una empresa de reclutamiento; en Venezuela la requisición llega por correo y, además de LinkedIn, se usa un portal de empleo nacional y la red de referidos, históricamente el canal principal. La decisión sobre el personal operativo y de tienda la toman Recursos Humanos y la gerencia solicitante —en tiendas, junto con la Gerencia de Ventas al Detal—; en las posiciones gerenciales o clave decide el Comité Directivo, que con frecuencia identifica y entrevista directamente al candidato y hace entrar a Recursos Humanos a mitad del proceso. La formalización también difiere: en Panamá el contrato se firma y se registra ante el Ministerio de Trabajo; en Venezuela el ingreso se formaliza hoy con el registro ante la seguridad social y la carta de trabajo, y la adopción de un contrato escrito está en evaluación con los abogados. En Colombia, donde no hay área de Recursos Humanos, el Gerente País lleva la contratación del equipo local."
     },
     "dueno": {
      "estado": "borrador",
      "dueno": "Gerente de Recursos Humanos",
      "participantes": [
-      "Analista de Recursos Humanos / Nómina — publica la vacante, filtra hojas de vida, realiza el primer sondeo telefónico, puede consolidar ternas y presentar ofertas aprobadas, y está facultado junto al Coordinador para aplicar entrevistas técnicas, pruebas psicotécnicas, assessment center y evaluaciones inherentes al cargo.",
-      "Coordinador(a) de Recursos Humanos — consolida la terna (junto o alternando con el Analista), aplica entrevistas técnicas, pruebas psicotécnicas y assessment center, ejecuta la presentación de ofertas aprobadas y formaliza el ingreso.",
+      "Analista de Recursos Humanos — publica la vacante, filtra hojas de vida, realiza el primer sondeo telefónico, puede consolidar ternas y presentar ofertas aprobadas, y está facultado junto al Coordinador para aplicar entrevistas técnicas, pruebas psicotécnicas, assessment center y evaluaciones inherentes al cargo.",
+      "Coordinador de Recursos Humanos — consolida la terna (junto o alternando con el Analista), aplica entrevistas técnicas, pruebas psicotécnicas y assessment center, ejecuta la presentación de ofertas aprobadas y formaliza el ingreso.",
       "Gerente del área solicitante — genera la requisición de personal, entrevista en lo técnico y decide junto con Recursos Humanos; en tiendas, la Gerencia de Ventas al Detal.",
       "Junta Directiva (Director de Junta) — aprueba o rechaza obligatoriamente la requisición antes de iniciar la búsqueda y entrevista/decide el ingreso en posiciones gerenciales o clave (en coordinación con el Director de Desarrollo Corporativo).",
-      "Gerente de Recursos Humanos (Colombia) — posición vacante en la estructura To-Be que llevará la contratación del equipo local; mientras se cubre, la lleva la cabeza del país y la relación laboral la administra GOLD RH.",
+      "Gerente de Recursos Humanos — posición vacante en la estructura To-Be que llevará la contratación del equipo local; mientras se cubre, la lleva la cabeza del país y la relación laboral la administra GOLD RH.",
       "Empresa de reclutamiento externa — apoya en Panamá las búsquedas urgentes, estratégicas o difíciles."
      ],
      "evidencia": [
@@ -52642,27 +52642,27 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) / Gerente de Recursos Humanos",
+       "rol": "Coordinador / Gerente de Recursos Humanos",
        "texto": "Con la requisición aprobada por la Junta, confirma con el gerente solicitante el perfil del puesto —o lo levanta si el cargo no lo tiene— y revisa la descripción de cargo vigente."
       },
       {
        "id": "a3",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Publica la vacante en LinkedIn y en las plataformas de reclutamiento autorizadas, y activa en paralelo la red de referidos internos, un canal especialmente usado para cubrir los cargos operativos de tienda y almacén. Para las búsquedas urgentes, estratégicas o difíciles puede encargarla a una empresa de reclutamiento externa."
       },
       {
        "id": "a4",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Centraliza en la base de candidatos las hojas de vida que llegan por los canales oficiales —correo institucional, portal corporativo, plataformas de empleo y postulaciones físicas— y aplica un primer filtro contra el perfil solicitado."
       },
       {
        "id": "a5",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Realiza una entrevista telefónica breve a los candidatos que superan el filtro inicial, sondeando experiencia, ubicación, disponibilidad y aspiración salarial, y descarta a quienes quedan fuera del rango salarial o la logística del cargo."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Consolida la preselección en una terna de candidatos —actividad que puede ejecutar el Coordinador y/o el Analista de Recursos Humanos— y la envía por correo al gerente solicitante con el resumen de entrevistas y hojas de vida, haciendo sugerencias sobre el perfil ideal."
       },
       {
@@ -52672,7 +52672,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) / Gerente de Recursos Humanos",
+       "rol": "Coordinador / Gerente de Recursos Humanos",
        "texto": "Entrevista al candidato —antes o después de la entrevista con el gerente solicitante, según la agenda de la semana— para validar el encaje cultural y trasladarle al gerente una impresión adicional a la suya."
       },
       {
@@ -52683,7 +52683,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a10",
        "rol": "Gerente de Recursos Humanos",
-       "texto": "Determina si el cargo es gerencial o una posición clave de la organización; de ser así, traslada la entrevista final y la decisión a la Junta Directiva, por intermedio del Director(a) de Desarrollo Corporativo, antes de continuar, y si no, sigue con el proceso estándar."
+       "texto": "Determina si el cargo es gerencial o una posición clave de la organización; de ser así, traslada la entrevista final y la decisión a la Junta Directiva, por intermedio del Director de Desarrollo Corporativo, antes de continuar, y si no, sigue con el proceso estándar."
       },
       {
        "id": "a11",
@@ -52692,12 +52692,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a12",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Verifica las referencias laborales del candidato seleccionado, contactando a sus empleadores anteriores por teléfono y solicitando la confirmación por escrito antes de avanzar a la oferta."
       },
       {
        "id": "a13",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Aplica o gestiona —con facultad compartida entre el Coordinador y el Analista de Recursos Humanos— entrevistas técnicas, pruebas psicotécnicas, assessment center y exámenes médicos de preingreso requeridos por el cargo."
       },
       {
@@ -52707,7 +52707,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a15",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Formaliza la contratación: hace firmar el contrato de trabajo —registrado ante el ente laboral donde la ley lo exige— y el acuerdo de confidencialidad, registra al colaborador ante los entes de seguridad social y laborales del país, y abre su expediente con la documentación completa."
       }
      ],
@@ -52715,10 +52715,10 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Gerente del área solicitante",
        "Junta Directiva",
-       "Coordinador(a) / Gerente de Recursos Humanos",
+       "Coordinador / Gerente de Recursos Humanos",
        "Gerente de Recursos Humanos",
-       "Analista de Recursos Humanos / Nómina",
-       "Coordinador(a) de Recursos Humanos"
+       "Analista de Recursos Humanos",
+       "Coordinador de Recursos Humanos"
       ],
       "nodos": [
        {
@@ -52747,13 +52747,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) / Gerente de Recursos Humanos",
+        "carril": "Coordinador / Gerente de Recursos Humanos",
         "tipo": "tarea",
         "n": "Confirmar perfil y descripción de cargo"
        },
        {
         "id": "n3",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Publicar la vacante y activar referidos internos",
         "sistemas": [
@@ -52762,19 +52762,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Filtrar hojas de vida recibidas"
        },
        {
         "id": "n5",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Sondear candidatos por entrevista telefónica"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Consolidar y enviar terna (Coordinador y/o Analista)"
        },
@@ -52786,7 +52786,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) / Gerente de Recursos Humanos",
+        "carril": "Coordinador / Gerente de Recursos Humanos",
         "tipo": "tarea",
         "n": "Entrevistar al candidato (encaje cultural)"
        },
@@ -52810,13 +52810,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Verificar referencias laborales"
        },
        {
         "id": "n12",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Aplicar pruebas técnicas, psicotécnicas / assessment"
        },
@@ -52828,31 +52828,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n13b",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Presentar propuesta al candidato (Analista y/o Coord.)"
        },
        {
         "id": "n14",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "decision",
         "n": "¿Candidato acepta la oferta?"
        },
        {
         "id": "n14alt",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "fin",
         "n": "Búsqueda reabierta con la terna preseleccionada"
        },
        {
         "id": "n15",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Formalizar contrato y registrar ante los entes"
        },
        {
         "id": "n16",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "fin",
         "n": "Colaborador contratado y registrado"
        }
@@ -53016,7 +53016,7 @@ window.MANUAL_CONTENIDO = {
        "Efectividad de la terna presentada",
        "Ternas que terminan en contratación ÷ total de ternas enviadas al gerente solicitante",
        "Mensual",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "Por definir — no hay línea base hoy"
       ],
       [
@@ -53039,10 +53039,10 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "participantes": [
       "Gerente de Recursos Humanos",
-      "Coordinador(a) de Recursos Humanos",
+      "Coordinador de Recursos Humanos",
       "Gerente del área receptora",
       "Coordinador(a) de Formación (Universidad Corporativa — diseña y actualiza la inducción general y las inducciones específicas por rol/tienda para entrega a cada país)",
-      "Coordinador(a) de Sistemas (alta de accesos y dotación a partir de la información enviada por el Coordinador de RRHH)",
+      "Coordinador de Sistemas (alta de accesos y dotación a partir de la información enviada por el Coordinador de RRHH)",
       "Líderes de áreas clave según el perfil del ingreso (entendimiento de marca, Servicio Técnico y áreas funcionales relacionadas)",
       "Comité de Cultura Organizacional (prácticas de incorporación)"
      ]
@@ -53055,37 +53055,37 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a0",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Diseña y mantiene actualizada la inducción general corporativa (bienvenida e información de la compañía) y las inducciones específicas para roles estratégicos y de tienda (incluidos procesos de tienda y método de atención), entregando el paquete a cada país para su ejecución local."
       },
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Recursos Humanos",
-       "texto": "Recibe la confirmación de la fecha de ingreso, prepara la agenda de inducción (que oscila entre 2 y 5 días, y es más extensa en personal de tienda) en coordinación con el gerente del área receptora y envía la información del ingreso al Coordinador(a) de Sistemas."
+       "rol": "Coordinador de Recursos Humanos",
+       "texto": "Recibe la confirmación de la fecha de ingreso, prepara la agenda de inducción (que oscila entre 2 y 5 días, y es más extensa en personal de tienda) en coordinación con el gerente del área receptora y envía la información del ingreso al Coordinador de Sistemas."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Sistemas",
-       "texto": "Recibe la información del ingreso enviada por el Coordinador(a) de Recursos Humanos y prepara antes del ingreso los accesos y el equipo del colaborador —correo, usuario en Lark y en Odoo si aplica, y computador."
+       "rol": "Coordinador de Sistemas",
+       "texto": "Recibe la información del ingreso enviada por el Coordinador de Recursos Humanos y prepara antes del ingreso los accesos y el equipo del colaborador —correo, usuario en Lark y en Odoo si aplica, y computador."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Recibe al colaborador e inicia la agenda de inducción de 2 a 5 días (bienvenida institucional, información de la compañía y estacionamiento cuando aplica)."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Explica la cultura organizacional y las normas de convivencia, y hace entrega por correo del código de cultura, el reglamento interno y la descripción del cargo."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Hace firmar los documentos de ingreso —formulario de datos personales y contrato de trabajo—, toma la foto para el carné y para el registro del reloj de marcación y, en el caso de tienda, le entrega el uniforme."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Envía por correo a toda la organización la presentación del colaborador que ingresa, con su nombre, su cargo y su área."
       },
       {
@@ -53100,7 +53100,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Para cargos de tienda o roles estratégicos, coordina la ejecución local de la inducción específica diseñada por la Universidad Corporativa (Momentum / Universidad Cubitt), involucrando a los líderes de áreas clave relacionados con el perfil del ingreso (entendimiento de marca, Servicio Técnico y áreas funcionales)."
       },
       {
@@ -53110,7 +53110,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a11",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Aplica la encuesta de satisfacción del colaborador sobre el proceso de inducción y, antes de vencer el periodo de prueba, la evaluación con la que el gerente del área valora si cumplió las expectativas del cargo."
       },
       {
@@ -53120,40 +53120,40 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a13",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Una vez superado el periodo de prueba, tramita la apertura de la cuenta bancaria de nómina del colaborador y su incorporación definitiva a la planilla, cerrando el proceso de incorporación."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Formación (Universidad Corporativa)",
-       "Coordinador(a) de Recursos Humanos",
-       "Coordinador(a) de Sistemas",
+       "Coordinador Corporativo de Formación",
+       "Coordinador de Recursos Humanos",
+       "Coordinador de Sistemas",
        "Gerente del área receptora",
        "Gerente de Recursos Humanos"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "inicio",
         "n": "Programa de inducción y fecha de ingreso listos"
        },
        {
         "id": "n0b",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Diseñar inducción general y específica por rol y entregar al país"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Preparar agenda (2 a 5 días) y enviar datos a Sistemas"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Preparar accesos y equipo con datos de RRHH",
         "sistemas": [
@@ -53163,25 +53163,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Recibir al colaborador e iniciar inducción (2 a 5 días)"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Explicar cultura, normas y entregar documentos"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Firmar documentos, tomar foto y entregar uniforme"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Anunciar el ingreso a la organización"
        },
@@ -53205,7 +53205,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9alt",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Ejecutar inducción específica con líderes clave"
        },
@@ -53217,7 +53217,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Medir satisfacción y aplicar evaluación de periodo de prueba"
        },
@@ -53229,19 +53229,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n12alt",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "fin",
         "n": "Relación laboral termina al vencer el periodo de prueba"
        },
        {
         "id": "n13",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Tramitar cuenta bancaria y planilla definitiva"
        },
        {
         "id": "n14",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "fin",
         "n": "Colaborador incorporado de forma definitiva"
        }
@@ -53380,14 +53380,14 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento del checklist de inducción",
        "Colaboradores con checklist de onboarding completo ÷ total de ingresos del período",
        "Mensual",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "100%"
       ],
       [
        "Tiempo de activación de accesos",
        "Fecha de entrega de accesos y equipo − fecha de ingreso, en días",
        "Por ingreso",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "0 días (listo antes del ingreso)"
       ],
       [
@@ -53401,7 +53401,7 @@ window.MANUAL_CONTENIDO = {
        "Satisfacción del colaborador con la inducción",
        "Colaboradores que valoran satisfactoriamente su inducción en la encuesta de cierre ÷ total de ingresos encuestados",
        "Mensual",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "≥ 85 %"
       ]
      ]
@@ -53424,7 +53424,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Define y comunica a las gerencias y a los puntos de venta las fechas de corte del período —quincenal o mensual según el país— y solicita el reporte de novedades: asistencia, ausencias, reposos, horas extra y variaciones de cada colaborador."
       },
       {
@@ -53434,17 +53434,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Descarga del sistema de marcación de asistencia las horas trabajadas por colaborador y las concilia contra los reportes de novedades recibidos de las gerencias."
       },
       {
        "id": "a4",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Recibe los cálculos de comisiones del período elaborados por el área comercial (asesores y personal de tienda, ventas web y reparaciones de servicio técnico) y los valida en conjunto con el Gerente de Recursos Humanos (el Analista no calcula las comisiones)."
       },
       {
        "id": "a5",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Carga las novedades conciliadas y las comisiones validadas en el sistema de nómina y remite el detalle cargado al Gerente Comercial para su confirmación final."
       },
       {
@@ -53454,17 +53454,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Genera la prenómina del período con el cálculo completo —salario, comisiones, bonificaciones, vacaciones y descuentos—, la concilia contra el reporte complementario de compensación variable mientras el país completa su transición al módulo de nómina, y envía a Tesorería la estimación del monto para que reserve los fondos."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Revisa la prenómina generada y confirma que la cantidad de colaboradores y los montos calculados sean correctos antes de enviarla a aprobación."
       },
       {
        "id": "a9",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Revisa la prenómina, la contrasta contra el reporte de nómina y aprueba el monto a pagar."
       },
       {
@@ -53474,33 +53474,33 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a11",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Declara y paga ante los entes de seguridad social y parafiscales del país las obligaciones que corresponden al período, dentro de los plazos legales."
       },
       {
        "id": "a12",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Entrega a Contabilidad el reporte de la nómina pagada, desglosado por departamento y cuenta contable, para su contabilización cuando el registro no se genera automáticamente desde el sistema de nómina, y concilia con Contabilidad lo declarado ante la seguridad social."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "Gerente Comercial",
-       "Coordinador(a) de Recursos Humanos",
-       "Gerente de Contabilidad / Administración",
+       "Coordinador de Recursos Humanos",
+       "Gerente de Administración y Finanzas",
        "Gerente de Tesorería"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "inicio",
         "n": "Cierre del período de nómina"
        },
        {
         "id": "n1",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Solicitar el reporte de novedades a las gerencias"
        },
@@ -53512,7 +53512,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Conciliar la marcación de asistencia con las novedades",
         "sistemas": [
@@ -53521,13 +53521,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Recibir cálculos de comisiones comerciales y validar con Gerente RRHH"
        },
        {
         "id": "n5",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Cargar novedades y comisiones al sistema de nómina",
         "sistemas": [
@@ -53542,19 +53542,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Generar y conciliar la prenómina"
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Revisar cantidad de colaboradores y montos"
        },
        {
         "id": "n9",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Revisar y aprobar la prenómina"
        },
@@ -53566,19 +53566,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n11",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Declarar y pagar las obligaciones ante los entes"
        },
        {
         "id": "n12",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Entregar el reporte a Contabilidad"
        },
        {
         "id": "n13",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "fin",
         "n": "Nómina pagada y obligaciones declaradas"
        }
@@ -53707,14 +53707,14 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento del calendario de declaraciones",
        "Declaraciones ante los entes presentadas dentro del plazo legal ÷ total de declaraciones del período",
        "Mensual",
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "100%"
       ],
       [
        "Tiempo de cierre de la prenómina",
        "Fecha de entrega de la prenómina a Contabilidad − fecha de corte del período, en días",
        "Quincenal o mensual, según el país",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "1 día antes del pago"
       ]
      ]
@@ -53742,12 +53742,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Registra la solicitud o la incidencia y determina si corresponde a un trámite administrativo o a un caso disciplinario o de conflicto laboral."
       },
       {
        "id": "a3",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Tramita las solicitudes administrativas —constancias de trabajo, permisos, reposos, solicitudes de vacaciones— y actualiza el expediente físico del colaborador con el soporte correspondiente. Las vacaciones y los permisos requieren la aprobación del gerente y, donde la inspección lo exige, el formato firmado en físico."
       },
       {
@@ -53757,80 +53757,80 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Media entre las partes cuando el conflicto no se resuelve internamente, escuchando a ambos lados de manera imparcial."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Registra la amonestación en el libro de la tienda o unidad correspondiente cuando la falta lo amerita, y la incorpora al expediente del colaborador."
       },
       {
        "id": "a7",
-       "rol": "Asesor Jurídico Externo y asesoría laboral",
+       "rol": "Consultor Jurídico / Asesoría laboral externa",
        "texto": "Es consultado por Recursos Humanos en los casos disciplinarios graves o reincidentes, antes de que la empresa aplique una medida."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Da seguimiento al caso para verificar el cumplimiento de los acuerdos y evitar reincidencias."
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Al recibir el aviso de una inspección de un ente laboral o de seguridad social en una tienda, notifica de inmediato a los gerentes involucrados para que tengan la documentación al día."
       },
       {
        "id": "a10",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Reúne y entrega la documentación del expediente que solicita el ente fiscalizador durante la inspección."
       },
       {
        "id": "a11",
-       "rol": "Asesor Jurídico Externo y asesoría laboral",
+       "rol": "Consultor Jurídico / Asesoría laboral externa",
        "texto": "Acompaña a Recursos Humanos en las inspecciones o fiscalizaciones que lo requieran, y asesora sobre la respuesta a las observaciones del ente."
       },
       {
        "id": "a12",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Archiva el resultado de la inspección o del caso en el expediente físico del colaborador o de la tienda, que se conserva por el tiempo que exige la normativa de cada país."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerentes de área y Gerentes de Tienda",
-       "Coordinador(a) de Recursos Humanos",
-       "Analista de Recursos Humanos / Nómina",
-       "Asesor Jurídico Externo y asesoría laboral"
+       "Coordinador de Recursos Humanos",
+       "Analista de Recursos Humanos",
+       "Consultor Jurídico / Asesoría laboral externa"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "inicio",
         "n": "Solicitud, incidencia o visita de fiscalización"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "decision",
         "n": "¿Es solicitud administrativa?"
        },
        {
         "id": "n2",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Tramitar constancia, permiso o vacaciones y actualizar expediente"
        },
        {
         "id": "n4",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "fin",
         "n": "Solicitud resuelta y documentada"
        },
        {
         "id": "n1b",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "decision",
         "n": "¿Conflicto o inspección?"
        },
@@ -53854,55 +53854,55 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Mediar de forma imparcial entre las partes"
        },
        {
         "id": "n7b",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Registrar amonestación en libro y expediente si aplica"
        },
        {
         "id": "n8",
-        "carril": "Asesor Jurídico Externo y asesoría laboral",
+        "carril": "Consultor Jurídico / Asesoría laboral externa",
         "tipo": "tarea",
         "n": "Asesorar en casos disciplinarios graves"
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Dar seguimiento al caso y archivar"
        },
        {
         "id": "n9b",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "fin",
         "n": "Caso resuelto y documentado en el expediente"
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Notificar inspección a los gerentes involucrados"
        },
        {
         "id": "n11",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Reunir y entregar la documentación solicitada"
        },
        {
         "id": "n12",
-        "carril": "Asesor Jurídico Externo y asesoría laboral",
+        "carril": "Consultor Jurídico / Asesoría laboral externa",
         "tipo": "tarea",
         "n": "Acompañar la inspección y asesorar la respuesta"
        },
        {
         "id": "n13",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "fin",
         "n": "Resultado de la inspección archivado en el expediente"
        }
@@ -54028,14 +54028,14 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de resolución de un caso disciplinario o de conflicto",
        "Fecha de cierre del caso − fecha de la incidencia, en días",
        "Trimestral",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Expedientes con documentación vigente",
        "Expedientes con permisos y certificaciones vigentes ÷ total de expedientes activos",
        "Semestral",
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "100%"
       ],
       [
@@ -54058,11 +54058,11 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "dueno": "Gerente de Recursos Humanos",
      "participantes": [
-      "Director(a) de Desarrollo Corporativo (valida y aprueba la escala salarial y los movimientos individuales junto con Finanzas en presupuesto)",
-      "Director(a) de Finanzas (valida exclusivamente el presupuesto asociado a la escala y movimientos salariales)",
+      "Director de Desarrollo Corporativo (valida y aprueba la escala salarial y los movimientos individuales junto con Finanzas en presupuesto)",
+      "Director Corporativo de Administración y Finanzas (valida exclusivamente el presupuesto asociado a la escala y movimientos salariales)",
       "Presidencia",
-      "Coordinador(a) de Recursos Humanos",
-      "Analista de Recursos Humanos / Nómina",
+      "Coordinador de Recursos Humanos",
+      "Analista de Recursos Humanos",
       "Gerentes de área",
       "Aseguradora y plataforma de préstamos (actores externos)"
      ],
@@ -54084,7 +54084,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Ubica al colaborador en la escala salarial vigente al momento de su ingreso, de acuerdo con el cargo y el país, y define su paquete de beneficios —póliza de salud corporativa, beneficio de alimentación, descuento de colaborador en tiendas y, cuando aplica, acceso a la plataforma de préstamos."
       },
       {
@@ -54095,31 +54095,31 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a3",
        "rol": "Gerente de Recursos Humanos",
-       "texto": "Eleva al Director(a) de Desarrollo Corporativo la propuesta de ajuste de la escala salarial o de un movimiento salarial individual con el sustento técnico, y remite el impacto presupuestario al Director(a) de Finanzas."
+       "texto": "Eleva al Director de Desarrollo Corporativo la propuesta de ajuste de la escala salarial o de un movimiento salarial individual con el sustento técnico, y remite el impacto presupuestario al Director Corporativo de Administración y Finanzas."
       },
       {
        "id": "a4",
-       "rol": "Presidencia",
-       "texto": "Decide, junto con el Director(a) de Desarrollo Corporativo y el respaldo presupuestario del Director(a) de Finanzas, la compensación de las posiciones gerenciales o clave y los ajustes que se le elevan, así como la bonificación de fin de año."
+       "rol": "Presidente · CEO",
+       "texto": "Decide, junto con el Director de Desarrollo Corporativo y el respaldo presupuestario del Director Corporativo de Administración y Finanzas, la compensación de las posiciones gerenciales o clave y los ajustes que se le elevan, así como la bonificación de fin de año."
       },
       {
        "id": "a5",
-       "rol": "Director(a) de Desarrollo Corporativo",
-       "texto": "Revisa y aprueba la escala salarial y los movimientos individuales propuestos, en rol compartido con el Director(a) de Finanzas, quien valida exclusivamente la disponibilidad presupuestaria asociada."
+       "rol": "Director de Desarrollo Corporativo",
+       "texto": "Revisa y aprueba la escala salarial y los movimientos individuales propuestos, en rol compartido con el Director Corporativo de Administración y Finanzas, quien valida exclusivamente la disponibilidad presupuestaria asociada."
       },
       {
        "id": "a5b",
-       "rol": "Director(a) de Finanzas",
+       "rol": "Director Corporativo de Administración y Finanzas",
        "texto": "Valida la viabilidad y el respaldo presupuestario asociado a la escala salarial y a los movimientos individuales aprobados por Desarrollo Corporativo (sin validar el diseño técnico de la escala)."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Comunica al colaborador el ajuste aprobado, actualiza su ubicación en la escala y lo registra en la acción de personal que se archiva en su expediente."
       },
       {
        "id": "a7",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Administra la relación con las aseguradoras y los corredores de la póliza de salud corporativa —altas, bajas, reclamos y seguimiento periódico de la siniestralidad de la póliza."
       },
       {
@@ -54129,34 +54129,34 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Comunica a los colaboradores cualquier cambio en las condiciones de un beneficio, en el momento en que se activa."
       },
       {
        "id": "a10",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Ejecuta la administración operativa de los beneficios —carga del beneficio de alimentación, gestión de los préstamos y de los descuentos por compras a crédito— dentro de cada ciclo de nómina."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "Gerente de Recursos Humanos",
-       "Director(a) de Desarrollo Corporativo",
-       "Director(a) de Finanzas",
-       "Presidencia",
-       "Analista de Recursos Humanos / Nómina"
+       "Director de Desarrollo Corporativo",
+       "Director Corporativo de Administración y Finanzas",
+       "Presidente · CEO",
+       "Analista de Recursos Humanos"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "inicio",
         "n": "Ingreso, movimiento o revisión anual de escala"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Ubicar al colaborador en la escala y definir beneficios"
        },
@@ -54174,37 +54174,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Director(a) de Desarrollo Corporativo",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "decision",
         "n": "¿Es una posición gerencial o clave?"
        },
        {
         "id": "n4alt",
-        "carril": "Presidencia",
+        "carril": "Presidente · CEO",
         "tipo": "tarea",
         "n": "Decidir la compensación de la posición clave"
        },
        {
         "id": "n5",
-        "carril": "Director(a) de Desarrollo Corporativo",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "tarea",
         "n": "Validar y aprobar la escala salarial o movimiento"
        },
        {
         "id": "n5b",
-        "carril": "Director(a) de Finanzas",
+        "carril": "Director Corporativo de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Validar el presupuesto asociado"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Comunicar el ajuste al colaborador"
        },
        {
         "id": "n7",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Administrar la póliza de salud y monitorear siniestralidad"
        },
@@ -54216,19 +54216,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Comunicar el cambio de beneficio a los colaboradores"
        },
        {
         "id": "n10",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Ejecutar la administración operativa de los beneficios"
        },
        {
         "id": "n11",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "fin",
         "n": "Colaborador en escala con beneficios activos"
        }
@@ -54349,14 +54349,14 @@ window.MANUAL_CONTENIDO = {
        "Cobertura de la póliza de salud",
        "Colaboradores activos con póliza vigente ÷ total de colaboradores activos",
        "Mensual",
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "100%"
       ],
       [
        "Siniestralidad de la póliza de salud",
        "Monto de siniestros/reclamos pagados ÷ prima total pagada de la póliza corporativa",
        "Trimestral",
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "Referencia de seguimiento (≤ 75 %)"
       ],
       [
@@ -54370,7 +54370,7 @@ window.MANUAL_CONTENIDO = {
        "Vigencia de la revisión de la escala",
        "Tiempo transcurrido desde la última revisión formal de la escala, en meses",
        "Anual",
-       "Director(a) de Desarrollo Corporativo",
+       "Director de Desarrollo Corporativo",
        "≤ 12 meses"
       ]
      ]
@@ -54387,9 +54387,9 @@ window.MANUAL_CONTENIDO = {
      "dueno": "Gerente de Recursos Humanos",
      "participantes": [
       "Gerentes de área",
-      "Director(a) de Desarrollo Corporativo",
-      "Coordinador(a) de Recursos Humanos",
-      "Director(a) Externo(a) de Junta Directiva"
+      "Director de Desarrollo Corporativo",
+      "Coordinador de Recursos Humanos",
+      "Director Externo de Junta Directiva"
      ],
      "evidencia": [
       "E-13",
@@ -54418,16 +54418,16 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a3",
        "rol": "Gerente de Recursos Humanos",
-       "texto": "Eleva la solicitud de creación de la posición al Director(a) de Desarrollo Corporativo para su aprobación, cuando se trata de un cargo nuevo."
+       "texto": "Eleva la solicitud de creación de la posición al Director de Desarrollo Corporativo para su aprobación, cuando se trata de un cargo nuevo."
       },
       {
        "id": "a4",
-       "rol": "Director(a) de Desarrollo Corporativo",
+       "rol": "Director de Desarrollo Corporativo",
        "texto": "Aprueba o rechaza la creación de la posición nueva en el organigrama del país, y lleva a la Presidencia las que cambian la estructura corporativa."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Redacta o actualiza la descripción del cargo, con sus funciones, sus requisitos y su ubicación en la estructura."
       },
       {
@@ -54437,7 +54437,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Actualiza el organigrama del país con la posición nueva o modificada."
       },
       {
@@ -54447,12 +54447,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Concilia la descripción del cargo con las funciones reales detectadas, y la actualiza si corresponde."
       },
       {
        "id": "a10",
-       "rol": "Director(a) Externo(a) de Junta Directiva",
+       "rol": "Director Externo de Junta Directiva",
        "texto": "Revisa exclusivamente los cambios estructurales de mayor envergadura que se presentan a la Junta; los cambios habituales de estructura no requieren su validación y cierran directamente en Desarrollo Corporativo y Recursos Humanos."
       },
       {
@@ -54465,9 +54465,9 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Gerentes de área",
        "Gerente de Recursos Humanos",
-       "Director(a) de Desarrollo Corporativo",
-       "Coordinador(a) de Recursos Humanos",
-       "Director(a) Externo(a) de Junta Directiva"
+       "Director de Desarrollo Corporativo",
+       "Coordinador de Recursos Humanos",
+       "Director Externo de Junta Directiva"
       ],
       "nodos": [
        {
@@ -54496,13 +54496,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Director(a) de Desarrollo Corporativo",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "tarea",
         "n": "Aprobar la creación de la posición"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Redactar o actualizar la descripción del cargo"
        },
@@ -54514,7 +54514,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Actualizar el organigrama del país"
        },
@@ -54526,19 +54526,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Conciliar la descripción con las funciones reales"
        },
        {
         "id": "d2",
-        "carril": "Director(a) de Desarrollo Corporativo",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "decision",
         "n": "¿Cambio estructural de mayor envergadura?"
        },
        {
         "id": "n10",
-        "carril": "Director(a) Externo(a) de Junta Directiva",
+        "carril": "Director Externo de Junta Directiva",
         "tipo": "tarea",
         "n": "Revisar el cambio de mayor envergadura"
        },
@@ -54674,14 +54674,14 @@ window.MANUAL_CONTENIDO = {
        "Vigencia del organigrama",
        "Tiempo transcurrido desde la última actualización formal del organigrama, en meses",
        "Anual",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "≤ 12 meses"
       ],
       [
        "Tiempo de actualización tras un movimiento",
        "Fecha de actualización del organigrama y la descripción de cargo − fecha de efectividad del ingreso, cambio o salida, en días",
        "Por movimiento",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "≤ 15 días"
       ]
      ]
@@ -54698,11 +54698,11 @@ window.MANUAL_CONTENIDO = {
      "dueno": "Gerente de Recursos Humanos",
      "participantes": [
       "Gerentes y supervisores de área (fijan objetivos individuales y evalúan el desempeño)",
-      "Director(a) de Desarrollo Corporativo (abre el ciclo, revisa y aprueba planes de desarrollo gerenciales y trabaja planes formativos junto a Universidad Corporativa y Gerentes País)",
+      "Director de Desarrollo Corporativo (abre el ciclo, revisa y aprueba planes de desarrollo gerenciales y trabaja planes formativos junto a Universidad Corporativa y Gerentes País)",
       "Coordinador(a) de Formación (Universidad Corporativa — construye acciones de formación y planes de desarrollo junto al Gerente País y Director de Desarrollo Corporativo)",
       "Gerentes País (participan en el diseño y seguimiento de planes de desarrollo)",
-      "Coordinador(a) de Recursos Humanos",
-      "Director(a) de Finanzas (valida exclusivamente el presupuesto para recomendaciones de ajuste de compensación)"
+      "Coordinador de Recursos Humanos",
+      "Director Corporativo de Administración y Finanzas (valida exclusivamente el presupuesto para recomendaciones de ajuste de compensación)"
      ],
      "evidencia": [
       "E-54",
@@ -54722,7 +54722,7 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a1",
        "rol": "Gerentes y supervisores de área",
-       "texto": "Fijan con cada colaborador los objetivos individuales del período, alineados con los indicadores del área y los lineamientos emitidos por el Director(a) de Desarrollo Corporativo al inicio del ciclo o al ingreso del colaborador."
+       "texto": "Fijan con cada colaborador los objetivos individuales del período, alineados con los indicadores del área y los lineamientos emitidos por el Director de Desarrollo Corporativo al inicio del ciclo o al ingreso del colaborador."
       },
       {
        "id": "a2",
@@ -54746,48 +54746,48 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Recibe el resultado de cada evaluación, lo revisa y lo archiva en el expediente del colaborador."
       },
       {
        "id": "a7",
        "rol": "Gerente de Recursos Humanos",
-       "texto": "Consolida los resultados de todas las evaluaciones del ciclo y presenta al Director(a) de Desarrollo Corporativo los de las posiciones gerenciales y clave."
+       "texto": "Consolida los resultados de todas las evaluaciones del ciclo y presenta al Director de Desarrollo Corporativo los de las posiciones gerenciales y clave."
       },
       {
        "id": "a8",
-       "rol": "Director(a) de Desarrollo Corporativo",
+       "rol": "Director de Desarrollo Corporativo",
        "texto": "Revisa los resultados de las posiciones gerenciales y clave y aprueba los planes de desarrollo gerenciales, definiendo junto con los Gerentes País y Recursos Humanos promociones o movimientos."
       },
       {
        "id": "a9",
-       "rol": "Director(a) de Finanzas",
+       "rol": "Director Corporativo de Administración y Finanzas",
        "texto": "Valida exclusivamente la disponibilidad presupuestaria para los casos de ajuste de compensación recomendados por Desarrollo Corporativo y Recursos Humanos a partir de los resultados de desempeño."
       },
       {
        "id": "a10",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
-       "texto": "Estructura y despliega las acciones de formación y planes de desarrollo a partir de las brechas identificadas, trabajando en conjunto con el Gerente País, el Director(a) de Desarrollo Corporativo y el Gerente de Recursos Humanos."
+       "rol": "Coordinador Corporativo de Formación",
+       "texto": "Estructura y despliega las acciones de formación y planes de desarrollo a partir de las brechas identificadas, trabajando en conjunto con el Gerente País, el Director de Desarrollo Corporativo y el Gerente de Recursos Humanos."
       },
       {
        "id": "a11",
-       "rol": "Director(a) de Desarrollo Corporativo",
+       "rol": "Director de Desarrollo Corporativo",
        "texto": "Revisa una vez al año con la Presidencia, con los resultados del ciclo, la sucesión de las posiciones clave (articulado con 17.11)."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director(a) de Desarrollo Corporativo",
+       "Director de Desarrollo Corporativo",
        "Gerentes y supervisores de área",
        "Gerente de Recursos Humanos",
-       "Coordinador(a) de Recursos Humanos",
-       "Director(a) de Finanzas",
-       "Coordinador(a) de Formación (Universidad Corporativa)"
+       "Coordinador de Recursos Humanos",
+       "Director Corporativo de Administración y Finanzas",
+       "Coordinador Corporativo de Formación"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Director(a) de Desarrollo Corporativo",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "inicio",
         "n": "Apertura o cierre del ciclo anual de desempeño"
        },
@@ -54823,7 +54823,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Archivar el resultado en el expediente"
        },
@@ -54835,25 +54835,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Director(a) de Desarrollo Corporativo",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "tarea",
         "n": "Revisar resultados y aprobar planes de desarrollo gerenciales"
        },
        {
         "id": "n9",
-        "carril": "Director(a) de Finanzas",
+        "carril": "Director Corporativo de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Validar solo el presupuesto para ajustes de compensación"
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Diseñar planes con Gerente País y Des. Corporativo"
        },
        {
         "id": "n11",
-        "carril": "Director(a) de Desarrollo Corporativo",
+        "carril": "Director de Desarrollo Corporativo",
         "tipo": "fin",
         "n": "Evaluación, planes de desarrollo y sucesión al día"
        }
@@ -54967,7 +54967,7 @@ window.MANUAL_CONTENIDO = {
        "Planes de acción con seguimiento",
        "Planes de mejora acordados con seguimiento registrado ÷ total de planes acordados",
        "Semestral",
-       "gerentes y supervisores de área",
+       "Gerentes y supervisores de área",
        "Por definir — no hay línea base hoy"
       ],
       [
@@ -54989,16 +54989,16 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Director(a) de Desarrollo Corporativo",
+      "Director de Desarrollo Corporativo",
       "Gerente de Recursos Humanos",
-      "Analista de Recursos Humanos / Nómina",
+      "Analista de Recursos Humanos",
       "Gerentes de área",
       "Subgerente de Servicio Técnico",
-      "Gerente de Tecnología / Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "Proveedores de formación (actores externos)",
       "Comité de Cultura Organizacional (la formación como vehículo de la cultura)"
      ],
-     "dueno": "Coordinador(a) de Formación (Universidad Corporativa)",
+     "dueno": "Coordinador Corporativo de Formación",
      "evidencia": [
       "E-66",
       "SC-10",
@@ -55014,37 +55014,37 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Se reúne con cada gerente de área para levantar las necesidades de formación de su equipo, a partir de las brechas detectadas en la evaluación de desempeño y de las necesidades operativas del área. Recibe además las solicitudes que llegan a Momentum por formulario o por su correo institucional, y valida con el líder del área que la necesidad sea pertinente antes de darle curso."
       },
       {
        "id": "a2",
-       "rol": "gerentes de área",
+       "rol": "Gerentes de área",
        "texto": "Aportan su diagnóstico de necesidades de formación del equipo, incluyendo las habilidades técnicas y blandas que consideran prioritarias."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Identifica las competencias digitales que el equipo necesita desarrollar frente a las herramientas y los sistemas que se van incorporando."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Construye el plan de formación del período, con su presupuesto, priorizando las necesidades levantadas."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Presenta el plan y el presupuesto de formación a su jefatura funcional y a la dirección para su aprobación."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Ubica cada actividad del plan en la escuela de Momentum que le corresponde —comercial, de negocio o de liderazgo— o en la biblioteca abierta, y determina si el contenido lo domina el propio equipo, requiere contratar a un proveedor externo, o corresponde a formación técnica de producto."
       },
       {
        "id": "a7",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Gestiona la contratación del proveedor externo cuando la actividad lo requiere, y coordina la logística de la actividad."
       },
       {
@@ -55054,79 +55054,79 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Ejecuta o coordina la actividad de formación programada, ya sea presencial, virtual o a través de la Universidad Cubitt."
       },
       {
        "id": "a10",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Registra la asistencia de los colaboradores a cada actividad de formación."
       },
       {
        "id": "a11",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Evalúa el aprovechamiento de la actividad, ya sea con una prueba, una encuesta o la observación del gerente del área."
       },
       {
        "id": "a12",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Consolida al cierre del período el reporte de las actividades ejecutadas frente al plan y su presupuesto."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Coordinador(a) de Formación (Universidad Corporativa)",
-       "gerentes de área",
-       "Gerente de Tecnología / Sistemas",
-       "Analista de Recursos Humanos / Nómina",
+       "Coordinador Corporativo de Formación",
+       "Gerentes de área",
+       "Gerente de Tecnología y Sistemas",
+       "Analista de Recursos Humanos",
        "Subgerente de Servicio Técnico"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "inicio",
-        "n": "Solicitud a Momentum, tecnología nueva o brecha de desempeño"
+        "n": "Solicitud de formación o brecha detectada"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Levantar necesidades con cada gerencia y validar las solicitudes"
        },
        {
         "id": "n2",
-        "carril": "gerentes de área",
+        "carril": "Gerentes de área",
         "tipo": "tarea",
         "n": "Aportar el diagnóstico de necesidades del equipo"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Identificar competencias digitales necesarias"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Construir el plan de formación y su presupuesto"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Presentar el plan a la dirección para su aprobación"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "decision",
         "n": "¿Quién ejecuta el contenido de la actividad?"
        },
        {
         "id": "n6alt",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Contratar y coordinar al proveedor externo"
        },
@@ -55138,33 +55138,33 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Ejecutar o coordinar la actividad de formación"
        },
        {
         "id": "n8",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Registrar la asistencia"
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Evaluar el aprovechamiento"
        },
        {
         "id": "n10",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Consolidar el reporte del período frente al plan"
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "fin",
-        "n": "Actividad de formación ejecutada con asistencia y aprovechamiento evaluados"
+        "n": "Formación ejecutada y evaluada"
        }
       ],
       "aristas": [
@@ -55295,21 +55295,21 @@ window.MANUAL_CONTENIDO = {
        "Cobertura del plan de formación",
        "Colaboradores que reciben al menos una actividad de formación en el período ÷ total de colaboradores activos",
        "Anual",
-       "Coordinador(a) de Formación (Universidad Corporativa)",
+       "Coordinador Corporativo de Formación",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Ejecución del plan frente al presupuesto",
        "Actividades ejecutadas ÷ actividades planificadas del período",
        "Semestral",
-       "Coordinador(a) de Formación (Universidad Corporativa)",
+       "Coordinador Corporativo de Formación",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Uso de la Universidad Cubitt fuera de Servicio Técnico",
        "Colaboradores de otras áreas con al menos un curso completado en la plataforma ÷ total de colaboradores activos fuera de Servicio Técnico",
        "Anual",
-       "Coordinador(a) de Formación (Universidad Corporativa)",
+       "Coordinador Corporativo de Formación",
        "Por definir — no hay línea base hoy"
       ]
      ]
@@ -55325,9 +55325,9 @@ window.MANUAL_CONTENIDO = {
      "estado": "borrador",
      "participantes": [
       "Gerente de Recursos Humanos",
-      "Coordinador(a) de Recursos Humanos",
-      "Asistente Administrativo(a) / Servicios Generales",
-      "Gerente Corporativo(a) de Mercadeo",
+      "Coordinador de Recursos Humanos",
+      "Coordinador País de Servicios Generales",
+      "Director de Mercadeo",
       "Gerentes de área",
       "Comité de Cultura Organizacional (clima y orgullo de pertenencia)"
      ]
@@ -55350,17 +55350,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Informa a todos los colaboradores sobre el proceso, las fechas y el objetivo de la evaluación de clima."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Envía y aplica la encuesta de forma digital, con un período de una semana para que los colaboradores la respondan de manera anónima."
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Recopila y verifica las respuestas obtenidas por departamento."
       },
       {
@@ -55375,22 +55375,22 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "gerentes de área",
+       "rol": "Gerentes de área",
        "texto": "Comunica a su equipo los resultados generales y las acciones que se van a implementar para fortalecer el bienestar y el clima laboral."
       },
       {
        "id": "a9",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Organiza la logística de las actividades de bienestar del cronograma —insumos, espacios, proveedores— bajo la coordinación de Recursos Humanos."
       },
       {
        "id": "a10",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
+       "rol": "Director de Mercadeo",
        "texto": "Apoya la comunicación interna de las actividades de bienestar y clima hacia toda la organización, con piezas de Diseño y Estrategia de Marca. La comunicación interna la lleva la Coordinación de Relaciones Corporativas."
       },
       {
        "id": "a11",
-       "rol": "gerentes de área",
+       "rol": "Gerentes de área",
        "texto": "Da seguimiento a las acciones de su plan y reporta las mejoras a Recursos Humanos dentro de los dos meses siguientes a la encuesta."
       },
       {
@@ -55402,17 +55402,17 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente de Recursos Humanos",
-       "Coordinador(a) de Recursos Humanos",
-       "gerentes de área",
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Gerente Corporativo(a) de Mercadeo"
+       "Coordinador de Recursos Humanos",
+       "Gerentes de área",
+       "Coordinador País de Servicios Generales",
+       "Director de Mercadeo"
       ],
       "nodos": [
        {
         "id": "n0",
         "carril": "Gerente de Recursos Humanos",
         "tipo": "inicio",
-        "n": "Aprobación del programa de bienestar, o iniciativa propuesta por un equipo"
+        "n": "Programa de bienestar aprobado o propuesto"
        },
        {
         "id": "n1",
@@ -55428,19 +55428,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Informar el proceso a los colaboradores"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Aplicar la encuesta de forma anónima"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Recopilar y verificar las respuestas"
        },
@@ -55458,25 +55458,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "gerentes de área",
+        "carril": "Gerentes de área",
         "tipo": "tarea",
         "n": "Comunicar los resultados y las acciones al equipo"
        },
        {
         "id": "n9",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
         "n": "Organizar la logística de las actividades de bienestar"
        },
        {
         "id": "n10",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Apoyar la comunicación interna de las actividades"
        },
        {
         "id": "n11",
-        "carril": "gerentes de área",
+        "carril": "Gerentes de área",
         "tipo": "tarea",
         "n": "Dar seguimiento y reportar las mejoras"
        },
@@ -55490,7 +55490,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n13",
         "carril": "Gerente de Recursos Humanos",
         "tipo": "fin",
-        "n": "Actividad ejecutada con participación registrada y resultado de clima disponible"
+        "n": "Actividad ejecutada y clima registrado"
        }
       ],
       "aristas": [
@@ -55589,14 +55589,14 @@ window.MANUAL_CONTENIDO = {
        "Participación en la encuesta de clima",
        "Colaboradores que responden la encuesta ÷ total de colaboradores activos",
        "Anual",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Cumplimiento del plan de acción por departamento",
        "Acciones del plan reportadas como cumplidas ÷ total de acciones acordadas por departamento",
        "Semestral",
-       "gerentes de área",
+       "Gerentes de área",
        "Por definir — no hay línea base hoy"
       ],
       [
@@ -55618,11 +55618,11 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Analista de Recursos Humanos / Nómina",
-      "Coordinador(a) de Recursos Humanos",
-      "Gerente de Contabilidad / Administración",
+      "Analista de Recursos Humanos",
+      "Coordinador de Recursos Humanos",
+      "Gerente de Administración y Finanzas",
       "Gerente de Tesorería",
-      "Coordinador(a) de Sistemas",
+      "Coordinador de Sistemas",
       "Gerente del área",
       "Asesoría laboral externa (actor externo)"
      ]
@@ -55635,17 +55635,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "gerente del área",
+       "rol": "Gerente del área",
        "texto": "Origina la desvinculación: el colaborador presenta su renuncia por escrito, de su puño y letra y firmada; el gerente del área solicita la terminación por causa justificada; se concluye la negociación de un mutuo acuerdo, o vence un contrato de duración determinada."
       },
       {
        "id": "a2",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Recibe y clasifica la desvinculación según su tipo —voluntaria, involuntaria por causa justificada, involuntaria sin causa o por mutuo acuerdo, o por vencimiento del contrato— y confirma la fecha de egreso."
       },
       {
        "id": "a3",
-       "rol": "asesoría laboral externa",
+       "rol": "Asesoría laboral externa",
        "texto": "Redacta, junto con la Gerencia de Recursos Humanos, la carta de notificación en los casos de despido o mutuo acuerdo, y asesora sobre la causal aplicable."
       },
       {
@@ -55655,32 +55655,32 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Notifica de inmediato a Sistemas, Tesorería y al gerente del área para programar la baja del colaborador, y recibe de él el carné y el uniforme."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Revoca los accesos del colaborador —correo, sistemas— y recupera los equipos de la empresa, como el computador o el teléfono."
       },
       {
        "id": "a7",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Calcula la liquidación en el sistema de nómina, incluyendo salarios pendientes, vacaciones vencidas y fraccionadas, utilidades o beneficios proporcionales, y las indemnizaciones que correspondan según la causa de la desvinculación y la normativa del país —en Panamá, incluido el pago compensatorio cuando no se dio el preaviso legal—."
       },
       {
        "id": "a8",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Deduce del cálculo, de aplicar, los préstamos internos vigentes del colaborador."
       },
       {
        "id": "a9",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Audita los montos calculados y solicita a Tesorería la provisión y la interfaz de pago."
       },
       {
        "id": "a10",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Valida el cálculo de la liquidación y su registro contable antes de autorizar el pago."
       },
       {
@@ -55690,59 +55690,59 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a12",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Realiza la entrevista de salida al colaborador que egresa de forma voluntaria o por mutuo acuerdo, para recoger los motivos reales de la salida y las oportunidades de mejora."
       },
       {
        "id": "a13",
-       "rol": "Analista de Recursos Humanos / Nómina",
+       "rol": "Analista de Recursos Humanos",
        "texto": "Registra la salida en el sistema de nómina, reporta la baja ante los entes de seguridad social del país y entrega el reporte a Contabilidad."
       },
       {
        "id": "a14",
-       "rol": "Coordinador(a) de Recursos Humanos",
+       "rol": "Coordinador de Recursos Humanos",
        "texto": "Archiva el expediente del colaborador cesante, que se conserva por el tiempo mínimo que exige la normativa del país para contingencias o inspecciones."
       }
      ],
      "diagrama": {
       "carriles": [
-       "gerente del área",
+       "Gerente del área",
        "Gerente de Recursos Humanos",
-       "asesoría laboral externa",
-       "Coordinador(a) de Recursos Humanos",
-       "Coordinador(a) de Sistemas",
-       "Analista de Recursos Humanos / Nómina",
-       "Gerente de Contabilidad / Administración",
+       "Asesoría laboral externa",
+       "Coordinador de Recursos Humanos",
+       "Coordinador de Sistemas",
+       "Analista de Recursos Humanos",
+       "Gerente de Administración y Finanzas",
        "Gerente de Tesorería"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "gerente del área",
+        "carril": "Gerente del área",
         "tipo": "inicio",
-        "n": "Renuncia, terminación de la relación laboral o vencimiento de un contrato"
+        "n": "Renuncia, terminación o fin de contrato"
        },
        {
         "id": "n0b",
-        "carril": "gerente del área",
+        "carril": "Gerente del área",
         "tipo": "tarea",
         "n": "Originar la desvinculación"
        },
        {
         "id": "n1",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
-        "n": "Clasificar la desvinculación y confirmar la fecha de egreso"
+        "n": "Clasificar egreso y confirmar fecha"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "decision",
         "n": "¿Es un despido o un mutuo acuerdo?"
        },
        {
         "id": "n2b",
-        "carril": "asesoría laboral externa",
+        "carril": "Asesoría laboral externa",
         "tipo": "tarea",
         "n": "Asesorar la causal y redactar la notificación"
        },
@@ -55754,13 +55754,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Notificar la baja y recibir carné y uniforme"
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Revocar accesos y recuperar equipos",
         "sistemas": [
@@ -55769,7 +55769,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Calcular la liquidación en el sistema de nómina",
         "sistemas": [
@@ -55778,19 +55778,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5b",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Deducir los préstamos internos vigentes"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Auditar los montos y solicitar la interfaz de pago"
        },
        {
         "id": "n7",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Validar el cálculo y su registro contable"
        },
@@ -55802,33 +55802,33 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n9",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "decision",
         "n": "¿Egreso voluntario o por mutuo acuerdo?"
        },
        {
         "id": "n9alt",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Realizar la entrevista de salida"
        },
        {
         "id": "n10",
-        "carril": "Analista de Recursos Humanos / Nómina",
+        "carril": "Analista de Recursos Humanos",
         "tipo": "tarea",
         "n": "Registrar la salida y reportar la baja ante los entes"
        },
        {
         "id": "n11",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "tarea",
         "n": "Archivar el expediente del colaborador cesante"
        },
        {
         "id": "n12",
-        "carril": "Coordinador(a) de Recursos Humanos",
+        "carril": "Coordinador de Recursos Humanos",
         "tipo": "fin",
-        "n": "Liquidación calculada, validada y pagada, con accesos revocados y baja registrada"
+        "n": "Liquidación pagada, accesos revocados y baja"
        }
       ],
       "aristas": [
@@ -55983,14 +55983,14 @@ window.MANUAL_CONTENIDO = {
        "Cumplimiento del checklist de cierre",
        "Desvinculaciones con checklist de accesos y activos completo ÷ total de desvinculaciones del período",
        "Mensual",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "100%"
       ],
       [
        "Cobertura de la entrevista de salida",
        "Desvinculaciones voluntarias o por mutuo acuerdo con entrevista de salida realizada ÷ total de desvinculaciones voluntarias o por mutuo acuerdo del período",
        "Trimestral",
-       "Coordinador(a) de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "100%"
       ],
       [
@@ -56077,7 +56077,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerentes de Recursos Humanos",
+       "rol": "Gerente de Recursos Humanos",
        "texto": "Cuando existe candidato interno, documentan el protocolo de reemplazo temporal —alcance, aprobaciones y accesos— y activan con Formación (17.8) su plan individual de desarrollo; cuando no existe candidato interno, registran un plan de búsqueda externa o reclutamiento proactivo (17.1)."
       },
       {
@@ -56095,7 +56095,7 @@ window.MANUAL_CONTENIDO = {
       "carriles": [
        "Director de Desarrollo Corporativo",
        "Directores y Gerentes de primera línea",
-       "Gerentes de Recursos Humanos",
+       "Gerente de Recursos Humanos",
        "Junta Directiva / Presidente · CEO"
       ],
       "nodos": [
@@ -56140,13 +56140,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "d1",
-        "carril": "Gerentes de Recursos Humanos",
+        "carril": "Gerente de Recursos Humanos",
         "tipo": "decision",
         "n": "¿Existe sucesor interno viable?"
        },
        {
         "id": "t6",
-        "carril": "Gerentes de Recursos Humanos",
+        "carril": "Gerente de Recursos Humanos",
         "tipo": "tarea",
         "n": "Documentar reemplazo temporal y plan con Formación (17.8)",
         "sistemas": [
@@ -56155,7 +56155,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "t7",
-        "carril": "Gerentes de Recursos Humanos",
+        "carril": "Gerente de Recursos Humanos",
         "tipo": "tarea",
         "n": "Activar búsqueda externa o mapeo de mercado (17.1)"
        },
@@ -56297,7 +56297,7 @@ window.MANUAL_CONTENIDO = {
        "Cargos clave con reemplazo temporal documentado",
        "Cargos clave con protocolo de reemplazo temporal vigente y probado ÷ total de cargos clave del mapa",
        "Semestral",
-       "Gerentes de Recursos Humanos",
+       "Gerente de Recursos Humanos",
        "100 %"
       ],
       [
@@ -56325,23 +56325,23 @@ window.MANUAL_CONTENIDO = {
     "alcance": "Aplica al personal directo de Kenex en Venezuela y Panamá, y a la administración de los contratos por honorarios de personal que apoya la operación de otros países de la región. No cubre la operación de Recursos Humanos de Costa Rica, que funciona como una unidad independiente del socio local, la relación laboral de Colombia —completamente tercerizada con una empresa de servicios de personal externa a Kenex—, ni el cálculo y el pago de las comisiones de los equipos de venta al mayor e internacional, que llevan directamente sus propias direcciones comerciales —el salario base de esos equipos sí pasa por la nómina—.",
     "audiencia": [
      "Gerente de Recursos Humanos",
-     "Coordinador(a) de Recursos Humanos",
-     "Analista de Recursos Humanos / Nómina",
+     "Coordinador de Recursos Humanos",
+     "Analista de Recursos Humanos",
      "Presidencia",
-     "Director(a) de Desarrollo Corporativo",
-     "Coordinador(a) de Formación (Universidad Corporativa)",
-     "Director(a) de Finanzas",
-     "Country Manager (Colombia)",
-     "Director(a) Externo(a) de Junta Directiva"
+     "Director de Desarrollo Corporativo",
+     "Coordinador Corporativo de Formación",
+     "Director Corporativo de Administración y Finanzas",
+     "Gerente País (Colombia)",
+     "Director Externo de Junta Directiva"
     ]
    },
    "contexto": {
     "estado": "borrador",
-    "ubicacion": "La función de Recursos Humanos opera hoy de manera independiente en cada país: Venezuela y Panamá tienen su propio equipo interno —una gerencia, una coordinación y de uno a dos analistas—, mientras que en Colombia la relación laboral de las 40 personas en nómina está completamente tercerizada con GOLD RH, que las contrata en su propio nombre; otras 3 personas de la operación de Colombia —el Country Manager, Marketing de Influencers y la Líder Regional de Retail— tienen un esquema de pago externo, fuera de esa nómina. En Colombia no hay un área de Recursos Humanos: el Country Manager lleva la contratación del equipo local, la administradora de oficina registra los ingresos y organiza las capacitaciones, y la Contadora recibe las novedades de los colaboradores —vacaciones, incapacidades, dudas de pago— y las canaliza a GOLD RH. No existe todavía una coordinación de Recursos Humanos a nivel de grupo que homologue los procesos entre países: cada equipo desarrolló su propio criterio, sus propios formatos y su propio ritmo de digitalización.\n\nEl crecimiento acelerado de la red de tiendas de los últimos años —Venezuela pasó de 176 personas al cierre de 2025 a unas 230 a mediados de 2026, y Panamá ronda las 105— concentró la mayor parte del tiempo del área en dos frentes: la atracción y selección de talento, por el ritmo de apertura de puntos de venta, y la administración de la nómina, que en Venezuela combina desde enero de 2026 el módulo de nómina de Odoo con un reporte complementario en hoja de cálculo, y que en Panamá acaba de cambiar de sistema de planilla. El resto de los subprocesos —compensación, desempeño, formación, clima y bienestar— se ejecutan hoy con un grado de formalidad menor y varían de un país a otro; en Colombia, específicamente, la formación ya tiene responsable: allí tiene su base física la Líder de Formación y Desarrollo Regional, recién incorporada, con alcance a todos los países y las dos marcas, que está levantando la detección de necesidades y diseñando la universidad corporativa; lo que todavía no existe es una matriz de capacitaciones por cargo ni evaluaciones de desempeño formales — las descripciones de cargo y las bandas salariales recién se formalizaron en junio de 2026. En Panamá, el alcance de Recursos Humanos es además más amplio que en Venezuela: sus descripciones de cargo formales incluyen la coordinación del mantenimiento de la flota de vehículos, la aprobación de la compra de insumos de oficina y limpieza, y el trámite de mensajería, funciones que en Venezuela corresponden a Servicios Generales (macro 19) por separado.",
+    "ubicacion": "La función de Recursos Humanos opera hoy de manera independiente en cada país: Venezuela y Panamá tienen su propio equipo interno —una gerencia, una coordinación y de uno a dos analistas—, mientras que en Colombia la relación laboral de las 40 personas en nómina está completamente tercerizada con GOLD RH, que las contrata en su propio nombre; otras 3 personas de la operación de Colombia —el Gerente País, Marketing de Influencers y la Líder Regional de Retail— tienen un esquema de pago externo, fuera de esa nómina. En Colombia no hay un área de Recursos Humanos: el Gerente País lleva la contratación del equipo local, la administradora de oficina registra los ingresos y organiza las capacitaciones, y la Contadora recibe las novedades de los colaboradores —vacaciones, incapacidades, dudas de pago— y las canaliza a GOLD RH. No existe todavía una coordinación de Recursos Humanos a nivel de grupo que homologue los procesos entre países: cada equipo desarrolló su propio criterio, sus propios formatos y su propio ritmo de digitalización.\n\nEl crecimiento acelerado de la red de tiendas de los últimos años —Venezuela pasó de 176 personas al cierre de 2025 a unas 230 a mediados de 2026, y Panamá ronda las 105— concentró la mayor parte del tiempo del área en dos frentes: la atracción y selección de talento, por el ritmo de apertura de puntos de venta, y la administración de la nómina, que en Venezuela combina desde enero de 2026 el módulo de nómina de Odoo con un reporte complementario en hoja de cálculo, y que en Panamá acaba de cambiar de sistema de planilla. El resto de los subprocesos —compensación, desempeño, formación, clima y bienestar— se ejecutan hoy con un grado de formalidad menor y varían de un país a otro; en Colombia, específicamente, la formación ya tiene responsable: allí tiene su base física la Líder de Formación y Desarrollo Regional, recién incorporada, con alcance a todos los países y las dos marcas, que está levantando la detección de necesidades y diseñando la universidad corporativa; lo que todavía no existe es una matriz de capacitaciones por cargo ni evaluaciones de desempeño formales — las descripciones de cargo y las bandas salariales recién se formalizaron en junio de 2026. En Panamá, el alcance de Recursos Humanos es además más amplio que en Venezuela: sus descripciones de cargo formales incluyen la coordinación del mantenimiento de la flota de vehículos, la aprobación de la compra de insumos de oficina y limpieza, y el trámite de mensajería, funciones que en Venezuela corresponden a Servicios Generales (macro 19) por separado.",
     "duenos": [
      [
       "Macroproceso",
-      "Director(a) de Desarrollo Corporativo",
+      "Director de Desarrollo Corporativo",
       "Gestiona el talento del grupo como socia del negocio y fija la línea rectora que ejecutan las gerencias país de Recursos Humanos; convoca el Comité de Cultura Organizacional"
      ],
      [
@@ -56351,13 +56351,13 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Formación",
-      "Coordinador(a) de Formación (Universidad Corporativa)",
+      "Coordinador Corporativo de Formación",
       "Responde por la formación y el desarrollo de competencias de todo el grupo, a través de Momentum"
      ],
      [
       "Reclutamiento y selección",
-      "Gerente / Coordinador(a) de Recursos Humanos",
-      "Decide junto con el gerente solicitante a quién se contrata —en tiendas, con la Gerencia de Ventas al Detal—, salvo en las posiciones gerenciales o clave, donde decide la Presidencia a propuesta del Director(a) de Desarrollo Corporativo"
+      "Gerente / Coordinador de Recursos Humanos",
+      "Decide junto con el gerente solicitante a quién se contrata —en tiendas, con la Gerencia de Ventas al Detal—, salvo en las posiciones gerenciales o clave, donde decide la Presidencia a propuesta del Director de Desarrollo Corporativo"
      ],
      [
       "Nómina y compensación",
@@ -56366,7 +56366,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Relación laboral y expediente",
-      "Coordinador(a) de Recursos Humanos",
+      "Coordinador de Recursos Humanos",
       "Administra el expediente y media los conflictos y las incidencias disciplinarias"
      ]
     ],
@@ -56457,45 +56457,45 @@ window.MANUAL_CONTENIDO = {
       "País",
       "Ejecuta y responde por los once subprocesos de este manual en su país",
       "Contratación de personal operativo, compensación dentro de la escala aprobada, actividades de bienestar dentro del presupuesto asignado",
-      "Eleva al Director(a) de Desarrollo Corporativo las contrataciones gerenciales o clave, la creación de posiciones y los ajustes salariales, y al Director(a) de Finanzas los cambios de escala"
+      "Eleva al Director de Desarrollo Corporativo las contrataciones gerenciales o clave, la creación de posiciones y los ajustes salariales, y al Director Corporativo de Administración y Finanzas los cambios de escala"
      ],
      [
-      "Director(a) de Desarrollo Corporativo",
+      "Director de Desarrollo Corporativo",
       "Grupo",
       "Gestiona el talento, la formación y los proyectos del grupo como socia del negocio; fija la línea rectora que ejecutan las gerencias país de Recursos Humanos y convoca el Comité de Cultura Organizacional",
       "Creación de posiciones y cambios de estructura; resultados de desempeño de las posiciones gerenciales o clave; sucesión",
       "A la Presidencia"
      ],
      [
-      "Presidencia",
+      "Presidente · CEO",
       "Grupo",
       "Decide el ingreso y la compensación de las posiciones gerenciales o clave, a propuesta de la Dirección de Desarrollo Corporativo",
       "Ingreso de posiciones gerenciales o clave; ajustes salariales que se le elevan; bonificación de fin de año",
       "Cabeza de la línea de mando; el Holding (los accionistas) no es línea de mando y solo interviene en lo que toca a la relación entre la familia y la empresa"
      ],
      [
-      "Coordinador(a) de Formación (Universidad Corporativa)",
+      "Coordinador Corporativo de Formación",
       "Grupo",
       "Conduce la formación y el desarrollo de competencias de todo el grupo a través de Momentum",
       "Plan de formación del período y su priorización",
-      "Al Director(a) de Desarrollo Corporativo"
+      "Al Director de Desarrollo Corporativo"
      ],
      [
-      "Gerente de Recursos Humanos (Colombia)",
+      "Gerente de Recursos Humanos",
       "País",
       "Posición vacante en la estructura To-Be: llevará la contratación y la relación laboral del equipo local",
       "Mientras se cubre, la contratación local la lleva la cabeza del país, con el socio director comercial en las posiciones de mayor nivel",
       "La relación laboral la administra GOLD RH"
      ],
      [
-      "Director(a) de Finanzas",
+      "Director Corporativo de Administración y Finanzas",
       "Grupo",
       "Ordenó con Recursos Humanos la escala salarial vigente y aprueba sus cambios",
       "Aprobación de la escala y de los ajustes salariales individuales",
       ""
      ],
      [
-      "Director(a) Externo(a) de Junta Directiva",
+      "Director Externo de Junta Directiva",
       "Junta Directiva",
       "Revisa los cambios relevantes de estructura organizativa",
       "No ejecuta directamente",
@@ -56507,7 +56507,7 @@ window.MANUAL_CONTENIDO = {
       "Reunión de equipo de Recursos Humanos",
       "Coordinar el cronograma de actividades y trasladar las directrices de la dirección al equipo",
       "Regular, sin periodicidad formal establecida",
-      "Gerente y Coordinador(a) de Recursos Humanos del país",
+      "Gerente y Coordinador de Recursos Humanos del país",
       "Cronograma de actividades del período",
       "Directrices de la dirección",
       "Cronograma de actividades"
@@ -56516,7 +56516,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de Cultura Organizacional",
       "Alinear la cultura interna con la promesa de las marcas: custodiar los valores y traducirlos en prácticas de incorporación, clima y orgullo de pertenencia, con la formación como vehículo",
       "Por definir",
-      "Director(a) de Desarrollo Corporativo (convoca) · Dirección Comercial · Coordinador(a) de Formación (Universidad Corporativa) · Mercadeo",
+      "Director de Desarrollo Corporativo (convoca) · Dirección Comercial · Coordinador Corporativo de Formación · Mercadeo",
       "Prácticas de incorporación, clima y formación ligadas a la cultura",
       "Resultados de clima, plan de formación y prácticas de incorporación",
       "Acuerdos sobre las prácticas de cultura"
@@ -56682,35 +56682,35 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "17.1 Atracción, selección y contratación",
-      "Analista de Recursos Humanos / Nómina",
+      "Analista de Recursos Humanos",
       "Gerente de Recursos Humanos",
       "gerente solicitante",
       "Presidencia (posiciones clave)"
      ],
      [
       "17.3 Nómina y obligaciones laborales",
-      "Analista de Recursos Humanos / Nómina",
-      "Gerente de Contabilidad / Administración",
-      "Coordinador(a) de Recursos Humanos",
+      "Analista de Recursos Humanos",
+      "Gerente de Administración y Finanzas",
+      "Coordinador de Recursos Humanos",
       "Gerente de Tesorería"
      ],
      [
       "17.7 Gestión del desempeño",
       "gerentes y supervisores de área",
       "Gerente de Recursos Humanos",
-      "Director(a) de Desarrollo Corporativo",
-      "Director(a) de Finanzas"
+      "Director de Desarrollo Corporativo",
+      "Director Corporativo de Administración y Finanzas"
      ],
      [
       "17.10 Desvinculación y liquidación",
-      "Analista de Recursos Humanos / Nómina",
-      "Gerente de Contabilidad / Administración",
+      "Analista de Recursos Humanos",
+      "Gerente de Administración y Finanzas",
       "asesoría laboral externa",
       "Gerente de Tesorería"
      ],
      [
       "17.11 Planificación de la sucesión y relevo de cargos clave",
-      "Director(a) de Desarrollo Corporativo",
+      "Director de Desarrollo Corporativo",
       "Presidencia",
       "Gerentes Regionales/Gerentes Corporativos · Gerente de Recursos Humanos",
       "Junta Directiva · candidatos y sucesores designados"
@@ -56721,25 +56721,25 @@ window.MANUAL_CONTENIDO = {
       "Odoo (módulo de nómina)",
       "Cálculo y pago de la nómina; en Venezuela conviviendo con complementos en hoja de cálculo mientras se completa la adopción",
       "17.3 · 17.5 · 17.10",
-      "Coordinador(a) de Recursos Humanos"
+      "Coordinador de Recursos Humanos"
      ],
      [
       "Fonseca (Panamá)",
       "Sistema de cálculo de la planilla de Panamá desde mayo de 2026, en sustitución de Payday, usado por más de veinte años; el propio equipo reporta que genera menos reportes automáticos que el anterior",
       "17.3 · 17.10",
-      "Coordinador(a) de Recursos Humanos"
+      "Coordinador de Recursos Humanos"
      ],
      [
       "Sia Red / biométrico",
       "Registro de marcación de asistencia por huella o reconocimiento facial",
       "17.3",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "LinkedIn",
       "Publicación de vacantes y búsqueda de candidatos",
       "17.1",
-      "Analista de Recursos Humanos / Nómina"
+      "Analista de Recursos Humanos"
      ],
      [
       "Universidad Cubitt",
@@ -56751,19 +56751,19 @@ window.MANUAL_CONTENIDO = {
       "Sistema Cuota (Venezuela)",
       "Plataforma de préstamos en línea para los colaboradores, incorporada como beneficio en 2026",
       "17.5 · 17.10",
-      "Analista de Recursos Humanos / Nómina"
+      "Analista de Recursos Humanos"
      ],
      [
       "Lark",
       "Comunicación interna, formularios de solicitud (vacaciones, permisos, cartas de trabajo) y repositorio de descripciones de cargo",
       "17.1 a 17.11",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "SIPE / Caja de Seguro Social (Panamá)",
       "Declaración y pago de las obligaciones de seguridad social",
       "17.3 · 17.10",
-      "Coordinador(a) de Recursos Humanos"
+      "Coordinador de Recursos Humanos"
      ]
     ],
     "interfaces_detalle": [
@@ -56877,7 +56877,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Colombia",
-      "Relación laboral de las 40 personas en nómina completamente tercerizada con GOLD RH, bajo su propio Reglamento Interno de Trabajo (2013), sin área de Recursos Humanos local —el Country Manager contrata, la administradora de oficina registra los ingresos y la Contadora canaliza a GOLD RH las novedades del personal—; sin matriz de capacitaciones por cargo ni evaluaciones de desempeño formales — las descripciones de cargo y bandas salariales recién se formalizaron en junio de 2026. Es además la base física de la Líder de Formación y Desarrollo Regional, incorporada después de ese diagnóstico, con alcance a todos los países y las dos marcas.",
+      "Relación laboral de las 40 personas en nómina completamente tercerizada con GOLD RH, bajo su propio Reglamento Interno de Trabajo (2013), sin área de Recursos Humanos local —el Gerente País contrata, la administradora de oficina registra los ingresos y la Contadora canaliza a GOLD RH las novedades del personal—; sin matriz de capacitaciones por cargo ni evaluaciones de desempeño formales — las descripciones de cargo y bandas salariales recién se formalizaron en junio de 2026. Es además la base física de la Líder de Formación y Desarrollo Regional, incorporada después de ese diagnóstico, con alcance a todos los países y las dos marcas.",
       "El modelo tercerizado es una decisión de entrada al país, no una brecha; la ausencia de evaluación de desempeño formal sí es una brecha, ya identificada por la propia operación de Colombia. La formación regional ya tiene dueña, pero es demasiado reciente para saber si un alcance puramente regional cubre lo que cada país necesita."
      ],
      [
@@ -56901,31 +56901,31 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual documenta cómo Grupo Kenex gobierna su marco jurídico corporativo: la política que rige la contratación con terceros y la delegación de firma, el ciclo de vida de los contratos del grupo, la estructura societaria de sus entidades, la protección de sus marcas y de su propiedad intelectual, el cumplimiento regulatorio no tributario en cada país, y la gestión de contingencias, litigios y asesoría legal especializada.",
     "alcance": "Aplica a las seis funciones jurídicas corporativas del grupo —gobierno de la política jurídica, ciclo de vida contractual, estructura societaria, propiedad intelectual y de marca, cumplimiento regulatorio no tributario, y contingencias y litigios— en las entidades operativas de Venezuela, Panamá, Colombia, Costa Rica y Estados Unidos, más las entidades intermediarias e inmobiliarias del grupo. No cubre el cumplimiento tributario, que es responsabilidad de Contabilidad (macro 12), ni las obligaciones sustantivas de la relación laboral —contratación, nómina, desvinculación—, que documenta Gestión del Talento Humano (macro 17); este manual cubre solo el componente jurídico transversal de esas obligaciones, como los permisos de trabajo de personal extranjero, los acuerdos de confidencialidad y las contingencias que escalan a un ente laboral.",
     "audiencia": [
-     "Country Manager",
-     "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
-     "Gerente de Contabilidad / Administración",
+     "Gerente País",
+     "Consultor Jurídico",
+     "Gerente de Administración y Finanzas",
      "Gerente de Recursos Humanos",
-     "Planificador Financiero",
+     "Coordinador Corporativo de Planificación y Control Financiero",
      "Junta Directiva"
     ]
    },
    "contexto": {
     "estado": "borrador",
-    "ubicacion": "Gestión Legal y Cumplimiento es el macroproceso de soporte que sostiene jurídicamente al resto del grupo: define el criterio bajo el cual el grupo se compromete con un tercero, mantiene vigentes sus sociedades, protege sus marcas y su propiedad intelectual, cumple con la normativa no tributaria de cada país donde opera, y contiene una contingencia antes de que escale. Ninguno de los otros macroprocesos lo ve directamente, pero todos dependen de él cuando firman un contrato, contratan a alguien de otro país, lanzan una campaña con un licenciante o enfrentan un reclamo.\n\nHoy la función existe, pero sin la relevancia formal que su propio dueño reconoce que debería tener. El asesor jurídico corporativo (identificado en el corpus como el «General Counsel», con base en Estados Unidos) se comunica casi en exclusiva con el Country Manager, y cada país resuelve buena parte de lo suyo por su cuenta: bufetes locales distintos en Panamá y Venezuela, un comercial con formación de abogado apoyando de forma informal a Mercadeo en sus contratos de licencia, y un registro de sociedades —entre 35 y 40, según la propia dirección— que vive en gran parte en la memoria de quien las administra, sin un sistema que las consolide.\n\nEl grupo está consciente de la brecha: el propio Country Manager señala que la consultoría jurídica «dirige políticas jurídicas y no se le ha dado la importancia al caso», y reconoce que «estratégicamente necesitamos una unidad de apoyo corporativa a ese nivel». Hay avances puntuales —un acuerdo de confidencialidad para el personal administrativo, redactado por abogados y validado por la directiva en Venezuela; acuerdos de confidencialidad firmados con contratistas y consultores externos—, pero ninguno se ha consolidado todavía en una política única del grupo.",
+    "ubicacion": "Gestión Legal y Cumplimiento es el macroproceso de soporte que sostiene jurídicamente al resto del grupo: define el criterio bajo el cual el grupo se compromete con un tercero, mantiene vigentes sus sociedades, protege sus marcas y su propiedad intelectual, cumple con la normativa no tributaria de cada país donde opera, y contiene una contingencia antes de que escale. Ninguno de los otros macroprocesos lo ve directamente, pero todos dependen de él cuando firman un contrato, contratan a alguien de otro país, lanzan una campaña con un licenciante o enfrentan un reclamo.\n\nHoy la función existe, pero sin la relevancia formal que su propio dueño reconoce que debería tener. El asesor jurídico corporativo (identificado en el corpus como el «General Counsel», con base en Estados Unidos) se comunica casi en exclusiva con el Gerente País, y cada país resuelve buena parte de lo suyo por su cuenta: bufetes locales distintos en Panamá y Venezuela, un comercial con formación de abogado apoyando de forma informal a Mercadeo en sus contratos de licencia, y un registro de sociedades —entre 35 y 40, según la propia dirección— que vive en gran parte en la memoria de quien las administra, sin un sistema que las consolide.\n\nEl grupo está consciente de la brecha: el propio Gerente País señala que la consultoría jurídica «dirige políticas jurídicas y no se le ha dado la importancia al caso», y reconoce que «estratégicamente necesitamos una unidad de apoyo corporativa a ese nivel». Hay avances puntuales —un acuerdo de confidencialidad para el personal administrativo, redactado por abogados y validado por la directiva en Venezuela; acuerdos de confidencialidad firmados con contratistas y consultores externos—, pero ninguno se ha consolidado todavía en una política única del grupo.",
     "duenos": [
      [
       "Macroproceso",
-      "Country Manager",
+      "Gerente País",
       "Encarga y revisa las piezas jurídicas de mayor impacto —política jurídica, estructura societaria, cumplimiento regulatorio y contingencias— y firma dentro de su facultad de firma."
      ],
      [
       "Función",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
-      "Redacta, revisa y administra el marco jurídico corporativo: contratos, propiedad intelectual, licencias y la coordinación con los bufetes locales; hoy en comunicación casi exclusiva con el Country Manager."
+      "Consultor Jurídico",
+      "Redacta, revisa y administra el marco jurídico corporativo: contratos, propiedad intelectual, licencias y la coordinación con los bufetes locales; hoy en comunicación casi exclusiva con el Gerente País."
      ],
      [
       "Área",
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Origina y en la práctica redacta hoy buena parte de los contratos comerciales de licencia, influencer y patrocinio, sin una validación jurídica centralizada obligatoria."
      ],
      [
@@ -57007,7 +57007,7 @@ window.MANUAL_CONTENIDO = {
      [
       "Administración y Finanzas",
       "Entrada",
-      "El Planificador Financiero valida los umbrales de aprobación y cuantifica la exposición de un compromiso o de una contingencia."
+      "El Coordinador Corporativo de Planificación y Control Financiero valida los umbrales de aprobación y cuantifica la exposición de un compromiso o de una contingencia."
      ],
      [
       "Gestión de Mercadeo, Marca y Comunicaciones",
@@ -57025,39 +57025,39 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Country Manager",
+      "Gerente País",
       "Grupo",
       "Encarga y revisa las piezas jurídicas de mayor impacto, firma dentro de su facultad y escala a la Junta lo que la excede.",
       "Qué compromiso firma directamente y cuál eleva a la Junta.",
       "A la Junta Directiva cuando el compromiso excede su facultad de firma o compromete la estructura patrimonial del grupo."
      ],
      [
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+      "Consultor Jurídico",
       "Grupo",
       "Redacta y mantiene la política jurídica, revisa y administra los contratos, la estructura societaria, la propiedad intelectual y las contingencias; coordina a los bufetes locales.",
       "El criterio jurídico aplicable a cada caso y la vía de defensa o negociación de una contingencia.",
-      "Al Country Manager y, en casos de impacto material, a la Junta Directiva."
+      "Al Gerente País y, en casos de impacto material, a la Junta Directiva."
      ],
      [
-      "bufetes locales por país y asesoría laboral externa (actores externos)",
+      "Bufetes locales por país y asesoría laboral externa (actores externos)",
       "País",
       "Aportan el criterio jurídico local en materia societaria, contractual, laboral y regulatoria de su jurisdicción.",
       "El criterio técnico de la norma local aplicable.",
       "Al asesor jurídico corporativo."
      ],
      [
-      "Gerente Corporativo(a) de Mercadeo",
+      "Director de Mercadeo",
       "Función",
       "Origina contratos de licencia, influencer y patrocinio y gestiona las marcas y su uso; hoy redacta con apoyo informal de un comercial con formación jurídica.",
       "El contenido comercial del contrato antes de la revisión jurídica.",
       "Al asesor jurídico corporativo antes de firmar."
      ],
      [
-      "Gerente de Contabilidad / Administración",
+      "Gerente de Administración y Finanzas",
       "Función",
       "Actualiza el registro contable y fiscal de cada sociedad y da seguimiento a la vigencia de las obligaciones fiscales no tributarias.",
       "Sin decisión jurídica propia; ejecuta el registro.",
-      "Al asesor jurídico corporativo o al Country Manager según el caso."
+      "Al asesor jurídico corporativo o al Gerente País según el caso."
      ],
      [
       "Gerente de Recursos Humanos",
@@ -57067,7 +57067,7 @@ window.MANUAL_CONTENIDO = {
       "Al asesor jurídico corporativo cuando la negociación directa no resuelve el caso."
      ],
      [
-      "Planificador Financiero",
+      "Coordinador Corporativo de Planificación y Control Financiero",
       "Función",
       "Valida los umbrales de aprobación y cuantifica la exposición financiera de un compromiso o de una contingencia.",
       "El monto de la provisión y la exposición que se reporta a Finanzas.",
@@ -57086,9 +57086,9 @@ window.MANUAL_CONTENIDO = {
       "Junta Directiva",
       "Aprobar la política jurídica del grupo, las decisiones societarias de mayor nivel y la estrategia de las contingencias con impacto material.",
       "Sin frecuencia fija — la misma Junta que revisa el resto del gobierno del grupo (macro 1)",
-      "Accionistas y Directores de la familia · Director(a) de Finanzas del Grupo · Asesor(a) Jurídico(a) Externo(a) del Grupo cuando el tema lo amerita",
+      "Accionistas y Directores de la familia · Director Corporativo de Administración y Finanzas del Grupo · Consultor Jurídico cuando el tema lo amerita",
       "Aprobación de política jurídica, estructura societaria y estrategia de contingencia",
-      "Propuesta del Country Manager o del asesor jurídico corporativo",
+      "Propuesta del Gerente País o del asesor jurídico corporativo",
       "Decisión comunicada por mensajería; sin instancia jurídica dedicada dentro de la Junta"
      ]
     ]
@@ -57099,13 +57099,13 @@ window.MANUAL_CONTENIDO = {
      "El asesor jurídico corporativo es el único punto de validación antes de firmar: ninguna pieza jurídica se cierra sin su revisión, sin importar el área que la origine.",
      "El criterio jurídico se centraliza, la ejecución se descentraliza: el asesor jurídico corporativo define el criterio único del grupo; los bufetes locales y las áreas lo aplican en cada país.",
      "Toda relación con un tercero se formaliza por escrito: ningún compromiso recurrente queda solo de palabra, sin importar la confianza con la contraparte.",
-     "La exposición se cuantifica antes de decidir: ninguna contingencia se resuelve sin que el Planificador Financiero mida lo que está en juego.",
+     "La exposición se cuantifica antes de decidir: ninguna contingencia se resuelve sin que el Coordinador Corporativo de Planificación y Control Financiero mida lo que está en juego.",
      "El conocimiento legal del grupo no depende de una sola persona: el registro societario, contractual y de marcas se documenta más allá de quien lo tiene hoy en la memoria."
     ],
     "politicas": [
      "Acuerdo de Confidencialidad, Propiedad Intelectual y Uso de Activos Tecnológicos con el personal de Venezuela: contrato de 14 cláusulas —confidencialidad por 5 años tras la salida, cesión perpetua e irrevocable a la empresa de todo desarrollo tecnológico o intelectual creado por el empleado, uso autorizado de sistemas y activos, devolución de información al cierre— firmado por el Representante Legal de Distribuidora Rower, C.A.",
      "NDA con contratistas y consultores externos: el grupo exige acuerdo de confidencialidad a quien accede a información sensible desde fuera, como los contratistas de sistemas.",
-     "Comunicación restringida del asesor jurídico corporativo: hoy el General Counsel se comunica casi en exclusiva con el Country Manager, práctica que la propia dirección reconoce que debe ampliarse.",
+     "Comunicación restringida del asesor jurídico corporativo: hoy el General Counsel se comunica casi en exclusiva con el Gerente País, práctica que la propia dirección reconoce que debe ampliarse.",
      "Uso de bufetes locales por país: cada país mantiene su propio bufete o asesoría externa para lo laboral y lo societario, como el bufete que administra la representación local en Panamá.",
      "Apoyo jurídico informal para contratos comerciales de Mercadeo: desde hace poco, un comercial con formación de abogado revisa los acuerdos de licencia e influencer antes de firmarlos.",
      "Triangulación societaria bajo el régimen de Zona Libre de Colón: la venta entre Kenex Trading y Casiolandia se factura a través de una entidad intermediaria porque Kenex Trading no puede facturar directo al mercado panameño.",
@@ -57115,7 +57115,7 @@ window.MANUAL_CONTENIDO = {
      "Marco societario de Zona Libre de Colón (Panamá): rige que una entidad con licencia de exportación como Kenex Trading no pueda facturar directo al mercado panameño, lo que sostiene la necesidad de una entidad intermediaria.",
      "Seguro Social y Ministerio de Trabajo (Panamá): entes que inspeccionan el cumplimiento laboral y ante los que la organización mantiene sus contratos y permisos de trabajo de extranjeros al día.",
      "Ley Orgánica del Trabajo, Seguro Social e INCES (Venezuela): marco laboral que Recursos Humanos declara cumplir, con el informe periódico ante el INCES desactualizado.",
-     "Entes de protección al consumidor por país (Sundde en Venezuela, «Libro Rojo» en Guatemala, organismos de México y Colombia): normativa que Mercadeo consulta hoy de manera informal con el Country Manager de cada país.",
+     "Entes de protección al consumidor por país (Sundde en Venezuela, «Libro Rojo» en Guatemala, organismos de México y Colombia): normativa que Mercadeo consulta hoy de manera informal con el Gerente País de cada país.",
      "Buena práctica de gestión de contratos (International Association for Contract & Commercial Management — IACCM/World Commerce & Contracting): un ciclo de vida contractual con revisión legal previa a la firma, repositorio centralizado de vencimientos y modelos estándar por tipo de acuerdo — la referencia detrás del rediseño de 18.2.",
      "Buena práctica de gestión de riesgo legal (ISO 31000 aplicada a riesgo legal): evaluación de probabilidad e impacto antes de decidir la estrategia de una contingencia, con registro de la lección aprendida al cierre — la referencia detrás del rediseño de 18.6."
     ]
@@ -57126,7 +57126,7 @@ window.MANUAL_CONTENIDO = {
     "por_implementar": [
      [
       "18.1 Gobierno de la política jurídica del grupo",
-      "No hay una política jurídica única con criterios de contratación, modelo de confidencialidad y umbrales de aprobación homogéneos entre entidades; el asesor jurídico corporativo opera sin la relevancia formal que el propio Country Manager reconoce que debería tener.",
+      "No hay una política jurídica única con criterios de contratación, modelo de confidencialidad y umbrales de aprobación homogéneos entre entidades; el asesor jurídico corporativo opera sin la relevancia formal que el propio Gerente País reconoce que debería tener.",
       "Formalizar la política, ampliar el canal de comunicación del asesor jurídico corporativo y definir los umbrales de aprobación y delegación de firma."
      ],
      [
@@ -57165,7 +57165,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Transversal — comunicación del asesor jurídico corporativo restringida",
-      "El General Counsel se comunica casi en exclusiva con el Country Manager, lo que puede retrasar la activación de un caso que otra área detecta primero.",
+      "El General Counsel se comunica casi en exclusiva con el Gerente País, lo que puede retrasar la activación de un caso que otra área detecta primero.",
       "Ampliar el canal de comunicación del asesor jurídico corporativo, como ya recoge 18.1."
      ],
      [
@@ -57188,7 +57188,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Delegación de firma",
-      "Facultad que determina hasta qué monto o tipo de compromiso puede firmar el Country Manager antes de requerir la aprobación de la Junta Directiva."
+      "Facultad que determina hasta qué monto o tipo de compromiso puede firmar el Gerente País antes de requerir la aprobación de la Junta Directiva."
      ],
      [
       "Triangulación societaria",
@@ -57210,44 +57210,44 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "18.1 Gobierno de la política jurídica del grupo",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+      "Consultor Jurídico",
       "Junta Directiva",
-      "Planificador Financiero · Gerente de Recursos Humanos · bufetes locales",
-      "Country Manager"
+      "Coordinador Corporativo de Planificación y Control Financiero · Gerente de Recursos Humanos · bufetes locales",
+      "Gerente País"
      ],
      [
       "18.2 Gestión del ciclo de vida contractual",
       "Gerente del área que origina la relación",
-      "Country Manager / Junta Directiva según el umbral",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo · bufetes locales",
-      "Gerente de Contabilidad / Administración"
+      "Gerente País / Junta Directiva según el umbral",
+      "Consultor Jurídico · bufetes locales",
+      "Gerente de Administración y Finanzas"
      ],
      [
       "18.3 Gestión de la estructura societaria y de las representaciones legales",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+      "Consultor Jurídico",
       "Junta Directiva",
-      "Gerente de Contabilidad / Administración · Planificador Financiero · bufete corporativo de la jurisdicción",
-      "Country Manager"
+      "Gerente de Administración y Finanzas · Coordinador Corporativo de Planificación y Control Financiero · bufete corporativo de la jurisdicción",
+      "Gerente País"
      ],
      [
       "18.4 Protección de la propiedad intelectual y de la marca",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-      "Gerente Corporativo(a) de Mercadeo",
-      "Especialista de Producto / Proyecto · licenciantes y agentes de propiedad industrial",
-      "Gerente Regional Comercial / Retail"
+      "Consultor Jurídico",
+      "Director de Mercadeo",
+      "Especialista de Producto y Proyectos · licenciantes y agentes de propiedad industrial",
+      "Gerente Corporativo Comercial"
      ],
      [
       "18.5 Cumplimiento regulatorio y atención de fiscalizaciones",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-      "Country Manager",
-      "Gerente de Contabilidad / Administración · Gerente de Recursos Humanos · Coordinador(a) de Logística y Bodega",
-      "Gerente Corporativo(a) de Mercadeo"
+      "Consultor Jurídico",
+      "Gerente País",
+      "Gerente de Administración y Finanzas · Gerente de Recursos Humanos · Coordinador de Operaciones",
+      "Director de Mercadeo"
      ],
      [
       "18.6 Gestión de contingencias, litigios y asesoría legal especializada",
-      "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-      "Junta Directiva (casos de impacto material) / Country Manager (los demás)",
-      "asesoría laboral externa y bufetes especializados · Planificador Financiero",
+      "Consultor Jurídico",
+      "Junta Directiva (casos de impacto material) / Gerente País (los demás)",
+      "asesoría laboral externa y bufetes especializados · Coordinador Corporativo de Planificación y Control Financiero",
       "Gerente de Recursos Humanos"
      ]
     ],
@@ -57256,7 +57256,7 @@ window.MANUAL_CONTENIDO = {
       "Odoo",
       "Multiempresa: sostiene la integración de facturación entre las sociedades del grupo que permite la triangulación societaria",
       "18.3",
-      "Coordinador(a) de Sistemas"
+      "Coordinador de Sistemas"
      ],
      [
       "Correo electrónico y WhatsApp",
@@ -57340,7 +57340,7 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "texto": "Define y mantiene vigente el marco jurídico común a las entidades del grupo: los criterios bajo los cuales se contrata con un tercero, el modelo de acuerdo de confidencialidad exigible, los umbrales de aprobación y la delegación de firma por monto y tipo de compromiso, y la coordinación entre el asesor jurídico corporativo y los bufetes locales y la asesoría laboral y tributaria de cada país.",
-     "nota_estado": "Es un proceso a implementar: hoy el asesor jurídico corporativo (General Counsel) opera de forma reactiva, en comunicación casi exclusiva con el Country Manager, sin que su rol tenga la relevancia formal que el propio Country Manager reconoce que debería tener. Los avances existentes son más sólidos de lo que parecían: el modelo de confidencialidad para el personal de Venezuela no es un borrador en curso, sino un contrato ya redactado por abogados, con 14 cláusulas, que además de la confidencialidad cede a la empresa la propiedad de cualquier desarrollo tecnológico o intelectual que un empleado cree durante la relación laboral. El vacío no está en el modelo, que ya existe y es sólido, sino en que se aplica proceso por proceso y entidad por entidad —Venezuela tiene el suyo, los contratistas y consultores firman el suyo—, sin una política única que lo declare exigible a todas las entidades del grupo por igual."
+     "nota_estado": "Es un proceso a implementar: hoy el asesor jurídico corporativo (General Counsel) opera de forma reactiva, en comunicación casi exclusiva con el Gerente País, sin que su rol tenga la relevancia formal que el propio Gerente País reconoce que debería tener. Los avances existentes son más sólidos de lo que parecían: el modelo de confidencialidad para el personal de Venezuela no es un borrador en curso, sino un contrato ya redactado por abogados, con 14 cláusulas, que además de la confidencialidad cede a la empresa la propiedad de cualquier desarrollo tecnológico o intelectual que un empleado cree durante la relación laboral. El vacío no está en el modelo, que ya existe y es sólido, sino en que se aplica proceso por proceso y entidad por entidad —Venezuela tiene el suyo, los contratistas y consultores firman el suyo—, sin una política única que lo declare exigible a todas las entidades del grupo por igual."
     },
     "dueno": {
      "estado": "borrador"
@@ -57353,17 +57353,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Identifica la necesidad de definir o ajustar la política jurídica del grupo —por la incorporación de una entidad, un tipo de tercero no previsto o una brecha detectada en la aplicación actual— y encarga al asesor jurídico corporativo la revisión correspondiente."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "rol": "Consultor Jurídico",
        "texto": "Diagnostica el vacío o el cambio frente al marco vigente, revisando los criterios de contratación, el modelo de confidencialidad y los umbrales de aprobación y delegación de firma que aplican hoy en cada entidad del grupo."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "rol": "Consultor Jurídico",
        "texto": "Consulta a los bufetes locales del país o los países afectados y, cuando el ajuste toca la relación laboral, a la asesoría laboral externa, para conocer las particularidades normativas que la política debe respetar."
       },
       {
@@ -57373,12 +57373,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "rol": "Consultor Jurídico",
        "texto": "Redacta o actualiza el criterio de contratación con terceros, el modelo de acuerdo de confidencialidad y los umbrales de aprobación y delegación de firma por monto y tipo de compromiso."
       },
       {
        "id": "a6",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Valida los umbrales de aprobación propuestos desde el criterio de exposición financiera y de la estructura de firmas vigente para autorizar compromisos económicos."
       },
       {
@@ -57388,12 +57388,12 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
-       "texto": "Consolida la propuesta de política jurídica del grupo con los modelos y los umbrales definidos, y la traslada al Country Manager para su revisión final."
+       "rol": "Consultor Jurídico",
+       "texto": "Consolida la propuesta de política jurídica del grupo con los modelos y los umbrales definidos, y la traslada al Gerente País para su revisión final."
       },
       {
        "id": "a9",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Revisa la propuesta consolidada y la presenta a la Junta Directiva para su aprobación."
       },
       {
@@ -57403,41 +57403,41 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a11",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
-       "texto": "Difunde la política aprobada y sus modelos —de contratación, de confidencialidad y de delegación de firma— a las entidades del grupo, y el Country Manager da seguimiento a su aplicación homogénea entre países."
+       "rol": "Consultor Jurídico",
+       "texto": "Difunde la política aprobada y sus modelos —de contratación, de confidencialidad y de delegación de firma— a las entidades del grupo, y el Gerente País da seguimiento a su aplicación homogénea entre países."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Country Manager",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Gerente País",
+       "Consultor Jurídico",
        "Bufetes locales y asesoría laboral externa",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Gerente de Recursos Humanos",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "inicio",
         "n": "Necesidad de definir o ajustar la política jurídica"
        },
        {
         "id": "n1",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Encargar la revisión al asesor jurídico corporativo"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Diagnosticar el vacío frente al marco vigente"
        },
        {
         "id": "n3",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Consultar a los bufetes locales y la asesoría externa"
        },
@@ -57449,13 +57449,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Redactar criterios, confidencialidad y umbrales"
        },
        {
         "id": "n6",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Validar los umbrales de aprobación"
        },
@@ -57467,13 +57467,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Consolidar la propuesta de política"
        },
        {
         "id": "n9",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Presentar la propuesta a la Junta Directiva"
        },
@@ -57485,25 +57485,25 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n10alt",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "fin",
         "n": "Propuesta devuelta con observaciones para ajuste"
        },
        {
         "id": "n11",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Difundir la política aprobada y sus modelos a las entidades"
        },
        {
         "id": "n12",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Dar seguimiento a la aplicación homogénea entre países"
        },
        {
         "id": "n13",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "fin",
         "n": "Política jurídica del grupo vigente y aplicada"
        }
@@ -57575,10 +57575,10 @@ window.MANUAL_CONTENIDO = {
      "filas": [
       [
        "Asesor jurídico corporativo sin la relevancia formal que el rol exige",
-       "El propio Country Manager reconoce que quien dirige hoy la política jurídica del grupo no ha recibido la importancia estratégica que amerita, y su comunicación queda restringida casi en exclusiva a él.",
+       "El propio Gerente País reconoce que quien dirige hoy la política jurídica del grupo no ha recibido la importancia estratégica que amerita, y su comunicación queda restringida casi en exclusiva a él.",
        "Alta",
        "Alto",
-       "Formalizar esta política y ampliar el canal de comunicación del asesor jurídico corporativo más allá del Country Manager."
+       "Formalizar esta política y ampliar el canal de comunicación del asesor jurídico corporativo más allá del Gerente País."
       ],
       [
        "Confidencialidad implementada de forma fragmentada, no como política única",
@@ -57606,7 +57606,7 @@ window.MANUAL_CONTENIDO = {
        "Cada país gestiona su relación con bufetes locales y asesoría laboral de forma independiente, sin que el asesor jurídico corporativo centralice el criterio aplicado en cada jurisdicción.",
        "Media",
        "Medio",
-       "Establecer un punto de coordinación único entre el asesor jurídico corporativo y los bufetes locales, con reporte periódico al Country Manager."
+       "Establecer un punto de coordinación único entre el asesor jurídico corporativo y los bufetes locales, con reporte periódico al Gerente País."
       ]
      ]
     },
@@ -57617,21 +57617,21 @@ window.MANUAL_CONTENIDO = {
        "Cobertura de acuerdos de confidencialidad firmados",
        "Colaboradores y terceros con acceso a información sensible con acuerdo de confidencialidad firmado ÷ total con acceso",
        "Trimestral",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "100%"
       ],
       [
        "Vigencia de la política jurídica del grupo",
        "Meses transcurridos desde la última revisión formal de la política",
        "Anual",
-       "Country Manager",
+       "Gerente País",
        "≤ 12 meses"
       ],
       [
        "Tiempo de respuesta a consulta jurídica",
        "Fecha de respuesta del asesor jurídico corporativo − fecha de la consulta, en días hábiles",
        "Por consulta",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "Por definir — no hay línea base hoy"
       ]
      ]
@@ -57664,7 +57664,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "rol": "Consultor Jurídico",
        "texto": "Revisa el borrador cuando el área que lo origina lo eleva a consulta, y ajusta las cláusulas que expongan al grupo o que no respeten los criterios de contratación de la política jurídica vigente."
       },
       {
@@ -57679,13 +57679,13 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Firma el instrumento cuando el monto y el tipo de compromiso están dentro de su facultad de firma, o lo eleva a la Junta Directiva cuando excede el umbral de delegación vigente."
       },
       {
        "id": "a7",
        "rol": "Junta Directiva",
-       "texto": "Aprueba y firma el compromiso cuando excede el umbral de delegación del Country Manager."
+       "texto": "Aprueba y firma el compromiso cuando excede el umbral de delegación del Gerente País."
       },
       {
        "id": "a8",
@@ -57701,9 +57701,9 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Gerente del área que origina la relación",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "Bufetes locales (actor externo)",
-       "Country Manager",
+       "Gerente País",
        "Junta Directiva"
       ],
       "nodos": [
@@ -57721,7 +57721,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Revisar el borrador y ajustar cláusulas de exposición"
        },
@@ -57739,9 +57739,9 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "decision",
-        "n": "¿Dentro de la facultad del Country Manager?"
+        "n": "¿Dentro de la facultad del Gerente País?"
        },
        {
         "id": "n5alt",
@@ -57751,7 +57751,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Firmar el instrumento"
        },
@@ -57857,7 +57857,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Delegación de firma sin umbral escrito",
-       "La firma de un contrato se decide caso por caso entre el Country Manager y la Junta, sin un umbral documentado por monto y tipo de compromiso.",
+       "La firma de un contrato se decide caso por caso entre el Gerente País y la Junta, sin un umbral documentado por monto y tipo de compromiso.",
        "Alta",
        "Alto",
        "Aplicar a la firma de todo contrato los umbrales que defina la política jurídica del grupo (18.1)."
@@ -57871,7 +57871,7 @@ window.MANUAL_CONTENIDO = {
        "Contratos con revisión jurídica previa a la firma",
        "Contratos revisados por el asesor jurídico corporativo antes de firmarse ÷ total de contratos firmados",
        "Trimestral",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "100%"
       ],
       [
@@ -57885,7 +57885,7 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de revisión jurídica",
        "Fecha de devolución del asesor jurídico corporativo − fecha de envío del borrador, en días hábiles",
        "Por contrato",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "Por definir — no hay línea base hoy"
       ]
      ]
@@ -57907,12 +57907,12 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Identifica la necesidad de constituir, modificar o dar de baja una sociedad del grupo —por la entrada a un país nuevo, un cambio de representante legal o de apoderado, o el vencimiento de una obligación societaria anual— y lo traslada al asesor jurídico corporativo."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Evalúa la figura societaria requerida y coordina con el bufete corporativo de la jurisdicción correspondiente la constitución, la modificación estatutaria o la actualización de poderes y representantes."
       },
       {
@@ -57922,17 +57922,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Actualiza el registro contable y fiscal de la sociedad —incluida, cuando aplica, una entidad intermediaria sin inventario propio que solo factura entre dos sociedades del grupo— y verifica que sus obligaciones anuales queden al día."
       },
       {
        "id": "a5",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Revisa la exposición financiera y patrimonial de la sociedad, en particular cuando se trata de una entidad inmobiliaria o de una constitución nueva."
       },
       {
        "id": "a6",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Presenta la constitución, la modificación o el cambio de representante a la Junta Directiva cuando la decisión compromete la propiedad o la estructura patrimonial del grupo."
       },
       {
@@ -57942,35 +57942,35 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Actualiza el registro consolidado de sociedades del grupo —hoy sostenido en gran parte de memoria por la dirección— con la sociedad vigente, su jurisdicción, sus representantes y la fecha de su próxima obligación anual."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Country Manager",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Gerente País",
+       "Consultor Jurídico",
        "Bufete corporativo de la jurisdicción (externo)",
-       "Gerente de Contabilidad / Administración",
-       "Planificador Financiero",
+       "Gerente de Administración y Finanzas",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "inicio",
         "n": "Constituir, modificar o cerrar una sociedad"
        },
        {
         "id": "n1",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Trasladar la necesidad al asesor jurídico corporativo"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Evaluar la figura societaria y coordinar con el bufete"
        },
@@ -57982,19 +57982,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Actualizar el registro contable y fiscal de la sociedad"
        },
        {
         "id": "n5",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Revisar la exposición financiera y patrimonial"
        },
        {
         "id": "n6",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "decision",
         "n": "¿Compromete propiedad o patrimonio?"
        },
@@ -58006,13 +58006,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Actualizar el registro consolidado de sociedades del grupo"
        },
        {
         "id": "n8",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "fin",
         "n": "Sociedad vigente y en cumplimiento"
        }
@@ -58117,21 +58117,21 @@ window.MANUAL_CONTENIDO = {
        "Sociedades con obligación societaria anual al día",
        "Sociedades con su obligación anual cumplida ÷ total de sociedades del grupo",
        "Anual",
-       "Country Manager",
+       "Gerente País",
        "100%"
       ],
       [
        "Cobertura del registro consolidado de sociedades",
        "Sociedades documentadas en el registro consolidado ÷ total de sociedades del grupo",
        "Anual",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "100%"
       ],
       [
        "Tiempo de actualización de un representante legal",
        "Fecha de registro del nuevo representante − fecha del cambio decidido, en días",
        "Por evento",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "Por definir — no hay línea base hoy"
       ]
      ]
@@ -58154,22 +58154,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Director Creativo · Contenido Audiovisual",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Identifica la necesidad de proteger un activo de propiedad intelectual —la entrada a un mercado nuevo, el desarrollo de una colección bajo licencia de un tercero, o la detección de un uso indebido de la marca o de producto no autorizado en circulación— y lo traslada al asesor jurídico corporativo."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "rol": "Consultor Jurídico",
        "texto": "Evalúa si el activo requiere el registro de una marca, la administración de una licencia de un tercero, o la atención de una infracción, y define la vía correspondiente."
       },
       {
        "id": "a3",
-       "rol": "Especialista de Producto / Proyecto",
+       "rol": "Especialista de Producto y Proyectos",
        "texto": "Aporta el detalle técnico del producto o de la colección bajo licencia —características, mercado de destino y desarrollos de terceros involucrados, como el software asociado al producto— que el registro o la licencia deben cubrir."
       },
       {
        "id": "a4",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "rol": "Consultor Jurídico",
        "texto": "Tramita el registro de la marca propia ante la autoridad de propiedad industrial del país, o negocia con el licenciante las condiciones de uso de la licencia de un tercero."
       },
       {
@@ -58179,73 +58179,73 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Gerente Regional Comercial / Retail",
+       "rol": "Gerente Corporativo Comercial",
        "texto": "Comunica a franquiciados y distribuidores las condiciones de uso correcto de la marca y de la licencia vigente."
       },
       {
        "id": "a7",
-       "rol": "Director Creativo · Contenido Audiovisual",
+       "rol": "Gerente Corporativo de Diseño y Creatividad",
        "texto": "Da seguimiento al uso de la marca por parte de franquiciados, socios y distribuidores, y reporta al asesor jurídico corporativo cualquier caso de uso indebido o de producto no autorizado en circulación."
       },
       {
        "id": "a8",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "rol": "Consultor Jurídico",
        "texto": "Atiende el caso de uso indebido —con el licenciante, el agente de propiedad industrial o el canal legal correspondiente— hasta su cierre."
       },
       {
        "id": "a9",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "rol": "Consultor Jurídico",
        "texto": "Revisa anualmente el portafolio de marcas registradas y de licencias vigentes, y actualiza su estado."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Director Creativo · Contenido Audiovisual",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
-       "Especialista de Producto / Proyecto",
+       "Gerente Corporativo de Diseño y Creatividad",
+       "Consultor Jurídico",
+       "Especialista de Producto y Proyectos",
        "Licenciantes y agentes de PI (externos)",
-       "Gerente Regional Comercial / Retail"
+       "Gerente Corporativo Comercial"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Director Creativo · Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "inicio",
         "n": "Mercado nuevo, licencia o uso indebido"
        },
        {
         "id": "n1",
-        "carril": "Director Creativo · Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Trasladar el caso al asesor jurídico corporativo"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Evaluar la vía: registro, licencia o infracción"
        },
        {
         "id": "n3",
-        "carril": "Especialista de Producto / Proyecto",
+        "carril": "Especialista de Producto y Proyectos",
         "tipo": "tarea",
         "n": "Aportar el detalle técnico del producto o la colección"
        },
        {
         "id": "n4",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "decision",
         "n": "¿Marca propia o licencia de tercero?"
        },
        {
         "id": "n4a",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Tramitar el registro ante la autoridad de propiedad industrial"
        },
        {
         "id": "n4b",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Negociar las condiciones de la licencia con el licenciante"
        },
@@ -58257,37 +58257,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Gerente Regional Comercial / Retail",
+        "carril": "Gerente Corporativo Comercial",
         "tipo": "tarea",
         "n": "Comunicar condiciones de uso a socios y canales"
        },
        {
         "id": "n7",
-        "carril": "Director Creativo · Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "tarea",
         "n": "Dar seguimiento al uso de la marca"
        },
        {
         "id": "n8",
-        "carril": "Director Creativo · Contenido Audiovisual",
+        "carril": "Gerente Corporativo de Diseño y Creatividad",
         "tipo": "decision",
         "n": "¿Se detecta uso indebido o producto no autorizado?"
        },
        {
         "id": "n8alt",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Atender el caso hasta su cierre"
        },
        {
         "id": "n9",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Revisar anualmente el portafolio de marcas y licencias"
        },
        {
         "id": "n10",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+        "carril": "Consultor Jurídico",
         "tipo": "fin",
         "n": "Marca vigente o licencia bajo condiciones"
        }
@@ -58407,21 +58407,21 @@ window.MANUAL_CONTENIDO = {
        "Marcas propias registradas y vigentes",
        "Marcas registradas y vigentes ÷ marcas propias en operación por país",
        "Anual",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "100%"
       ],
       [
        "Licencias de terceros con condiciones administradas",
        "Licencias vigentes con condiciones de uso documentadas y con seguimiento ÷ total de licencias vigentes",
        "Anual",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "100%"
       ],
       [
        "Tiempo de cierre de un caso de uso indebido",
        "Fecha de cierre del caso − fecha de detección, en días",
        "Por caso",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "Por definir — no hay línea base hoy"
       ]
      ]
@@ -58431,7 +58431,7 @@ window.MANUAL_CONTENIDO = {
     "proposito": {
      "estado": "borrador",
      "texto": "Mantiene el inventario de obligaciones regulatorias no tributarias que aplican a la operación en cada país —permisología de importación y certificación de producto, normas de protección al consumidor, permisos de trabajo de personal extranjero, licencias de funcionamiento y normativa de seguridad de las sedes—, da seguimiento a su vigencia, y coordina la respuesta cuando un ente fiscalizador se presenta o requiere información.",
-     "nota_estado": "Es un proceso a implementar: cada área cumple sus propias obligaciones regulatorias por su cuenta —Recursos Humanos ante el Seguro Social y el Ministerio del Trabajo, Mercadeo ante los entes de protección al consumidor de cada país— pero no existe un inventario único que las consolide ni un punto de coordinación jurídica corporativo. El marco de protección al consumidor, por ejemplo, se resuelve hoy consultando de forma informal al Country Manager de cada país en vez de con un criterio jurídico documentado, y al menos un informe periódico ante un ente laboral no está al día."
+     "nota_estado": "Es un proceso a implementar: cada área cumple sus propias obligaciones regulatorias por su cuenta —Recursos Humanos ante el Seguro Social y el Ministerio del Trabajo, Mercadeo ante los entes de protección al consumidor de cada país— pero no existe un inventario único que las consolide ni un punto de coordinación jurídica corporativo. El marco de protección al consumidor, por ejemplo, se resuelve hoy consultando de forma informal al Gerente País de cada país en vez de con un criterio jurídico documentado, y al menos un informe periódico ante un ente laboral no está al día."
     },
     "dueno": {
      "estado": "borrador"
@@ -58444,17 +58444,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Identifica, junto con el asesor jurídico corporativo, las obligaciones regulatorias no tributarias que aplican a la operación en su país —permisología de importación, protección al consumidor, permisos de trabajo de extranjeros, licencias de funcionamiento y seguridad de las sedes."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Consolida el inventario de obligaciones regulatorias del país con el área responsable de cada una y su fecha de vigencia."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Da seguimiento a la vigencia de las obligaciones fiscales no tributarias y a la documentación que Contabilidad debe mantener al día ante una fiscalización."
       },
       {
@@ -58464,13 +58464,13 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Da seguimiento a la permisología de importación y a la certificación de producto vigente en cada país."
       },
       {
        "id": "a6",
-       "rol": "Gerente Corporativo(a) de Mercadeo",
-       "texto": "Consulta al Country Manager del país el marco de protección al consumidor vigente antes de lanzar una comunicación o promoción con riesgo de ambigüedad regulatoria."
+       "rol": "Director de Mercadeo",
+       "texto": "Consulta al Gerente País del país el marco de protección al consumidor vigente antes de lanzar una comunicación o promoción con riesgo de ambigüedad regulatoria."
       },
       {
        "id": "a7",
@@ -58479,46 +58479,46 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a8",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Recibe la notificación o la visita del ente fiscalizador y activa al área responsable de la obligación en cuestión."
       },
       {
        "id": "a9",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Solicita el apoyo del asesor jurídico corporativo cuando el caso lo requiere, y remite la respuesta o la documentación al ente dentro del plazo establecido."
       },
       {
        "id": "a10",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Da seguimiento al hallazgo hasta su cierre y actualiza el inventario de obligaciones regulatorias con lo aprendido del caso."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Country Manager",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "Gerente de Contabilidad / Administración",
+       "Gerente País",
+       "Consultor Jurídico",
+       "Gerente de Administración y Finanzas",
        "Gerente de Recursos Humanos",
-       "Coordinador(a) de Logística y Bodega",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Coordinador de Operaciones",
+       "Director de Mercadeo",
        "Entes reguladores (actores externos)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "inicio",
         "n": "Obligación regulatoria o visita de un ente"
        },
        {
         "id": "n1",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Consolidar el inventario de obligaciones regulatorias del país"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Dar seguimiento a la vigencia fiscal no tributaria"
        },
@@ -58530,13 +58530,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Dar seguimiento a permisología y certificación"
        },
        {
         "id": "n5",
-        "carril": "Gerente Corporativo(a) de Mercadeo",
+        "carril": "Director de Mercadeo",
         "tipo": "tarea",
         "n": "Validar marco de consumidor antes de publicar"
        },
@@ -58548,37 +58548,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Recibir la notificación y activar al área responsable"
        },
        {
         "id": "n8",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "decision",
         "n": "¿Requiere apoyo del asesor jurídico?"
        },
        {
         "id": "n8alt",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Apoyar la preparación de la respuesta al ente"
        },
        {
         "id": "n9",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Remitir la respuesta o documentación dentro del plazo"
        },
        {
         "id": "n10",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Cerrar hallazgo y actualizar el inventario"
        },
        {
         "id": "n11",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "fin",
         "n": "Obligación vigente o fiscalización cerrada"
        }
@@ -58653,7 +58653,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Marco de protección al consumidor resuelto de forma informal, país por país",
-       "Mercadeo consulta al Country Manager de cada país antes de una comunicación con riesgo regulatorio, en vez de apoyarse en un criterio jurídico documentado por país.",
+       "Mercadeo consulta al Gerente País de cada país antes de una comunicación con riesgo regulatorio, en vez de apoyarse en un criterio jurídico documentado por país.",
        "Media",
        "Alto",
        "Documentar el marco de protección al consumidor vigente en cada país donde el grupo opera, con el asesor jurídico corporativo como responsable."
@@ -58688,21 +58688,21 @@ window.MANUAL_CONTENIDO = {
        "Cobertura del inventario de obligaciones regulatorias",
        "Obligaciones regulatorias documentadas en el inventario ÷ obligaciones regulatorias identificadas por país",
        "Anual",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "100%"
       ],
       [
        "Fiscalizaciones atendidas dentro del plazo",
        "Fiscalizaciones respondidas dentro del plazo del ente ÷ total de fiscalizaciones recibidas",
        "Por evento",
-       "Country Manager",
+       "Gerente País",
        "100%"
       ],
       [
        "Vigencia de permisos y certificaciones",
        "Permisos y certificaciones vigentes ÷ total de permisos y certificaciones requeridos por país",
        "Trimestral",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "100%"
       ]
      ]
@@ -58726,11 +58726,11 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a1",
        "rol": "Gerente del área afectada",
-       "texto": "Detecta la contingencia legal —un reclamo de un colaborador, un cliente, un proveedor o un ente, o un incidente con exposición legal— y la traslada al Country Manager y al asesor jurídico corporativo."
+       "texto": "Detecta la contingencia legal —un reclamo de un colaborador, un cliente, un proveedor o un ente, o un incidente con exposición legal— y la traslada al Gerente País y al asesor jurídico corporativo."
       },
       {
        "id": "a2",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Evalúa el riesgo y la exposición del caso, y determina si puede resolverse con una negociación directa o si requiere asesoría especializada desde el inicio."
       },
       {
@@ -58740,7 +58740,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a4",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Designa y coordina al abogado o al bufete especializado cuando la negociación directa no resuelve el caso o cuando su naturaleza lo exige desde el inicio."
       },
       {
@@ -58750,7 +58750,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Cuantifica la provisión y la exposición financiera del caso mientras permanece abierto."
       },
       {
@@ -58765,22 +58765,22 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a9",
-       "rol": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "rol": "Consultor Jurídico",
        "texto": "Da seguimiento al caso hasta su cierre, documenta la decisión y su fundamento, y registra la lección para prevenir su repetición."
       },
       {
        "id": "a10",
-       "rol": "Planificador Financiero",
+       "rol": "Coordinador Corporativo de Planificación y Control Financiero",
        "texto": "Informa a Finanzas la exposición cuantificada y el cierre del caso."
       }
      ],
      "diagrama": {
       "carriles": [
        "Gerente del área afectada",
-       "Country Manager",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Gerente País",
+       "Consultor Jurídico",
        "Asesoría laboral externa y bufetes especializados",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Gerente de Recursos Humanos",
        "Junta Directiva"
       ],
@@ -58795,17 +58795,17 @@ window.MANUAL_CONTENIDO = {
         "id": "n1",
         "carril": "Gerente del área afectada",
         "tipo": "tarea",
-        "n": "Trasladar caso al Country Manager y asesor jurídico"
+        "n": "Trasladar caso al Gerente País y asesor jurídico"
        },
        {
         "id": "n2",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Evaluar el riesgo y la exposición del caso"
        },
        {
         "id": "n3",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "decision",
         "n": "¿Se resuelve con negociación directa?"
        },
@@ -58817,7 +58817,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n3b",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Designar al abogado o bufete especializado"
        },
@@ -58829,7 +58829,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Cuantificar la provisión y la exposición financiera"
        },
@@ -58841,7 +58841,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "decision",
         "n": "¿Tiene impacto material en el grupo?"
        },
@@ -58853,19 +58853,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n8",
-        "carril": "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+        "carril": "Consultor Jurídico",
         "tipo": "tarea",
         "n": "Dar seguimiento hasta el cierre y documentar la decisión"
        },
        {
         "id": "n9",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "tarea",
         "n": "Informar a Finanzas la exposición y el cierre"
        },
        {
         "id": "n10",
-        "carril": "Planificador Financiero",
+        "carril": "Coordinador Corporativo de Planificación y Control Financiero",
         "tipo": "fin",
         "n": "Caso cerrado, documentado e informado"
        }
@@ -58957,7 +58957,7 @@ window.MANUAL_CONTENIDO = {
       ],
       [
        "Comunicación del asesor jurídico corporativo restringida casi a una persona",
-       "El asesor jurídico corporativo del grupo se comunica casi en exclusiva con el Country Manager, lo que puede retrasar la activación de un caso que otra área detecta primero.",
+       "El asesor jurídico corporativo del grupo se comunica casi en exclusiva con el Gerente País, lo que puede retrasar la activación de un caso que otra área detecta primero.",
        "Media",
        "Alto",
        "Ampliar el canal de comunicación del asesor jurídico corporativo, como ya señala la política jurídica del grupo (18.1)."
@@ -58992,21 +58992,21 @@ window.MANUAL_CONTENIDO = {
        "Casos con evaluación de exposición documentada",
        "Casos con evaluación de riesgo y exposición documentada ÷ total de casos abiertos",
        "Trimestral",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "100%"
       ],
       [
        "Tiempo de cierre de un caso",
        "Fecha de cierre del caso − fecha de detección, en días",
        "Por caso",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Exposición financiera provisionada e informada a Finanzas",
        "Casos cerrados con su exposición informada a Finanzas ÷ total de casos cerrados",
        "Trimestral",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "100%"
       ]
      ]
@@ -59021,12 +59021,12 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual documenta cómo Grupo Kenex sostiene la operación física del día a día de sus sedes: el mantenimiento de las instalaciones, la relación con arrendadores y condominios, el abastecimiento de insumos de oficina, la mensajería y el transporte administrativo, la seguridad física de las sedes, y la contratación de los proveedores que ejecutan lo que el equipo interno no cubre.",
     "alcance": "Aplica a las oficinas, depósitos y puntos de venta de Venezuela, donde el corpus documenta esta función con nombre y responsable. No cubre la infraestructura tecnológica en sí —red, servidores, puntos de venta, cámaras—, que es competencia de Sistemas; este manual cubre solo la frontera física donde Servicios Generales y Sistemas se tocan, como la instalación eléctrica que alimenta un equipo. Tampoco cubre el diseño ni la obra civil de una tienda nueva en su fase de proyecto, que hoy coordina directamente la Presidencia con un contratista externo; Servicios Generales interviene en la infraestructura de una sede ya en operación, no en su construcción inicial.",
     "audiencia": [
-     "Asistente Administrativo(a) / Servicios Generales",
+     "Coordinador País de Servicios Generales",
      "Gerente de Operaciones y Logística",
-     "Gerente Comercial (País / Canal) al Detal (País)",
-     "Gerente de Contabilidad / Administración",
-     "Analista de Sistemas / Datos",
-     "Country Manager"
+     "Gerente de Ventas",
+     "Gerente de Administración y Finanzas",
+     "Analista de Tecnología y Sistemas",
+     "Gerente País"
     ]
    },
    "contexto": {
@@ -59035,17 +59035,17 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Macroproceso",
-      "Asistente Administrativo(a) / Servicios Generales",
+      "Coordinador País de Servicios Generales",
       "Ejecuta directamente el mantenimiento eléctrico y de alarmas de las sedes de Caracas, y responde de manera informal ante el encargado de depósito y el Gerente de Operaciones y Logística."
      ],
      [
       "Sede / tienda",
-      "Gerente Comercial (País / Canal) al Detal (País)",
+      "Gerente de Ventas",
       "Autoriza la compra de insumos y materiales para la infraestructura de las tiendas y decide con qué proveedor trabajar cuando ya existe la relación."
      ],
      [
       "Administración",
-      "Gerente de Contabilidad / Administración",
+      "Gerente de Administración y Finanzas",
       "Aprueba y tramita el pago a los proveedores de servicios generales, y decide cuándo un presupuesto es demasiado alto para aprobarlo directamente."
      ],
      [
@@ -59101,21 +59101,21 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Asistente Administrativo(a) / Servicios Generales",
+      "Coordinador País de Servicios Generales",
       "Sede",
       "Ejecuta el mantenimiento eléctrico y de alarmas, gestiona el depósito interno de repuestos y supervisa a los contratistas en sitio.",
       "Qué reparación ejecuta directamente y cuándo se apoya en un contratista.",
       "A la gerencia de tiendas o a Administración cuando la compra o la intervención exceden su alcance."
      ],
      [
-      "Gerente Comercial (País / Canal) al Detal (País)",
+      "Gerente de Ventas",
       "País",
       "Autoriza la compra de insumos y materiales de infraestructura para las tiendas y gestiona la relación con ciertos proveedores ya establecidos.",
       "Qué proveedor se usa y si se autoriza la compra.",
-      "Al Gerente de Contabilidad / Administración cuando el presupuesto es alto, o a la Presidencia en un caso de mayor alcance."
+      "Al Gerente de Administración y Finanzas cuando el presupuesto es alto, o a la Presidencia en un caso de mayor alcance."
      ],
      [
-      "Gerente de Contabilidad / Administración",
+      "Gerente de Administración y Finanzas",
       "Función",
       "Aprueba y tramita el pago a los proveedores de servicios generales.",
       "Si el presupuesto presentado se aprueba o si se busca una alternativa más económica.",
@@ -59129,7 +59129,7 @@ window.MANUAL_CONTENIDO = {
       "A la Presidencia."
      ],
      [
-      "Country Manager / Presidencia",
+      "Gerente País / Presidente · CEO",
       "Grupo",
       "Autoriza directamente una intervención de mayor alcance, como el cierre temporal de un punto de venta para una reparación de emergencia.",
       "Decisiones de excepción sobre la operación de una sede.",
@@ -59244,45 +59244,45 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "19.1 Mantenimiento de infraestructura e instalaciones",
-      "Asistente Administrativo(a) / Servicios Generales",
-      "Gerente Comercial (País / Canal) al Detal (País)",
-      "Gerente de Contabilidad / Administración · Analista de Sistemas / Datos",
+      "Coordinador País de Servicios Generales",
+      "Gerente de Ventas",
+      "Gerente de Administración y Finanzas · Analista de Tecnología y Sistemas",
       "Gerente de Operaciones y Logística"
      ],
      [
       "19.2 Gestión de la sede y relación con el arrendador o condominio",
-      "Asistente Administrativo(a) / Servicios Generales",
-      "Country Manager",
-      "Gerente de Contabilidad / Administración · Supervisor de Ventas y Gerente Comercial (País / Canal) al Detal (País)",
+      "Coordinador País de Servicios Generales",
+      "Gerente País",
+      "Gerente de Administración y Finanzas · Gerente de Ventas y Gerente de Tienda",
       "Gerente de Operaciones y Logística"
      ],
      [
       "19.3 Gestión de suministros de oficina y consumibles",
       "asistentes administrativas de sede",
-      "Gerente de Contabilidad / Administración",
-      "Coordinador(a) de Tesorería / Cobranzas",
-      "Asistente Administrativo(a) / Servicios Generales"
+      "Gerente de Administración y Finanzas",
+      "Coordinador de Administración y Finanzas (Tesorería)",
+      "Coordinador País de Servicios Generales"
      ],
      [
       "19.4 Mensajería, correspondencia y transporte administrativo",
-      "Auxiliar / Ayudante de Bodega y Tráfico",
-      "Gerente de Contabilidad / Administración",
-      "Coordinador(a) de Logística y Bodega · Gerente de Recursos Humanos",
-      "Asistente Administrativo(a) / Servicios Generales"
+      "Ayudante de Almacén",
+      "Gerente de Administración y Finanzas",
+      "Coordinador de Operaciones · Gerente de Recursos Humanos",
+      "Coordinador País de Servicios Generales"
      ],
      [
       "19.5 Seguridad física y control de acceso a las sedes",
-      "Asistente Administrativo(a) / Servicios Generales",
+      "Coordinador País de Servicios Generales",
       "Gerente de Operaciones y Logística",
-      "empresas de vigilancia y de monitoreo de alarmas · Analista de Sistemas / Datos",
-      "Gerente de Tienda / Supervisor de Ventas"
+      "empresas de vigilancia y de monitoreo de alarmas · Analista de Tecnología y Sistemas",
+      "Gerente de Tienda"
      ],
      [
       "19.6 Gestión de contratistas y proveedores de servicios generales",
-      "Asistente Administrativo(a) / Servicios Generales",
+      "Coordinador País de Servicios Generales",
       "Gerente de Operaciones y Logística",
-      "Gerente Comercial (País / Canal) al Detal (País) · Coordinador(a) de Tesorería / Cobranzas",
-      "Country Manager"
+      "Gerente de Ventas · Coordinador de Administración y Finanzas (Tesorería)",
+      "Gerente País"
      ]
     ],
     "catalogo_sistemas": [
@@ -59296,7 +59296,7 @@ window.MANUAL_CONTENIDO = {
       "Correo electrónico y computador",
       "Herramienta recién asignada al responsable de mantenimiento; todavía sin uso consolidado para informes",
       "19.1",
-      "Asistente Administrativo(a) / Servicios Generales"
+      "Coordinador País de Servicios Generales"
      ]
     ],
     "interfaces_detalle": [
@@ -59353,136 +59353,136 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente Comercial (País / Canal) al Detal (País) y Gerente de Tienda / Supervisor de Ventas",
+       "rol": "Gerente de Ventas / Gerente de Tienda",
        "texto": "Reporta por llamada telefónica una falla detectada en la sede o en el punto de venta, o el Asistente Administrativo / Servicios Generales identifica la llegada de la fecha de un mantenimiento preventivo programado."
       },
       {
        "id": "a2",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
-       "texto": "Determina si la necesidad es eléctrica, de alumbrado o de alarma —de su competencia— o si depende de la red y los sistemas, caso en el que la traslada directamente al Analista de Sistemas / Datos sin intervenir."
+       "rol": "Coordinador País de Servicios Generales",
+       "texto": "Determina si la necesidad es eléctrica, de alumbrado o de alarma —de su competencia— o si depende de la red y los sistemas, caso en el que la traslada directamente al Analista de Tecnología y Sistemas sin intervenir."
       },
       {
        "id": "a3",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Atiende de forma independiente la necesidad que depende de la red o de un sistema —como una cámara o un sensor—, una frontera que dejó de ser competencia eléctrica desde que el circuito cerrado de televisión pasó a Sistemas."
       },
       {
        "id": "a4",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Determina, cuando la necesidad sí es eléctrica o de alarma, si está dentro de su propia competencia o si excede al equipo interno —obra civil, plomería, pintura, o una instalación de mayor envergadura."
       },
       {
        "id": "a5",
-       "rol": "contratistas de electricidad, obra civil, alarmas y mantenimiento (actores externos)",
+       "rol": "Contratistas de mantenimiento y obra civil (externos)",
        "texto": "Ejecutan, bajo supervisión del Asistente Administrativo / Servicios Generales, el trabajo que excede la competencia interna."
       },
       {
        "id": "a6",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Verifica si tiene el repuesto necesario en su depósito interno cuando la intervención está dentro de su competencia; si lo tiene, se traslada de inmediato al sitio a ejecutar la reparación."
       },
       {
        "id": "a7",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
-       "texto": "Presenta la necesidad al Gerente Comercial (País / Canal) al Detal (País) cuando el repuesto no está en depósito, para que autorice la compra y, si ya existe la relación, indique el proveedor."
+       "rol": "Coordinador País de Servicios Generales",
+       "texto": "Presenta la necesidad al Gerente de Ventas cuando el repuesto no está en depósito, para que autorice la compra y, si ya existe la relación, indique el proveedor."
       },
       {
        "id": "a8",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Tramita el pago al proveedor una vez que el Asistente Administrativo / Servicios Generales retira el material y entrega la factura correspondiente."
       },
       {
        "id": "a9",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Ejecuta la reparación o el mantenimiento en el sitio y aprovecha el traslado para recorrer el resto de la sede y detectar otra necesidad que el solicitante no haya reportado."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente Comercial (País / Canal) al Detal (País) y Gerente de Tienda / Supervisor de Ventas",
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Gerente de Contabilidad / Administración",
-       "Analista de Sistemas / Datos",
-       "contratistas de electricidad, obra civil, alarmas y mantenimiento (actores externos)"
+       "Gerente de Ventas / Gerente de Tienda",
+       "Coordinador País de Servicios Generales",
+       "Gerente de Administración y Finanzas",
+       "Analista de Tecnología y Sistemas",
+       "Contratistas de mantenimiento y obra civil (externos)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente Comercial (País / Canal) al Detal (País) y Gerente de Tienda / Supervisor de Ventas",
+        "carril": "Gerente de Ventas / Gerente de Tienda",
         "tipo": "inicio",
-        "n": "Falla reportada, o fecha de mantenimiento preventivo programada"
+        "n": "Falla reportada o mantenimiento programado"
        },
        {
         "id": "n1",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "decision",
-        "n": "¿Es un asunto eléctrico, de alumbrado o de alarma, o depende de la red y los sistemas?"
+        "n": "¿Es eléctrico o depende de sistemas?"
        },
        {
         "id": "n1alt",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "fin",
-        "n": "Necesidad de red o de sistemas atendida fuera de este proceso"
+        "n": "Caso de red o sistemas atendido por TI"
        },
        {
         "id": "n2",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "decision",
-        "n": "¿La intervención está dentro de la competencia interna, o excede al equipo interno?"
+        "n": "¿Está dentro de capacidad interna?"
        },
        {
         "id": "n2alt",
-        "carril": "contratistas de electricidad, obra civil, alarmas y mantenimiento (actores externos)",
+        "carril": "Contratistas de mantenimiento y obra civil (externos)",
         "tipo": "tarea",
-        "n": "Ejecutar bajo supervisión el trabajo que excede la competencia interna"
+        "n": "Ejecutar trabajo externo bajo supervisión"
        },
        {
         "id": "n3",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "decision",
-        "n": "¿El repuesto está disponible en el depósito interno?"
+        "n": "¿Hay repuesto en depósito interno?"
        },
        {
         "id": "n4",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
-        "n": "Presentar la necesidad al Gerente Comercial (País / Canal) al Detal (País)"
+        "n": "Presentar necesidad al Gerente de Ventas"
        },
        {
         "id": "n5",
-        "carril": "Gerente Comercial (País / Canal) al Detal (País) y Gerente de Tienda / Supervisor de Ventas",
+        "carril": "Gerente de Ventas / Gerente de Tienda",
         "tipo": "tarea",
         "n": "Autorizar la compra y definir el proveedor"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Tramitar el pago al proveedor"
        },
        {
         "id": "n7",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
         "n": "Retirar el material del proveedor"
        },
        {
         "id": "n8",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
         "n": "Trasladarse al sitio y ejecutar la reparación o el mantenimiento"
        },
        {
         "id": "n9",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
         "n": "Recorrer el resto de la sede para detectar otra necesidad no reportada"
        },
        {
         "id": "n10",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "fin",
-        "n": "Falla resuelta o mantenimiento ejecutado, con la sede o el punto de venta operativo"
+        "n": "Falla resuelta y sede o tienda operativa"
        }
       ],
       "aristas": [
@@ -59598,21 +59598,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de atención de una falla reportada",
        "Fecha de resolución − fecha del reporte, en horas",
        "Por incidencia",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Cobertura de mantenimiento preventivo",
        "Mantenimientos preventivos ejecutados en la fecha programada ÷ total de mantenimientos preventivos programados",
        "Trimestral",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "100%"
       ],
       [
        "Verificación técnica previa a la apertura de una tienda",
        "Aperturas de tienda con inspección eléctrica formal antes de la inauguración ÷ total de aperturas",
        "Por apertura",
-       "Gerente Comercial (País / Canal) al Detal (País)",
+       "Gerente de Ventas",
        "100%"
       ]
      ]
@@ -59635,102 +59635,102 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "administración del edificio o del centro comercial (actor externo)",
+       "rol": "Administración de edificio o centro comercial (externo)",
        "texto": "Notifica un requerimiento, una intervención programada en áreas comunes, o una incidencia de servicios básicos que afecta la operación de la sede o del punto de venta."
       },
       {
        "id": "a2",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Recibe la notificación o detecta la incidencia, y evalúa si compromete la operación inmediata de la sede."
       },
       {
        "id": "a3",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Coordina directamente con la administración del inmueble la intervención en áreas comunes o la corrección de la incidencia, cuando la solución está dentro de su alcance."
       },
       {
        "id": "a4",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Interviene directamente ante el arrendador o el centro comercial cuando la incidencia compromete la operación de una sede completa o excede lo que Servicios Generales puede resolver por su cuenta."
       },
       {
        "id": "a5",
-       "rol": "Supervisor de Ventas y Gerente Comercial (País / Canal) al Detal (País)",
+       "rol": "Gerente de Ventas / Gerente de Tienda",
        "texto": "Da seguimiento local a la corrección desde el punto de venta y reporta cuando la condición de la sede comercial vuelve a la normalidad."
       },
       {
        "id": "a6",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Verifica, tras una intervención del arrendador o del centro comercial en la infraestructura de la sede —como la acometida eléctrica de un local—, que la capacidad entregada corresponda a la carga real de la operación."
       },
       {
        "id": "a7",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Recibe y tramita el pago de las cuotas y obligaciones recurrentes del condominio o del arrendador de cada sede."
       }
      ],
      "diagrama": {
       "carriles": [
-       "administración del edificio o del centro comercial (actor externo)",
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Country Manager",
-       "Supervisor de Ventas y Gerente Comercial (País / Canal) al Detal (País)",
-       "Gerente de Contabilidad / Administración"
+       "Administración de edificio o centro comercial (externo)",
+       "Coordinador País de Servicios Generales",
+       "Gerente País",
+       "Gerente de Ventas / Gerente de Tienda",
+       "Gerente de Administración y Finanzas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "administración del edificio o del centro comercial (actor externo)",
+        "carril": "Administración de edificio o centro comercial (externo)",
         "tipo": "inicio",
-        "n": "Requerimiento, intervención en áreas comunes, o incidencia de servicios básicos"
+        "n": "Requerimiento o falla de servicios básicos"
        },
        {
         "id": "n1",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
         "n": "Recibir la notificación o detectar la incidencia"
        },
        {
         "id": "n2",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "decision",
-        "n": "¿La incidencia excede lo que Servicios Generales puede resolver directamente con el inmueble?"
+        "n": "¿Excede alcance de Servicios Generales?"
        },
        {
         "id": "n2alt",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Intervenir directamente ante el arrendador o el centro comercial"
        },
        {
         "id": "n3",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
-        "n": "Coordinar con la administración del inmueble la intervención o la corrección"
+        "n": "Coordinar intervención con el inmueble"
        },
        {
         "id": "n4",
-        "carril": "Supervisor de Ventas y Gerente Comercial (País / Canal) al Detal (País)",
+        "carril": "Gerente de Ventas / Gerente de Tienda",
         "tipo": "tarea",
         "n": "Dar seguimiento local a la corrección desde el punto de venta"
        },
        {
         "id": "n5",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
-        "n": "Verificar que la capacidad entregada por el arrendador corresponda a la carga real de la operación"
+        "n": "Verificar capacidad entregada vs. carga real"
        },
        {
         "id": "n6",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
-        "n": "Tramitar el pago de las cuotas y obligaciones recurrentes del condominio o del arrendador"
+        "n": "Tramitar pago de cuotas y condominio"
        },
        {
         "id": "n7",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "fin",
-        "n": "Obligación de la sede atendida y relación con el arrendador o condominio en orden"
+        "n": "Obligación de sede y condominio al día"
        }
       ],
       "aristas": [
@@ -59829,21 +59829,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de respuesta a una incidencia del inmueble",
        "Fecha de resolución − fecha de la notificación o la detección, en horas",
        "Por incidencia",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Cuotas del condominio o del arrendador pagadas a tiempo",
        "Cuotas pagadas dentro del plazo ÷ total de cuotas del período",
        "Mensual",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ],
       [
        "Verificación técnica de la infraestructura entregada por el arrendador",
        "Aperturas de tienda con verificación técnica de la acometida y las instalaciones del local antes de operar ÷ total de aperturas",
        "Por apertura",
-       "Country Manager",
+       "Gerente País",
        "100%"
       ]
      ]
@@ -59858,10 +59858,10 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Asistente Administrativo(a) / Servicios Generales",
+      "Coordinador País de Servicios Generales",
       "asistentes administrativas de sede",
-      "Gerente de Contabilidad / Administración (validación de la compra)",
-      "Coordinador(a) de Tesorería / Cobranzas (registro de la factura y pago al proveedor)",
+      "Gerente de Administración y Finanzas (validación de la compra)",
+      "Coordinador de Administración y Finanzas (Tesorería) (registro de la factura y pago al proveedor)",
       "proveedores de insumos (actores externos)"
      ]
     },
@@ -59873,101 +59873,101 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "asistentes administrativas de sede",
+       "rol": "Asistente de Administración y Finanzas (Sede)",
        "texto": "Detecta, mediante el respaldo de inventario que lleva cada sede, que el nivel de un insumo de oficina, papelería, consumible o material de limpieza está bajo, o recibe la solicitud puntual de un área."
       },
       {
        "id": "a2",
-       "rol": "asistentes administrativas de sede",
+       "rol": "Asistente de Administración y Finanzas (Sede)",
        "texto": "Verifica si el insumo está disponible en el depósito interno de la sede; si lo está, lo entrega directamente al área solicitante."
       },
       {
        "id": "a3",
-       "rol": "asistentes administrativas de sede",
+       "rol": "Asistente de Administración y Finanzas (Sede)",
        "texto": "Contacta directamente al proveedor ya establecido cuando el insumo no está disponible, y solicita la reposición según el consumo habitual de la sede."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Valida la compra del insumo antes de que el proveedor lo despache."
       },
       {
        "id": "a5",
-       "rol": "proveedores de insumos (actores externos)",
+       "rol": "Proveedores de insumos (actores externos)",
        "texto": "Despachan el insumo a la sede correspondiente."
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Registra la factura del proveedor como cuenta por pagar y tramita su pago una vez recibido el insumo."
       },
       {
        "id": "a7",
-       "rol": "asistentes administrativas de sede",
+       "rol": "Asistente de Administración y Finanzas (Sede)",
        "texto": "Recibe y descarga el insumo en el depósito interno de la sede, y lo entrega al área solicitante."
       }
      ],
      "diagrama": {
       "carriles": [
-       "asistentes administrativas de sede",
-       "Gerente de Contabilidad / Administración",
-       "proveedores de insumos (actores externos)",
-       "Coordinador(a) de Tesorería / Cobranzas"
+       "Asistente de Administración y Finanzas (Sede)",
+       "Gerente de Administración y Finanzas",
+       "Proveedores de insumos (actores externos)",
+       "Coordinador de Administración y Finanzas (Tesorería)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "asistentes administrativas de sede",
+        "carril": "Asistente de Administración y Finanzas (Sede)",
         "tipo": "inicio",
-        "n": "Nivel bajo detectado en el inventario interno, o solicitud puntual de un área"
+        "n": "Stock bajo o solicitud puntual de insumo"
        },
        {
         "id": "n1",
-        "carril": "asistentes administrativas de sede",
+        "carril": "Asistente de Administración y Finanzas (Sede)",
         "tipo": "decision",
-        "n": "¿El insumo está disponible en el depósito interno de la sede?"
+        "n": "¿Hay insumo en depósito de la sede?"
        },
        {
         "id": "n1alt",
-        "carril": "asistentes administrativas de sede",
+        "carril": "Asistente de Administración y Finanzas (Sede)",
         "tipo": "fin",
-        "n": "Insumo entregado directamente al solicitante desde el depósito interno"
+        "n": "Insumo entregado desde depósito interno"
        },
        {
         "id": "n2",
-        "carril": "asistentes administrativas de sede",
+        "carril": "Asistente de Administración y Finanzas (Sede)",
         "tipo": "tarea",
         "n": "Contactar al proveedor ya establecido y solicitar la reposición"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Validar la compra"
        },
        {
         "id": "n4",
-        "carril": "proveedores de insumos (actores externos)",
+        "carril": "Proveedores de insumos (actores externos)",
         "tipo": "tarea",
         "n": "Despachar el insumo a la sede"
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Registrar la factura y tramitar el pago"
        },
        {
         "id": "n6",
-        "carril": "asistentes administrativas de sede",
+        "carril": "Asistente de Administración y Finanzas (Sede)",
         "tipo": "tarea",
         "n": "Recibir y descargar el insumo en el depósito interno"
        },
        {
         "id": "n7",
-        "carril": "asistentes administrativas de sede",
+        "carril": "Asistente de Administración y Finanzas (Sede)",
         "tipo": "fin",
-        "n": "Insumo repuesto en el depósito interno de la sede y entregado al solicitante"
+        "n": "Insumo repuesto y entregado al solicitante"
        }
       ],
       "aristas": [
@@ -60048,21 +60048,21 @@ window.MANUAL_CONTENIDO = {
        "Nivel de inventario de suministros por sede",
        "Existencia disponible ÷ consumo promedio del período, en días de cobertura",
        "Mensual",
-       "asistentes administrativas de sede",
+       "Asistente de Administración y Finanzas (Sede)",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Tiempo de reposición de un insumo",
        "Fecha de entrega del proveedor − fecha de la solicitud, en días",
        "Por solicitud",
-       "asistentes administrativas de sede",
+       "Asistente de Administración y Finanzas (Sede)",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Insumos entregados desde depósito interno sin necesidad de compra",
        "Solicitudes atendidas desde el depósito interno ÷ total de solicitudes",
        "Mensual",
-       "asistentes administrativas de sede",
+       "Asistente de Administración y Finanzas (Sede)",
        "Por definir — no hay línea base hoy"
       ]
      ]
@@ -60084,7 +60084,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Identifica la necesidad de trasladar documentación, valores o soportes entre sedes, entidades bancarias o entes públicos, y la comunica al personal de mensajería."
       },
       {
@@ -60094,80 +60094,80 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Determina si la necesidad corresponde a la ruta programada de recolección en los puntos de venta o a un traslado puntual entre sedes, bancos o entes."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Logística y Bodega",
+       "rol": "Coordinador de Operaciones",
        "texto": "Coordina la valija que circula en la ruta programada entre las tiendas y la oficina principal —el personal de almacén retira la valija de cada tienda cada dos días, aprovechando su propio recorrido de reparto de mercancía—, con la documentación y los soportes que cada punto de venta remite."
       },
       {
        "id": "a5",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Recoge el documento, el valor o el soporte en el punto de origen cuando es un traslado puntual, y lo traslada al destino usando el transporte administrativo o motorizado asignado."
       },
       {
        "id": "a6",
-       "rol": "Auxiliar / Ayudante de Bodega y Tráfico",
+       "rol": "Ayudante de Almacén",
        "texto": "Entrega el documento, el valor o el soporte en destino y obtiene la constancia de recepción correspondiente."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "Gerente de Recursos Humanos",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Coordinador(a) de Logística y Bodega"
+       "Ayudante de Almacén",
+       "Coordinador de Operaciones"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "inicio",
-        "n": "Necesidad de trasladar documentación, valores o soportes entre sedes, entidades bancarias o entes públicos"
+        "n": "Traslado de documentos o valores entre sedes"
        },
        {
         "id": "n0b",
         "carril": "Gerente de Recursos Humanos",
         "tipo": "inicio",
-        "n": "Necesidad de trasladar la documentación de un trámite específico ante un ente público"
+        "n": "Traslado de soporte para trámite público"
        },
        {
         "id": "n1",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "decision",
-        "n": "¿Es la ruta programada de recolección en tiendas, o un traslado puntual?"
+        "n": "¿Es ruta de tiendas o traslado puntual?"
        },
        {
         "id": "n1alt",
-        "carril": "Coordinador(a) de Logística y Bodega",
+        "carril": "Coordinador de Operaciones",
         "tipo": "tarea",
         "n": "Coordinar la valija entre las tiendas y la oficina principal"
        },
        {
         "id": "n2",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Recoger el documento, el valor o el soporte en el punto de origen"
        },
        {
         "id": "n3",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
-        "n": "Trasladar al destino usando el transporte administrativo o motorizado asignado"
+        "n": "Trasladar con transporte o motorizado"
        },
        {
         "id": "n4",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "tarea",
         "n": "Entregar en destino y obtener la constancia de recepción"
        },
        {
         "id": "n5",
-        "carril": "Auxiliar / Ayudante de Bodega y Tráfico",
+        "carril": "Ayudante de Almacén",
         "tipo": "fin",
-        "n": "Documento, valor o soporte entregado en destino con la constancia de recepción correspondiente"
+        "n": "Entrega en destino con constancia"
        }
       ],
       "aristas": [
@@ -60255,21 +60255,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de entrega de un traslado puntual",
        "Fecha de entrega en destino − fecha de la solicitud, en horas",
        "Por traslado",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
+       "Ayudante de Almacén",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Cobertura de la ruta programada de recolección",
        "Puntos de venta visitados en la ruta programada ÷ total de puntos de venta en ruta",
        "Semanal",
-       "Coordinador(a) de Logística y Bodega",
+       "Coordinador de Operaciones",
        "100%"
       ],
       [
        "Constancias de recepción registradas",
        "Traslados con constancia de recepción registrada ÷ total de traslados del período",
        "Mensual",
-       "Auxiliar / Ayudante de Bodega y Tráfico",
+       "Ayudante de Almacén",
        "100%"
       ]
      ]
@@ -60292,88 +60292,88 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Tienda / Supervisor de Ventas",
+       "rol": "Gerente de Tienda",
        "texto": "Abre o cierra el punto de venta siguiendo la rutina diaria de seguridad, y activa o desactiva la alarma de intrusión al hacerlo."
       },
       {
        "id": "a2",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Abre o cierra la sede central en los días en que el resto del personal directivo no está presente, y custodia las llaves y las claves de acceso."
       },
       {
        "id": "a3",
-       "rol": "empresas de vigilancia y de monitoreo de alarmas (actores externos)",
+       "rol": "Empresas de vigilancia y monitoreo (externos)",
        "texto": "Monitorean de forma continua la conexión de la central de alarma de intrusión e incendio de cada sede, y notifican de inmediato una activación o un incidente."
       },
       {
        "id": "a4",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Determina si el incidente depende del circuito cerrado de televisión o de un sistema conectado a la red, o si es de su competencia eléctrica y de alarma."
       },
       {
        "id": "a5",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Atiende, de forma independiente, el incidente que depende del circuito cerrado de televisión o de un sistema conectado a la red, sin que el Asistente Administrativo / Servicios Generales intervenga en esa frontera."
       },
       {
        "id": "a6",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Atiende y reporta el incidente cuando es de su competencia, y coordina con la vigilancia del inmueble cuando la situación lo requiere."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Tienda / Supervisor de Ventas",
-       "Asistente Administrativo(a) / Servicios Generales",
-       "empresas de vigilancia y de monitoreo de alarmas (actores externos)",
-       "Analista de Sistemas / Datos"
+       "Gerente de Tienda",
+       "Coordinador País de Servicios Generales",
+       "Empresas de vigilancia y monitoreo (externos)",
+       "Analista de Tecnología y Sistemas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Tienda / Supervisor de Ventas",
+        "carril": "Gerente de Tienda",
         "tipo": "inicio",
-        "n": "Apertura o cierre de la sede, o activación de una alarma"
+        "n": "Apertura/cierre de sede o alarma activada"
        },
        {
         "id": "n1",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "decision",
-        "n": "¿Es la rutina diaria de apertura o cierre, o un evento de alarma o incidente?"
+        "n": "¿Es rutina diaria o evento de alarma?"
        },
        {
         "id": "n1alt",
-        "carril": "Gerente de Tienda / Supervisor de Ventas",
+        "carril": "Gerente de Tienda",
         "tipo": "fin",
-        "n": "Sede o punto de venta abierto o cerrado con el control ejercido"
+        "n": "Sede abierta o cerrada bajo control"
        },
        {
         "id": "n2",
-        "carril": "empresas de vigilancia y de monitoreo de alarmas (actores externos)",
+        "carril": "Empresas de vigilancia y monitoreo (externos)",
         "tipo": "tarea",
         "n": "Notificar la activación de la alarma o el incidente de seguridad"
        },
        {
         "id": "n3",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "decision",
-        "n": "¿El incidente depende del circuito cerrado de televisión o de un sistema conectado a la red?"
+        "n": "¿Depende de CCTV o sistema en red?"
        },
        {
         "id": "n3alt",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Atender el incidente de forma independiente"
        },
        {
         "id": "n4",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
-        "n": "Atender y reportar el incidente, y coordinar con la vigilancia del inmueble"
+        "n": "Atender incidente y coordinar vigilancia"
        },
        {
         "id": "n5",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "fin",
         "n": "Incidente de seguridad atendido y reportado"
        }
@@ -60465,21 +60465,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de respuesta a una activación de alarma",
        "Fecha de atención − fecha de la notificación de la empresa de monitoreo, en minutos",
        "Por evento",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Cobertura de apertura y cierre con respaldo",
        "Aperturas o cierres cubiertos por el respaldo definido ÷ total de aperturas o cierres sin el responsable titular",
        "Mensual",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "100%"
       ],
       [
        "Incidentes de seguridad registrados y cerrados",
        "Incidentes con registro y cierre documentado ÷ total de incidentes reportados",
        "Mensual",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "100%"
       ]
      ]
@@ -60494,10 +60494,10 @@ window.MANUAL_CONTENIDO = {
     "dueno": {
      "estado": "borrador",
      "participantes": [
-      "Asistente Administrativo(a) / Servicios Generales",
-      "Gerente Comercial (País / Canal) al Detal (País) (intervenciones en punto de venta)",
+      "Coordinador País de Servicios Generales",
+      "Gerente de Ventas (intervenciones en punto de venta)",
       "Gerente de Operaciones y Logística (aprobación por encima del umbral)",
-      "Coordinador(a) de Tesorería / Cobranzas (registro de la factura y pago al contratista)",
+      "Coordinador de Administración y Finanzas (Tesorería) (registro de la factura y pago al contratista)",
       "contratistas (actores externos)"
      ]
     },
@@ -60509,22 +60509,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Identifica la necesidad de un contratista para una intervención que excede la competencia del equipo interno, o detecta el vencimiento del contrato de un servicio recurrente."
       },
       {
        "id": "a2",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Solicita y compara presupuestos de contratistas, priorizando la calidad y la durabilidad del material sobre el precio más bajo."
       },
       {
        "id": "a3",
-       "rol": "Gerente Comercial (País / Canal) al Detal (País)",
+       "rol": "Gerente de Ventas",
        "texto": "Aprueba la intervención cuando se trata de una obra en un punto de venta, y decide, cuando ya existe la relación, con qué contratista trabajar."
       },
       {
        "id": "a4",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Presenta el presupuesto al aprobador con la facultad correspondiente según el monto del gasto."
       },
       {
@@ -60534,56 +60534,56 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "contratistas (actores externos)",
+       "rol": "Contratistas (actores externos)",
        "texto": "Ejecutan el trabajo en sitio bajo la supervisión del Asistente Administrativo / Servicios Generales."
       },
       {
        "id": "a7",
-       "rol": "Asistente Administrativo(a) / Servicios Generales",
+       "rol": "Coordinador País de Servicios Generales",
        "texto": "Supervisa la ejecución en sitio y verifica, antes de recibir el trabajo conforme, que cumpla con las especificaciones técnicas necesarias para la operación de la sede."
       },
       {
        "id": "a8",
-       "rol": "Coordinador(a) de Tesorería / Cobranzas",
+       "rol": "Coordinador de Administración y Finanzas (Tesorería)",
        "texto": "Registra la factura del contratista como cuenta por pagar y tramita su pago una vez recibido el trabajo conforme."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Gerente Comercial (País / Canal) al Detal (País)",
+       "Coordinador País de Servicios Generales",
+       "Gerente de Ventas",
        "Gerente de Operaciones y Logística",
-       "contratistas (actores externos)",
-       "Coordinador(a) de Tesorería / Cobranzas"
+       "Contratistas (actores externos)",
+       "Coordinador de Administración y Finanzas (Tesorería)"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "inicio",
-        "n": "Necesidad de una intervención que excede la competencia interna, o vencimiento de un contrato recurrente"
+        "n": "Trabajo externo o contrato por vencer"
        },
        {
         "id": "n1",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
         "n": "Solicitar y comparar presupuestos de contratistas"
        },
        {
         "id": "n2",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "decision",
-        "n": "¿La intervención es en un punto de venta?"
+        "n": "¿Es intervención en punto de venta?"
        },
        {
         "id": "n2alt",
-        "carril": "Gerente Comercial (País / Canal) al Detal (País)",
+        "carril": "Gerente de Ventas",
         "tipo": "tarea",
         "n": "Aprobar la intervención y decidir el contratista"
        },
        {
         "id": "n3",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
         "n": "Presentar el presupuesto al aprobador con la facultad correspondiente"
        },
@@ -60591,7 +60591,7 @@ window.MANUAL_CONTENIDO = {
         "id": "n4",
         "carril": "Gerente de Operaciones y Logística",
         "tipo": "decision",
-        "n": "¿El presupuesto excede el umbral del gasto ordinario?"
+        "n": "¿Excede umbral de gasto ordinario?"
        },
        {
         "id": "n4alt",
@@ -60601,27 +60601,27 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "contratistas (actores externos)",
+        "carril": "Contratistas (actores externos)",
         "tipo": "tarea",
         "n": "Ejecutar el trabajo en sitio bajo supervisión"
        },
        {
         "id": "n6",
-        "carril": "Asistente Administrativo(a) / Servicios Generales",
+        "carril": "Coordinador País de Servicios Generales",
         "tipo": "tarea",
-        "n": "Supervisar la ejecución y verificar el cumplimiento técnico antes de recibir conforme"
+        "n": "Supervisar trabajo y recibir conforme"
        },
        {
         "id": "n7",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "tarea",
         "n": "Registrar la factura y tramitar el pago"
        },
        {
         "id": "n8",
-        "carril": "Coordinador(a) de Tesorería / Cobranzas",
+        "carril": "Coordinador de Administración y Finanzas (Tesorería)",
         "tipo": "fin",
-        "n": "Trabajo ejecutado y recibido conforme, con el presupuesto aprobado y la factura tramitada"
+        "n": "Trabajo recibido, aprobado y facturado"
        }
       ],
       "aristas": [
@@ -60720,14 +60720,14 @@ window.MANUAL_CONTENIDO = {
        "Trabajos recibidos conforme con verificación técnica",
        "Trabajos con verificación técnica documentada antes de recibirse conforme ÷ total de trabajos ejecutados",
        "Por intervención",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "100%"
       ],
       [
        "Contratistas con presupuesto comparado",
        "Intervenciones con al menos dos presupuestos comparados ÷ total de intervenciones contratadas",
        "Trimestral",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "100%"
       ],
       [
@@ -60749,11 +60749,11 @@ window.MANUAL_CONTENIDO = {
     "proposito": "Este manual documenta cómo Grupo Kenex gobierna el ciclo de vida de sus propios procesos: el mapa que los organiza, cómo se levantan y se documentan, cómo se publican y se controlan sus cambios, cómo se identifican y se ejecutan las mejoras, cómo se verifica que la operación real cumpla lo documentado, y cómo se instala el estándar nuevo en los equipos que lo van a usar.",
     "alcance": "Aplica a la gestión del mapa de procesos del grupo como artefacto vivo, una vez cerrada la fase de diagnóstico que dio origen a los macroprocesos de este manual. No cubre el contenido de ningún macroproceso operativo o de soporte en particular —eso lo documenta cada uno por su cuenta—, sino el gobierno transversal que decide cuándo un proceso se levanta, se actualiza, se publica o se retira, y quién responde por cada uno.",
     "audiencia": [
-     "Gerente de Proyectos (PMO)",
-     "Country Manager",
+     "Gerente de Proyectos",
+     "Gerente País",
      "Junta Directiva",
      "dueños de proceso de cada macroproceso",
-     "Gerente de Tecnología / Sistemas",
+     "Gerente de Tecnología y Sistemas",
      "Gerente de Recursos Humanos"
     ]
    },
@@ -60763,12 +60763,12 @@ window.MANUAL_CONTENIDO = {
     "duenos": [
      [
       "Macroproceso",
-      "Director(a) de Desarrollo Corporativo",
+      "Director de Desarrollo Corporativo",
       "Dueña operativa de la implantación de los manuales de proceso y del cambio organizacional; convoca el Comité de Calidad y Mejora Continua."
      ],
      [
       "Gerencia corporativa",
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Custodia el mapa de procesos y la cartera de mejoras, con el mismo registro y el mismo reporte semanal a la Junta que ya usa para proyectos e iniciativas."
      ],
      [
@@ -60783,7 +60783,7 @@ window.MANUAL_CONTENIDO = {
      ],
      [
       "Función",
-      "Coordinador(a) de Formación (Universidad Corporativa)",
+      "Coordinador Corporativo de Formación",
       "Forma a los equipos en el estándar nuevo e incorpora cada proceso al material de inducción."
      ]
     ],
@@ -60831,28 +60831,28 @@ window.MANUAL_CONTENIDO = {
     "estado": "borrador",
     "actores": [
      [
-      "Director(a) de Desarrollo Corporativo",
+      "Director de Desarrollo Corporativo",
       "Grupo",
       "Lidera la gestión del cambio organizacional y la implantación de los manuales de proceso; convoca el Comité de Calidad y Mejora Continua.",
       "Qué cambios de proceso se implantan y en qué orden.",
       "A la Presidencia, y a la Junta Directiva para la aprobación del mapa o de un proceso crítico."
      ],
      [
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Grupo",
       "Custodia el mapa de procesos, coordina el levantamiento y la publicación de cada manual, y da seguimiento a la cartera de mejoras.",
       "La priorización de la cola de procesos a documentar o a mejorar.",
-      "Al Director(a) de Desarrollo Corporativo."
+      "Al Director de Desarrollo Corporativo."
      ],
      [
-      "dueños de proceso de cada macroproceso",
+      "Dueños de proceso de cada macroproceso",
       "Proceso",
       "Valida el levantamiento de su proceso, recibe las desviaciones de la medición de adherencia y decide si corrige la operación o revisa el estándar.",
       "Si una desviación se corrige en la operación o si el estándar documentado debe ajustarse.",
-      "Al Gerente de Proyectos (PMO) cuando la corrección excede su propio proceso."
+      "Al Gerente de Proyectos cuando la corrección excede su propio proceso."
      ],
      [
-      "Country Manager",
+      "Gerente País",
       "País",
       "Patrocina los cambios transversales que un proceso nuevo o modificado exige en su país.",
       "Sin decisión propia sobre el contenido del proceso.",
@@ -60866,21 +60866,21 @@ window.MANUAL_CONTENIDO = {
       "Sin escalamiento — es la instancia de cierre."
      ],
      [
-      "Coordinador(a) de Formación (Universidad Corporativa)",
+      "Coordinador Corporativo de Formación",
       "Función",
       "Forma a los equipos en el estándar nuevo, lo incorpora a la inducción del personal y acuerda con la Coordinación de Relaciones Corporativas qué se comunica de cada cambio.",
       "El plan de formación de cada cambio.",
-      "Al Director(a) de Desarrollo Corporativo cuando la resistencia al cambio no se resuelve en el equipo."
+      "Al Director de Desarrollo Corporativo cuando la resistencia al cambio no se resuelve en el equipo."
      ],
      [
-      "Coordinador(a) de Relaciones Corporativas",
+      "Coordinador de Relaciones Corporativas",
       "Grupo",
       "Comunica a los equipos afectados cada proceso nuevo o modificado, con una sola voz, a partir de lo que le trasladan la Oficina de Proyectos y Formación.",
       "Cómo y por qué canal se comunica el cambio; no decide sobre el contenido del proceso.",
       "A la Presidencia, de la que es staff."
      ],
      [
-      "equipo consultor externo (actor externo)",
+      "Equipo consultor externo (actor externo)",
       "Grupo",
       "Ejecutó el levantamiento inicial de los macroprocesos de este manual durante la fase de diagnóstico; su participación es temporal, no una función instalada en el grupo.",
       "El criterio metodológico de cómo se documenta un proceso durante el proyecto.",
@@ -60892,7 +60892,7 @@ window.MANUAL_CONTENIDO = {
       "Comité de Calidad y Mejora Continua",
       "Revisar las políticas y los manuales de la gestión corporativa, y verificar los estándares de gestión y el cumplimiento de las mejores prácticas.",
       "Por definir",
-      "Director(a) de Desarrollo Corporativo (convoca) · directores corporativos · Ventas · Mercadeo · Tecnología de Información · Recursos Humanos · Administración y Finanzas de cada país",
+      "Director de Desarrollo Corporativo (convoca) · directores corporativos · Ventas · Mercadeo · Tecnología de Información · Recursos Humanos · Administración y Finanzas de cada país",
       "Aprobación de los manuales y las políticas nuevos o modificados; orientación de las prácticas hacia las certificaciones de calidad",
       "Manuales propuestos, resultados de la medición de adherencia y cartera de mejoras",
       "Manuales y políticas revisados, y acuerdos de corrección"
@@ -61000,44 +61000,44 @@ window.MANUAL_CONTENIDO = {
     "raci": [
      [
       "20.1 Gobierno del mapa de procesos y de la arquitectura documental",
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Junta Directiva",
-      "dueños de proceso de cada macroproceso · Gerente de Tecnología / Sistemas",
-      "Country Manager"
+      "dueños de proceso de cada macroproceso · Gerente de Tecnología y Sistemas",
+      "Gerente País"
      ],
      [
       "20.2 Levantamiento, documentación y validación de procesos",
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Dueño del proceso documentado / Junta Directiva (procesos críticos)",
-      "actores del proceso en cada país · Gerente de Tecnología / Sistemas",
+      "actores del proceso en cada país · Gerente de Tecnología y Sistemas",
       "equipo consultor externo"
      ],
      [
       "20.3 Publicación, versionado y control de cambios de la documentación",
-      "Gerente de Tecnología / Sistemas",
+      "Gerente de Tecnología y Sistemas",
       "Dueño del proceso",
-      "Coordinador(a) de Sistemas",
+      "Coordinador de Sistemas",
       "Gerente de Recursos Humanos"
      ],
      [
       "20.4 Identificación, evaluación y ejecución de iniciativas de mejora",
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Junta Directiva (seguimiento) / Dueño del proceso",
-      "Analista de Sistemas / Datos · Gerente de Tecnología / Sistemas",
+      "Analista de Tecnología y Sistemas · Gerente de Tecnología y Sistemas",
       "gerentes de las áreas involucradas"
      ],
      [
       "20.5 Medición de la adherencia al proceso",
-      "Gerente de Proyectos (PMO)",
+      "Gerente de Proyectos",
       "Dueño del proceso",
-      "Comité de Calidad y Mejora Continua · Gerente de Contabilidad / Administración · Asesor(a) Externo de Finanzas y Auditoría",
+      "Comité de Calidad y Mejora Continua · Gerente de Administración y Finanzas · Asesor Externo de Finanzas y Auditoría",
       "gerentes y supervisores de las áreas revisadas"
      ],
      [
       "20.6 Gestión del cambio y habilitación del estándar en la operación",
-      "Coordinador(a) de Formación (Universidad Corporativa) · Gerente de Proyectos (PMO)",
-      "Director(a) de Desarrollo Corporativo",
-      "Country Manager · Coordinador(a) de Relaciones Corporativas",
+      "Coordinador Corporativo de Formación · Gerente de Proyectos",
+      "Director de Desarrollo Corporativo",
+      "Gerente País · Coordinador de Relaciones Corporativas",
       "gerentes de las áreas afectadas"
      ]
     ],
@@ -61046,13 +61046,13 @@ window.MANUAL_CONTENIDO = {
       "Lark Base de la oficina de proyectos",
       "Registro de iniciativas y su avance; canal real de intake ya usado por la PMO",
       "20.1 · 20.4",
-      "Gerente de Proyectos (PMO)"
+      "Gerente de Proyectos"
      ],
      [
       "Formulario de Solicitud de Proyecto (PMO)",
       "Plantilla formal de intake de toda iniciativa: objetivo, alcance, fechas, recursos, riesgos y firma del gerente",
       "20.4",
-      "Gerente de Proyectos (PMO)"
+      "Gerente de Proyectos"
      ],
      [
       "Sin repositorio de documentación de procesos",
@@ -61138,7 +61138,7 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos",
      "evidencia": [
       "E-04",
       "E-09",
@@ -61154,17 +61154,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Country Manager",
-       "texto": "Identifica la necesidad de crear, reorganizar o actualizar un macroproceso —por un cambio estructural en la organización, la incorporación de una entidad nueva, o la llegada de la fecha de revisión anual del mapa— y lo traslada al Gerente de Proyectos (PMO)."
+       "rol": "Gerente País",
+       "texto": "Identifica la necesidad de crear, reorganizar o actualizar un macroproceso —por un cambio estructural en la organización, la incorporación de una entidad nueva, o la llegada de la fecha de revisión anual del mapa— y lo traslada al Gerente de Proyectos."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Evalúa si el cambio afecta los niveles de descomposición, las convenciones de nomenclatura o la frontera entre dos o más macroprocesos, con apoyo del equipo consultor externo mientras la función no esté instalada, y define el ajuste correspondiente al mapa."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Verifica el impacto del ajuste sobre los sistemas y las herramientas que sostienen los procesos afectados."
       },
       {
@@ -61174,44 +61174,44 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Prioriza la cola de macroprocesos por documentar o por actualizar, según el impacto y la urgencia del cambio."
       },
       {
        "id": "a6",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Presenta el mapa actualizado, con los dueños asignados y las fronteras resueltas, a la Junta Directiva para su aprobación."
       },
       {
        "id": "a7",
        "rol": "Junta Directiva",
-       "texto": "Aprueba el mapa de procesos actualizado, o lo devuelve con observaciones para que el Gerente de Proyectos (PMO) lo ajuste antes de una nueva presentación."
+       "texto": "Aprueba el mapa de procesos actualizado, o lo devuelve con observaciones para que el Gerente de Proyectos lo ajuste antes de una nueva presentación."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Country Manager",
-       "Gerente de Proyectos (PMO)",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente País",
+       "Gerente de Proyectos",
+       "Gerente de Tecnología y Sistemas",
        "Dueños de proceso de cada macroproceso",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "inicio",
         "n": "Cambio estructural o revisión anual del mapa"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Evaluar impacto en niveles y fronteras de procesos"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Verificar impacto en los sistemas afectados"
        },
@@ -61223,13 +61223,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n4",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Priorizar macroprocesos por documentar o ajustar"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Presentar el mapa actualizado a la Junta Directiva"
        },
@@ -61241,7 +61241,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6alt",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "fin",
         "n": "Mapa devuelto con observaciones para ajuste"
        },
@@ -61337,14 +61337,14 @@ window.MANUAL_CONTENIDO = {
        "Cobertura de dueños de proceso confirmados",
        "Procesos con dueño confirmado por su propio dueño ÷ total de procesos del mapa",
        "Anual",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100%"
       ],
       [
        "Tiempo de resolución de una frontera confusa",
        "Fecha de resolución − fecha en que se identificó la frontera confusa, en días",
        "Por caso",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "Por definir — no hay línea base hoy"
       ],
       [
@@ -61365,7 +61365,7 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos",
      "evidencia": [
       "E-04",
       "E-09",
@@ -61381,7 +61381,7 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Prioriza, según la cola definida en el gobierno del mapa, el siguiente proceso a levantar o a actualizar, e inventaría primero si el área ya tiene algo redactado por su cuenta —instructivos, wikis o procedimientos propios— antes de partir de cero."
       },
       {
@@ -61391,17 +61391,17 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a3",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Contrasta la operación levantada con mejores prácticas del sector o de organizaciones similares, e identifica la brecha entre el ser y el deber ser."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Diseña la versión deber ser del proceso y redacta el manual con su propósito, su flujo de actividades, su flujograma, sus riesgos y sus indicadores."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Revisa los sistemas y las herramientas que el proceso documentado involucra, y confirma que la descripción sea consistente con lo que esos sistemas permiten hacer."
       },
       {
@@ -61412,21 +61412,21 @@ window.MANUAL_CONTENIDO = {
       {
        "id": "a7",
        "rol": "Junta Directiva",
-       "texto": "Aprueba la publicación del manual cuando el proceso es crítico para el grupo; los demás procesos los aprueba directamente el Gerente de Proyectos (PMO) con la validación del dueño."
+       "texto": "Aprueba la publicación del manual cuando el proceso es crítico para el grupo; los demás procesos los aprueba directamente el Gerente de Proyectos con la validación del dueño."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "Actores del proceso en cada país",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "Dueño del proceso documentado",
        "Junta Directiva"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "inicio",
         "n": "Proceso priorizado o cambio en uno documentado"
        },
@@ -61438,19 +61438,19 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n2",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Contrastar la operación levantada con mejores prácticas del sector"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Diseñar To-Be: manual, flujo, riesgos e indicadores"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Revisar los sistemas y herramientas involucrados"
        },
@@ -61462,7 +61462,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n6",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "decision",
         "n": "¿El proceso es crítico para el grupo?"
        },
@@ -61474,13 +61474,13 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Aprobar la publicación del manual directamente"
        },
        {
         "id": "n8",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "fin",
         "n": "Manual con flujo e instrucciones aprobado"
        }
@@ -61578,21 +61578,21 @@ window.MANUAL_CONTENIDO = {
        "Tiempo de levantamiento y documentación de un proceso",
        "Fecha de aprobación − fecha de priorización en la cola, en semanas",
        "Por proceso",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "Por definir — no hay línea base hoy"
       ],
       [
        "Procesos validados por su dueño real",
        "Procesos con validación confirmada por el dueño ÷ total de procesos documentados",
        "Trimestral",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100%"
       ],
       [
        "Cobertura de mejores prácticas contrastadas",
        "Procesos documentados con al menos una referencia de mejores prácticas ÷ total de procesos documentados",
        "Trimestral",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100%"
       ]
      ]
@@ -61606,7 +61606,7 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos",
      "evidencia": [
       "E-04",
       "E-09",
@@ -61627,22 +61627,22 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Administra el repositorio único donde vive la documentación y publica el manual con su versión y su fecha de vigencia."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Sistemas",
+       "rol": "Coordinador de Sistemas",
        "texto": "Gestiona los permisos de acceso al repositorio, según quién debe consultar y quién debe modificar la documentación."
       },
       {
        "id": "a4",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Retira o marca como superada la versión anterior del manual cuando publica la nueva."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Notifica el cambio a los usuarios del proceso afectado."
       },
       {
@@ -61654,8 +61654,8 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Dueño del proceso",
-       "Gerente de Tecnología / Sistemas",
-       "Coordinador(a) de Sistemas",
+       "Gerente de Tecnología y Sistemas",
+       "Coordinador de Sistemas",
        "Gerente de Recursos Humanos"
       ],
       "nodos": [
@@ -61667,31 +61667,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n1",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Publicar manual en repositorio con versión vigente"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Sistemas",
+        "carril": "Coordinador de Sistemas",
         "tipo": "tarea",
         "n": "Gestionar los permisos de acceso al repositorio"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "decision",
         "n": "¿Existe una versión anterior del manual?"
        },
        {
         "id": "n3alt",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Retirar o marcar como superada la versión anterior"
        },
        {
         "id": "n4",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Notificar el cambio a los usuarios del proceso"
        },
@@ -61786,14 +61786,14 @@ window.MANUAL_CONTENIDO = {
        "Manuales con versión y fecha de vigencia identificadas",
        "Manuales publicados con versión y fecha ÷ total de manuales publicados",
        "Trimestral",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "100%"
       ],
       [
        "Tiempo de notificación de un cambio",
        "Fecha de notificación − fecha de publicación del cambio, en días",
        "Por cambio",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "Por definir — no hay línea base hoy"
       ],
       [
@@ -61814,7 +61814,7 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos",
      "evidencia": [
       "E-04",
       "E-09",
@@ -61835,22 +61835,22 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a2",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Evalúa la viabilidad de la propuesta y, si no procede tal como se presentó, la devuelve al proponente con las observaciones para ajustarla."
       },
       {
        "id": "a3",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Planifica la iniciativa con su cronograma, su matriz de responsabilidades y sus riesgos, y valida el presupuesto con el área de Finanzas cuando la mejora lo requiere."
       },
       {
        "id": "a4",
-       "rol": "Analista de Sistemas / Datos",
+       "rol": "Analista de Tecnología y Sistemas",
        "texto": "Aporta el indicador o el dato que sustenta la mejora, con su línea base, y da seguimiento a su comportamiento durante y después de la ejecución."
       },
       {
        "id": "a5",
-       "rol": "Gerente de Tecnología / Sistemas",
+       "rol": "Gerente de Tecnología y Sistemas",
        "texto": "Habilita la herramienta o el ajuste de sistema que la mejora requiere."
       },
       {
@@ -61860,7 +61860,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a7",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Reporta el avance de la iniciativa a la Junta Directiva y verifica el resultado contra la situación inicial al cierre."
       },
       {
@@ -61872,9 +61872,9 @@ window.MANUAL_CONTENIDO = {
      "diagrama": {
       "carriles": [
        "Dueño del proceso / colaborador proponente",
-       "Gerente de Proyectos (PMO)",
-       "Analista de Sistemas / Datos",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Proyectos",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "Gerentes de las áreas involucradas",
        "Dueño del proceso"
       ],
@@ -61887,37 +61887,37 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n1",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Evaluar la viabilidad de la propuesta"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "decision",
         "n": "¿La propuesta es viable tal como se presentó?"
        },
        {
         "id": "n2alt",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "fin",
         "n": "Propuesta devuelta con observaciones para ajuste"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Planificar la iniciativa y validar el presupuesto con Finanzas"
        },
        {
         "id": "n4",
-        "carril": "Analista de Sistemas / Datos",
+        "carril": "Analista de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Aportar el indicador que sustenta la mejora y su línea base"
        },
        {
         "id": "n5",
-        "carril": "Gerente de Tecnología / Sistemas",
+        "carril": "Gerente de Tecnología y Sistemas",
         "tipo": "tarea",
         "n": "Habilitar la herramienta o el ajuste de sistema requerido"
        },
@@ -61929,7 +61929,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n7",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Reportar avance a Junta y verificar resultado"
        },
@@ -62032,7 +62032,7 @@ window.MANUAL_CONTENIDO = {
        "Iniciativas de mejora con resultado verificado",
        "Iniciativas cerradas con verificación contra la línea base ÷ total de iniciativas cerradas",
        "Trimestral",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100%"
       ],
       [
@@ -62046,7 +62046,7 @@ window.MANUAL_CONTENIDO = {
        "Origen de las iniciativas de mejora",
        "Iniciativas originadas en un hallazgo o un indicador fuera de rango ÷ total de iniciativas de mejora",
        "Anual",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "Por definir — no hay línea base hoy"
       ]
      ]
@@ -62060,7 +62060,7 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Gerente de Proyectos (PMO)",
+     "dueno": "Gerente de Proyectos",
      "evidencia": [
       "E-04",
       "E-09",
@@ -62069,9 +62069,9 @@ window.MANUAL_CONTENIDO = {
      "notas": "Asignación según la estructura organizativa To-Be: Proyectos (PMO) es una gerencia corporativa de la Dirección de Desarrollo Corporativo, que es la dueña operativa de la implantación de los manuales.",
      "participantes": [
       "Dueño del proceso",
-      "Gerente de Contabilidad / Administración (control interno contable)",
+      "Gerente de Administración y Finanzas (control interno contable)",
       "gerentes y supervisores de las áreas revisadas",
-      "Asesor(a) Externo de Finanzas y Auditoría",
+      "Asesor Externo de Finanzas y Auditoría",
       "Comité de Calidad y Mejora Continua (verifica los estándares de gestión)"
      ]
     },
@@ -62083,17 +62083,17 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Define, junto con el dueño del proceso, los puntos de control que permiten verificar si la operación sigue lo documentado."
       },
       {
        "id": "a2",
-       "rol": "Gerente de Contabilidad / Administración",
+       "rol": "Gerente de Administración y Finanzas",
        "texto": "Programa la revisión del período para los procesos de su ámbito, y participa como referencia de lo que ya se revisa hoy en control interno contable."
       },
       {
        "id": "a3",
-       "rol": "Asesor(a) Externo de Finanzas y Auditoría",
+       "rol": "Asesor Externo de Finanzas y Auditoría",
        "texto": "Aporta el criterio de auditoría y, cuando corresponde, ejecuta una revisión sorpresiva en los puntos de control críticos."
       },
       {
@@ -62103,7 +62103,7 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a5",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Registra las desviaciones encontradas, con su causa, y las devuelve al dueño del proceso."
       },
       {
@@ -62114,40 +62114,40 @@ window.MANUAL_CONTENIDO = {
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Proyectos (PMO)",
-       "Gerente de Contabilidad / Administración",
-       "Asesor(a) Externo de Finanzas y Auditoría",
+       "Gerente de Proyectos",
+       "Gerente de Administración y Finanzas",
+       "Asesor Externo de Finanzas y Auditoría",
        "Gerentes y supervisores de las áreas revisadas",
        "Dueño del proceso"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "inicio",
         "n": "Revisión programada o alerta de desviación"
        },
        {
         "id": "n1",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Definir los puntos de control del proceso junto con su dueño"
        },
        {
         "id": "n2",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "decision",
         "n": "¿Revisión programada o sorpresiva?"
        },
        {
         "id": "n2alt",
-        "carril": "Asesor(a) Externo de Finanzas y Auditoría",
+        "carril": "Asesor Externo de Finanzas y Auditoría",
         "tipo": "tarea",
         "n": "Ejecutar la revisión sorpresiva en el punto de control crítico"
        },
        {
         "id": "n3",
-        "carril": "Gerente de Contabilidad / Administración",
+        "carril": "Gerente de Administración y Finanzas",
         "tipo": "tarea",
         "n": "Programar la revisión del período para los procesos de su ámbito"
        },
@@ -62159,7 +62159,7 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Registrar las desviaciones encontradas con su causa"
        },
@@ -62291,21 +62291,21 @@ window.MANUAL_CONTENIDO = {
        "Cobertura de procesos con puntos de control definidos",
        "Procesos con puntos de control definidos ÷ total de procesos documentados",
        "Anual",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100%"
       ],
       [
        "Desviaciones cerradas con plan de corrección",
        "Desviaciones con plan de corrección acordado ÷ total de desviaciones registradas",
        "Trimestral",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100%"
       ],
       [
        "Procesos revisados en el período",
        "Procesos revisados ÷ procesos programados para revisión en el período",
        "Trimestral",
-       "Gerente de Contabilidad / Administración",
+       "Gerente de Administración y Finanzas",
        "100%"
       ]
      ]
@@ -62319,14 +62319,14 @@ window.MANUAL_CONTENIDO = {
     },
     "dueno": {
      "estado": "borrador",
-     "dueno": "Director(a) de Desarrollo Corporativo",
+     "dueno": "Director de Desarrollo Corporativo",
      "participantes": [
-      "Gerente de Proyectos (PMO)",
-      "Coordinador(a) de Formación (Universidad Corporativa)",
+      "Gerente de Proyectos",
+      "Coordinador Corporativo de Formación",
       "dueño del proceso",
       "gerentes de las áreas afectadas",
-      "Country Manager (patrocinio de los cambios transversales)",
-      "Coordinador(a) de Relaciones Corporativas (comunicación del cambio a la organización)"
+      "Gerente País (patrocinio de los cambios transversales)",
+      "Coordinador de Relaciones Corporativas (comunicación del cambio a la organización)"
      ],
      "evidencia": [
       "E-66",
@@ -62343,22 +62343,22 @@ window.MANUAL_CONTENIDO = {
      "actividades": [
       {
        "id": "a1",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Identifica que un proceso nuevo o modificado publicado cambia la forma de trabajar de un equipo, y lo traslada a la Coordinación de Formación y a la Coordinación de Relaciones Corporativas."
       },
       {
        "id": "a2",
-       "rol": "Country Manager",
+       "rol": "Gerente País",
        "texto": "Patrocina el cambio ante los equipos de su país cuando el proceso es transversal a más de un área."
       },
       {
        "id": "a3",
-       "rol": "Coordinador(a) de Relaciones Corporativas",
+       "rol": "Coordinador de Relaciones Corporativas",
        "texto": "Comunica el cambio a los equipos afectados como canal único de la comunicación institucional, a partir de lo que le trasladan la Oficina de Proyectos y el dueño del proceso."
       },
       {
        "id": "a4",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Diseña y ejecuta la formación en el estándar nuevo para los equipos afectados."
       },
       {
@@ -62368,45 +62368,45 @@ window.MANUAL_CONTENIDO = {
       },
       {
        "id": "a6",
-       "rol": "Coordinador(a) de Formación (Universidad Corporativa)",
+       "rol": "Coordinador Corporativo de Formación",
        "texto": "Incorpora el proceso nuevo o modificado al material de inducción del personal que ingresa."
       },
       {
        "id": "a7",
-       "rol": "Gerente de Proyectos (PMO)",
+       "rol": "Gerente de Proyectos",
        "texto": "Confirma, tras los primeros ciclos, que el estándar quedó instalado en la operación del equipo."
       }
      ],
      "diagrama": {
       "carriles": [
-       "Gerente de Proyectos (PMO)",
-       "Country Manager",
-       "Coordinador(a) de Relaciones Corporativas",
-       "Coordinador(a) de Formación (Universidad Corporativa)",
+       "Gerente de Proyectos",
+       "Gerente País",
+       "Coordinador de Relaciones Corporativas",
+       "Coordinador Corporativo de Formación",
        "Gerentes de las áreas afectadas"
       ],
       "nodos": [
        {
         "id": "n0",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "inicio",
         "n": "Publicación de proceso nuevo o modificado"
        },
        {
         "id": "n1",
-        "carril": "Country Manager",
+        "carril": "Gerente País",
         "tipo": "tarea",
         "n": "Patrocinar el cambio ante los equipos de su país"
        },
        {
         "id": "n2",
-        "carril": "Coordinador(a) de Relaciones Corporativas",
+        "carril": "Coordinador de Relaciones Corporativas",
         "tipo": "tarea",
         "n": "Comunicar el cambio a los equipos afectados"
        },
        {
         "id": "n3",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Diseñar y ejecutar la formación en el estándar nuevo"
        },
@@ -62418,31 +62418,31 @@ window.MANUAL_CONTENIDO = {
        },
        {
         "id": "n5",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "decision",
         "n": "¿Persiste resistencia o faltan ajustes?"
        },
        {
         "id": "n5alt",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Ajustar formación o comunicación y reforzar"
        },
        {
         "id": "n6",
-        "carril": "Coordinador(a) de Formación (Universidad Corporativa)",
+        "carril": "Coordinador Corporativo de Formación",
         "tipo": "tarea",
         "n": "Incorporar el proceso al material de inducción del personal que ingresa"
        },
        {
         "id": "n7",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "tarea",
         "n": "Confirmar estándar instalado en la operación"
        },
        {
         "id": "n8",
-        "carril": "Gerente de Proyectos (PMO)",
+        "carril": "Gerente de Proyectos",
         "tipo": "fin",
         "n": "Equipo operando bajo estándar e inducción al día"
        }
@@ -62518,11 +62518,11 @@ window.MANUAL_CONTENIDO = {
        "Ligar la actualización de la inducción a la publicación de todo cambio (relacionado con 20.3), como paso obligatorio."
       ],
       [
-       "Patrocinio del cambio sin claridad de cuándo interviene el Country Manager",
-       "No hay un criterio que determine cuándo un cambio requiere el patrocinio directo del Country Manager y cuándo basta con la gerencia del área.",
+       "Patrocinio del cambio sin claridad de cuándo interviene el Gerente País",
+       "No hay un criterio que determine cuándo un cambio requiere el patrocinio directo del Gerente País y cuándo basta con la gerencia del área.",
        "Media",
        "Bajo",
-       "Definir el criterio de cuándo un cambio transversal requiere patrocinio del Country Manager."
+       "Definir el criterio de cuándo un cambio transversal requiere patrocinio del Gerente País."
       ]
      ]
     },
@@ -62533,21 +62533,21 @@ window.MANUAL_CONTENIDO = {
        "Equipos con adopción confirmada tras el primer ciclo",
        "Equipos con adopción confirmada ÷ total de equipos afectados por un cambio",
        "Por cambio",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "100%"
       ],
       [
        "Procesos incorporados a la inducción",
        "Procesos publicados o modificados incorporados a la inducción ÷ total de procesos publicados o modificados",
        "Trimestral",
-       "Coordinador(a) de Formación (Universidad Corporativa)",
+       "Coordinador Corporativo de Formación",
        "100%"
       ],
       [
        "Tiempo de acompañamiento hasta confirmar la adopción",
        "Fecha de confirmación de adopción − fecha de publicación del cambio, en semanas",
        "Por cambio",
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "Por definir — no hay línea base hoy"
       ]
      ]

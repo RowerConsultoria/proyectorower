@@ -4968,13 +4968,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Registro de las operaciones que nacen en el propio departamento (asientos de diario, provisiones, reclasificaciones, ajustes por diferencial cambiario) y validación de la imputación contable de los registros originados en otros módulos y áreas (ventas de tienda y web, cuentas por pagar, nómina, inventario, importaciones), incluida la solicitud de corrección de parametrización al ERP cuando la imputación es incorrecta.",
-      "dueno": "Coordinador(a) Contable",
+      "dueno": "Coordinador de Administración y Finanzas (Contabilidad)",
       "participantes": [
-       "Gerente de Contabilidad / Administración (revisión y aprobación)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Analista de Cuentas por Cobrar (registro de factura de proveedor)",
-       "Coordinador(a) de Sistemas y el partner del ERP (corrección de parametrización)"
+       "Gerente de Administración y Finanzas (revisión y aprobación)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Analista de Administración y Finanzas (CxC) (registro de factura de proveedor)",
+       "Coordinador de Sistemas y el partner del ERP (corrección de parametrización)"
       ],
       "cadencia": "Continua diaria",
       "disparador": "Ocurrencia de una operación económica o detección de una imputación incorrecta en un registro originado en otra área",
@@ -5008,12 +5008,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Verificación de que todo lo vendido en cada punto de venta fue efectivamente cobrado: recepción del cierre de caja de la tienda con su reporte fiscal y sus soportes por medio de pago, cotejo contra el registro del sistema, control de la remesa de efectivo y divisas hacia la oficina principal, y liberación del ingreso hacia la cuenta transitoria que alimenta la conciliación bancaria.",
-      "dueno": "Gerente de Contabilidad / Administración",
+      "dueno": "Gerente de Administración y Finanzas",
       "participantes": [
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Gerente de Tienda / Supervisor de Ventas y Asesor(a) de Ventas - Tienda (emisión del cierre y de los soportes)",
-       "Asistente Administrativo(a) / Servicios Generales (recepción de efectivo y divisas)",
-       "Coordinador(a) de Logística y Bodega (valija entre tiendas y oficina)"
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Gerente de Tienda y Asesor de Ventas (emisión del cierre y de los soportes)",
+       "Coordinador País de Servicios Generales (recepción de efectivo y divisas)",
+       "Coordinador de Operaciones (valija entre tiendas y oficina)"
       ],
       "cadencia": "Diaria por punto de venta; consolidación y revisión al cierre del mes",
       "disparador": "Cierre de caja diario de cada punto de venta",
@@ -5047,12 +5047,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Carga del extracto bancario y de los reportes de las plataformas de recaudo (financiadora de consumo, pasarelas y marketplaces) en el ERP, cruce contra el movimiento contable y contra las cuentas transitorias, registro de comisiones, intereses y retenciones, gestión de las partidas no identificadas y emisión del resumen de conciliación cerrado por cuenta.",
-      "dueno": "Gerente de Contabilidad / Administración",
+      "dueno": "Gerente de Administración y Finanzas",
       "participantes": [
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a) (revisión de transitorias)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Coordinador(a) Contable",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Analista de Administración y Finanzas II Senior / Contador(a) (revisión de transitorias)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
        "entidades bancarias y plataformas de recaudo (actores externos)"
       ],
       "cadencia": "Diaria (carga y cruce); cierre mensual de la conciliación dentro de los primeros días del mes siguiente",
@@ -5087,12 +5087,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Revisión periódica de los auxiliares y de las cuentas de balance (cuentas por cobrar, cuentas por pagar, anticipos, transitorias de inventario y de recaudo, socios de negocio) para verificar que el auxiliar concilie con el mayor, identificar el origen de los saldos indebidos, y ordenar el ajuste o el reproceso con el área responsable del registro.",
-      "dueno": "Analista Contable Senior / Contador(a) Senior / Contador(a)",
+      "dueno": "Analista de Administración y Finanzas II Senior / Contador(a)",
       "participantes": [
-       "Gerente de Contabilidad / Administración (revisión final)",
-       "Coordinador(a) Contable",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Analista de Cuentas por Cobrar",
+       "Gerente de Administración y Finanzas (revisión final)",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Analista de Administración y Finanzas (CxC)",
        "responsable del área que originó el registro"
       ],
       "cadencia": "Quincenal (revisión intermedia) y mensual (revisión de cierre)",
@@ -5127,12 +5127,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Emisión de la factura de venta una vez validados el pedido, el pago y la preparación en bodega; emisión de notas de crédito y de débito; operación del medio de facturación autorizado en cada país (máquina fiscal, proveedor de facturación digital o PAC de facturación electrónica) y su enlace con el ERP y con la autoridad tributaria.",
-      "dueno": "Gerente de Contabilidad / Administración",
+      "dueno": "Gerente de Administración y Finanzas",
       "participantes": [
-       "Analista de Facturación",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Gerente de Tesorería y Analista de Cuentas por Cobrar (validación del pago recibido)",
-       "Supervisor(a) de Bodega / Despacho (confirmación del pedido preparado)",
+       "Analista de Administración y Finanzas (Facturación)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Gerente de Tesorería y Analista de Administración y Finanzas (CxC) (validación del pago recibido)",
+       "Supervisor de Bodega (confirmación del pedido preparado)",
        "proveedor de facturación electrónica y autoridad tributaria (actores externos)"
       ],
       "cadencia": "Continua diaria por pedido; corte quincenal en el país con medio de facturación mixto",
@@ -5167,12 +5167,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Determinación, declaración y control del pago de las obligaciones tributarias nacionales, municipales y parafiscales de cada país: extracción y depuración de los libros de ventas y compras, cálculo del impuesto, presentación en la plataforma de la autoridad, notificación del monto y de la fecha a Tesorería para el desembolso, y archivo electrónico de declaraciones y comprobantes para futuras fiscalizaciones.",
-      "dueno": "Gerente de Contabilidad / Administración",
+      "dueno": "Gerente de Administración y Finanzas",
       "participantes": [
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
        "Gerente de Tesorería (ejecución del pago y disponibilidad de fondos)",
-       "Revisor(a) Fiscal (revisión previa en Colombia)",
+       "Revisor Fiscal (revisión previa en Colombia)",
        "asesor tributario externo",
        "autoridad tributaria nacional y municipal (actores externos)"
       ],
@@ -5208,12 +5208,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Alta del activo al momento de la compra según el criterio de capitalización, clasificación por categoría, cálculo y registro de la depreciación del período, registro de las bajas por daño o retiro, y mantenimiento del cuadro de activos que sustenta el requerimiento de auditoría y la declaración fiscal.",
-      "dueno": "Analista Contable Senior / Contador(a) Senior / Contador(a)",
+      "dueno": "Analista de Administración y Finanzas II Senior / Contador(a)",
       "participantes": [
-       "Gerente de Contabilidad / Administración (aprueba el criterio de capitalización)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Analista de Cuentas por Cobrar (registro de la compra)",
-       "Coordinador(a) de Sistemas (activos de cómputo)",
+       "Gerente de Administración y Finanzas (aprueba el criterio de capitalización)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Analista de Administración y Finanzas (CxC) (registro de la compra)",
+       "Coordinador de Sistemas (activos de cómputo)",
        "firma de auditoría externa o revisoría fiscal (requerimiento anual)"
       ],
       "cadencia": "Mensual (depreciación y altas del período); anual (cuadro para auditoría y declaración de renta)",
@@ -5248,13 +5248,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ejecución del calendario de cierre del período: verificación de que los procesos alimentadores están cerrados, registro de los ajustes y provisiones de cierre, cuadre de los auxiliares contra el mayor, y emisión y firma del estado de resultados y del estado de situación financiera del país o entidad legal.",
-      "dueno": "Gerente de Contabilidad / Administración",
+      "dueno": "Gerente de Administración y Finanzas",
       "participantes": [
-       "Coordinador(a) Contable",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Planificador Financiero (destinatario de los estados financieros)",
-       "Revisor(a) Fiscal (firma en Colombia)"
+       "Coordinador de Administración y Finanzas (Contabilidad)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Coordinador Corporativo de Planificación y Control Financiero (destinatario de los estados financieros)",
+       "Revisor Fiscal (firma en Colombia)"
       ],
       "cadencia": "Mensual, con meta de corte dentro de los primeros cinco días del mes siguiente; cierre anual al 31 de diciembre",
       "disparador": "Fin del período contable y confirmación de que los procesos alimentadores del período están cerrados",
@@ -5288,11 +5288,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Preparación de la información financiera que se entrega fuera del cierre estándar: análisis de variaciones y memorando para la revisión previa con la Dirección de Finanzas y para el comité quincenal, rentabilidad por tienda y por canal mediante centros de costo, y paquetes de información requeridos por bancos y por entidades externas (flujo de caja proyectado, informes para líneas de crédito).",
-      "dueno": "Gerente de Contabilidad / Administración",
+      "dueno": "Gerente de Administración y Finanzas",
       "participantes": [
-       "Planificador Financiero (revisa y presenta a la Junta)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
-       "Asesor(a) Externo de Finanzas y Auditoría",
+       "Coordinador Corporativo de Planificación y Control Financiero (revisa y presenta a la Junta)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
+       "Asesor Externo de Finanzas y Auditoría",
        "Junta Directiva (destinataria)",
        "entidades bancarias (actores externos)"
       ],
@@ -5328,12 +5328,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Coordinación del ciclo de revisión externa: entrega del balance de comprobación, atención del listado de requerimientos y de las muestras solicitadas a las áreas involucradas, respuesta a las observaciones, elaboración de las notas a los estados financieros, y recepción de los estados financieros auditados y su empalme con la declaración de renta.",
-      "dueno": "Gerente de Contabilidad / Administración",
+      "dueno": "Gerente de Administración y Finanzas",
       "participantes": [
-       "Analista Contable Senior / Contador(a) Senior / Contador(a) (lidera la auditoría de la entidad que le corresponde)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
+       "Analista de Administración y Finanzas II Senior / Contador(a) (lidera la auditoría de la entidad que le corresponde)",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
        "Gerente de Tesorería y Gerente de Talento Humano (aportan muestras)",
-       "Asesor(a) Externo de Finanzas y Auditoría",
+       "Asesor Externo de Finanzas y Auditoría",
        "firma de auditoría externa o revisoría fiscal (actores externos)"
       ],
       "cadencia": "Anual con corte semestral intermedio; en Colombia la revisoría fiscal opera de forma continua con plan de revisión acordado",
@@ -5368,13 +5368,13 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Diseño y ejecución de las verificaciones de control interno sobre los procesos que alimentan la contabilidad: arqueos y verificaciones sorpresivas de efectivo y de custodia de divisas en sedes, resguardo de la factura original en cartera, toma física de activos fijos, revisión de la segregación de funciones, y emisión de memorandos de hallazgos con plan de acción al dueño del proceso.",
-      "dueno": "Gerente de Contabilidad / Administración (mientras no exista la función de auditoría interna)",
+      "dueno": "Gerente de Administración y Finanzas (mientras no exista la función de auditoría interna)",
       "participantes": [
-       "Gerente de Contabilidad / Administración",
-       "Planificador Financiero",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a)",
+       "Gerente de Administración y Finanzas",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Analista de Administración y Finanzas II Senior / Contador(a)",
        "dueños de los procesos auditados (tiendas, tesorería, cartera, almacén)",
-       "Asesor(a) Externo de Finanzas y Auditoría"
+       "Asesor Externo de Finanzas y Auditoría"
       ],
       "cadencia": "Continua para las verificaciones embebidas en el cierre; programada y sorpresiva para los arqueos y tomas físicas",
       "disparador": "Hallazgo detectado en el análisis contable, o programación del plan de verificaciones del período",
@@ -5408,13 +5408,13 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Definición y mantenimiento de los criterios contables comunes a las entidades del grupo (umbral de capitalización de activos, tratamiento del diferencial cambiario, catálogo de cuentas y centros de costo, criterios de provisión), elaboración y actualización de las instrucciones de trabajo por proceso, y homologación de prácticas entre países aprovechando los desarrollos ya maduros en una filial.",
-      "dueno": "Planificador Financiero (responsabilidad colegiada con los Gerentes de Contabilidad de cada país)",
+      "dueno": "Coordinador Corporativo de Planificación y Control Financiero (responsabilidad colegiada con los Gerentes de Contabilidad de cada país)",
       "participantes": [
-       "Gerente de Contabilidad / Administración (Venezuela, Panamá y Colombia)",
-       "Gerente de Contabilidad / Administración",
-       "Coordinador(a) Contable",
-       "Asesor(a) Externo de Finanzas y Auditoría",
-       "Coordinador(a) de Sistemas (parametrización del ERP)"
+       "Gerente de Administración y Finanzas (Venezuela, Panamá y Colombia)",
+       "Gerente de Administración y Finanzas",
+       "Coordinador de Administración y Finanzas (Contabilidad)",
+       "Asesor Externo de Finanzas y Auditoría",
+       "Coordinador de Sistemas (parametrización del ERP)"
       ],
       "cadencia": "Continua; revisión formal anual y por evento (nueva entidad, cambio normativo, nuevo desarrollo del ERP)",
       "disparador": "Divergencia de criterio detectada entre países, cambio normativo, o brecha de documentación identificada en un proceso",
@@ -5475,12 +5475,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Ciclo desde la recepción y validación de la factura del proveedor hasta el registro del documento por pagar en el ERP con sus retenciones (ISLR/IVA), el cálculo del neto, la preparación del lote de pago para Tesorería, el control de anticipos y el registro del pago una vez ejecutado.",
-      "dueno": "Coordinador(a) de Tesorería / Cobranzas (función de Cuentas por Pagar)",
+      "dueno": "Coordinador de Administración y Finanzas (Tesorería) (función de Cuentas por Pagar)",
       "participantes": [
-       "Analista de Cuentas por Cobrar (registro de la factura y del pago)",
-       "Gerente de Contabilidad / Administración (recepción y validación de facturas y control de anticipos)",
+       "Analista de Administración y Finanzas (CxC) (registro de la factura y del pago)",
+       "Gerente de Administración y Finanzas (recepción y validación de facturas y control de anticipos)",
        "Gerente de Tesorería (ejecución del pago)",
-       "Coordinador(a) Contable (conciliación y causación posterior)"
+       "Coordinador de Administración y Finanzas (Contabilidad) (conciliación y causación posterior)"
       ],
       "cadencia": "Continua diaria; lotes de pago en días de caja fijos (martes y jueves en Venezuela)",
       "disparador": "Recepción de una factura o de una solicitud de pago de un proveedor o de un área",
@@ -5516,9 +5516,9 @@ window.MANUAL_FASE2 = {
       "alcance": "Apertura y monitoreo diario de saldos, construcción y actualización del flujo de caja proyectado, aprobación y programación de las solicitudes de pago (flujo de LARK en Panamá), ejecución de los desembolsos (proveedores, nómina y financiamiento) y cierre diario con reporte de disponibilidad.",
       "dueno": "Gerente de Tesorería",
       "participantes": [
-       "Coordinador(a) de Tesorería / Cobranzas",
-       "Analista de Cuentas por Cobrar (ejecución de los pagos)",
-       "Planificador Financiero (supervisión y aprobación por monto según matriz)",
+       "Coordinador de Administración y Finanzas (Tesorería)",
+       "Analista de Administración y Finanzas (CxC) (ejecución de los pagos)",
+       "Coordinador Corporativo de Planificación y Control Financiero (supervisión y aprobación por monto según matriz)",
        "Analista de Recursos Humanos (estimado de nómina)"
       ],
       "cadencia": "Diaria (apertura, flujo y cierre); días de pago fijos (martes y jueves en Venezuela; miércoles en Panamá)",
@@ -5553,11 +5553,11 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Adquisición de divisas en mesa de cambio con la banca, distribución de fondos entre cuentas y repatriación de recursos a la casa matriz (Kenex, Panamá) para sostener el ciclo de compra de mercancía, con el cumplimiento normativo cambiario. Proceso particular de Venezuela.",
-      "dueno": "Coordinador(a) de Tesorería / Cobranzas (mesa de cambio - Venezuela)",
+      "dueno": "Coordinador de Administración y Finanzas (Tesorería) (mesa de cambio - Venezuela)",
       "participantes": [
        "Gerente de Tesorería",
-       "Planificador Financiero (política e intervención cambiaria)",
-       "Analista de Cuentas por Cobrar (ejecución de pagos a la casa matriz)",
+       "Coordinador Corporativo de Planificación y Control Financiero (política e intervención cambiaria)",
+       "Analista de Administración y Finanzas (CxC) (ejecución de pagos a la casa matriz)",
        "ejecutivos de banca (actores externos)"
       ],
       "cadencia": "Diaria / por ventana de intervención cambiaria",
@@ -5592,12 +5592,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Gestión de las líneas de crédito y de los pagarés y su renovación, amortizaciones e intereses, negociación de tasas, entrega de estados financieros a la banca y relación institucional con los bancos para financiar el ciclo de compra.",
-      "dueno": "Gerente de Tesorería (responsabilidad compartida con el Planificador Financiero y la dirección)",
+      "dueno": "Gerente de Tesorería (responsabilidad compartida con el Coordinador Corporativo de Planificación y Control Financiero y la dirección)",
       "participantes": [
-       "Planificador Financiero",
-       "Junta Directiva y Director(a) Externo(a) de Junta Directiva (aprobación del endeudamiento)",
-       "Coordinador(a) de Tesorería / Cobranzas",
-       "Gerente de Contabilidad / Administración (estados financieros para la banca)",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Junta Directiva y Director Externo de Junta Directiva (aprobación del endeudamiento)",
+       "Coordinador de Administración y Finanzas (Tesorería)",
+       "Gerente de Administración y Finanzas (estados financieros para la banca)",
        "bancos (actores externos)"
       ],
       "cadencia": "Por evento y trimestral (renovaciones, vencimientos y amortizaciones)",
@@ -5632,12 +5632,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Afiliación del cliente a crédito, debida diligencia y análisis de riesgo mediante la matriz de riesgo, definición y aprobación de la línea de crédito y control de crédito sobre los pedidos (bloqueo por saldo vencido).",
-      "dueno": "Coordinador(a) de Tesorería / Cobranzas (función de Crédito)",
+      "dueno": "Coordinador de Administración y Finanzas (Tesorería) (función de Crédito)",
       "participantes": [
-       "Analista de Cuentas por Cobrar",
-       "Coordinador(a) Comercial y fuerza de ventas (solicitud y aprobación comercial del pedido)",
+       "Analista de Administración y Finanzas (CxC)",
+       "Coordinador Comercial y fuerza de ventas (solicitud y aprobación comercial del pedido)",
        "Gerente de Tesorería",
-       "Planificador Financiero"
+       "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "cadencia": "Por evento (nueva afiliación o revisión de línea); control por pedido",
       "disparador": "Solicitud de afiliación o de una nueva línea de crédito de un cliente",
@@ -5671,11 +5671,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Registro y aplicación de los cobros multi-instrumento (con tasa del día e indexación en Venezuela), gestión y seguimiento de la cartera por antigüedad, emisión de estados de cuenta, escalamiento de saldos vencidos, informe de morosidad y tratamiento de notas de crédito/débito e incobrables.",
-      "dueno": "Coordinador(a) de Tesorería / Cobranzas (función de Cobranza)",
+      "dueno": "Coordinador de Administración y Finanzas (Tesorería) (función de Cobranza)",
       "participantes": [
-       "Analista de Cuentas por Cobrar",
-       "Coordinador(a) Comercial y fuerza de ventas (gestión comercial del cobro)",
-       "Coordinador(a) Contable (conciliación de ingresos)",
+       "Analista de Administración y Finanzas (CxC)",
+       "Coordinador Comercial y fuerza de ventas (gestión comercial del cobro)",
+       "Coordinador de Administración y Finanzas (Contabilidad) (conciliación de ingresos)",
        "Gerente de Tesorería"
       ],
       "cadencia": "Diaria (registro de cobros, tasa y cartera); mensual (informe de morosidad y cierre)",
@@ -5710,11 +5710,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Conciliación periódica de los saldos y operaciones entre las compañías del grupo (compras a Kenex, repatriaciones y notas), emparejando las cuentas por pagar y por cobrar entre países hasta cuadrar al detalle.",
-      "dueno": "Responsabilidad colegiada - Coordinador(a) de Tesorería / Cobranzas (funciones de Cuentas por Pagar y de Cobranza), bajo el Gerente de Tesorería",
+      "dueno": "Responsabilidad colegiada - Coordinador de Administración y Finanzas (Tesorería) (funciones de Cuentas por Pagar y de Cobranza), bajo el Gerente de Tesorería",
       "participantes": [
-       "Analista de Cuentas por Cobrar",
-       "Gerente de Contabilidad / Administración de cada país",
-       "Planificador Financiero"
+       "Analista de Administración y Finanzas (CxC)",
+       "Gerente de Administración y Finanzas de cada país",
+       "Coordinador Corporativo de Planificación y Control Financiero"
       ],
       "cadencia": "Mensual / por corte de período",
       "disparador": "Cierre de período o detección de un descuadre en cuentas de compañías relacionadas",
@@ -5748,11 +5748,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Elaboración de proyecciones y de la situación financiera a partir de los cierres contables, análisis de rentabilidad y de márgenes (incluido el efecto cambiario) y preparación de la reportería financiera a la Junta y a la banca.",
-      "dueno": "Planificador Financiero",
+      "dueno": "Coordinador Corporativo de Planificación y Control Financiero",
       "participantes": [
-       "Gerente de Contabilidad / Administración (cierre e insumos)",
-       "Junta Directiva, Director(a) Externo(a) de Junta Directiva y Asesor(a) Externo de Finanzas y Auditoría (destinatarios)",
-       "Coordinador(a) de Tesorería / Cobranzas (flujo de caja)",
+       "Gerente de Administración y Finanzas (cierre e insumos)",
+       "Junta Directiva, Director Externo de Junta Directiva y Asesor Externo de Finanzas y Auditoría (destinatarios)",
+       "Coordinador de Administración y Finanzas (Tesorería) (flujo de caja)",
        "Gerente de Operaciones y Logística (premisas de margen)"
       ],
       "cadencia": "Mensual (situación financiera y comité); por evento (análisis de precios y de margen)",
@@ -5787,9 +5787,9 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Formulación del presupuesto operativo del grupo, seguimiento de presupuesto frente a ejecución y control del gasto por centro de costo y por rubro, con la clasificación analítica del gasto.",
-      "dueno": "Planificador Financiero",
+      "dueno": "Coordinador Corporativo de Planificación y Control Financiero",
       "participantes": [
-       "Gerente de Contabilidad / Administración (control y clasificación del gasto por centro de costo)",
+       "Gerente de Administración y Finanzas (control y clasificación del gasto por centro de costo)",
        "líderes de área (dueños de presupuesto)",
        "Junta Directiva (aprobación)"
       ],
@@ -5852,15 +5852,15 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Mantenimiento del mapa de plataformas del grupo —ERP multiempresa y multiversión, sistemas de gestión de almacén, plataformas de comercio electrónico, plataforma colaborativa, omnicanalidad de atención, facturación electrónica y pasarelas de pago por país—, definición de la fuente única de verdad para cada dominio de información, y diseño, construcción y mantenimiento de las interfaces entre ellas, incluida la sincronización de maestros entre las bases de datos de los países.",
-      "dueno": "Gerente de Tecnología / Sistemas",
+      "dueno": "Gerente de Tecnología y Sistemas",
       "participantes": [
-       "Coordinador(a) de Sistemas",
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
+       "Coordinador de Sistemas",
        "desarrolladores externos del equipo de sistemas",
        "partners del ERP por país (actores externos)",
-       "Gerente de Contabilidad / Administración",
-       "Gerente de Operaciones y Logística y Logística",
-       "Gerente de E-commerce / Ventas Web (por país)"
+       "Gerente de Administración y Finanzas",
+       "Gerente de Operaciones y Logística",
+       "Gerente de E-Commerce (por país)"
       ],
       "cadencia": "Continua; revisión por evento (nueva plataforma, nueva entidad o nuevo país en operación)",
       "disparador": "Incorporación de una plataforma o de una entidad al ecosistema, o detección de un punto de información que no viaja entre sistemas",
@@ -5894,13 +5894,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Recepción del requerimiento funcional del área usuaria por el canal formal, evaluación de viabilidad y de impacto cruzado sobre otras áreas antes de comprometerlo, decisión de si se resuelve con configuración interna o corresponde a la localización propiedad del partner del país, asignación al desarrollador con competencia sobre el módulo, y acompañamiento hasta la validación del usuario.",
-      "dueno": "Gerente de Tecnología / Sistemas",
+      "dueno": "Gerente de Tecnología y Sistemas",
       "participantes": [
-       "Coordinador(a) de Sistemas",
+       "Coordinador de Sistemas",
        "gerentes de área solicitantes",
        "desarrolladores del equipo de sistemas",
        "partner del ERP por país (localización fiscal y desarrollos propios, actores externos)",
-       "Gerente Regional Comercial / Retail o Country Manager como aprobadores según el alcance"
+       "Gerente Corporativo Comercial o Gerente País como aprobadores según el alcance"
       ],
       "cadencia": "Continua; atención por solicitud y por prioridad acordada con el área",
       "disparador": "Requerimiento funcional levantado por un área usuaria, o cambio normativo que obliga a adaptar la localización del país",
@@ -5934,9 +5934,9 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Ciclo del desarrollo sobre los tres ambientes del ERP: construcción en desarrollo por el programador asignado, certificación funcional en el ambiente de pruebas junto con el usuario, solicitud del pase a producción al partner —que retiene esa potestad—, ejecución del despliegue dentro de la ventana nocturna de lunes a jueves para no interrumpir la operación, y documentación de la personalización para sostener las migraciones de versión.",
-      "dueno": "Gerente de Tecnología / Sistemas",
+      "dueno": "Gerente de Tecnología y Sistemas",
       "participantes": [
-       "Coordinador(a) de Sistemas (certificación funcional)",
+       "Coordinador de Sistemas (certificación funcional)",
        "desarrolladores del equipo de sistemas",
        "partner del ERP por país (ejecuta el pase a producción, actor externo)",
        "usuario funcional del área solicitante"
@@ -5973,12 +5973,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Alta, modificación y baja de usuarios y perfiles en las plataformas del grupo, control de las credenciales privilegiadas, operación de los filtros de seguridad y del antivirus, administración de dominios y de la configuración inicial de los sitios por país, atención de incidentes, y difusión de las prácticas seguras entre los usuarios.",
-      "dueno": "Coordinador(a) de Sistemas",
+      "dueno": "Coordinador de Sistemas",
       "participantes": [
-       "Gerente de Tecnología / Sistemas",
-       "Analista de Sistemas / Datos",
-       "Gerente de E-commerce y Growth (solicitud de nuevos dominios y sitios)",
-       "Coordinador(a) de Recursos Humanos (altas y bajas de personal)",
+       "Gerente de Tecnología y Sistemas",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Unidad de Negocio de E-commerce y Growth (solicitud de nuevos dominios y sitios)",
+       "Coordinador de Recursos Humanos (altas y bajas de personal)",
        "asesor externo de seguridad de la información (actor externo)"
       ],
       "cadencia": "Continua; revisión periódica de accesos y de vigencia de dominios",
@@ -6013,12 +6013,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Atención de las incidencias tecnológicas de los usuarios de oficina y de punto de venta —equipos, redes, conectividad, periféricos de caja, impresora fiscal y acceso a las plataformas— a través del canal único de soporte por país, con cobertura extendida al horario comercial de las tiendas y escalamiento entre niveles, y gestión del inventario y del ciclo de vida de los equipos del grupo.",
-      "dueno": "Gerente de Tecnología / Sistemas",
+      "dueno": "Gerente de Tecnología y Sistemas",
       "participantes": [
-       "Coordinador(a) de Sistemas",
-       "Analista de Sistemas / Datos",
-       "Gerente de Tienda / Supervisor de Ventas y Asesor(a) de Ventas - Tienda (usuarios en punto de venta)",
-       "Analista Contable Senior / Contador(a) Senior / Contador(a) (alta del equipo como activo fijo)",
+       "Coordinador de Sistemas",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Tienda y Asesor de Ventas (usuarios en punto de venta)",
+       "Analista de Administración y Finanzas II Senior / Contador(a) (alta del equipo como activo fijo)",
        "proveedores de conectividad y de equipos (actores externos)"
       ],
       "cadencia": "Continua durante el horario operativo; cobertura extendida a fin de semana para el punto de venta",
@@ -6053,12 +6053,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Preparación tecnológica de una apertura o remodelación: levantamiento de requerimientos sobre el plano, inspección del local, definición de puntos eléctricos y de datos, coordinación de proveedores de conectividad, cableado, cámaras, telefonía y sonido, armado y prueba del equipamiento en laboratorio antes de la instalación, y parametrización del punto de venta en el ERP con sus métodos de pago, diarios contables e importación de la data maestra.",
-      "dueno": "Coordinador(a) de Sistemas",
+      "dueno": "Coordinador de Sistemas",
       "participantes": [
-       "Analista de Sistemas / Datos (infraestructura física)",
+       "Analista de Tecnología y Sistemas (infraestructura física)",
        "Gerente de Proyectos (coordinación de la apertura)",
-       "Gerente de Contabilidad / Administración (creación de diarios contables)",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Administración y Finanzas (creación de diarios contables)",
+       "Gerente de Tecnología y Sistemas",
        "proveedores de conectividad, cámaras, telefonía e integración bancaria (actores externos)"
       ],
       "cadencia": "Por apertura o remodelación; picos por trimestre según el plan de expansión",
@@ -6093,13 +6093,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Identificación, evaluación y coordinación de los terceros de los que depende la operación tecnológica: partners del ERP por país que retienen la localización fiscal y el pase a producción, desarrolladores contratados de forma independiente y distribuidos en varios países, proveedor único de integración bancaria de los puntos de venta, y proveedores de conectividad, seguridad física y equipamiento de tienda.",
-      "dueno": "Gerente de Tecnología / Sistemas",
+      "dueno": "Gerente de Tecnología y Sistemas",
       "participantes": [
-       "Coordinador(a) de Sistemas",
-       "Analista de Sistemas / Datos",
-       "Gerente Regional Comercial / Retail",
-       "Planificador Financiero (aprobación del gasto)",
-       "Country Manager (decisión sobre partners estratégicos)",
+       "Coordinador de Sistemas",
+       "Analista de Tecnología y Sistemas",
+       "Gerente Corporativo Comercial",
+       "Coordinador Corporativo de Planificación y Control Financiero (aprobación del gasto)",
+       "Gerente País (decisión sobre partners estratégicos)",
        "partners y proveedores (actores externos)"
       ],
       "cadencia": "Continua (coordinación operativa); revisión por evento (incorporación o sustitución de un proveedor)",
@@ -6161,10 +6161,10 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Extracción, transformación y carga de la información que llega desde más de mil orígenes distintos: puntos de venta propios, cuentas de terceros que reportan en decenas de formatos incompatibles, y puntos de conexión habilitados sobre el ERP. Incluye la homologación de las nomenclaturas de producto que cada cliente usa y la construcción de la tabla normalizada que el grupo trata como fuente única de la verdad.",
-      "dueno": "Analista de Sistemas / Datos (ETL)",
+      "dueno": "Analista de Tecnología y Sistemas (ETL)",
       "participantes": [
-       "Analista de Sistemas / Datos (define la estructura destino)",
-       "Gerente de Tecnología / Sistemas y Coordinador(a) de Sistemas (habilitación de puntos de conexión sobre el ERP)",
+       "Analista de Tecnología y Sistemas (define la estructura destino)",
+       "Gerente de Tecnología y Sistemas y Coordinador de Sistemas (habilitación de puntos de conexión sobre el ERP)",
        "responsables comerciales de cuenta (envío de la data del cliente)",
        "clientes de terceros (actores externos)"
       ],
@@ -6200,11 +6200,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Verificación diaria de la integridad de la data cargada —ceros, valores nulos, valores atípicos, períodos fuera de rango y registros incompletos—, corrección o devolución al responsable del origen, validación de los cálculos y de los tipos de dato, y mantenimiento del diccionario de medidas que define cada indicador del repositorio.",
-      "dueno": "Analista de Sistemas / Datos",
+      "dueno": "Analista de Tecnología y Sistemas",
       "participantes": [
-       "Analista de Sistemas / Datos (ETL)",
-       "Analista de Sistemas / Datos",
-       "Coordinador(a) de Sistemas",
+       "Analista de Tecnología y Sistemas (ETL)",
+       "Analista de Tecnología y Sistemas",
+       "Coordinador de Sistemas",
        "responsables comerciales de cuenta (corrección del origen)"
       ],
       "cadencia": "Diaria para los orígenes conectados; por lote para los orígenes externos",
@@ -6239,12 +6239,12 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Acuerdo del cronograma de entrega de información con cada cuenta de terceros y con cada responsable interno, comunicación de la plantilla y del contenido mínimo esperado, seguimiento del cumplimiento del calendario, y escalamiento al responsable comercial de la cuenta cuando la entrega no llega, llega tarde o llega incompleta.",
-      "dueno": "Analista de Sistemas / Datos",
+      "dueno": "Analista de Tecnología y Sistemas",
       "participantes": [
-       "Coordinador(a) Comercial",
-       "Gerente Regional Comercial / Retail",
+       "Coordinador Comercial",
+       "Gerente Corporativo Comercial",
        "responsables comerciales de cuenta",
-       "Analista de Sistemas / Datos (ETL)",
+       "Analista de Tecnología y Sistemas (ETL)",
        "clientes de terceros (actores externos)"
       ],
       "cadencia": "Mensual como mínimo por cuenta; semanal o quincenal en las cuentas que lo permiten",
@@ -6279,13 +6279,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Definición de las heurísticas y reglas de negocio con el área usuaria, validación estadística del método antes de adoptarlo, construcción de los modelos de proyección y de salud de inventario en sus tres niveles de negocio —mayor, tienda propia y tienda de tercero—, y calibración periódica del ajuste del modelo.",
-      "dueno": "Analista de Sistemas / Datos",
+      "dueno": "Analista de Tecnología y Sistemas",
       "participantes": [
-       "Analista de Sistemas / Datos",
-       "Coordinador(a) Comercial (aporta las heurísticas)",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional Comercial / Retail",
-       "Coordinador(a) de Logística y Bodega"
+       "Analista de Tecnología y Sistemas",
+       "Coordinador Comercial (aporta las heurísticas)",
+       "Gerente Corporativo Comercial",
+       "Gerente Corporativo Comercial",
+       "Coordinador de Operaciones"
       ],
       "cadencia": "Por modelo (ciclos de desarrollo de semanas); calibración periódica del ajuste",
       "disparador": "Requerimiento de un área usuaria de resolver un problema de decisión, o degradación del ajuste de un modelo en producción",
@@ -6319,13 +6319,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Diseño de la interfaz del producto analítico, programación de la frecuencia de actualización según el uso —varias veces al día para punto de venta y consolidación mensual para los modelos—, publicación en el espacio de trabajo con los permisos correspondientes, y administración de la capacidad de cómputo y de las licencias del entorno analítico.",
-      "dueno": "Analista de Sistemas / Datos",
+      "dueno": "Analista de Tecnología y Sistemas",
       "participantes": [
-       "Especialista de Producto / Proyecto",
-       "Analista de Sistemas / Datos",
-       "Gerente de Tecnología / Sistemas",
-       "Coordinador(a) de Sistemas (permisos)",
-       "Planificador Financiero (licencias)"
+       "Especialista de Producto y Proyectos",
+       "Analista de Tecnología y Sistemas",
+       "Gerente de Tecnología y Sistemas",
+       "Coordinador de Sistemas (permisos)",
+       "Coordinador Corporativo de Planificación y Control Financiero (licencias)"
       ],
       "cadencia": "Continua (actualización programada); por producto para la construcción y publicación",
       "disparador": "Modelo o reporte aprobado para publicación, o vencimiento de una licencia o saturación de la capacidad de cómputo",
@@ -6359,13 +6359,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Entrega de manual de usuario, diccionario de medidas y heurísticas con cada producto analítico; formación de los usuarios clave que difunden la información hacia sus equipos; medición del uso real en la plataforma frente al uso declarado; y decisión de reforzar la habilitación o de retirar el producto que nadie consume.",
-      "dueno": "Analista de Sistemas / Datos",
+      "dueno": "Analista de Tecnología y Sistemas",
       "participantes": [
-       "Analista de Sistemas / Datos (elabora manual y diccionario)",
-       "Coordinador(a) Comercial (usuarios clave)",
-       "Gerente de Recursos Humanos (Formación y Desarrollo)",
-       "Gerente Regional Comercial / Retail",
-       "Gerente Regional Comercial / Retail"
+       "Analista de Tecnología y Sistemas (elabora manual y diccionario)",
+       "Coordinador Comercial (usuarios clave)",
+       "Coordinador Corporativo de Formación",
+       "Gerente Corporativo Comercial",
+       "Gerente Corporativo Comercial"
       ],
       "cadencia": "Por producto (entrega y habilitación); revisión trimestral de las métricas de uso",
       "disparador": "Publicación de un producto analítico nuevo, o detección de un producto publicado con uso nulo o marginal",
@@ -6426,16 +6426,16 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Recepción del presupuesto anual aprobado, mapeo del calendario de campañas fijas de temporada por marca y por país, distribución de la inversión entre canales digitales y fuera de línea, y articulación del plan con el calendario comercial y con el de lanzamientos de producto.",
-      "dueno": "Gerente Corporativo(a) de Mercadeo",
+      "dueno": "Director de Mercadeo",
       "participantes": [
        "Junta Directiva",
        "Casio Brasil",
        "Brand Manager de Casio",
-       "Gerente de Mercadeo (país)",
-       "Director(a) de Diseño y Estrategia de Marca",
-       "Gerente de E-commerce y Growth",
-       "Gerente Regional Comercial / Retail",
-       "Gerente de Proyectos (PMO)"
+       "Gerente de Mercadeo",
+       "Director Corporativo de Diseño y Estrategia de Marca",
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
+       "Gerente Corporativo Comercial",
+       "Gerente de Proyectos"
       ],
       "cadencia": "Anual (construcción del plan y del presupuesto); revisión trimestral; seguimiento semanal de ejecución",
       "disparador": "Aprobación del presupuesto del ejercicio e inicio del ciclo anual de planificación",
@@ -6469,18 +6469,18 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ciclo de la campaña desde el concepto: bajada de la idea creativa, construcción de los recursos visuales y del tono de la comunicación, definición de la mezcla de canales en línea y fuera de línea, producción de las piezas, despliegue coordinado entre países y cierre con la medición de resultados de la campaña.",
-      "dueno": "Gerente Corporativo(a) de Mercadeo",
+      "dueno": "Director de Mercadeo",
       "participantes": [
-       "Gerente Corporativo(a) de Mercadeo (en Casio, Brand Manager de Casio)",
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
-       "Diseñador(a) (Diseño y Estrategia de Marca)",
-       "Director(a) de Diseño y Estrategia de Marca",
+       "Director de Mercadeo (en Casio, Brand Manager de Casio)",
+       "Gerente Corporativo de Diseño y Creatividad",
+       "Analista de Contenido y Diseño",
+       "Director Corporativo de Diseño y Estrategia de Marca",
        "Junta Directiva (lanzamientos y alto alcance de Cubitt)",
        "Casio Brasil (campañas de Casio)",
-       "Trafficker de campañas (Mercadeo)",
-       "Gerente de Visual Merchandising",
-       "Gerente de E-commerce y Growth",
-       "Gerente de Cuentas Clave y Trade"
+       "Especialista de Mercadeo (Pauta)",
+       "Gerente Corporativo de Visual Merchandising",
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
+       "Gerente de Unidad de Negocio de Activación y Contenido"
       ],
       "cadencia": "Por campaña; concentración en las temporadas fijas del calendario y en los lanzamientos",
       "disparador": "Campaña prevista en el calendario anual, lanzamiento de producto confirmado, o acción comercial acordada con un cliente ancla",
@@ -6514,10 +6514,10 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Canalización de toda solicitud de diseño a la Dirección de Diseño y Estrategia de Marca por el formulario único, clasificación y priorización contra el calendario común y la capacidad del mes, asignación al diseñador interno o freelance, seguimiento del avance y entrega al solicitante, con trazabilidad del tráfico y de los tiempos de respuesta.",
-      "dueno": "Director(a) de Arte · Diseño de Identidad de Marca",
+      "dueno": "Gerente Corporativo de Diseño y Creatividad",
       "participantes": [
-       "Director(a) de Diseño y Estrategia de Marca (revisión mensual de capacidad)",
-       "Diseñador(a) (Diseño y Estrategia de Marca) y freelancers",
+       "Director Corporativo de Diseño y Estrategia de Marca (revisión mensual de capacidad)",
+       "Analista de Contenido y Diseño y freelancers",
        "áreas solicitantes (mercadeo, comercial, retail, visual merchandising, e-commerce, producto, servicio al cliente)"
       ],
       "cadencia": "Continua; asignación y seguimiento diarios",
@@ -6552,13 +6552,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Recepción del paquete regional de campaña con sus recursos y lineamientos, adaptación a los canales, formatos y condiciones comerciales de cada mercado —incluidos los marketplaces locales que exigen piezas propias—, publicación en los canales del país y devolución de la evidencia de despliegue al equipo regional.",
-      "dueno": "Coordinador(a) de Marca (país)",
+      "dueno": "Coordinador de Mercadeo (Marca)",
       "participantes": [
-       "Gerente Corporativo(a) de Mercadeo (publica el paquete)",
-       "Gerente de Mercadeo (país)",
-       "Diseñador(a) creativo(a) local (Mercadeo país)",
-       "Gerente de E-commerce (país)",
-       "Coordinador(a) de Visual Merchandising (país)"
+       "Director de Mercadeo (publica el paquete)",
+       "Gerente de Mercadeo",
+       "Analista de Contenido y Diseño",
+       "Gerente de E-Commerce",
+       "Coordinador de Mercadeo (VM)"
       ],
       "cadencia": "Por campaña; continua para las adaptaciones de canal recurrentes",
       "disparador": "Publicación del paquete regional de una campaña, o necesidad de una adaptación específica de un canal local",
@@ -6592,16 +6592,16 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Construcción del calendario de contenido del período por marca y país, producción y publicación en los canales sociales propios, gestión de la conversación con la comunidad y derivación de las consultas comerciales o de postventa al canal correspondiente, y monitoreo de la reputación digital de la marca.",
-      "dueno": "Coordinador(a) de Social y Contenido (país)",
+      "dueno": "Coordinador de Mercadeo (Social)",
       "participantes": [
        "Gerente de Social y Contenido",
-       "Gerente de Mercadeo (país)",
-       "Creador(a) de contenido (Social y Contenido)",
-       "Analista de Social y Contenido (comunidad)",
-       "Diseñador(a) (Diseño y Estrategia de Marca)",
+       "Gerente de Mercadeo",
+       "Analista de Contenido y Diseño (Contenido)",
+       "Analista de Contenido y Diseño (Comunidad)",
+       "Analista de Contenido y Diseño",
        "Brand Manager de Casio",
-       "Gerente de E-commerce (país)",
-       "Coordinador(a) de Soporte / Servicio al Cliente"
+       "Gerente de E-Commerce",
+       "Coordinador de Servicio al Cliente"
       ],
       "cadencia": "Continua (publicación y conversación); mensual (construcción del calendario de contenido)",
       "disparador": "Inicio del ciclo mensual de contenido, o mensaje entrante de un usuario en un canal social",
@@ -6635,14 +6635,14 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Identificación y selección de creadores de contenido, embajadores y equipos de atletas por mercado, negociación de la contraprestación y del alcance del acuerdo, coordinación del calendario de publicaciones y activaciones, y medición del retorno de cada relación.",
-      "dueno": "Gerente de Mercadeo (país)",
+      "dueno": "Gerente de Mercadeo",
       "participantes": [
-       "Analista de Influencers (Social y Contenido)",
-       "Coordinador(a) de Social y Contenido (país)",
-       "Gerente de Cuentas Clave y Trade",
+       "Analista de Contenido y Diseño (Influencers)",
+       "Coordinador de Mercadeo (Social)",
+       "Gerente de Unidad de Negocio de Activación y Contenido",
        "Junta Directiva (embajadores de alto perfil)",
        "Director(a) Comercial Mayorista (Cubitt)",
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "creadores, embajadores, atletas y agencias (actores externos)"
       ],
       "cadencia": "Continua (relación y publicaciones); por evento (campaña, lanzamiento o apertura de mercado)",
@@ -6677,14 +6677,14 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Definición del estándar visual de cada marca y su implantación en el punto de venta: montaje visual de aperturas y remodelaciones, mantenimiento del estándar en la red de tiendas propias, y provisión de mobiliario de exhibición y material de punto de venta al canal mayorista y a las grandes superficies.",
-      "dueno": "Gerente de Visual Merchandising",
+      "dueno": "Gerente Corporativo de Visual Merchandising",
       "participantes": [
-       "Coordinador(a) de Visual Merchandising (país)",
-       "Ejecutivo(a) de Visual Merchandising",
-       "Diseñador(a) (Diseño y Estrategia de Marca)",
-       "Gerente Regional Comercial / Retail",
-       "Analista/Ejecutivo(a) Comercial",
-       "Gerente de Cuentas Clave y Trade",
+       "Coordinador de Mercadeo (VM)",
+       "Ejecutivo de Visual Merchandising",
+       "Analista de Contenido y Diseño",
+       "Gerente Corporativo Comercial",
+       "Ejecutivo Comercial",
+       "Gerente de Unidad de Negocio de Activación y Contenido",
        "Compras Internas · Procura del país",
        "proveedores de mobiliario y producción gráfica (actores externos)"
       ],
@@ -6720,13 +6720,13 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Definición y seguimiento de los indicadores de mercadeo por marca y país —alcance, interacción, tráfico, conversión, inversión y retorno—, atención de la reportería exigida por la casa matriz de la marca representada, y presentación del avance en la instancia mensual de reporte a la dirección.",
-      "dueno": "Gerente Corporativo(a) de Mercadeo",
+      "dueno": "Director de Mercadeo",
       "participantes": [
-       "Analista de Insights y ROI",
-       "Gerente de Mercadeo (país)",
+       "Gerente de Unidad de Negocio de Insights y ROI",
+       "Gerente de Mercadeo",
        "Brand Manager de Casio",
-       "Gerente de E-commerce y Growth",
-       "Analista de Sistemas / Datos",
+       "Gerente de Unidad de Negocio de E-commerce y Growth",
+       "Analista de Tecnología y Sistemas",
        "Junta Directiva (destinataria del tablero mensual)",
        "Casio Brasil (destinataria de los reportes de Casio)"
       ],
@@ -6762,14 +6762,14 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Posicionamiento de cada marca construido con Mercadeo y aprobado por la Presidencia, manual de marca y sistema de diseño gráfico y digital como fuente única, biblioteca de activos con versión vigente, derechos y vencimiento, inducción de equipos y proveedores, y auditoría semestral de coherencia de la marca en todos los canales.",
-      "dueno": "Director(a) de Diseño y Estrategia de Marca",
+      "dueno": "Director Corporativo de Diseño y Estrategia de Marca",
       "participantes": [
-       "Gerente Corporativo(a) de Mercadeo",
+       "Director de Mercadeo",
        "Presidencia",
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
-       "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
-       "Gerente de Visual Merchandising",
+       "Gerente Corporativo de Diseño y Creatividad (Audiovisual)",
+       "Gerente Corporativo de Diseño y Creatividad (Arte y Marca)",
+       "Gerente Corporativo de Desarrollo y Calidad de Productos",
+       "Gerente Corporativo de Visual Merchandising",
        "equipos, proveedores, franquiciados y socios que producen piezas"
       ],
       "cadencia": "Revisión anual del posicionamiento y del manual; auditoría semestral; biblioteca continua",
@@ -6804,11 +6804,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Foto de producto y de campaña, video principal, renders 3D y animación de las campañas y lanzamientos aprobados: brief de producción, decisión entre equipo propio y freelance, sesiones con dirección de arte, revisión contra la ficha técnica, aprobación de calidad y archivo con derechos en la biblioteca de activos.",
-      "dueno": "Gerente de Visual Merchandising",
+      "dueno": "Gerente Corporativo de Visual Merchandising",
       "participantes": [
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
-       "Director(a) de Diseño y Estrategia de Marca",
-       "Director(a) de Arte · Diseño de Identidad de Marca",
+       "Gerente Corporativo de Diseño y Creatividad (Audiovisual)",
+       "Director Corporativo de Diseño y Estrategia de Marca",
+       "Gerente Corporativo de Diseño y Creatividad (Arte y Marca)",
        "fotógrafos, productoras y freelancers de 3D y motion",
        "Logística (reserva del producto)"
       ],
@@ -6844,11 +6844,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Concepto de tienda y de shop-in-shop, layout, mobiliario tipo e interiores con agencia externa, material POP, señalética y guía de exhibición por canal y por campaña; piloto de los conceptos nuevos, publicación del estándar y su actualización con las auditorías de punto de venta.",
-      "dueno": "Gerente de Visual Merchandising",
+      "dueno": "Gerente Corporativo de Visual Merchandising",
       "participantes": [
        "Retail, Ventas al Mayor, PMO y Mercadeo (solicitantes)",
        "agencia de interiores",
-       "Director(a) de Diseño y Estrategia de Marca",
+       "Director Corporativo de Diseño y Estrategia de Marca",
        "Junta Directiva (GO de nuevos espacios)"
       ],
       "cadencia": "Por proyecto y por campaña; revisión del estándar con las auditorías semestrales",
@@ -6883,13 +6883,13 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Experiencia e interfaz de las webs y tiendas en línea, los correos y la app: requisitos a partir del contexto de uso, prototipo, prueba con usuarios, aprobación de calidad y de negocio, entrega a Tecnología o a Innovación y Desarrollo de Productos, verificación de la implementación y mantenimiento del sistema de diseño digital.",
-      "dueno": "Gerente Corporativo(a) de Desarrollo y Calidad de Productos",
+      "dueno": "Gerente Corporativo de Desarrollo y Calidad de Productos",
       "participantes": [
-       "Gerente de E-commerce y Growth (webs)",
+       "Gerente de Unidad de Negocio de E-commerce y Growth (webs)",
        "Innovación y Desarrollo de Productos (app)",
-       "Diseñador(a) digital (freelance)",
-       "Director(a) de Diseño y Estrategia de Marca",
-       "Especialista de Tecnología (Web/Infraestructura)"
+       "Diseñador digital (freelance)",
+       "Director Corporativo de Diseño y Estrategia de Marca",
+       "Especialista de Tecnología"
       ],
       "cadencia": "Por solicitud priorizada; revisión trimestral del sistema de diseño",
       "disparador": "Necesidad de una web, un flujo, un correo o una pantalla de la app, con objetivo medible",
@@ -6952,11 +6952,11 @@ window.MANUAL_FASE2 = {
       "alcance": "Desde la requisición del gerente hasta la incorporación formal: definición del perfil, publicación en portales de empleo y activación de la red de referidos internos, filtro de candidatos, entrevistas técnicas y directivas, oferta, y formalización del vínculo con el registro del colaborador ante los entes de seguridad social y laborales del país.",
       "dueno": "Gerente de Recursos Humanos",
       "participantes": [
-       "Analista de Recursos Humanos / Nómina (búsqueda y filtro)",
-       "Coordinador(a) de Recursos Humanos",
+       "Analista de Recursos Humanos (búsqueda y filtro)",
+       "Coordinador de Recursos Humanos",
        "Gerente solicitante",
-       "Country Manager (entrevistas de posiciones clave)",
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Gerente País (entrevistas de posiciones clave)",
+       "Coordinador País de Servicios Generales",
        "Empresa de servicios de personal en el país donde la relación está tercerizada (actor externo)"
       ],
       "cadencia": "Continua; picos por el ritmo de expansión de la red de tiendas",
@@ -6991,12 +6991,12 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Recibimiento formal del colaborador que ingresa: presentación de la organización, de las marcas y de la cultura del grupo, entrega de la información de beneficios y de las condiciones de la relación, presentación al equipo y al puesto, y entrega del material de incorporación.",
-      "dueno": "Coordinador(a) de Recursos Humanos",
+      "dueno": "Coordinador de Recursos Humanos",
       "participantes": [
        "Gerente de Recursos Humanos",
        "Gerente del área receptora",
-       "Gerente de Recursos Humanos (Formación y Desarrollo)",
-       "Coordinador(a) de Sistemas (alta de accesos y dotación)",
+       "Coordinador Corporativo de Formación",
+       "Coordinador de Sistemas (alta de accesos y dotación)",
        "Subgerente de Servicio Técnico (formación de producto para roles de cara al cliente)"
       ],
       "cadencia": "Por ingreso",
@@ -7033,11 +7033,11 @@ window.MANUAL_FASE2 = {
       "alcance": "Ciclo de la nómina del período: recolección de las novedades que reportan las gerencias y los puntos de venta —asistencia, variaciones, comisiones y ausencias—, cálculo en el sistema de nómina, revisión y aprobación, ejecución del pago, y declaración y pago de las obligaciones ante los entes de seguridad social y parafiscales, con entrega del reporte a Contabilidad para su contabilización.",
       "dueno": "Gerente de Recursos Humanos",
       "participantes": [
-       "Analista de Recursos Humanos / Nómina",
-       "Coordinador(a) de Recursos Humanos",
+       "Analista de Recursos Humanos",
+       "Coordinador de Recursos Humanos",
        "Gerente Comercial (reporte de novedades y confirmación de comisiones)",
        "Gerente de Tesorería (ejecución del pago)",
-       "Gerente de Contabilidad / Administración (contabilización y cuadre con los entes)",
+       "Gerente de Administración y Finanzas (contabilización y cuadre con los entes)",
        "Empresa de servicios de personal donde la relación está tercerizada (actor externo)"
       ],
       "cadencia": "Quincenal o mensual según el país; declaraciones mensuales, trimestrales y anuales según el ente",
@@ -7072,12 +7072,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Gestión de los hechos que ocurren durante la relación laboral: emisión de constancias y cartas, tramitación de permisos, ausencias, reposos y vacaciones, registro de amonestaciones e incidencias disciplinarias, mantenimiento del expediente exigido por la normativa de cada país, y atención de las visitas de fiscalización de los entes laborales.",
-      "dueno": "Coordinador(a) de Recursos Humanos",
+      "dueno": "Coordinador de Recursos Humanos",
       "participantes": [
        "Gerente de Recursos Humanos",
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "Gerentes de área y Gerentes de Tienda (originan y aprueban la incidencia)",
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo y asesoría laboral externa",
+       "Consultor Jurídico y asesoría laboral externa",
        "Entes laborales y de seguridad social (actores externos)"
       ],
       "cadencia": "Continua; por evento para las fiscalizaciones",
@@ -7114,10 +7114,10 @@ window.MANUAL_FASE2 = {
       "alcance": "Aplicación y mantenimiento de la escala salarial aprobada por Finanzas: ubicación del colaborador en la escala al ingreso y ante un movimiento, revisión periódica de la equidad interna, administración de la póliza de salud corporativa y del resto de beneficios, y comunicación de los cambios a los colaboradores.",
       "dueno": "Gerente de Recursos Humanos",
       "participantes": [
-       "Planificador Financiero (aprueba la escala y los movimientos)",
-       "Coordinador(a) de Recursos Humanos",
-       "Analista de Recursos Humanos / Nómina",
-       "Country Manager (decisiones de compensación de posiciones clave)",
+       "Coordinador Corporativo de Planificación y Control Financiero (aprueba la escala y los movimientos)",
+       "Coordinador de Recursos Humanos",
+       "Analista de Recursos Humanos",
+       "Gerente País (decisiones de compensación de posiciones clave)",
        "Corredores y aseguradoras (actores externos)"
       ],
       "cadencia": "Continua (aplicación); revisión anual de la escala y por evento ante un cambio de proveedor de beneficios",
@@ -7155,10 +7155,10 @@ window.MANUAL_FASE2 = {
       "dueno": "Gerente de Recursos Humanos",
       "participantes": [
        "Gerente de Recursos Humanos",
-       "Country Manager (aprueba la creación de posiciones)",
+       "Gerente País (aprueba la creación de posiciones)",
        "Gerentes de área",
-       "Coordinador(a) de Recursos Humanos",
-       "Director(a) Externo(a) de Junta Directiva"
+       "Coordinador de Recursos Humanos",
+       "Director Externo de Junta Directiva"
       ],
       "cadencia": "Continua (mantenimiento); revisión anual del organigrama por país",
       "disparador": "Creación o modificación de una posición, o detección de una brecha entre el cargo formal y las funciones reales",
@@ -7196,9 +7196,9 @@ window.MANUAL_FASE2 = {
       "participantes": [
        "Gerente de Recursos Humanos",
        "Gerentes y supervisores de área (evaluadores)",
-       "Country Manager",
-       "Planificador Financiero (vínculo con compensación)",
-       "Director(a) Externo(a) de Junta Directiva"
+       "Gerente País",
+       "Coordinador Corporativo de Planificación y Control Financiero (vínculo con compensación)",
+       "Director Externo de Junta Directiva"
       ],
       "cadencia": "Anual (ciclo de evaluación); trimestral o semestral (conversación de seguimiento)",
       "disparador": "Cierre del ciclo anual de desempeño, o incorporación de un colaborador que requiere fijar objetivos",
@@ -7232,13 +7232,13 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Detección de las necesidades de formación por área y por rol, construcción del plan de formación del período con su presupuesto, diseño o contratación de la actividad según sea contenido que el equipo domina o requiera un tercero, ejecución y registro de la asistencia, y evaluación del aprovechamiento.",
-      "dueno": "Gerente de Recursos Humanos (Formación y Desarrollo)",
+      "dueno": "Coordinador Corporativo de Formación",
       "participantes": [
        "Gerente de Recursos Humanos",
-       "Analista de Recursos Humanos / Nómina",
+       "Analista de Recursos Humanos",
        "gerentes de área (definen la necesidad)",
        "Subgerente de Servicio Técnico (formación de producto)",
-       "Gerente de Tecnología / Sistemas (competencias digitales)",
+       "Gerente de Tecnología y Sistemas (competencias digitales)",
        "proveedores de formación (actores externos)"
       ],
       "cadencia": "Anual (plan y presupuesto); por actividad para la ejecución",
@@ -7276,9 +7276,9 @@ window.MANUAL_FASE2 = {
       "dueno": "Gerente de Recursos Humanos",
       "participantes": [
        "Gerente de Recursos Humanos",
-       "Coordinador(a) de Recursos Humanos",
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Gerente Corporativo(a) de Mercadeo (comunicación interna de las actividades)",
+       "Coordinador de Recursos Humanos",
+       "Coordinador País de Servicios Generales",
+       "Director de Mercadeo (comunicación interna de las actividades)",
        "gerentes de área"
       ],
       "cadencia": "Anual (programa y presupuesto); continua (ejecución de actividades); anual o bienal (medición del clima)",
@@ -7315,11 +7315,11 @@ window.MANUAL_FASE2 = {
       "alcance": "Cierre de la relación laboral: registro de la causa y de la fecha de salida, cálculo de la liquidación con las prestaciones, vacaciones pendientes y descuentos aplicables incluidos los préstamos internos vigentes, revocación de accesos y recuperación de la dotación, ejecución del pago y baja ante los entes.",
       "dueno": "Gerente de Recursos Humanos",
       "participantes": [
-       "Analista de Recursos Humanos / Nómina (cálculo)",
-       "Coordinador(a) de Recursos Humanos",
-       "Gerente de Contabilidad / Administración (validación del cálculo y registro)",
+       "Analista de Recursos Humanos (cálculo)",
+       "Coordinador de Recursos Humanos",
+       "Gerente de Administración y Finanzas (validación del cálculo y registro)",
        "Gerente de Tesorería (pago)",
-       "Coordinador(a) de Sistemas (revocación de accesos y recuperación de equipos)",
+       "Coordinador de Sistemas (revocación de accesos y recuperación de equipos)",
        "gerente del área",
        "asesoría laboral externa (actor externo)"
       ],
@@ -7421,11 +7421,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Definición y mantenimiento del marco jurídico común a todas las entidades: criterios de contratación con terceros, exigencia y modelo de acuerdo de confidencialidad, delegación de firma y umbrales de aprobación, y coordinación del asesor jurídico corporativo con los bufetes locales y con la asesoría laboral y tributaria de cada país.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+       "Consultor Jurídico",
        "Bufetes locales por país y asesoría laboral externa (actores externos)",
-       "Planificador Financiero",
+       "Coordinador Corporativo de Planificación y Control Financiero",
        "Gerente de Recursos Humanos",
        "Junta Directiva (aprueba la política)"
       ],
@@ -7461,11 +7461,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Ciclo del instrumento contractual desde la necesidad hasta el archivo: elaboración o revisión del texto según el modelo aplicable, negociación de las cláusulas con la contraparte, validación jurídica antes de la firma, firma por el apoderado con facultad, custodia del original y seguimiento de vencimientos y renovaciones de contratos con fábricas, marcas representadas, socios, distribuidores, arrendadores y proveedores.",
-      "dueno": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+      "dueno": "Consultor Jurídico",
       "participantes": [
-       "Country Manager (firma)",
-       "Gerente Regional de Marketing y Gerente Regional Comercial / Retail (contratos con fábricas y proveedores)",
-       "Gerente Regional Comercial / Retail (contratos con clientes y distribuidores)",
+       "Gerente País (firma)",
+       "Gerente Regional de Marketing y Gerente Corporativo Comercial (contratos con fábricas y proveedores)",
+       "Gerente Corporativo Comercial (contratos con clientes y distribuidores)",
        "Gerente de Recursos Humanos (contratos de trabajo)",
        "Bufetes locales (actores externos)"
       ],
@@ -7501,12 +7501,12 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Mantenimiento de las sociedades del grupo en cuatro países y en Estados Unidos, más las entidades intermediarias e inmobiliarias: constitución y modificación estatutaria, actualización de poderes y de representantes legales, registro mercantil, cumplimiento de las obligaciones societarias anuales, y coordinación con los bufetes que administran las entidades en cada jurisdicción.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "Bufete corporativo de la jurisdicción de las sociedades (actor externo)",
-       "Planificador Financiero",
-       "Gerente de Contabilidad / Administración",
+       "Coordinador Corporativo de Planificación y Control Financiero",
+       "Gerente de Administración y Finanzas",
        "Junta Directiva"
       ],
       "cadencia": "Anual (obligaciones societarias); por evento (constitución, modificación o cambio de representante)",
@@ -7541,11 +7541,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Registro y mantenimiento de las marcas propias en los mercados donde el grupo opera o proyecta operar, control del uso correcto de la marca por parte de franquiciados, socios y distribuidores, administración de las licencias de propiedad intelectual de terceros y de sus condiciones de uso, y atención de los casos de uso indebido o de producto no autorizado en circulación.",
-      "dueno": "Asesor(a) Jurídico(a) Externo(a) del Grupo (General Counsel)",
+      "dueno": "Consultor Jurídico",
       "participantes": [
-       "Director(a) Creativo(a) · Creatividad y Contenido Audiovisual",
-       "Especialista de Producto / Proyecto",
-       "Gerente Regional Comercial / Retail (franquiciados y distribuidores)",
+       "Gerente Corporativo de Diseño y Creatividad",
+       "Especialista de Producto y Proyectos",
+       "Gerente Corporativo Comercial (franquiciados y distribuidores)",
        "Licenciantes y agentes de propiedad industrial (actores externos)"
       ],
       "cadencia": "Por evento (registro, renovación o incidencia); revisión anual del portafolio de marcas y licencias",
@@ -7580,13 +7580,13 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Mantenimiento del inventario de obligaciones regulatorias no tributarias que aplican a la operación en cada país —permisología de importación y certificación de producto, normas de protección al consumidor, permisos de trabajo de personal extranjero, licencias de funcionamiento y normativa de seguridad de las sedes—, seguimiento de su vigencia, y coordinación de la respuesta cuando un ente fiscalizador se presenta o requiere información.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
-       "Gerente de Contabilidad / Administración (fiscalización tributaria)",
+       "Consultor Jurídico",
+       "Gerente de Administración y Finanzas (fiscalización tributaria)",
        "Gerente de Recursos Humanos (fiscalización laboral)",
-       "Coordinador(a) de Logística y Bodega (permisología de producto)",
-       "Gerente Corporativo(a) de Mercadeo (normativa de protección al consumidor)",
+       "Coordinador de Operaciones (permisología de producto)",
+       "Director de Mercadeo (normativa de protección al consumidor)",
        "Entes reguladores (actores externos)"
       ],
       "cadencia": "Continua (seguimiento de vigencias); por evento (visita o requerimiento de un ente)",
@@ -7621,11 +7621,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Detección temprana de la contingencia legal, evaluación del riesgo y de la exposición, decisión sobre la estrategia de defensa o de negociación, designación y coordinación del abogado especializado, seguimiento del caso hasta su cierre, y registro de la lección para prevenir su repetición.",
-      "dueno": "Country Manager",
+      "dueno": "Gerente País",
       "participantes": [
-       "Asesor(a) Jurídico(a) Externo(a) del Grupo",
+       "Consultor Jurídico",
        "Asesoría laboral externa y bufetes especializados (actores externos)",
-       "Planificador Financiero (provisión y exposición)",
+       "Coordinador Corporativo de Planificación y Control Financiero (provisión y exposición)",
        "Gerente de Recursos Humanos",
        "Junta Directiva (decisión en casos de impacto material)"
       ],
@@ -7688,11 +7688,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Atención de las fallas y del mantenimiento preventivo de las instalaciones de oficinas, depósitos y puntos de venta: sistema eléctrico y de alumbrado, circuito cerrado de televisión, centrales de alarma de incendio y de intrusión, y el resto de la infraestructura física, sea con ejecución directa cuando la competencia es interna o mediante contratista cuando no lo es.",
-      "dueno": "Asistente Administrativo(a) / Servicios Generales",
+      "dueno": "Coordinador País de Servicios Generales",
       "participantes": [
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Gerente Comercial (País / Canal) al Detal (País) y Gerente de Tienda / Supervisor de Ventas (solicitantes desde el punto de venta)",
-       "Analista de Sistemas / Datos (frontera con la infraestructura tecnológica)",
+       "Coordinador País de Servicios Generales",
+       "Gerente de Ventas y Gerente de Tienda (solicitantes desde el punto de venta)",
+       "Analista de Tecnología y Sistemas (frontera con la infraestructura tecnológica)",
        "contratistas de electricidad, obra civil, alarmas y mantenimiento (actores externos)"
       ],
       "cadencia": "Continua (atención correctiva); preventivo programado en el sistema eléctrico",
@@ -7727,12 +7727,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Administración de las condiciones de ocupación de cada sede y punto de venta: relación con la administración del edificio o del centro comercial, coordinación de las intervenciones que afectan áreas comunes, atención de las cuotas y obligaciones del condominio, y gestión de los servicios básicos y de las contingencias de suministro.",
-      "dueno": "Asistente Administrativo(a) / Servicios Generales",
+      "dueno": "Coordinador País de Servicios Generales",
       "participantes": [
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Supervisor de Ventas y Gerente Comercial (País / Canal) al Detal (País) (sedes comerciales)",
-       "Gerente de Contabilidad / Administración (cuotas y facturación)",
-       "Country Manager",
+       "Coordinador País de Servicios Generales",
+       "Gerente de Ventas y Gerente de Tienda (sedes comerciales)",
+       "Gerente de Administración y Finanzas (cuotas y facturación)",
+       "Gerente País",
        "administración del edificio o del centro comercial (actor externo)"
       ],
       "cadencia": "Continua; mensual para las cuotas y obligaciones recurrentes",
@@ -7767,11 +7767,11 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Control del inventario de insumos de oficina, papelería, consumibles y material de limpieza en cada sede, detección de la necesidad de reposición, solicitud y aprobación de la compra, recepción y descarga del insumo en el depósito interno, y entrega al área solicitante.",
-      "dueno": "Asistente Administrativo(a) / Servicios Generales",
+      "dueno": "Coordinador País de Servicios Generales",
       "participantes": [
-       "Asistente Administrativo(a) / Servicios Generales",
+       "Coordinador País de Servicios Generales",
        "asistentes administrativas de sede",
-       "Analista de Cuentas por Cobrar (pago al proveedor)",
+       "Analista de Administración y Finanzas (CxC) (pago al proveedor)",
        "Gerente de Tesorería (aprobación del desembolso)",
        "proveedores de insumos (actores externos)"
       ],
@@ -7807,11 +7807,11 @@ window.MANUAL_FASE2 = {
      "madurez": "as-is",
      "mapa": {
       "alcance": "Gestión de los movimientos físicos de la operación administrativa: distribución y recepción de correspondencia y documentación entre sedes, entidades bancarias y entes públicos, traslado de valores y soportes desde los puntos de venta hacia la oficina principal, y coordinación del personal motorizado y del transporte administrativo.",
-      "dueno": "Asistente Administrativo(a) / Servicios Generales",
+      "dueno": "Coordinador País de Servicios Generales",
       "participantes": [
-       "Auxiliar / Ayudante de Bodega y Tráfico",
-       "Gerente de Contabilidad / Administración (traslado de soportes y valores)",
-       "Coordinador(a) de Logística y Bodega (valija entre tiendas y oficina)",
+       "Ayudante de Almacén",
+       "Gerente de Administración y Finanzas (traslado de soportes y valores)",
+       "Coordinador de Operaciones (valija entre tiendas y oficina)",
        "Gerente de Recursos Humanos (trámites ante entes)"
       ],
       "cadencia": "Continua diaria; rutas programadas para la recolección en puntos de venta",
@@ -7846,12 +7846,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Operación de los dispositivos y rutinas de seguridad física de las sedes y puntos de venta: apertura y cierre de las instalaciones, custodia de llaves y claves de acceso, operación de las centrales de alarma de intrusión e incendio, coordinación con la vigilancia del inmueble, y respuesta ante un evento de seguridad.",
-      "dueno": "Asistente Administrativo(a) / Servicios Generales",
+      "dueno": "Coordinador País de Servicios Generales",
       "participantes": [
-       "Asistente Administrativo(a) / Servicios Generales",
-       "Gerente de Tienda / Supervisor de Ventas / Supervisor de Ventas (apertura y cierre del punto de venta)",
-       "Analista de Sistemas / Datos (circuito cerrado y sistemas asociados)",
-       "Coordinador(a) de Sistemas (frontera con la seguridad lógica)",
+       "Coordinador País de Servicios Generales",
+       "Gerente de Tienda (apertura y cierre del punto de venta)",
+       "Analista de Tecnología y Sistemas (circuito cerrado y sistemas asociados)",
+       "Coordinador de Sistemas (frontera con la seguridad lógica)",
        "empresas de vigilancia y de monitoreo de alarmas (actores externos)"
       ],
       "cadencia": "Continua diaria (apertura y cierre); por evento ante una alarma o incidente",
@@ -7886,12 +7886,12 @@ window.MANUAL_FASE2 = {
      "madurez": "híbrido",
      "mapa": {
       "alcance": "Identificación y calificación de los contratistas que ejecutan lo que el equipo interno no cubre —obra civil, plomería, pintura, limpieza, mantenimiento general y montaje de tienda—, obtención y comparación de presupuestos, presentación de la propuesta al aprobador con facultad, supervisión de la ejecución en sitio, y recepción conforme del trabajo.",
-      "dueno": "Asistente Administrativo(a) / Servicios Generales",
+      "dueno": "Coordinador País de Servicios Generales",
       "participantes": [
-       "Asistente Administrativo(a) / Servicios Generales (aprobación del gasto ordinario)",
-       "Gerente Comercial (País / Canal) al Detal (País) (País) (País) (intervenciones en punto de venta)",
-       "Gerente de Operaciones y Logística y Logística (aprobación por encima del umbral)",
-       "Analista de Cuentas por Cobrar",
+       "Coordinador País de Servicios Generales (aprobación del gasto ordinario)",
+       "Gerente de Ventas (intervenciones en punto de venta)",
+       "Gerente de Operaciones y Logística (aprobación por encima del umbral)",
+       "Analista de Administración y Finanzas (CxC)",
        "contratistas (actores externos)"
       ],
       "cadencia": "Por evento; recurrente para los contratistas de mantenimiento y limpieza",
@@ -7953,12 +7953,12 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Custodia del mapa de procesos del grupo como artefacto único: definición y mantenimiento de los niveles de descomposición, de las convenciones de nomenclatura y de las fronteras entre macroprocesos, asignación del dueño de cada proceso, y priorización de la cola de macroprocesos a documentar y a actualizar.",
-      "dueno": "Gerente de Proyectos (PMO) mientras no exista una función dedicada",
+      "dueno": "Gerente de Proyectos mientras no exista una función dedicada",
       "participantes": [
-       "Country Manager",
+       "Gerente País",
        "Junta Directiva (aprueba el mapa)",
        "Dueños de proceso de cada macroproceso",
-       "Gerente de Tecnología / Sistemas",
+       "Gerente de Tecnología y Sistemas",
        "Equipo consultor externo (actor externo durante la fase de implantación)"
       ],
       "cadencia": "Continua; revisión formal anual del mapa completo",
@@ -7993,11 +7993,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Ciclo de documentación de un proceso: levantamiento de la operación real con los actores, contraste con las mejores prácticas del sector, diseño de la versión deber ser, redacción del manual con su flujograma y sus instrucciones de trabajo, validación con el dueño del proceso y con las áreas involucradas, y aprobación para su publicación.",
-      "dueno": "Gerente de Proyectos (PMO) mientras no exista una función dedicada",
+      "dueno": "Gerente de Proyectos mientras no exista una función dedicada",
       "participantes": [
        "Dueño del proceso documentado",
        "Actores del proceso en cada país",
-       "Gerente de Tecnología / Sistemas (herramientas y sistemas involucrados)",
+       "Gerente de Tecnología y Sistemas (herramientas y sistemas involucrados)",
        "Junta Directiva (aprobación de los procesos críticos)",
        "Equipo consultor externo (actor externo durante la fase de implantación)"
       ],
@@ -8033,11 +8033,11 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Administración del repositorio único donde vive la documentación de procesos: publicación del manual aprobado, asignación de versión y de fecha de vigencia, retiro de las versiones superadas, control de las modificaciones posteriores mediante solicitud formal, y notificación del cambio a los usuarios del proceso.",
-      "dueno": "Gerente de Proyectos (PMO) mientras no exista una función dedicada",
+      "dueno": "Gerente de Proyectos mientras no exista una función dedicada",
       "participantes": [
        "Dueño del proceso",
-       "Gerente de Tecnología / Sistemas (administración del repositorio)",
-       "Coordinador(a) de Sistemas (permisos de acceso)",
+       "Gerente de Tecnología y Sistemas (administración del repositorio)",
+       "Coordinador de Sistemas (permisos de acceso)",
        "Gerente de Recursos Humanos (uso del estándar en la inducción)"
       ],
       "cadencia": "Continua; revisión de vigencia anual por proceso",
@@ -8072,12 +8072,12 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Captación de la oportunidad de mejora desde sus fuentes —hallazgo de una auditoría o revisión, dolor reportado por el dueño del proceso, indicador fuera de rango, o propuesta de un colaborador—, evaluación del impacto y del esfuerzo, priorización, ejecución del cambio sobre el proceso y verificación del resultado.",
-      "dueno": "Gerente de Proyectos (PMO) mientras no exista una función dedicada",
+      "dueno": "Gerente de Proyectos mientras no exista una función dedicada",
       "participantes": [
        "Dueño del proceso",
        "Gerentes de las áreas involucradas",
-       "Analista de Sistemas / Datos (indicadores)",
-       "Gerente de Tecnología / Sistemas (habilitación tecnológica)",
+       "Analista de Tecnología y Sistemas (indicadores)",
+       "Gerente de Tecnología y Sistemas (habilitación tecnológica)",
        "Colaboradores proponentes"
       ],
       "cadencia": "Continua (captación); revisión mensual de la cartera de iniciativas priorizadas",
@@ -8112,13 +8112,13 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Verificación de que la operación se ejecuta como el proceso documentado establece: definición de los puntos de control por proceso, revisión periódica o sorpresiva de su cumplimiento en cada país, registro de las desviaciones con su causa, y devolución del hallazgo al dueño del proceso para su corrección o para revisar el estándar cuando la desviación es razonable.",
-      "dueno": "Gerente de Proyectos (PMO) mientras no exista una función dedicada",
+      "dueno": "Gerente de Proyectos mientras no exista una función dedicada",
       "participantes": [
        "Dueño del proceso",
-       "Gerente de Contabilidad / Administración",
-       "Gerente de Contabilidad / Administración (control interno contable)",
+       "Gerente de Administración y Finanzas",
+       "Gerente de Administración y Finanzas (control interno contable)",
        "Gerentes y supervisores de las áreas revisadas",
-       "Asesor(a) Externo de Finanzas y Auditoría"
+       "Asesor Externo de Finanzas y Auditoría"
       ],
       "cadencia": "Programada por proceso y por país; sorpresiva en los puntos de control críticos",
       "disparador": "Programación de la revisión del período, o alerta de desviación detectada en la operación o en un indicador",
@@ -8152,12 +8152,12 @@ window.MANUAL_FASE2 = {
      "madurez": "to-be",
      "mapa": {
       "alcance": "Acompañamiento de la puesta en uso del proceso documentado: comunicación del cambio a los equipos afectados, formación en el estándar nuevo, incorporación del proceso a la inducción del personal que ingresa, atención de la resistencia y de los ajustes que surgen en los primeros ciclos, y confirmación de que el estándar quedó instalado.",
-      "dueno": "Gerente de Recursos Humanos (Formación y Desarrollo)",
+      "dueno": "Coordinador Corporativo de Formación",
       "participantes": [
-       "Gerente de Proyectos (PMO)",
+       "Gerente de Proyectos",
        "Dueño del proceso",
        "Gerentes de las áreas afectadas",
-       "Country Manager (patrocinio de los cambios transversales)",
+       "Gerente País (patrocinio de los cambios transversales)",
        "Gerente Regional de Marketing (comunicación interna)"
       ],
       "cadencia": "Por proceso implantado; acompañamiento concentrado en los primeros ciclos de operación",
