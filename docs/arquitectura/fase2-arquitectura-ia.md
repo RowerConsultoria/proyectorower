@@ -1,0 +1,42 @@
+# Fase 2: Arquitectura de IA (la órbita y sus documentos)
+
+> Detalle que estaba en `CLAUDE.md`, con sus mismos títulos (24-dic-2026). El estado vigente está en `CLAUDE.md`.
+
+- **Arquitectura de IA** en `#/arquitectura[/<sector o módulo>]` (27-sep-2026). Es la sección 3 del menú lateral, la última. Desde el 29-oct-2026 solo se llega por el menú lateral: salió del cintillo, y la portada ya no lleva los cuatro botones de acceso (circuito, estructura, mapa y arquitectura). Ocupa la pantalla completa, como el circuito.
+  - **Qué es:** la propuesta del equipo consultor en forma de órbita 3D:
+    - Odoo PA/VE/CO y EBS abajo;
+    - el espejo en el núcleo;
+    - siete sectores que crecen por ola (Ola 1 a 4);
+    - las herramientas conectadas por fuera.
+  - **Panel del sector:** al tocar un sector se abre un mapa de áreas × olas y, debajo, las áreas y sus módulos en desplegables. Cada módulo se muestra en el orden Sistema → IA → Firma → Trombos → Reemplaza → Conecta → Procesos.
+  - **Archivos:** vive en su propia página, `informe/fase2/arquitectura-ia.html`, que se carga en un `<iframe id="aqMarco">`. Así su motor y sus estilos no chocan con los del manual.
+    - La página lleva la misma guardia `sesion.js` con el permiso `ver.informe`.
+    - Sigue el `data-tema` del manual con un MutationObserver.
+    - La ola elegida queda guardada en `orbita4.ola`.
+  - ⚠️ **Es un archivo GENERADO, no se edita a mano.** La fuente es `Rower/analisis-circuito-27sep/arquitectura/propuestas-to-be.md`, **fuera del repo**. El generador está en `.../arquitectura/generador/`: se corre `node volcar-trombos.js && python parsear-propuestas.py && python armar.py`, que regenera esta página y el artefacto interno a la vez.
+    - `volcar-trombos.js` reescribe `trombos.txt` desde `circuito-datos.js` con el código fijo de cada freno (lee `frenos` y vuelca *detiene*/*lento* como alta/media, la escala del parser). En la página visible se dicen «frenos», no «trombos». `parsear-propuestas.py` **falla** si la tabla «Trombos altos» cita un código que no existe o que no es alto (antes lo descartaba en silencio y un módulo perdía sus trombos sin aviso).
+    - **Botón «Ver» (30-sep):** 31 de los 85 módulos enlazan al demo (`/sistema`) según `generador/demo-rutas.json`; `armar.py` valida cada clave contra los módulos y cada ruta contra el demo antes de escribir. Abre en pestaña nueva con `?rol=direccion`. Exige que quien mira tenga `ver.sistema`.
+  - ⚠️ **Es cliente-facing:** aplican las mismas reglas que al circuito. No nombra personas, y la práctica de pagos entre países (M86) queda fuera.
+  - **Submenú y documentos de IA (09-oct-2026).** La barra de `#arquitectura` lleva un submenú:
+    - **Propuesta**, que es la órbita;
+    - **Documento técnico** (`#/arquitectura/tecnico`);
+    - **Política de adopción** (`/politica`);
+    - **Líder de gobierno de IA** (`/perfil`, 25-oct-2026): el perfil del cargo de la Gerencia Corporativa de Gobierno de IA de la estructura, hoy vacante. Además del gobierno (política, inventario, autonomía, riesgos), dirige la **red de constructores**: entusiastas de cualquier área que siguen en su área pero, en el trabajo de la red, están bajo el mando de Gobierno de IA (línea funcional; un equipo dirigido y gobernado por esa gerencia) y construyen ampliaciones del sistema Kenex con Claude Code dentro del repositorio y la arquitectura, priorizadas por el Comité; Tecnología revisa y publica, y nadie publica su propio trabajo. El diplomado de Josué fue solo inspiración y no se menciona. El documento técnico (§14: texto, tabla de quién hace qué, comité de desarrollo y reglas de Claude Code) y la política (artículos 1, 7 y 9 y la matriz del anexo) ya la incorporan;
+    - **Casos de uso** (`/casos`);
+    - **Prototipos** (`/prototipos`): desde el 25-oct, P1 (este sistema, en operación) y **ocho candidatos** a P2 y P3 (secciones `conciliacion`, `sellout`, `cierre`, `marca`, `cartera`, `garantias`, `oportunidad`, `reclutamiento`), con la matriz de puntaje (`matriz`, 8 criterios de 1 a 5) y un enlace a la maqueta de diseño de cada uno: un lienzo de diseño en claude.ai con datos de ejemplo, que se comparte como público desde su menú Compartir. Todos son ampliaciones de la plataforma que arrancan con archivos, sin conexión a Odoo ni EBS, y tienen su módulo en la órbita. **Desde el 28-oct el alcance de P2 y P3 está escrito en rojo** (Gabriel): el aviso «Qué es y qué no es un prototipo» en `compromiso` y una nota «Alcance de este prototipo» en cada candidato. Una sola funcionalidad, un país y un área, dos semanas de construcción y dos de pruebas, datos reales por archivo, sin API con ninguna plataforma, dos rondas de ajustes y, al terminar, queda funcionando en esta plataforma; el módulo completo es otro paso. Va en bloques `nota` con `tipo:'limite'` y `items` (lista), que `ia-doc.js` pinta y `asistente_fase2.py` aplana. Un candidato no absorbe a otro: si se eligen conciliación y cartera, son P2 y P3. El documento lo arma `armar_prototipos.py` del scratchpad de esa sesión, pero se edita a mano;
+    - dos enlaces de salida: los procesos de Gobierno de IA (`#/m/5`), cuyo To-Be **se queda en el manual de procesos**, y el demo `/sistema`.
+  - **Cómo se pinta un documento.** Cada uno se abre en el mismo `#aqMarco` como `ia/documento.html?d=<doc>`. Una sección se enlaza con `#/arquitectura/<doc>/<sección>`.
+    - **Fuente única:** `informe/fase2/ia/<doc>-datos.js` (`window.IA_DOC`), editable a mano.
+    - Lo pinta `ia/ia-doc.js` con `ia/ia-doc.css`, con la misma identidad que la órbita y el tema que sigue al manual.
+    - Cada sección trae `que`/`como` (las dos capas «Qué es y por qué» · «Cómo se hace»), `bloques`, o nada; si no trae nada, sale «En redacción» con su `intencion`.
+    - Marcado en línea: `**negrita**`, `` `código` `` y referencias `[[mod|proc|asis|macro|freno|est|doc|sec|url:id|texto]]`. Dentro del marco, las referencias mueven el hash del manual.
+    - Los ids de la órbita (`m-…`, `a-…`, `s-…`) no chocan con los nombres de documento.
+    - Verificación: `scripts/comprobar-ia.py`, y con `ROMPER=1` tiene que fallar. Un documento nuevo se registra en cuatro sitios: el submenú y `AQ_DOCS` de `informe-fase2.html`, `DOCS` de `ia/ia-doc.js` y `DOCS` de la comprobación. Con cinco documentos el submenú pasa a su propia fila por debajo de 1340 px, y la pestaña activa se desplaza a la vista en móvil.
+  - **Datos de cada documento:**
+    - `tecnico-datos.js`, `politica-datos.js`, `perfil-datos.js` y `prototipos-datos.js` se editan a mano. Los borradores se integran con `Rower/ia-fase2/borradores/integrar.js <doc>`, que valida cada referencia contra la órbita, el manual y los frenos, y no escribe si alguna está rota.
+    - `casos-datos.js` es **GENERADO** por `node scripts/generar-casos-ia.js`, a partir de `ia/orbita-datos.js` y de `ia/casos-evaluacion.json`. Este último lleva a mano las calificaciones de 9 criterios del 1 al 5, la métrica, los responsables por rol, la evidencia, los extras y los textos de método y ciclo.
+    - La prioridad es 0,40 × valor + 0,35 × viabilidad + 0,25 × riesgo.
+    - La dispersión usa como máximo tres colores (Ola 1 · Ola 2 · Olas 3 y 4), con la paleta validada por la skill dataviz para todos los pares, en claro y en oscuro (`--s1..--s3` en `ia-doc.css`).
+  - ⚠️ **Producción sirve las páginas sin `.html`:** Cloudflare redirige con un 307, por ejemplo de `informe-fase2.html` a `informe-fase2`, y conserva el `?` y el `#`. Todo código que mire una ruta tiene que aceptar las dos formas, como `/informe-fase2(\.html)?$/`. El 09-oct, en producción, los documentos de IA y la órbita se creían fuera del manual; `comprobar-ia.py` corre contra producción con `ROWER_BASE`.
+  - **`ia/orbita-datos.js` es GENERADO** por el generador de la órbita: `armar.py` lo escribe junto con `arquitectura-ia.html`. Si cambia la órbita, hay que volver a correr `generar-casos-ia.js`.
+  - **Plan y fuentes** fuera del repo, en `Rower/ia-fase2/` (`PLAN.md`, `insumos/`, `investigacion/`). El documento técnico detalla la órbita sobre el triángulo de `#base`. P2 y P3 **no están elegidos ni construidos**: el 25-oct la pestaña Prototipos pasó a mostrar ocho candidatos con su matriz; la elección es de Kenex. Reclutamiento queda como candidato, pero su aplicativo ya es entregable contratado de la Fase 4.

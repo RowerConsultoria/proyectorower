@@ -6,7 +6,8 @@ Repositorio del **Proyecto Rower**: consultoría de Optimización Organizacional
 
 ## Para trabajar en este repositorio
 
-- **[`CLAUDE.md`](CLAUDE.md)** — arquitectura del aplicativo, convenciones obligatorias, flujo de trabajo. Léelo antes de tocar cualquier cosa.
+- **[`CLAUDE.md`](CLAUDE.md)** — lo que hace falta siempre: cómo se publica, reglas, trampas y comprobaciones. Léelo antes de tocar cualquier cosa.
+- **[`docs/arquitectura/`](docs/arquitectura/)** — el detalle por tema (acceso, informe, Fase 2, Fase 3, panel). El índice está en `CLAUDE.md`.
 - **[`BITACORA.md`](BITACORA.md)** — el avance del proyecto, único registro. **Actualizarla es obligatorio antes de todo `git push`** — el procedimiento está en el propio archivo.
 
 ## Local (Windows)
