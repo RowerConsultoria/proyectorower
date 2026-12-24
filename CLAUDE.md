@@ -17,8 +17,8 @@ CSS y JS sin framework, con Supabase detrás (`kmhwqybqrcjhjeywjgxj`).
 ## Publicar
 
 - **Un push a `main` publica el sitio** en uno o dos minutos (Cloudflare Workers Builds, https://proyectorower.rower.workers.dev).
-- **Se publica todo lo que no esté en `.assetsignore`.** Si el navegador no lo pide, tiene que estar ahí. ⚠️ `docs/` debe figurar en ese
-  archivo antes de cualquier push: sin esa línea, estos documentos quedan a la vista de cualquiera, sin login.
+- **Se publica todo lo que no esté en `.assetsignore`.** Si el navegador no lo pide, tiene que estar ahí. `docs/` ya figura ahí:
+  no quitarlo, o estos documentos quedan a la vista de cualquiera, sin login.
 - **No se publican solos:** las Edge Functions (`npx supabase functions deploy <nombre>`), el esquema (`supabase/schema.sql` y
   `supabase/migraciones/`) ni el agente del manual (`scripts/agente/configurar-agente.mjs`).
   - `ficha` e `indexar` van con `--no-verify-jwt`; `agente`, `asistente` y `extraer-entrevista`, con verificación.
