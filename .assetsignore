@@ -61,3 +61,7 @@ LEEME - Como usar este paquete.md
 prompt-tobe-fase2.md
 wrangler.jsonc
 _ses_temp.json
+
+# Detalle de arquitectura del repo: es para el equipo, no para el navegador.
+docs
+docs/**
