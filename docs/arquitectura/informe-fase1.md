@@ -1,0 +1,61 @@
+# El informe de Fase 1 y sus piezas
+
+> Detalle que estaba en `CLAUDE.md`, con sus mismos títulos (24-dic-2026). El estado vigente está en `CLAUDE.md`.
+
+### 🟢 Front (público) — el informe
+
+**Raíl de herramientas** (`.wgt` / `#wgtRail`): los cinco accesos —Presentación · Organigrama · Procesos · Sistema · Arquitectura IA— viven en **un solo widget vertical en el margen derecho**, no como píldoras sueltas sobre la cabecera (que cruzaban el texto al bajar). Ocupa 90 px y el margen libre mide ~140 px, así que **no pisa la columna `.main`** — verificado a varios scrolls y anchos. En ≤1180 px pasa a barra inferior que **se aparta al bajar y vuelve al subir**, con `padding-bottom` en `.main` para que el final del documento no quede tapado. Las clases viejas (`.org-fab`, `.proc-fab`, `.pres-fab`, `.sys-fab`, `.arq-fab`) quedan neutralizadas con `display:none`. ⚠️ Al medir solapes en pruebas: el contenedor es la **clase** `.main`, **no** la etiqueta `<main>` (no existe), y el informe usa `scroll-behavior:smooth` — hay que desactivarlo o se mide con la página en vuelo.
+`informe/fase1/informe-diagnostico-fase1.html` — **el entregable maestro**: sitio navegable autocontenido (sidenav con scroll-spy, 11 secciones numeradas + índice + 3 anexos —16 `<h2>` y 66 `<h3>` en total, verificado 02-sep—, **la torre** —modelo 3D de la arquitectura de IA— embebida en el modal de la s10). Integra además:
+- **Sidenav con acordeón de subpuntos:** cada sección lleva una flecha que despliega sus subpuntos (los 66 `<h3>`, con id `sN-M` — «4.8» → `s4-8`). Clic en un subpunto navega a él; hay scroll-spy propio que resalta el subpunto en curso. El estado abierto/cerrado se guarda en `localStorage` bajo `rower.informe.nav.abiertos`, como mapa `{sección: bool}` — se persisten también los **cierres**, para distinguir «nunca la toqué» de «la cerré a mano» (entrar con un `#sN-M` abre esa sección solo si no hay decisión previa, y sin persistirla). Lee el formato antiguo (lista de abiertas) y lo migra solo.
+- **Organigrama interactivo** (`informe/fase1/organigrama-kenex.html`): app canvas con pan/zoom, 13 escenas, buscador, 19 flujos funcionales, 13 alertas y **sistema de 3 capas** (📄 Declarado = solo papel · 👁 Real = con capa de facto y evidencia [E-xx] · 🧭 Propuesto = el organigrama de la 4.8, ver abajo) + toggle "Δ Diferencias" (badges 🎩🔀👻🕳⚡). Contenido corregido el 18-jul con auditoría integral contra el corpus. Se abre como **panel a pantalla completa** (botón fijo "🏛 Organigrama"; botón "⇔ Panel medio" para leer el informe al lado). Archivo hermano: se itera SIN tocar el maestro.
+- **Estructura organizativa propuesta** — **`informe/fase1/organigrama-propuesto-datos.js` es la FUENTE ÚNICA** (nodos, líneas, leyenda y notas de diseño; lienzo fijo 1680×1250). La consumen las **dos** vistas, que por tanto no pueden divergir: `organigrama-propuesto-kenex.html` (página completa, se abre desde la 4.8) y la capa **🧭 Propuesto** de `organigrama-kenex.html`. ⚠️ Editar la propuesta = editar **solo** ese `.js`; nunca duplicar nodos en los HTML. Clases namespaced (`.pnode`, no `.node`) para no chocar con el organigrama; colores en variables `--p-*` con valores claros por defecto y override oscuro en `organigrama-kenex.html`. El placeholder viejo (3 modelos silueta A/B/C "en construcción") se retiró el 26-jul al converger la propuesta.
+- **Modo presentación** (`informe/fase1/presentacion-fase1.html`): deck de **52 láminas** que renderiza visualmente cada sección (s7 tiene 7 láminas por sus subpuntos). Botón "▶ Presentar" junto a cada h2 (decoración JS, solo en las 11 secciones que tienen láminas), FAB "▶ Presentación", overlay fullscreen, ←/→, menú de secciones, hash routing (`#s7`), Esc vuelve a la lectura. Cada lámina es un `<section class="slide" data-sec="sN">` autocontenido — añadir/editar láminas = editar ese archivo. Las secciones **7–10 se compactaron** el 27-jul (21 → 11 láminas): s7 4 · s8 3 · s9 2 · **s10 solo 2** —la estructura por capas y los dos quick wins—, porque el detalle de la arquitectura se recorre en la página de la torre, no en el deck. El menú (`SEC_NAMES`) y el orden de las láminas están conciliados con el informe (verificado 27-jul); el orden del menú se deriva del orden de las láminas, así que **mover un grupo de láminas basta** — pero el rótulo de `SEC_NAMES` hay que cambiarlo a mano.
+  - **La torre** (`informe/fase1/arquitectura-ia-kenex.html`): modelo 3D de la arquitectura de IA en WebGL (three.js **vendorizado** en `informe/fase1/vendor/`, sin CDN) con el texto en DOM vía CSS2DRenderer. Rack oscuro sobre estudio claro; 4 niveles + el cedazo, 12 raíces en arco con la corriente a su cadencia real, gavetas con burbujas, la bajada, el conmutador **hoy/propuesto** y un recorrido de 8 paradas. **Fuente única: `arquitectura-datos.js`**, que alimenta también la versión plana de respaldo (`arquitectura-ia-plana.html`, la que se imprime y de la que salen las láminas). Se abre desde el modal de la s10. Capturas: `python scripts/capturar-torre.py`.
+  - **Sección `proto`** (7 láminas, fase 25 del prototipo): capturas reales de `/sistema` en marco UCAB, insertadas antes del cierre. Las imágenes viven en `informe/fase1/img-sistema/*.jpg` y se regeneran con el guion de capturas de Playwright (viewport 1600×900, JPEG q86).
+- **Mapa de procesos interactivo** (`informe/fase1/mapa-procesos-kenex.html` + datos generados en `mapa-procesos-datos.js`): estilo n8n+metro — cadena de valor como línea troncal con estaciones (8 operativos, 3 canales en ramal paralelo), estratégicos arriba, soporte abajo, externos (Casio Japón/Fábricas China/Clientes). Clic en nodo = foco n8n (atenúa el resto) + drawer de detalle (procesos N1 → procedimientos N2; los sugeridos por UCAB en cursiva azul); cruces documentados activables (🔗), toggles fricciones ⚠/prácticas ✅/sistemas 🧩, buscador, escenas. Datos: Excel v7 (Downloads) con las 8 reubicaciones + 1 duplicado corregidos → **22/104/244** (el informe cita 260 — EN CONCILIACIÓN con Jesús; regenerar datos = `python scripts/generar_mapa_procesos.py` apuntando al Excel). Abre desde la 6.5 y el sidenav «Módulos» (drawer verde a pantalla completa).
+
+
+## Estado del informe (corte 17-jul-2026, tras la sesión de reestructuración)
+
+**Auditoría integral ejecutada** (65 análisis: 13 lectores por sección + 3 lentes globales + verificación adversarial + crítico de completitud) con plan priorizado y protocolo de ejecución. **Aplicado:**
+
+- **Lote A** — higiene: índice fósil duplicado eliminado; 11+ referencias fósiles de numeración vieja corregidas; conteos (trece brechas, ocho prácticas); "Kennex"→"Kenex" en el diagrama.
+- **Lote B** — divisores visibles de Parte I/II/III con puentes ("estructura primero" / "el dato antes que el agente").
+- **Lote C** — amarillos resueltos con evidencia: Universidad **Cubitt** (unificada), Deltadir = operación propia (no socio local; el socio es Costa Rica), gobierno armonizado a la 3.3 canónica (Junta = 5+2 externos · Comité Directivo = accionistas · C. Finanzas = +contabilidad), "41 nombres", fechas de portada (corte 17-jul, Junta 24-jul).
+- **Lote D** — puentes entre secciones (s4→s5, s7→s8, s8→s9).
+- **Lotes E-F** — reórdenes estructurales: **s4** = 4.1→4.2→**4.3 Validación**→4.4 Multi-grupo→4.5 Dependencias→4.6 PMO→4.7 Flujos · **s11** = …11.4 Verificaciones→11.5 Inventario→**11.6 Estrategia** (cierra hacia s12) ⚠️ *numeración de julio: esa sección es hoy la **8**, y sus subpuntos son 8.4 Verificaciones y 8.5 Inventario* · **2.3** = cobertura→entrevistas→gobernanza→requisitos→caracterización. Identidades armonizadas con nómina (Edumar Escalona, Juseth González, Herrera/Zapata/Yépez, Mejías en Colón).
+- **s9 reconstruida** (⚠️ *numeración de julio: esa sección es hoy la **11**, con 11.1 / 11.2 / 11.3*): 9.1 criterios de lectura (escala grupo vs función) · 9.2 tabla de 21 hallazgos (10 Alta/7 Media-Alta/3 Media/1 Oportunidad, ordenados por recorrido s3→s8, con 3 filas nuevas: gobierno del dato 7.7+5.3, función transversal 7.6, continuidad 7.8) · 9.3 los dos hilos.
+- **Organigrama y modo presentación integrados** (ver Arquitectura arriba).
+
+**Pendiente (decisión de contenido del equipo — NO hacer sin ellos):**
+- **s1 Resumen ejecutivo** — se redacta AL FINAL; su mandato correcto está en la auditoría §7.1 (dos tesis + tabla única de decisiones + deslinde con 2.0).
+- **Destinatario de portada** ("Comité Directivo" vs "Junta Directiva") — decisión de Clemencia (recomendación fundamentada: Junta).
+- Cifras de Maia sin conciliar (30/60/70/150) — dato del equipo.
+- 10.2: bloque de talento que responda las 4 decisiones de 5.4 (capa corporativa de RRHH en los tres modelos).
+- Versión cliente: script de build que ampute Anexo B + s17 + sus entradas de sidenav/TOC, y verifique el enlace de Drive (hoy en modo `edit`).
+
+
+## Orden de las secciones (reordenamiento del 27-jul-2026)
+
+La **8 y la 9 se intercambiaron**: hoy va **7 Tecnología → 8 Auditoría técnica de Lark y Odoo → 9 Cultura y adopción de IA → 10 Arquitectura IA**. Lee: el ecosistema, el examen de las dos plataformas que lo sostienen, la base humana, y la arquitectura que se propone. Consecuencia editorial: el «componente técnico» **ya no es contiguo** — es «secciones 8 y 10», con la cultura en medio; toda referencia decía «secciones 9 y 10» y se propagó. Los tres puentes entre 7-8, 8-9 y 9-10 se reescribieron (el de 9-10 es nuevo y recoge el «la Parte I cierra con…» que traía el anterior).
+
+⚠️ Tres anclas que **parecen** secciones y no lo son — blindarlas en cualquier renumeración futura: el array `secs=['s2',…]` de los botones «▶ Presentar» (va en orden de documento, **no** se renumera), las filas «8. Gestión de…» / «9. Gestión de…» del mapa de procesos (macroprocesos), y los `font-size:9.5px` de los SVG del deck.
+
+
+## Deslinde hallazgo / propuesta (27-jul-2026)
+
+En las secciones **7, 8, 9 y 10** se separó lo que la evidencia sostiene de lo que proponemos nosotros. Cada una cierra con un **preborrador de propuesta** rotulado con el distintivo `badge b-prop` (violeta) y una `.prop-nota` de deslinde; los hallazgos que originan cada propuesta llevan una `.remite` que apunta a ella.
+
+- **7.1–7.9 hallazgo · 7.10 síntesis de hallazgos · 7.11 preborrador** (cuatro propuestas: certificar el dato · la tecnología y la IA como función transversal · gobernar el acceso al dato · núcleo Odoo nativo + capa propia). La vieja 7.10 (definición arquitectónica) y los tres bloques «Implicación» de 7.5/7.6/7.7 se consolidaron ahí; la síntesis bajó de 7.11 a 7.10.
+- **8.1–8.5 hallazgo · 8.6 preborrador** (hacer nacer el sistema propio).
+- **9.1–9.2 hallazgo · 9.3 preborrador**. Las viejas 9.3/9.4/9.5 eran las tres propuesta. La 9.3 incluye la **escalera de adopción** («el efecto cascada»): gráfico traído de otro proyecto del equipo y **recreado en HTML+CSS nativo** (clases `.esc-*`), no incrustado como imagen — así queda versionado, se imprime y reflota en móvil. Adopta la paleta del informe (navy→azul) en lugar del turquesa del deck de origen; sus cuatro contrastes están medidos contra WCAG AA (11.6 · 4.8 · 5.4 · 9.3).
+- **10 entera es propuesta** — la arquitectura de IA no existe en la organización. Nueva **10.7 = los dos quick wins** (el agente conversacional · la formación con licencia Claude Teams); el cierre pasó a 10.8.
+
+⚠️ **Maia no es un hallazgo**: es despliegue del equipo consultor. Se retiró de 7.1 (era una fila de la tabla de sistemas del grupo), de 7.4, de toda la 9 y de la capa C6 de la 10. **Sigue** —legítimamente— en los anexos, la tabla de requisitos, la 3 y la hoja de ruta (12.3), que son registro del proyecto. No reintroducirlo como hallazgo.
+
+
+## El hilo conductor del informe (protegerlo en toda edición)
+
+*Criterio personal sin procedimiento* (s3–s6) → *dato sin certificar* (s7) → **dos tesis**: *estructura primero* y *el dato antes que el agente*. Los cuatro números que la Junta debe retener: **~400 personas · 12 dependencias críticas · 22/104/260 procesos · 52 proyectos con 3 PM**.
+
+⚠️ **Partes del documento** (actualizado 30-nov-2026): hoy solo existen **Parte I — Diagnóstico organizativo** (s1–s10) y **Parte II — Síntesis de hallazgos** (s11). La «Parte III» de los divisores de julio desapareció en el reordenamiento; el cuerpo termina en la s11 y los anexos conservan los ids fósiles `s15`/`s16`/`s17`.
